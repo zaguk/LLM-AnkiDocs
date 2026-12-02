@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>牌组选项 · 非官方 AI 翻译版 Anki 文档</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/deck-options.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/deck-options">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/deck-options.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/deck-options.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/deck-options.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/deck-options.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/deck-options.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/deck-options.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/deck-options.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/deck-options.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/deck-options.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/deck-options.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/deck-options.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/deck-options.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/deck-options">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="zh-Hans" data-root="../../" data-noresults="没有结果" data-unmark="搜索的词语。点击其中一个或按 Esc 键可清除高亮">
+<header class="top">
+<button class="menu" aria-label="菜单" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="菜单">☰</a></noscript>
+<a class="brand" href="../index.html">非官方 AI 翻译版 Anki 文档</a>
+<div class="search"><input type="search" placeholder="搜索" aria-label="搜索" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="语言" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/deck-options.html" data-lang="en" data-same>English</option><option value="../../ja/manual/deck-options.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/deck-options.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/deck-options.html" data-lang="ru" data-same>Русский</option><option value="deck-options.html" data-lang="zh-Hans" data-same selected>简体中文</option><option value="../../id/manual/deck-options.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/deck-options.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/deck-options.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/deck-options.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/deck-options.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/deck-options.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/deck-options.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/deck-options.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="语言">简体中文</summary><ul><li><a href="../../manual/deck-options.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/deck-options.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/deck-options.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/deck-options.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="deck-options.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li><li><a href="../../id/manual/deck-options.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/deck-options.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/deck-options.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/deck-options.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/deck-options.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/deck-options.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/deck-options.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/deck-options.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Anki 官方文档（英文）</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="菜单"><details class="tab" open><summary class="tab-title">电脑版手册</summary><ul><li><a href="intro.html">简介</a></li><li><a href="getting-started.html">入门指南</a></li><li><a href="background.html">背景</a></li><li class="group"><details><summary>各平台说明</summary><ul><li><a href="platform/intro.html">各平台说明</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">安装与升级</a></li><li><a href="platform/windows/installation-issues.html">安装问题</a></li><li><a href="platform/windows/startup-issues.html">启动问题</a></li><li><a href="platform/windows/display-issues.html">显示问题</a></li><li><a href="platform/windows/copy-and-paste.html">复制和粘贴问题</a></li><li><a href="platform/windows/text-size.html">文字大小</a></li><li><a href="platform/windows/permission-problems.html">权限问题</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">安装与升级</a></li><li><a href="platform/mac/display-issues.html">显示问题</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">安装与升级</a></li><li><a href="platform/linux/missing-libraries.html">缺少库</a></li><li><a href="platform/linux/display-issues.html">显示问题</a></li><li><a href="platform/linux/blank-window.html">主窗口空白</a></li><li><a href="platform/linux/distro-packages.html">Linux 发行版软件包</a></li><li><a href="platform/linux/gtk-theme.html">GTK 主题不正确</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">输入法</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">获取帮助</a></li><li><a href="studying.html">学习</a></li><li><a href="editing.html">添加/编辑</a></li><li class="group"><details><summary>内容模板</summary><ul><li><a href="templates/intro.html">内容模板</a></li><li><a href="templates/fields.html">字段替换</a></li><li><a href="templates/generation.html">卡片生成</a></li><li><a href="templates/styling.html">样式与 HTML</a></li><li><a href="templates/errors.html">检查与错误</a></li></ul></details></li><li><a href="preferences.html">设置</a></li><li><a href="deck-options.html" aria-current="page" class="current">牌组选项</a></li><li><a href="syncing.html">与 AnkiWeb 同步</a></li><li><a href="profiles.html">账户</a></li><li><a href="browsing.html">浏览</a></li><li><a href="filtered-decks.html">筛选牌组</a></li><li><a href="searching.html">搜索</a></li><li class="group"><details><summary>导入</summary><ul><li><a href="importing/intro.html">导入</a></li><li><a href="importing/text-files.html">文本文件</a></li><li><a href="importing/packaged-decks.html">打包的牌组</a></li></ul></details></li><li><a href="exporting.html">导出</a></li><li><a href="backups.html">备份</a></li><li><a href="files.html">管理文件</a></li><li><a href="stats.html">统计数据</a></li><li><a href="media.html">媒体</a></li><li><a href="math.html">数学与符号</a></li><li><a href="leeches.html">记忆难点</a></li><li><a href="addons.html">插件</a></li><li><a href="troubleshooting.html">故障排除</a></li><li><a href="sync-server.html">同步服务器</a></li><li><a href="misc.html">杂项</a></li><li><a href="contrib.html">参与贡献</a></li><li><a href="resources.html">资源</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">简介</a></li><li><a href="../ankimobile/support.html">支持</a></li><li><a href="../ankimobile/interface-language.html">用户界面语言</a></li><li><a href="../ankimobile/syncing.html">云同步</a></li><li><a href="../ankimobile/shared-decks.html">共享牌组</a></li><li><a href="../ankimobile/deck-list.html">牌组列表</a></li><li><a href="../ankimobile/study-screen.html">学习界面</a></li><li><a href="../ankimobile/study-tools.html">学习工具</a></li><li><a href="../ankimobile/editing.html">添加与编辑</a></li><li><a href="../ankimobile/preferences.html">设置</a></li><li><a href="../ankimobile/collection-transfer.html">集合传输</a></li><li><a href="../ankimobile/tts.html">文字转语音</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">自定义字体</a></li><li><a href="../ankimobile/night-mode.html">夜间模式样式</a></li><li><a href="../ankimobile/url-schemes.html">URL 协议</a></li><li><a href="../ankimobile/reinstalling.html">在多台设备上安装 AnkiMobile</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile 测试版</a></li><li><a href="../ankimobile/more.html">更多功能</a></li></ul></details><details class="tab"><summary class="tab-title">常见问题</summary><ul><li><a href="../faqs/intro.html">简介</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">恢复自动备份（找回丢失的数据）</a></li><li class="group"><details><summary>卡片与笔记</summary><ul><li><a href="../faqs/linking-cards-together.html">可以把卡片关联在一起吗？</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">可以逐步显示卡片的各个部分吗？</a></li><li><a href="../faqs/card-template-has-a-problem.html">内容模板存在问题</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">卡片被翻转 / 出现两次</a></li><li><a href="../faqs/characters-are-cut-off.html">字符显示不全</a></li><li><a href="../faqs/customizing-mathjax.html">自定义 MathJax</a></li><li><a href="../faqs/errors-when-recording.html">录音时出错</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">卡片上出现多余的字符</a></li><li><a href="../faqs/multiple-choice-questions.html">选择题</a></li><li><a href="../faqs/no-cloze-found-on-card.html">未在此卡片上找到填空</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">打印集合中的卡片</a></li><li><a href="../faqs/removing-duplicate-note-types.html">删除重复的笔记模板</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「由于笔记模板在首次导入笔记后已被修改，同时『合并笔记模板』未被启用，因此笔记未能被更新。」</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">声音/图片媒体文件不见了！</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">将一个字段拆分为多个字段</a></li><li><a href="../faqs/text-to-speech-support.html">文字转语音支持</a></li><li><a href="../faqs/sticky-fields.html">添加新卡片时，有些字段没有清空！</a></li></ul></details></li><li class="group"><details><summary>牌组</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">我想要的牌组从 AnkiWeb 上消失了</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共享牌组不显示图片/不播放音频</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">卡片被放进了「系统默认」牌组</a></li><li><a href="../faqs/hiding-decks.html">隐藏牌组</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">如何与他人合作制作牌组？</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">如何在牌组之间移动卡片？</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">合并/整合两个牌组</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">共享牌组中的 Javascript 无法正常工作</a></li><li><a href="../faqs/timestamps-in-the-future.html">导入/导出因时间戳为未来日期而失败</a></li></ul></details></li><li class="group"><details><summary>排程</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki 没有显示我的全部卡片！</a></li><li><a href="../faqs/study-in-a-particular-order.html">可以按特定顺序学习卡片吗？</a></li><li><a href="../faqs/due-times-after-a-break.html">中断学习后的到期时间</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">同一张卡片出现了多余的副本</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">「困难」/「良好」的间隔比「良好」/「简单」更长</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">我要去度假，可以暂停排程吗？</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">初学间隔被跳过或重复</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">重置牌组中的学习进度</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">使用 Anki 备考大型考试的设置</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 排程算法</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki V3 排程算法</a></li><li><a href="../faqs/timezone-handling-changes.html">时区处理方式的变更</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki 使用的是哪种间隔重复算法？</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">关于 FSRS 的常见问题</a></li></ul></details></li><li class="group"><details><summary>同步与 AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb 账号删除</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb 对文件大小有限制吗？</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">可以只同步部分牌组吗？</a></li><li><a href="../faqs/email-verification.html">电子邮件验证</a></li><li><a href="../faqs/emails-not-being-received.html">收不到邮件</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">同步时出现「发生网络错误。」</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">媒体文件的同步可能需要一些时间</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com 会悄无声息地丢弃邮件</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">同步多个账户</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同步时出现「连接超时，请更换网络后重试。」错误</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">声音/图片在 AnkiWeb 或移动端上无法显示</a></li></ul></details></li><li class="group"><details><summary>Anki 电脑版</summary><ul><li><a href="../faqs/shortcut-not-working.html">某个快捷键不起作用</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki 必须能够连接到本地端口</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki 提示我的时钟不正确</a></li><li><a href="../faqs/changing-the-font.html">更改字体</a></li><li><a href="../faqs/changing-the-interface-language.html">更改界面语言</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">我的杀毒软件说 Anki 感染了病毒！</a></li><li><a href="../faqs/running-from-python.html">通过 Python 运行</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">截图在 Retina 显示屏上又大又模糊</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">申请 AnkiMobile 退款</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">获取 AnkiMobile 的崩溃日志</a></li></ul></details></li><li class="group"><details><summary>其他应用</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid 有单独的支持网站</a></li><li><a href="../faqs/anki-knockoffs.html">Anki 仿冒应用</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">此处不提供 AnkiUniversal 支持</a></li><li><a href="../faqs/we-do-not-make-robots.html">我们不生产机器人</a></li></ul></details></li><li class="group"><details><summary>其他</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 的支持已终止</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 插件</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">可以在公司或学校中使用 Anki 吗？</a></li><li><a href="../faqs/how-can-i-donate.html">如何捐赠？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">关于本站翻译</a></div></nav>
+<main>
+<article>
+<h1>牌组选项</h1>
+
+<div class="callout callout-info" role="note"><p>本页面是由 Claude 根据 Anki 文档的<a href="https://docs.ankiweb.net/manual/deck-options" rel="noopener">英文原文</a>制作的非官方 AI 翻译（英文版本 db1458ced9）。本翻译与 Ankitects 无关。许可协议：<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../about.html">关于本站翻译及报告错误</a>。</p>
+</div>
+<p>牌组选项主要控制 Anki 安排卡片的方式。建议您先用默认设置学习几周，了解 Anki 的工作方式之后，再开始调整选项。更改选项之前，请先弄清楚各选项的作用，设置不当可能会降低 Anki 的效果。</p>
+<p>在电脑上，可以通过以下任一方式打开牌组选项：</p>
+<ul>
+<li>在牌组界面上点击齿轮图标。</li>
+<li>在牌组界面上选择一个牌组，然后点击界面底部的<strong>选项</strong>。</li>
+<li>在复习模式下点击<strong>更多 &gt; 选项</strong>。</li>
+<li>在复习模式下按 <kbd>O</kbd>。</li>
+</ul>
+<p>以下是社区过去发布的一些关于牌组选项的帖子：</p>
+<ul>
+<li><a href="https://forums.ankiweb.net/t/deck-options-explained/213" rel="noopener">牌组选项详解（英文）</a>（英文）</li>
+<li><a href="https://forums.ankiweb.net/t/deck-options-in-a-mental-map/15757" rel="noopener">牌组选项思维导图（英文）</a>（英文）</li>
+</ul>
+<h2 id="presets">预设配置<a class="anchor" href="#presets" aria-hidden="true">#</a></h2>
+<p>不同牌组之间可以共享选项，这样就能更方便地一次更新多个牌组的选项。做法是把选项分组归入<em>预设配置</em>。更改某个预设配置中的选项后，所有使用该预设配置的牌组都会随之改变。所有新建的牌组都使用「系统默认」预设配置。</p>
+<p>如果想只更改一个牌组的选项而不影响其他牌组，请点击「牌组选项」窗口右上角的箭头图标。可以进行以下操作：</p>
+<ul>
+<li><strong>保存</strong>：保存对牌组选项的所有修改。</li>
+<li><strong>新增预设配置</strong>：为此牌组添加一个使用默认选项的新预设配置。</li>
+<li><strong>复制预设配置</strong>：复制当前预设配置，适合只想修改部分选项、其余保持不变的情况。</li>
+<li><strong>重命名预设配置</strong>：更改当前预设配置的名称。</li>
+<li><strong>删除预设配置</strong>：删除当前预设配置。删除后，下一次同步将是<a href="syncing.html#conflicts">单向同步</a>。</li>
+<li><strong>保存至所有子牌组</strong>：与<strong>保存</strong>相同，但还会把选中的预设配置分配给当前牌组的所有子牌组。</li>
+</ul>
+<p>对牌组选项的更改不会追溯生效。例如，如果您调整了答错卡片后的延迟时间，此前答错的卡片仍会沿用旧的延迟。</p>
+<h2 id="subdecks">子牌组<a class="anchor" href="#subdecks" aria-hidden="true">#</a></h2>
+<p>如果希望某些子牌组使用与父牌组不同的设置，可以给这些子牌组分配单独的预设配置。Anki 显示卡片时，会检查卡片所在的子牌组，并使用该牌组的选项。但有两个例外：</p>
+<ul>
+<li>子牌组的<a href="deck-options.html#daily-limits">上限</a>（ <strong>每日新卡片的上限（张/天）</strong> 和 <strong>每日复习的上限（次/天）</strong> ）会影响能从该子牌组中抽取的卡片数量。但在一次学习中看到的卡片总数，由您选择学习的牌组的上限决定。</li>
+<li><a href="deck-options.html#display-order">展示顺序</a>选项取自您选择学习的牌组，而不是当前卡片所在的牌组。</li>
+</ul>
+<p>例如，假设您的集合如下：</p>
+<pre><code class="language-text">    - 牌组 A（预设配置 1）
+      - 牌组 A::子牌组 B（预设配置 2）</code></pre>
+<p>除以下两处外，预设配置 1 和预设配置 2 完全相同：</p>
+<ul>
+<li>预设配置 1：<ul>
+<li><strong>初学间隔</strong>：<code>1m 10m</code></li>
+<li><strong>新学/复习的先后顺序</strong>：<code>Mix with reviews</code>（学新与复习混合）</li>
+</ul>
+</li>
+<li>预设配置 2：<ul>
+<li><strong>初学间隔</strong>：<code>20m 2h</code></li>
+<li><strong>新学/复习的先后顺序</strong>：<code>Show after reviews</code>（先复习，后学新）</li>
+</ul>
+</li>
+</ul>
+<p>如果选择学习子牌组 B：</p>
+<ul>
+<li>所有新卡片的初学间隔都将是 <code>20m 2h</code>（使用预设配置 2）。</li>
+<li>所有新卡片都会在复习之后显示（使用预设配置 2）。</li>
+</ul>
+<p>如果选择学习牌组 A：</p>
+<ul>
+<li>牌组 A 中新卡片的初学间隔将是 <code>1m 10m</code>（使用预设配置 1）。</li>
+<li>子牌组 B 中新卡片的初学间隔将是 <code>20m 2h</code>（使用预设配置 2）。</li>
+<li>所有新卡片都会与复习卡片混合显示（使用预设配置 1）。</li>
+</ul>
+<h2 id="daily-limits">每日上限<a class="anchor" href="#daily-limits" aria-hidden="true">#</a></h2>
+<h3 id="new-cardsday">每日新卡片的上限（张/天）<a class="anchor" href="#new-cardsday" aria-hidden="true">#</a></h3>
+<p>此选项控制您每天打开程序后最多可以学习多少张新卡片。如果您学习的数量少于上限，或者某天没有学习，第二天仍按原来的上限计算，不会因此多出卡片。</p>
+<p>学习含有子牌组的牌组时，每个子牌组的上限决定最多能从该子牌组抽取多少张卡片，所选牌组的上限则决定总共显示多少张。</p>
+<p>有关早期版本，请参阅<a href="../faqs/the-anki-2.1-scheduler.html">这篇常见问题</a>。</p>
+<p>学习新卡片会暂时增加您每天需要完成的复习数量，因为新学的内容需要重复多次，复习之间的延迟才会明显增加。如果您坚持每天学习 20 张新卡片，那么预计每天的复习量大约为 200 张。想减少复习量，可以每天少学一些新卡片，直到复习负担减轻为止。不少 Anki 用户在刚开始使用的头几天兴奋地学习了数百张新卡片，结果被随后需要的复习压得喘不过气来。</p>
+<h3 id="maximum-reviewsday">每日复习的上限（次/天）<a class="anchor" href="#maximum-reviewsday" aria-hidden="true">#</a></h3>
+<p>用于设置每天显示的复习卡片数量的上限。达到此上限后，即使还有更多卡片在等待，Anki 当天也不会再显示复习卡片。如果您坚持学习，此设置有助于削平偶尔出现的到期卡片高峰，也能让您在休息一周后回到 Anki 时不至于被吓一跳。如果有复习卡片因为此选项而没有显示，恭喜界面会提示您：有时间的话可以提高上限。</p>
+<p>学习含有子牌组的牌组时，复习上限的作用方式与新卡片上限类似。</p>
+<p>Anki 会把所有<a href="preferences.html#scheduler">跨过日期分界</a>的学习中的卡片（跨日学习卡片）计入复习数量，因此这些学习中的卡片也受复习上限的约束。</p>
+<h3 id="per-deck-daily-limits">按牌组设置的每日上限<a class="anchor" href="#per-deck-daily-limits" aria-hidden="true">#</a></h3>
+<p>可以对不同的牌组使用同一个预设配置，并为每个牌组自定义上限。这样就不必仅仅为此而复制预设配置，也更容易为子牌组设置自定义上限。</p>
+<p>每日上限有三个选项：</p>
+<ul>
+<li><strong>预设配置</strong>：适用于使用该预设配置的所有牌组。</li>
+<li><strong>当前牌组</strong>：仅针对某个特定牌组。</li>
+<li><strong>仅限今日</strong>：仅针对某个特定牌组，临时生效。</li>
+</ul>
+<h3 id="new-cards-ignore-review-limit">新卡片不受复习上限影响<a class="anchor" href="#new-cards-ignore-review-limit" aria-hidden="true">#</a></h3>
+<p>默认情况下，复习上限也适用于新卡片，达到复习上限后将不再显示新卡片。如果启用此选项，无论复习上限如何，都会显示新卡片。</p>
+<p>如果您积压了过期的复习卡片，建议在处理完积压之前停止学习新卡片。在已经落后的情况下继续学习新卡片，可能会让积压更加严重。</p>
+<h3 id="limits-start-from-top">使用顶层牌组的上限<a class="anchor" href="#limits-start-from-top" aria-hidden="true">#</a></h3>
+<p>默认情况下，如果您选择了某个子牌组，其上层牌组的每日上限并不适用。比如，父牌组的新卡片上限是每天 10 张，子牌组的则是每天 20 张。父牌组上设置的上限不会影响您能从其子牌组学习的新卡片数量。</p>
+<p>启用此选项后，选择子牌组时，上层牌组上设置的上限也会应用到其子牌组。在前面的例子中，您从子牌组中只能学习 10 张新卡片，而不是 20 张。</p>
+<p>如果您想单独学习某个子牌组，同时又想给所有子牌组的卡片设一个总上限，可以启用此选项。</p>
+<h2 id="new-cards">新卡片<a class="anchor" href="#new-cards" aria-hidden="true">#</a></h2>
+<p>这里的选项只影响新卡片和<a href="getting-started.html#card-states">学习中的卡片</a>。卡片一旦「毕业」（即完成了所有初学间隔），此部分的选项就不再适用于该卡片。</p>
+<h3 id="learning-steps">初学间隔<a class="anchor" href="#learning-steps" aria-hidden="true">#</a></h3>
+<p>控制学习阶段的重复次数以及每次之间的延迟。必须输入一个或多个延迟，以空格分隔。复习时每点击一次<strong>良好</strong>，卡片就进入下一步。每点击一次<strong>重来</strong>，卡片就回到第一步。</p>
+<p>例如，假设您的初学间隔是 <code>1m 10m 1d</code>。</p>
+<ul>
+<li>点击<strong>重来</strong>时，卡片进入第一步，并在 1 分钟后再次显示。</li>
+<li>新卡片或处于 1 分钟这一步的卡片，点击<strong>良好</strong>后会进入下一步，并在 10 分钟后再次显示。</li>
+<li>处于 10 分钟这一步的卡片，点击<strong>良好</strong>后会推迟到第二天。</li>
+<li>第二天对该卡片点击<strong>良好</strong>时，卡片「毕业」并成为复习卡片。卡片会在 <em>「毕业」卡片再现间隔</em> 所设置的延迟之后再次显示。</li>
+</ul>
+<p><strong>困难</strong>按钮的作用取决于卡片当前所在的步骤。</p>
+<ul>
+<li>处于第一步时，<strong>困难</strong>按钮显示的延迟为 <code>6m</code>。这个 <code>6m</code> 延迟是前两步 <code>1m</code> 和 <code>10m</code> 的平均值。<ul>
+<li>例外：只有一个初学间隔时，<strong>困难</strong>按钮显示的延迟为该步骤的 1.5 倍。此延迟最多比该初学间隔长 1 天。</li>
+</ul>
+</li>
+<li>处于其他任何步骤时，<strong>困难</strong>按钮会重复该步骤。</li>
+</ul>
+<p>如果没有其他可学习的内容，Anki 默认会把学习中的卡片最多提前 20 分钟显示。要关闭此功能或更改提前的时间，请参阅<a href="preferences.html">设置</a>。</p>
+<h4 id="day-boundaries">日期分界<a class="anchor" href="#day-boundaries" aria-hidden="true">#</a></h4>
+<p>Anki 对短步骤和<a href="preferences.html#review">跨过日期分界</a>的步骤采用不同的处理方式。对于短步骤，延迟一过，卡片就会立即显示，优先于复习卡片和新卡片。这样做是为了让您尽可能按照设定的延迟回答卡片。而对于跨过日期分界的步骤，延迟会自动换算为天数。例如，如果距离新的一天开始还有 5 小时，而延迟为 6 小时，Anki 会把延迟换算为 1 天。</p>
+<h3 id="graduating-interval">「毕业」卡片再现间隔<a class="anchor" href="#graduating-interval" aria-hidden="true">#</a></h3>
+<p>在最后一个初学间隔点击「良好」后，卡片要等待多少天才会再次显示。也就是说，这是学习中的卡片「毕业」后的第一个间隔。请参阅<a href="deck-options.html#learning-steps">本节前面</a>的例子。</p>
+<h3 id="easy-interval">「简单」卡片再现间隔<a class="anchor" href="#easy-interval" aria-hidden="true">#</a></h3>
+<p>点击「简单」后，卡片要等待多少天才会再次显示。</p>
+<p>无论学习中的卡片处于哪一步，<strong>简单</strong>按钮都会把它变为复习卡片，并为其分配此选项中设置的延迟。「简单」卡片再现间隔应始终至少与「毕业」卡片再现间隔一样长，通常要长几天。</p>
+<h3 id="insertion-order">插入位置<a class="anchor" href="#insertion-order" aria-hidden="true">#</a></h3>
+<p>控制 Anki 将新卡片随机添加到牌组中，还是按顺序添加。更改此选项后，Anki 会重新排列使用当前预设配置的牌组。</p>
+<p>在较新的 Anki 版本中，应将此选项保持为 <code>Sequential</code>（顺序插入），并改为调整<a href="deck-options.html#display-order">展示顺序</a>。</p>
+<h2 id="lapses">遗忘<a class="anchor" href="#lapses" aria-hidden="true">#</a></h2>
+<p>在复习卡片上点击<strong>重来</strong>，就称为<em>遗忘</em>。这里列出的选项会影响这类遗忘的卡片。</p>
+<h3 id="relearning-steps">重学间隔<a class="anchor" href="#relearning-steps" aria-hidden="true">#</a></h3>
+<p>与初学间隔相同，但适用于遗忘的卡片。复习卡片答错（按下<strong>重来</strong>）时，卡片会先经过<em>重学间隔</em>，然后才重新成为复习卡片。</p>
+<p>如果将步骤留空，卡片将跳过重学，新间隔默认为 1 天。</p>
+<h3 id="minimum-interval">最小间隔<a class="anchor" href="#minimum-interval" aria-hidden="true">#</a></h3>
+<p>指定卡片在完成重学后至少要等待的天数。默认为一天，即重学完成后，卡片会在第二天再次显示。</p>
+<h3 id="leeches">记忆难点<a class="anchor" href="#leeches" aria-hidden="true">#</a></h3>
+<p>控制 Anki 处理记忆难点的方式。详情请参阅<a href="leeches.html">记忆难点</a>一节。</p>
+<h2 id="display-order">展示顺序<a class="anchor" href="#display-order" aria-hidden="true">#</a></h2>
+<p>此部分的选项取自您选择学习的牌组，而不是当前显示的卡片所在的牌组。</p>
+<p>有关展示顺序的更多信息，请参阅<a href="studying.html#display-order">学习一节</a>。</p>
+<h3 id="new-card-gather-order">新卡片抽取顺序<a class="anchor" href="#new-card-gather-order" aria-hidden="true">#</a></h3>
+<p>控制 Anki 如何从牌组中抽取新卡片。可选项如下：</p>
+<ul>
+<li><p><strong>按牌组顺序</strong>：从顶部开始，按顺序从每个子牌组中抽取卡片。每个子牌组中的卡片按位置升序抽取。如果达到所选牌组的每日上限，可能还没检查完所有子牌组就停止抽取。在大型集合中此顺序最快，并且可以让您优先学习靠近顶部的子牌组。</p>
+<p>牌组和子牌组总是按字母顺序排列，因此可以给它们加上 001 这样的数字前缀来控制显示顺序。也可以使用 <code>_</code> 和 <code>~</code> 作为前缀，把牌组排到最上面或最下面。</p>
+<p>位置顺序最初由插入位置选项决定，之后也可以通过多种方式手动<a href="browsing.html#cards">重排位置</a>。</p>
+</li>
+<li><strong>按牌组顺序，再随机排列笔记</strong>：从顶部开始，按顺序从每个子牌组中抽取卡片。每个子牌组中的卡片从随机选择的笔记中抽取。</li>
+<li><strong>按位置升序</strong>：按位置（到期编号）升序抽取卡片，通常是最早添加的卡片在前。</li>
+<li><strong>按位置降序</strong>：按位置（到期编号）降序抽取卡片，通常是最新添加的卡片在前。</li>
+<li><strong>随机排列笔记</strong>：从随机选择的笔记中抽取卡片。</li>
+<li><strong>随机排列卡片</strong>：以随机顺序抽取卡片。</li>
+</ul>
+<h3 id="new-card-sort-order">新卡片排列顺序<a class="anchor" href="#new-card-sort-order" aria-hidden="true">#</a></h3>
+<p>控制新卡片在抽取后如何排序。可选项如下：</p>
+<ul>
+<li><strong>先按卡片模板，再按抽取顺序</strong>：按卡片模板编号的顺序显示卡片。同一卡片模板编号的卡片按抽取的顺序显示。如果禁用了关联卡片的搁置，这可以确保所有「正面→背面」卡片都在「背面→正面」卡片之前出现。此顺序适合不希望关联卡片挨得太近的情况。</li>
+<li><strong>按抽取顺序</strong>：完全按照抽取的顺序显示卡片。如果禁用了关联卡片的搁置，通常会导致所有关联卡片接连出现。</li>
+<li><strong>先按卡片模板顺序，再随机</strong>：按卡片模板编号的顺序显示卡片，但会打乱同一卡片模板编号的卡片。此顺序适合既不希望关联卡片挨得太近、又希望卡片随机出现的情况。</li>
+<li><strong>先随机排列笔记，再按卡片模板顺序</strong>：随机挑选笔记，然后按顺序显示其所有关联卡片。</li>
+<li><strong>随机排列</strong>：完全打乱抽取的卡片。</li>
+</ul>
+<h3 id="newreview-order">新学/复习的先后顺序<a class="anchor" href="#newreview-order" aria-hidden="true">#</a></h3>
+<p>设定新卡片是与复习卡片混合显示，还是排在复习卡片之前或之后。</p>
+<h3 id="interday-learningreview-order">跨日卡片展示顺序<a class="anchor" href="#interday-learningreview-order" aria-hidden="true">#</a></h3>
+<p>设定跨过日期分界的（重新）学习中的卡片是与复习卡片混合显示，还是排在复习卡片之前或之后。由于学习中的卡片往往比复习卡片更难，有些用户喜欢把它们放在最后（先完成简单的内容），或放在最前面（留出更多时间复习遗忘的卡片）。</p>
+<h3 id="review-sort-order">复习卡片排列顺序<a class="anchor" href="#review-sort-order" aria-hidden="true">#</a></h3>
+<p>控制复习卡片如何排序。可选项如下：</p>
+<ul>
+<li><strong>先按到期日期排序，再随机排序</strong>：默认顺序优先显示等待时间更长的卡片；当您没有落下进度，或只有少量积压时，推荐使用此顺序。如果您有很长一段时间没有学习，或复习进度落后，可以考虑暂时更改排列顺序。</li>
+<li><strong>先按到期日期排序，再按牌组排序</strong>：同样优先显示等待时间更长的卡片，然后依次显示每个子牌组的复习卡片。</li>
+<li><strong>先按牌组排序，再按到期日期排序</strong>：依次显示每个子牌组的复习卡片。一般不推荐此顺序，因为内容总是以相同的顺序出现，更容易根据上下文猜出答案，导致记忆更弱。</li>
+<li><strong>按间隔升序</strong>：先显示间隔较短的卡片。</li>
+<li><strong>按间隔降序</strong>：先显示间隔较长的卡片。</li>
+<li><strong>按简易度升序</strong>：先显示较难的卡片。</li>
+<li><strong>按简易度降序</strong>：先显示较容易的卡片。</li>
+<li><p><strong>按相对超期程度</strong>：先显示您更可能已经忘记的卡片。积压很多、要花一段时间才能处理完时，一般推荐使用此顺序，以免忘掉更多卡片。</p>
+<p>使用 SM-2 算法时，超期程度是通过比较卡片超期多少和间隔多长来确定的。例如，当前间隔为 5 天、超期 2 天的卡片，会排在当前间隔为 10 天、超期 3 天的卡片之前显示。</p>
+<p>启用 FSRS 后不再提供此排列顺序，FSRS 中与之对应的是<strong>按记忆可保留性升序</strong>，依据卡片记忆可提取性（回忆成功概率）和预设配置中的期望的记忆保留率计算。</p>
+</li>
+</ul>
+<h2 id="burying">搁置<a class="anchor" href="#burying" aria-hidden="true">#</a></h2>
+<p>Anki 抽取卡片时，会先抽取当日学习卡片，然后是跨日学习卡片，再是复习卡片，最后是新卡片。这会影响搁置的工作方式：</p>
+<ul>
+<li>如果启用了所有搁置选项，将显示列表中最靠前的关联卡片。例如，复习卡片会优先于新卡片显示。</li>
+<li>列表中靠后的关联卡片无法搁置顺序靠前的卡片类型。例如，如果禁用了新卡片的搁置，学习一张新卡片时不会搁置跨日学习卡片或复习卡片，因此可能在同一次学习中既看到关联的复习卡片，又看到关联的新卡片。</li>
+</ul>
+<p>可选项如下：</p>
+<ul>
+<li><strong>搁置新的关联卡片到次日</strong>：是否将同一笔记的其他新卡片（如翻转卡片、相邻的填空）推迟到第二天。</li>
+<li><strong>搁置待复习的关联卡片到次日</strong>：是否将同一笔记的其他复习卡片推迟到第二天。</li>
+<li><strong>搁置跨日学习中的关联卡片到次日</strong>：是否将同一笔记中跨过日期分界的其他学习中的卡片推迟到第二天。</li>
+</ul>
+<p>有关搁置卡片的更多信息，请参阅手册的<a href="studying.html#siblings-and-burying">这一节</a>。</p>
+<h2 id="audio">音频<a class="anchor" href="#audio" aria-hidden="true">#</a></h2>
+<ul>
+<li><strong>不自动播放音频</strong>：默认情况下，Anki 会自动播放卡片上的所有音频。如果打开此选项，只有按下重播音频键 <kbd>R</kbd> 或 <kbd>F5</kbd> 时，Anki 才会播放音频。</li>
+<li><strong>重播答案时跳过问题</strong>：控制在答案面重播音频时，是否也播放问题面的音频。请注意，Anki <a href="templates/fields.html#special-fields">不会自动播放</a> <code>{{FrontSide}}</code> 字段中的音频。此选项不影响自动播放。</li>
+</ul>
+<h2 id="timers">计时器<a class="anchor" href="#timers" aria-hidden="true">#</a></h2>
+<a id="timer"></a><p>Anki 会记录您回答每张卡片所用的时间，以便显示您每天学习了多长时间。所用时间不会影响排程。</p>
+<h3 id="internal-timer">内部计时器<a class="anchor" href="#internal-timer" aria-hidden="true">#</a></h3>
+<ul>
+<li>回答时间记录上限（秒）：默认上限为 60 秒。如果您用时超过这个时间，Anki 会认为您离开了电脑或分心了，并将记录的时间限制为 60 秒，以免统计数据不准确。</li>
+<li>这个内部计时器从显示问题时开始计时，直到您按下按钮为答案评分为止。如果您在一张卡片上总是花费超过 60 秒，可以考虑提高此上限，或者更好的做法是把卡片做得更简单。</li>
+</ul>
+<h3 id="on-screen-timer">屏幕计时器<a class="anchor" href="#on-screen-timer" aria-hidden="true">#</a></h3>
+<ul>
+<li>显示屏幕计时器：在学习界面上显示一个计时器，记录您学习每张卡片所用的时间。（计时达到内部计时器的回答时间记录上限（秒）后即停止。）</li>
+<li>显示答案后停止屏幕计时器：设定屏幕计时器在显示答案后是否继续计时，直到您按下按钮为答案评分。此选项不影响统计数据中记录的时间。</li>
+</ul>
+<h2 id="auto-advance">自动前进<a class="anchor" href="#auto-advance" aria-hidden="true">#</a></h2>
+<p>需要 Anki 23.12 或更高版本。自动前进可以在经过一定时间后自动执行某些操作。要使用此功能，必须先把<strong>自动显示答案前等待秒数</strong>和<strong>显示答案后自动操作前等待秒数</strong>中的至少一项设为非零值。然后在学习界面点击<strong>更多</strong>，选择「自动前进」即可开始。</p>
+<h2 id="easy-days">轻松日<a class="anchor" href="#easy-days" aria-hidden="true">#</a></h2>
+<p>如果您希望在一周中的某些天（例如星期日）少花一些时间在 Anki 上，可以使用此功能。计算出间隔后，会对其稍作调整，以改变到期日期。请注意，把所有日子都设为「减少」或「最少」，与把所有日子都设为「正常」的工作量相同。此功能同时适用于 FSRS 和传统的 SM-2 算法。修改轻松日设置不会追溯调整现有的间隔，只影响今后的间隔。简单来说，您不会立即看到到期卡片数量的变化。</p>
+<h2 id="fsrs">FSRS<a class="anchor" href="#fsrs" aria-hidden="true">#</a></h2>
+<p><a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki/ABC-of-FSRS" rel="noopener">自由间隔重复调度算法（FSRS）</a>（英文）是 Anki 传统的 SuperMemo 2 (SM-2) 算法的替代方案。它能更准确地判断您可能会忘记多少信息，从而帮助您在相同的时间内记住更多内容。</p>
+<p>启用 FSRS 后，会出现一些新选项，而 <strong>「毕业」卡片再现间隔</strong>、 <strong>「简单」复习间隔乘数</strong> 等 SM-2 专用的选项会被隐藏。此选项对所有预设配置通用。</p>
+<p><strong>启用之前</strong></p>
+<ul>
+<li>请确保您的所有 Anki 客户端都支持 FSRS。Anki 23.10、AnkiMobile 23.10 和 AnkiWeb 都支持。AnkiDroid 从 2.17 版开始支持。只要有一个客户端不支持，就会出现问题。</li>
+<li>如果您以前使用过 FSRS 的「自定义排程」版本，请在启用 FSRS 之前清空自定义排程部分。</li>
+</ul>
+<h3 id="a-short-guide">简要指南<a class="anchor" href="#a-short-guide" aria-hidden="true">#</a></h3>
+<ul>
+<li>在牌组选项页面底部的「FSRS」部分启用 FSRS。FSRS 只能全局启用，不能对部分预设配置启用而对其他预设配置禁用。</li>
+<li>请确保您所有的初学间隔和重学间隔都短于 1d，并且可以在同一天内完成。即使 23h 不到一天，也不推荐使用，因为您无法在首次复习的同一天完成这一步。10m 或 30m 这样的间隔比较合适。</li>
+<li>点击「FSRS 参数」字段下方的「优化当前预设」按钮。如果看到「FSRS 参数目前似乎已是最优」的提示，也没有问题。</li>
+<li>选择期望的记忆保留率的值：即卡片到期时能成功回忆的比例。<strong>这是 FSRS 中最重要的设置。记忆保留率越高，间隔越短，每天的复习越多。</strong> 默认值为 90%，可以在记忆保留率和工作量之间取得良好的平衡。高于 90% 时，工作量会迅速增加；高于 97% 时，工作量可能会多到难以承受。您可以使用<a href="deck-options.html#compute-minimum-recommended-retention">「计算推荐的最小记忆保留率」</a>来帮助选择期望的记忆保留率的值。</li>
+</ul>
+<p>每个预设配置都有自己的参数和期望的记忆保留率，因此可以创建多个设置不同的预设配置。</p>
+<p>FSRS 几乎可以适应任何习惯，只有一个例外：忘记内容时按「困难」而不是「重来」。当您按下「困难」时，FSRS 会认为您正确地回忆起了内容（尽管有些犹豫并且费了很大的脑力）。如果在没能回忆起内容时按「困难」，所有间隔都会变得过长。所以，如果您有这个习惯，请改掉它，在忘记内容时使用「重来」。</p>
+<p>关于插件兼容性，一般来说，如果某个插件会以某种方式影响间隔和排程，就不应与 FSRS 一起使用。</p>
+<h3 id="desired-retention">期望的记忆保留率<a class="anchor" href="#desired-retention" aria-hidden="true">#</a></h3>
+<p>期望的记忆保留率决定卡片到期复习时，您能记住的概率有多大。默认值 90% 会把卡片的下次复习安排在您有 90% 的机会记住它的时候。通常，这意味着复习时您能记住大约 90% 的卡片，只会答错大约 10%。</p>
+<p>下图显示了调整期望的记忆保留率会如何影响您的工作量：</p>
+<p><img src="../../media/FSRS_retention.webp" alt="图表：随着期望的记忆保留率接近 1，工作量呈指数级增长。" loading="lazy"></p>
+<p>每个人的图表细节各不相同，但大体形状相似。一般来说，期望的记忆保留率越低，每天需要做的复习就越少，但您忘记的卡片也会更多。当期望的记忆保留率接近 100% 时，工作量会急剧增加。因此建议谨慎调整这个数值，最好保持在 97% 以下。</p>
+<p>在最新版本的 Anki 中，您可以为使用同一预设配置的不同牌组设置不同的期望的记忆保留率。</p>
+<h3 id="help-me-decide">帮我决定<a class="anchor" href="#help-me-decide" aria-hidden="true">#</a></h3>
+<p><strong>帮我决定（实验性）</strong> 可以模拟不同记忆保留率下的工作量。换句话说，您可以看到自己的「记忆保留率—工作量」图表，并据此选出最适合自己的期望的记忆保留率。</p>
+<p>如果不确定该如何利用这些信息，可以问问自己「我每天实际能完成多少次复习？」或「我每天实际能花多少分钟复习？」，然后查看相应的工作量图表，看看期望的记忆保留率取什么值时工作量是您可以承受的。</p>
+<p>或者，您可以查看在<em>当前</em>期望的记忆保留率下每天的复习量（或每天的时间），再看看改变期望的记忆保留率后会如何变化，然后问问自己「多学这么多、换来多记住这么多，我愿意吗？」或「少学这么多、代价是少记住这么多，我愿意吗？」。</p>
+<p>有关模拟器的更多信息，请阅读<a href="deck-options.html#the-simulator">这一节</a>。</p>
+<h3 id="fsrs-parameters">FSRS 参数<a class="anchor" href="#fsrs-parameters" aria-hidden="true">#</a></h3>
+<p>FSRS 参数影响卡片的排程方式。请不要手动修改参数，也不要从别人那里复制参数。</p>
+<p><strong>优化 FSRS 参数</strong></p>
+<p>FSRS 优化器通过机器学习掌握您的记忆规律，并找出最符合您复习历史的参数。为此，优化器需要一定数量的复习来微调参数。</p>
+<p>点击<strong>优化当前预设</strong>按钮时，FSRS 会分析您的复习历史，并生成最适合您的记忆和所学内容的参数。如果您的牌组在主观难度上差别很大，建议为它们分配单独的预设配置，因为较容易的牌组和较难的牌组的参数会有所不同。不需要频繁优化参数：每月一次就足够了。</p>
+<p>默认情况下，参数是根据使用当前预设配置的所有牌组的复习历史计算的。如果想更改用于优化的卡片，可以在优化参数之前<a href="searching.html">调整搜索条件</a>。</p>
+<p>也可以点击<strong>优化所有预设</strong>，一次性优化所有预设配置的参数。</p>
+<p><strong>健康检查</strong></p>
+<p>您可以启用<strong>优化时检查健康状况（较慢）</strong>，检查 FSRS 对您的复习历史的适应程度。FSRS 表现不佳的常见原因有：</p>
+<ul>
+<li>复习次数少（少于几百次）。FSRS 是机器学习算法，需要数据才能学习。</li>
+<li><a href="studying.html#answer-buttons">误用「困难」</a>。忘记答案时<strong>不</strong>应使用「困难」；「困难」表示通过，而不是失败。</li>
+<li>忘记答案时不使用「重来」。Anki 假定您忘记答案时会按「重来」，记起答案时会按「困难」「良好」或「简单」。</li>
+</ul>
+<h3 id="reschedule-cards-on-change">更改时将卡片重新排程<a class="anchor" href="#reschedule-cards-on-change" aria-hidden="true">#</a></h3>
+<p>此选项控制在启用 FSRS、调整期望的记忆保留率或修改参数时，是否同时更改卡片的到期日期。默认不会对卡片重新排程：今后的复习会使用新的排程，但您的工作量不会立即改变。如果启用了重新排程，卡片的到期日期就会改变。根据您设置的期望的记忆保留率，这常常会导致大量卡片到期，因此首次从 SM-2 切换时<strong>不推荐使用此选项</strong>。</p>
+<p>请谨慎使用此选项，因为它会为每张卡片添加一条复习记录，并增加集合的大小。</p>
+<p>如果您是首次从 SM-2 切换，但仍想使用此选项，我们建议您先创建备份，开启重新排程后再启用 FSRS，需要时可以撤销或从备份恢复。</p>
+<h3 id="compute-minimum-recommended-retention">计算推荐的最小记忆保留率（&lt;25.07）<a class="anchor" href="#compute-minimum-recommended-retention" aria-hidden="true">#</a></h3>
+<div class="callout callout-warning" role="note"><p><em><strong>已移除的功能</strong></em></p>
+<p>此功能已在 Anki 25.07 版中移除</p>
+</div>
+<p>「计算推荐的最小记忆保留率」（CMRR）功能会尝试找出一个期望的记忆保留率，让您用最短的时间学会最多的内容。计算出的数值可以作为设置期望的记忆保留率时的参考。如果您愿意用更多的学习时间换取更高的记忆保留率，可以把期望的记忆保留率设得更高。但是，不推荐将期望的记忆保留率设置得低于这个最小值，因为遗忘会增多，您反而要多花不必要的时间学习。</p>
+<h3 id="the-simulator">模拟器<a class="anchor" href="#the-simulator" aria-hidden="true">#</a></h3>
+<p>您可以使用模拟器估算工作量，单位可以是每天的复习次数，也可以是每天学习的分钟数。</p>
+<ul>
+<li><strong>模拟天数</strong>决定模拟多少天的学习。</li>
+<li><strong>模拟中添加的新卡片数</strong>用于设置在此预设配置现有卡片之外，再额外模拟多少张新卡片。例如，如果此预设配置下目前有 100 张卡片，而您将<strong>模拟中添加的新卡片数</strong>设为 50，模拟器将总共模拟 150 张卡片。此选项适合打算以后再添加新卡片的情况。</li>
+<li><strong>每日新卡片的上限（张/天）</strong> 和 <strong>每日复习的上限（次/天）</strong> 分别控制每天最多学习多少张新卡片、最多复习多少次。</li>
+<li><strong>复习卡片的最大间隔（天）</strong> 控制间隔的最大长度（以天为单位）。</li>
+</ul>
+<p>为了让模拟尽可能贴近实际，模拟器会参考卡片当前的记忆状态（难度、记忆稳定期、记忆可提取性）。模拟器还会用到 FSRS 参数和期望的记忆保留率的值，因此修改这两项会影响模拟结果。</p>
+<h4 id="learning-and-relearning-steps">初学间隔与重学间隔<a class="anchor" href="#learning-and-relearning-steps" aria-hidden="true">#</a></h4>
+<p>使用 FSRS 时，不推荐使用 1 天或更长的初学间隔和重学间隔。这类间隔在传统的 SM-2 算法中很常用，主要原因是：卡片在学习阶段「毕业」后反复答错，可能会大幅降低其简易度，导致一些人所说的「简易度地狱」（ease hell）。FSRS 不存在这个问题。将初学间隔保持在一天以内，FSRS 就能按它算出的、对您的学习内容和记忆最合适的时间来安排卡片。不使用较长初学间隔的另一个原因是，FSRS 给出的首次复习间隔可能比您最后一个初学间隔更短，导致<strong>困难</strong>按钮显示的时间比<strong>良好</strong>还长。</p>
+<p>我们还建议您尽量减少初学间隔的数量。有证据表明，在一天内多次重复一张卡片对长期记忆的帮助并不明显，所以把时间花在其他卡片上或缩短每次学习的时长会更好。</p>
+<p>在最新版本的 Anki 中，您可以把初学间隔和重学间隔字段留空，让 FSRS 控制短期排程。这是一项实验性功能。请注意，FSRS-5 <em>能够</em>给出短于一天的间隔，并不意味着它<em>一定会</em>这样做。您的<strong>重来</strong>间隔可能是一天，甚至更长。</p>
+<h4 id="add-on-compatibility">插件兼容性<a class="anchor" href="#add-on-compatibility" aria-hidden="true">#</a></h4>
+<p>有些插件可能会与 FSRS 冲突。一般来说，如果某个插件会影响卡片的间隔，就不应与 FSRS 一起使用。常用插件与 FSRS 的兼容情况，请参阅 <a href="https://github.com/open-spaced-repetition/fsrs4anki#add-on-compatibility" rel="noopener">Add-on Compatibility（英文）</a>（英文）。</p>
+<h4 id="more">更多<a class="anchor" href="#more" aria-hidden="true">#</a></h4>
+<p>有关 FSRS 的一些常见问题，已在<a href="../faqs/frequently-asked-questions-about-fsrs.html">「关于 FSRS 的常见问题」</a>页面中解答。</p>
+<p>有关 FSRS 的更多信息，请查看：</p>
+<ul>
+<li><a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki" rel="noopener">FSRS4Anki Wiki（英文）</a>（英文）</li>
+<li><a href="https://github.com/open-spaced-repetition/fsrs4anki" rel="noopener">GitHub 上的 FSRS4Anki（英文）</a>（英文）</li>
+</ul>
+<h2 id="advanced">高级<a class="anchor" href="#advanced" aria-hidden="true">#</a></h2>
+<h3 id="maximum-interval">复习卡片的最大间隔（天）<a class="anchor" href="#maximum-interval" aria-hidden="true">#</a></h3>
+<p>复习卡片再次显示前最多等待的天数。当复习达到此上限时，<strong>困难</strong>、<strong>良好</strong>和<strong>简单</strong>都会给出相同的延迟。此值设得越小，工作量就越大。默认值为 100 年；如果您愿意用更多的学习时间换取更高的记忆保留率，可以把它减小。</p>
+<h3 id="historical-retention">历史记忆保留率<a class="anchor" href="#historical-retention" aria-hidden="true">#</a></h3>
+<p>此设置仅在启用 FSRS 后显示。</p>
+<p>当您的部分复习历史缺失时，FSRS 需要填补这些空白。默认情况下，FSRS 会假设您在那些早期复习中记住了 90% 的内容。如果您过去的记忆保留率明显高于或低于 90%，调整此选项可以让 FSRS 更好地估算缺失的复习。</p>
+<p>您的复习历史可能因两种原因而不完整：</p>
+<ul>
+<li>因为您使用了<strong>忽略该日期前的复习记录</strong>选项。</li>
+<li>因为您以前为了释放空间删除了复习记录，或从其他间隔重复程序导入了内容。</li>
+</ul>
+<p>后者相当少见，所以除非您使用了前一个选项，否则可能不需要调整此设置。</p>
+<h3 id="ignore-cards-reviewed-before">忽略该日期前的复习记录<a class="anchor" href="#ignore-cards-reviewed-before" aria-hidden="true">#</a></h3>
+<p>设置后，优化 FSRS 参数时会忽略所设日期之前复习过的卡片。如果您导入了他人的排程数据，或者改变了使用回答按钮的方式，可以使用此选项。</p>
+<h3 id="starting-ease">初始简易度<a class="anchor" href="#starting-ease" aria-hidden="true">#</a></h3>
+<p>控制卡片开始时的简易度。简易度在卡片第一次从学习阶段「毕业」时确定。默认值为 2.50，也就是说，学完一张卡片后，在后续复习中回答<strong>良好</strong>会使延迟变为上次的约 2.5 倍（例如，如果上次的延迟是 10 天，下次的延迟大约是 25 天）。根据您在后续复习中对卡片的评分，简易度可能会从初始值上升或下降。</p>
+<h3 id="easy-bonus">「简单」复习间隔乘数<a class="anchor" href="#easy-bonus" aria-hidden="true">#</a></h3>
+<p>对复习卡片回答<strong>简单</strong>时，额外乘到间隔上的倍数。按默认值 1.30 计算，<strong>简单</strong>给出的间隔是「良好」间隔的 1.3 倍（例如，如果「良好」的间隔是 10 天，「简单」的间隔大约是 13 天）。</p>
+<h3 id="interval-modifier">全局间隔乘数<a class="anchor" href="#interval-modifier" aria-hidden="true">#</a></h3>
+<p>应用于所有复习的额外乘数。默认值 1.00 时不起作用。如果设置为 0.80，生成的间隔将是正常长度的 80%（因此 10 天的间隔会变成 8 天）。也就是说，可以用这个乘数降低或提高复习的频率。</p>
+<p>对于中等难度的内容，普通用户在熟练卡片到期复习时，应该能记住其中约 90%。您可以打开牌组的图表/统计数据，查看「回答按钮」图表，了解自己的表现：熟练卡片的记忆保留率就是图表右侧的正确率。如果您学习的时间还不长，可能还没有任何熟练卡片。由于新卡片和较新卡片的表现都可能波动很大，最好等熟练卡片的复习积累到相当数量后，再对自己的记忆保留率下结论。</p>
+<p>SuperMemo 网站提出，可以为期望的记忆保留率找到合适的乘数。其公式可以归结为：</p>
+<pre><code class="language-text">    log(期望的记忆保留率%) / log(当前的记忆保留率%)</code></pre>
+<p>假设当前的记忆保留率是 85%，想提高到 90%，乘数的计算方法如下：</p>
+<pre><code class="language-text">    log(90%) / log(85%) = 0.65</code></pre>
+<p>您可以用任何<a href="https://duckduckgo.com/?q=log(0.90)+%2F+log(0.85)" rel="noopener">搜索引擎来计算</a>。</p>
+<p>如果把得到的 65% 输入全局间隔乘数，随着时间的推移，您的记忆保留率应该会逐渐接近期望的记忆保留率。</p>
+<p>但需要注意的一点是，学习时间与记忆保留率之间的权衡并不是线性的：由此可见，要把记忆保留率提高 5 个百分点，复习频率就得提高 35%。如果您学习的内容非常重要，那么额外的努力或许值得——当然，这需要您自己决定。如果您只是担心忘得太多，那么在最初的学习阶段多投入一些时间，或使用记忆术，可能会以更少的努力换来更大的收获。</p>
+<p>最后需要注意的是，Anki 会确保新间隔至少比上一次长 1 天，这样您就不会永远卡在同一个间隔上复习。如果您的目标是连续多天每天重复一张卡片，多设置几个初学间隔即可，无需调整这个乘数。</p>
+<h3 id="hard-interval">「困难」复习间隔乘数<a class="anchor" href="#hard-interval" aria-hidden="true">#</a></h3>
+<p>使用<strong>困难</strong>按钮时应用的乘数。这个百分比是相对于上一次间隔的，例如按默认值 1.20 计算，间隔为 10 天的卡片下次间隔为 12 天。</p>
+<h3 id="new-interval">「重来」复习间隔乘数<a class="anchor" href="#new-interval" aria-hidden="true">#</a></h3>
+<p>对复习卡片使用<strong>重来</strong>按钮时应用的乘数。默认值 0.00 表示忘记一张复习卡片时，其延迟会重置为零（之后再按<a href="deck-options.html#minimum-interval">最小间隔</a>调整为 1 天）。</p>
+<p>如果修改了默认值，遗忘的卡片就可以保留之前延迟的一部分。例如，如果一张卡片的间隔是 100 天，而您把 <strong>「重来」复习间隔乘数</strong> 设为 0.20，新的间隔就是 20 天。</p>
+<p>保留一部分间隔看似合理，但 SuperMemo 观察到，这样做实际上可能会<a href="https://supermemo.guru/wiki/Post-lapse_stability" rel="noopener">适得其反（英文）</a>（英文）。因此，我们建议您保持默认设置。</p>
+<h3 id="custom-scheduling">自定义排程<a class="anchor" href="#custom-scheduling" aria-hidden="true">#</a></h3>
+<p>您可以在自定义排程字段中使用自己的 JavaScript，更好地控制 Anki 对卡片的排程。这是一个全局选项，因此在这里输入的代码适用于所有预设配置。</p>
+<p>下面是一个自定义排程脚本的示例。请注意，对于 Qt5 版本的 Anki，代码需要进行转译。</p>
+<pre><code class="language-javascript">// 输出现有的状态
+console.log(JSON.stringify(states, null, 4));
+
+// 如果网页检查器已打开，则加载调试器
+debugger;
+
+// 如果「困难」按钮对应的是一个初学间隔，就把它
+// 设为 123 分钟的延迟
+if (states.hard.normal?.learning) {
+    states.hard.normal.learning.scheduledSecs = 123 * 60;
+}
+
+// 在会重新排程的筛选牌组中应用同样的更改
+if (states.hard.filtered?.rescheduling?.originalState?.learning) {
+    states.hard.filtered.rescheduling.originalState.learning.scheduledSecs = 123 * 60;
+}
+
+// 对复习卡片使用「简单」时，将简易度增加 0.2
+if (states.good.normal?.review) {
+    states.easy.normal.review.easeFactor = states.good.normal.review.easeFactor + 0.2;
+}</code></pre>
+<p>您也可以参考 <a href="https://github.com/open-spaced-repetition/fsrs4anki/blob/main/fsrs4anki_scheduler.js" rel="noopener">FSRS 的自定义排程代码（英文）</a>（英文）作为示例。</p>
+<p>卡片的各种排程状态在 <a href="https://github.com/ankitects/anki/blob/main/proto/anki/scheduler.proto" rel="noopener">SchedulingStates</a>（英文） 中有说明。</p>
+
+</article>
+<div class="pager"><a class="prev" href="preferences.html">← 设置</a><a class="next" href="syncing.html">与 AnkiWeb 同步 →</a></div>
+</main>
+<nav class="toc" aria-label="本页内容"><div class="toc-title">本页内容</div><ul><li class="d2"><a href="#presets">预设配置</a></li><li class="d2"><a href="#subdecks">子牌组</a></li><li class="d2"><a href="#daily-limits">每日上限</a></li><li class="d3"><a href="#new-cardsday">每日新卡片的上限（张/天）</a></li><li class="d3"><a href="#maximum-reviewsday">每日复习的上限（次/天）</a></li><li class="d3"><a href="#per-deck-daily-limits">按牌组设置的每日上限</a></li><li class="d3"><a href="#new-cards-ignore-review-limit">新卡片不受复习上限影响</a></li><li class="d3"><a href="#limits-start-from-top">使用顶层牌组的上限</a></li><li class="d2"><a href="#new-cards">新卡片</a></li><li class="d3"><a href="#learning-steps">初学间隔</a></li><li class="d3"><a href="#graduating-interval">「毕业」卡片再现间隔</a></li><li class="d3"><a href="#easy-interval">「简单」卡片再现间隔</a></li><li class="d3"><a href="#insertion-order">插入位置</a></li><li class="d2"><a href="#lapses">遗忘</a></li><li class="d3"><a href="#relearning-steps">重学间隔</a></li><li class="d3"><a href="#minimum-interval">最小间隔</a></li><li class="d3"><a href="#leeches">记忆难点</a></li><li class="d2"><a href="#display-order">展示顺序</a></li><li class="d3"><a href="#new-card-gather-order">新卡片抽取顺序</a></li><li class="d3"><a href="#new-card-sort-order">新卡片排列顺序</a></li><li class="d3"><a href="#newreview-order">新学/复习的先后顺序</a></li><li class="d3"><a href="#interday-learningreview-order">跨日卡片展示顺序</a></li><li class="d3"><a href="#review-sort-order">复习卡片排列顺序</a></li><li class="d2"><a href="#burying">搁置</a></li><li class="d2"><a href="#audio">音频</a></li><li class="d2"><a href="#timers">计时器</a></li><li class="d3"><a href="#internal-timer">内部计时器</a></li><li class="d3"><a href="#on-screen-timer">屏幕计时器</a></li><li class="d2"><a href="#auto-advance">自动前进</a></li><li class="d2"><a href="#easy-days">轻松日</a></li><li class="d2"><a href="#fsrs">FSRS</a></li><li class="d3"><a href="#a-short-guide">简要指南</a></li><li class="d3"><a href="#desired-retention">期望的记忆保留率</a></li><li class="d3"><a href="#help-me-decide">帮我决定</a></li><li class="d3"><a href="#fsrs-parameters">FSRS 参数</a></li><li class="d3"><a href="#reschedule-cards-on-change">更改时将卡片重新排程</a></li><li class="d3"><a href="#compute-minimum-recommended-retention">计算推荐的最小记忆保留率（&lt;25.07）</a></li><li class="d3"><a href="#the-simulator">模拟器</a></li><li class="d2"><a href="#advanced">高级</a></li><li class="d3"><a href="#maximum-interval">复习卡片的最大间隔（天）</a></li><li class="d3"><a href="#historical-retention">历史记忆保留率</a></li><li class="d3"><a href="#ignore-cards-reviewed-before">忽略该日期前的复习记录</a></li><li class="d3"><a href="#starting-ease">初始简易度</a></li><li class="d3"><a href="#easy-bonus">「简单」复习间隔乘数</a></li><li class="d3"><a href="#interval-modifier">全局间隔乘数</a></li><li class="d3"><a href="#hard-interval">「困难」复习间隔乘数</a></li><li class="d3"><a href="#new-interval">「重来」复习间隔乘数</a></li><li class="d3"><a href="#custom-scheduling">自定义排程</a></li></ul></nav>
+</div>
+</body>
+</html>

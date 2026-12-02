@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Getting Started · Unofficial AI-translated Anki Docs</title>
+
+<link rel="canonical" href="https://docs.ankiweb.net/manual/getting-started">
+<link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="en" data-root="../" data-noresults="No results" data-unmark="Search words. Click one, or press Esc, to clear the highlighting">
+<header class="top">
+<button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menu">☰</a></noscript>
+<a class="brand" href="../index.html">Unofficial AI-translated Anki Docs</a>
+<div class="search"><input type="search" placeholder="Search" aria-label="Search" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Language" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="getting-started.html" data-lang="en" data-same selected>English</option><option value="../ja/manual/getting-started.html" data-lang="ja" data-same>日本語</option><option value="../pt-BR/manual/getting-started.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../ru/manual/getting-started.html" data-lang="ru" data-same>Русский</option><option value="../zh-Hans/manual/getting-started.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../id/manual/getting-started.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../de/manual/getting-started.html" data-lang="de" data-same>Deutsch</option><option value="../es/manual/getting-started.html" data-lang="es" data-same>Español</option><option value="../fr/manual/getting-started.html" data-lang="fr" data-same>Français</option><option value="../uk/manual/getting-started.html" data-lang="uk" data-same>Українська</option><option value="../it/manual/getting-started.html" data-lang="it" data-same>Italiano</option><option value="../pl/manual/getting-started.html" data-lang="pl" data-same>Polski</option><option value="../zh-Hant/manual/getting-started.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Language">English</summary><ul><li><a href="getting-started.html" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="../ja/manual/getting-started.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../pt-BR/manual/getting-started.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../ru/manual/getting-started.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../zh-Hans/manual/getting-started.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../id/manual/getting-started.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../de/manual/getting-started.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../es/manual/getting-started.html" hreflang="es" lang="es">Español</a></li><li><a href="../fr/manual/getting-started.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../uk/manual/getting-started.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../it/manual/getting-started.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../pl/manual/getting-started.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../zh-Hant/manual/getting-started.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Official Anki docs (English)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menu"><details class="tab" open><summary class="tab-title">Desktop Manual</summary><ul><li><a href="intro.html">Introduction</a></li><li><a href="getting-started.html" aria-current="page" class="current">Getting Started</a></li><li><a href="background.html">Background</a></li><li class="group"><details><summary>Platform Notes</summary><ul><li><a href="platform/intro.html">Platform Notes</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Install &amp; Upgrade</a></li><li><a href="platform/windows/installation-issues.html">Installation Issues</a></li><li><a href="platform/windows/startup-issues.html">Startup Issues</a></li><li><a href="platform/windows/display-issues.html">Display Issues</a></li><li><a href="platform/windows/copy-and-paste.html">Copy and paste issues</a></li><li><a href="platform/windows/text-size.html">Text Size</a></li><li><a href="platform/windows/permission-problems.html">Permission Problems</a></li></ul></details></li><li class="group"><details><summary>MacOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Install &amp; Upgrade</a></li><li><a href="platform/mac/display-issues.html">Display Issues</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Install &amp; Upgrade</a></li><li><a href="platform/linux/missing-libraries.html">Missing Libraries</a></li><li><a href="platform/linux/display-issues.html">Display Issues</a></li><li><a href="platform/linux/blank-window.html">Blank Main Window</a></li><li><a href="platform/linux/distro-packages.html">Linux Distro Packages</a></li><li><a href="platform/linux/gtk-theme.html">Incorrect GTK Theme</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Input Methods</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Getting help</a></li><li><a href="studying.html">Studying</a></li><li><a href="editing.html">Adding/Editing</a></li><li class="group"><details><summary>Card Templates</summary><ul><li><a href="templates/intro.html">Card Templates</a></li><li><a href="templates/fields.html">Field Replacements</a></li><li><a href="templates/generation.html">Card Generation</a></li><li><a href="templates/styling.html">Styling &amp; HTML</a></li><li><a href="templates/errors.html">Checks and Errors</a></li></ul></details></li><li><a href="preferences.html">Preferences</a></li><li><a href="deck-options.html">Deck Options</a></li><li><a href="syncing.html">Syncing with AnkiWeb</a></li><li><a href="profiles.html">Profiles</a></li><li><a href="browsing.html">Browsing</a></li><li><a href="filtered-decks.html">Filtered Decks</a></li><li><a href="searching.html">Searching</a></li><li class="group"><details><summary>Importing</summary><ul><li><a href="importing/intro.html">Importing</a></li><li><a href="importing/text-files.html">Text Files</a></li><li><a href="importing/packaged-decks.html">Packaged Decks</a></li></ul></details></li><li><a href="exporting.html">Exporting</a></li><li><a href="backups.html">Backups</a></li><li><a href="files.html">Managing Files</a></li><li><a href="stats.html">Statistics</a></li><li><a href="media.html">Media</a></li><li><a href="math.html">Math &amp; Symbols</a></li><li><a href="leeches.html">Leeches</a></li><li><a href="addons.html">Add-ons</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li><li><a href="sync-server.html">Sync Server</a></li><li><a href="misc.html">Miscellaneous</a></li><li><a href="contrib.html">Contributing</a></li><li><a href="resources.html">Resources</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Introduction</a></li><li><a href="../ankimobile/support.html">Support</a></li><li><a href="../ankimobile/interface-language.html">User Interface Language</a></li><li><a href="../ankimobile/syncing.html">Cloud Sync</a></li><li><a href="../ankimobile/shared-decks.html">Shared Decks</a></li><li><a href="../ankimobile/deck-list.html">The Deck List</a></li><li><a href="../ankimobile/study-screen.html">The Study Screen</a></li><li><a href="../ankimobile/study-tools.html">Study Tools</a></li><li><a href="../ankimobile/editing.html">Adding &amp; Editing</a></li><li><a href="../ankimobile/preferences.html">Preferences</a></li><li><a href="../ankimobile/collection-transfer.html">Collection Transfer</a></li><li><a href="../ankimobile/tts.html">Text to Speech</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Custom Fonts</a></li><li><a href="../ankimobile/night-mode.html">Night Mode Styling</a></li><li><a href="../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../ankimobile/reinstalling.html">Installing AnkiMobile on multiple devices</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile beta testing</a></li><li><a href="../ankimobile/more.html">More Features</a></li></ul></details><details class="tab"><summary class="tab-title">FAQs</summary><ul><li><a href="../faqs/intro.html">Introduction</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Restoring an Automatic Backup (Recovering from Data Loss)</a></li><li class="group"><details><summary>Cards and Notes</summary><ul><li><a href="../faqs/linking-cards-together.html">Can I link cards together?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Can I reveal parts of a card one at a time?</a></li><li><a href="../faqs/card-template-has-a-problem.html">Card template has a problem</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Cards are reversed / appearing twice</a></li><li><a href="../faqs/characters-are-cut-off.html">Characters are cut off</a></li><li><a href="../faqs/customizing-mathjax.html">Customizing MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Errors when recording</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Extra characters appearing on cards</a></li><li><a href="../faqs/multiple-choice-questions.html">Multiple choice questions</a></li><li><a href="../faqs/no-cloze-found-on-card.html">No cloze found on card</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Printing cards in your collection</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Removing duplicate note types</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">&quot;Some updates were ignored because note type has changed&quot;</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Sound/image media files have gone missing!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Splitting a field into multiple fields</a></li><li><a href="../faqs/text-to-speech-support.html">Text to speech support</a></li><li><a href="../faqs/sticky-fields.html">When adding a new card, some fields do not reset!</a></li></ul></details></li><li class="group"><details><summary>Decks</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">A deck I want has disappeared from AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">A shared deck is not showing images/playing audio</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Cards are being placed in the &quot;Default&quot; deck</a></li><li><a href="../faqs/hiding-decks.html">Hiding Decks</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">How can I work with someone else to create a deck?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">How do I move cards between decks?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Merging/combining two decks</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Shared decks with broken Javascript</a></li><li><a href="../faqs/timestamps-in-the-future.html">Importing/exporting fails due to timestamps in the future</a></li></ul></details></li><li class="group"><details><summary>Scheduling</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki's not showing me all my cards!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Can I study my cards in a particular order?</a></li><li><a href="../faqs/due-times-after-a-break.html">Due times after a break</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Extra copies of a card are coming up</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">Hard/good interval is longer than good/easy</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">I'm going on vacation. Can I pause the scheduler?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Learning steps are skipped or repeated</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Resetting progress in a deck</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Settings for using Anki to prepare for a large exam</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">The Anki 2.1 scheduler</a></li><li><a href="../faqs/the-2021-scheduler.html">The Anki v3 Scheduler</a></li><li><a href="../faqs/timezone-handling-changes.html">Timezone handling changes</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">What spaced repetition algorithm does Anki use?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Frequently asked questions about FSRS</a></li></ul></details></li><li class="group"><details><summary>Synchronising and Ankiweb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb account removal</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Are there limits on file sizes on AnkiWeb?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Can I sync only some of my decks?</a></li><li><a href="../faqs/email-verification.html">Email verification</a></li><li><a href="../faqs/emails-not-being-received.html">Emails not being received</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">&quot;Error establishing a secure connection.&quot; when syncing</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Media files may take time to sync</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com silently discards email</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Synchronizing multiple profiles</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">'Syncing failed: Connection timed out' errors when syncing</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Sounds/images are not appearing on AnkiWeb or the mobile clients</a></li></ul></details></li><li class="group"><details><summary>Anki Desktop</summary><ul><li><a href="../faqs/shortcut-not-working.html">A shortcut key is not working</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki must be able to connect to a local port</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki says my clock is wrong</a></li><li><a href="../faqs/changing-the-font.html">Changing the font</a></li><li><a href="../faqs/changing-the-interface-language.html">Changing the interface language</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">My antivirus program says Anki is infected!</a></li><li><a href="../faqs/running-from-python.html">Running from Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Screenshots large and blurry on retina displays</a></li></ul></details></li><li class="group"><details><summary>Anki Mobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Requesting a refund for AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Retrieving AnkiMobile crash logs</a></li></ul></details></li><li class="group"><details><summary>Other Apps</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid has a separate support site</a></li><li><a href="../faqs/anki-knockoffs.html">Anki knockoffs</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal is not supported here</a></li><li><a href="../faqs/we-do-not-make-robots.html">We do not make robots</a></li></ul></details></li><li class="group"><details><summary>Misc</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 support has ended</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 add-ons</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Can I use Anki in a company or school?</a></li><li><a href="../faqs/how-can-i-donate.html">How can I donate?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">About these translations</a></div></nav>
+<main>
+<article>
+<h1>Getting Started</h1>
+
+<div class="callout callout-note" role="note"><p>This is a copy of the official Anki documentation page, kept here so you can switch languages. The official page is <a href="https://docs.ankiweb.net/manual/getting-started" rel="noopener">https://docs.ankiweb.net/manual/getting-started</a>.</p>
+</div>
+<h2 id="installing--upgrading">Installing &amp; Upgrading<a class="anchor" href="#installing--upgrading" aria-hidden="true">#</a></h2>
+<p>The Anki ecosystem is made up of Anki, AnkiMobile, AnkiDroid, and AnkiWeb, all
+of which are linked from our <a href="https://apps.ankiweb.net" rel="noopener">official website</a>.</p>
+<p>For instructions on how to install and upgrade Anki for your computer,
+read the links below:</p>
+<ul>
+<li><a href="platform/windows/installing.html">Windows</a></li>
+<li><a href="platform/mac/installing.html">Mac</a></li>
+<li><a href="platform/linux/installing.html">Linux</a></li>
+</ul>
+<h2 id="videos">Videos<a class="anchor" href="#videos" aria-hidden="true">#</a></h2>
+<p>For a quick way to dive into Anki, have a look at these intro
+videos. Some were made with a previous Anki version, but the concepts
+are the same.</p>
+<ul>
+<li><a href="http://www.youtube.com/watch?v=QS2G-k2hQyg&amp;yt:cc=on" rel="noopener">Shared Decks and Review Basics</a></li>
+<li><a href="https://www.youtube.com/watch?v=YkiM4DPzSVc&amp;list=PLGgmaKOIHykFoomqkBJAyGiDQ2kyiuTao&amp;yt:cc=on" rel="noopener">Syncing</a></li>
+<li><a href="http://www.youtube.com/watch?v=DnbKwHEQ1mA&amp;yt:cc=on" rel="noopener">Switching Card Order</a></li>
+<li><a href="http://www.youtube.com/watch?v=F1j1Zx0mXME&amp;yt:cc=on" rel="noopener">Styling Cards</a></li>
+<li><a href="http://www.youtube.com/watch?v=5tYObQ3ocrw&amp;yt:cc=on" rel="noopener">Typing in the Answer</a></li>
+</ul>
+<h2 id="key-concepts">Key Concepts<a class="anchor" href="#key-concepts" aria-hidden="true">#</a></h2>
+<h3 id="cards">Cards<a class="anchor" href="#cards" aria-hidden="true">#</a></h3>
+<p>A question and answer pair is called a <em>card</em>. It's similar to a paper
+flashcard with a question on the front and answer on the back. However, in
+Anki, a card doesn't look like a physical card, and when you
+show the answer the question remains visible by default. For example, if
+you're studying basic chemistry, you might see a question like:</p>
+<pre><code class="language-text">    Q: Chemical symbol for oxygen?</code></pre>
+<p>After deciding the answer is O, you click the
+<strong>Show Answer</strong> button, and Anki shows you:</p>
+<pre><code class="language-text">    Q: Chemical symbol for oxygen?
+    A: O</code></pre>
+<p>After confirming that you are correct, you tell Anki how well you
+remembered the answer, and Anki will choose when to show you the card again. For example, Anki might decide to show you the card again in 3 days. In this case, we say the card now has a 3 day interval.</p>
+<h4 id="card-states">Card States<a class="anchor" href="#card-states" aria-hidden="true">#</a></h4>
+<div id="types-of-cards"></div><ul>
+<li><strong>New:</strong> Cards that you have downloaded or created yourself, but have never studied before.</li>
+<li><strong>Learning:</strong> Cards that were seen for the first time recently, and are still being learned.</li>
+<li><strong>Review:</strong> Cards that you have finished learning. These cards will be shown again after their delay (interval) has elapsed.
+There are two types of review cards:<ul>
+<li><strong>Young:</strong> A young card is one that has an interval of less than 21 days.</li>
+<li><strong>Mature:</strong> A mature card is one that has an interval of 21 days or greater.</li>
+</ul>
+</li>
+<li><strong>Relearn:</strong> Cards that you forgot in the review stage. These cards are returned to the relearning state to be learned again.</li>
+</ul>
+<h3 id="decks">Decks<a class="anchor" href="#decks" aria-hidden="true">#</a></h3>
+<p>A <em>deck</em> is a group of cards. You can place cards in different decks to
+study parts of your card collection instead of studying everything at
+once. Each deck can have different settings, such as how many new cards
+to show each day, or how long to wait until cards are shown again.</p>
+<p>Decks can contain other decks, which allows you to organize decks into a
+tree. Anki uses double colons (&quot;::&quot;) to show different levels within the deck tree. For example, a deck called
+&quot;Chinese::Hanzi&quot; refers to a &quot;Hanzi&quot; deck, which is part of a &quot;Chinese&quot;
+deck. If you select &quot;Hanzi&quot;, then only the Hanzi cards will be shown; if
+you select &quot;Chinese&quot;, then all the Chinese cards will be shown, including the Hanzi cards.</p>
+<p>To place decks within a tree, you can either name them with double colons between
+each level, or drag and drop them within the deck list. Decks that have
+been placed inside another deck are often called &quot;subdecks&quot;, and top-level decks are called &quot;parent decks&quot;.</p>
+<p>Anki starts with a deck called &quot;Default&quot;; any cards which have somehow
+become separated from other decks will go here. Anki will hide the
+default deck if it contains no cards and you have added other decks.
+Alternatively, you may rename this deck and use it for other cards.</p>
+<p>Decks in the deck list are sorted alphabetically. This can result in
+a surprising order if your deck names contain numbers. For example, &quot;My Deck 10&quot;
+will come before &quot;My Deck 9&quot;, as 1 comes before 9. If you want &quot;My deck 9&quot; to appear earlier, you can rename it to &quot;My deck 09&quot;, which appears before &quot;My deck 10&quot;.</p>
+<p>Decks are best used to hold broad categories of cards, rather than
+specific topics such as &quot;food verbs&quot; or &quot;lesson 1&quot;. For more information about
+this, see the <a href="editing.html#using-decks-appropriately">using decks appropriately</a> section.</p>
+<p>For information on how the order of decks affects the order cards are studied in,
+see the <a href="studying.html#display-order">display order</a> section.</p>
+<h3 id="notes--fields">Notes &amp; Fields<a class="anchor" href="#notes--fields" aria-hidden="true">#</a></h3>
+<p>When making flashcards, it’s often desirable to make more than one card
+that relates to the same information. For example, if you’re learning
+French, and you learn that the word <em>bonjour</em> means hello, you may
+wish to create one card that shows you &quot;bonjour&quot; and asks you to
+remember &quot;hello&quot;, and another card that shows you &quot;hello&quot; and asks you
+to remember &quot;bonjour&quot;. One card is testing your ability to recognize the
+French word, and the other card is testing your ability to produce it.</p>
+<p>When using paper flashcards, your only option in this case is to write
+out the information twice, once for each card. Some flashcard
+programs make life easier by providing a feature to flip the front and
+back sides. This is an improvement over the paper situation, but there
+are two major downsides:</p>
+<ul>
+<li>Because such programs don’t track your performance of recognition
+and production separately, cards will tend not to be shown to you at
+the optimum time, meaning you forget more than you’d like, or you
+study more than is necessary.</li>
+<li>Reversing the question and answer only works when you want exactly
+the same content on each side. This means it’s not possible to
+display extra info on the back of each card for example.</li>
+</ul>
+<p>Anki solves these problems by allowing you to split the content of your
+cards up into separate pieces of information. You can then tell Anki
+which pieces of information you want on each card, and Anki takes care of creating the cards for you, and updating them if you make any
+edits in the future.</p>
+<p>Imagine we want to study French vocabulary, and we want to include a textbook
+page number on the back of each card. We want our cards to look like
+this:</p>
+<pre><code class="language-text">    Q: Bonjour
+    A: Hello
+       Page #12</code></pre>
+<p>And this:</p>
+<pre><code class="language-text">    Q: Hello
+    A: Bonjour
+       Page #12</code></pre>
+<p>In both cards, we have the same three related pieces of information: a French
+word, an English meaning, and a page number. If we put them together,
+they’d look like this:</p>
+<pre><code class="language-text">    French: Bonjour
+    English: Hello
+    Page: 12</code></pre>
+<p>In Anki, this collection of related information is called a <em>note</em> and each piece of information is contained in a <em>field</em>. In this example, the note
+has three fields: &quot;French&quot;, &quot;English&quot;, and &quot;Page&quot;.</p>
+<p>To add and edit fields, click the <strong>Fields...</strong> button while adding or
+editing notes. For more information on fields, see the
+<a href="editing.html#customizing-fields">Customizing Fields</a> section.</p>
+<h3 id="card-types">Card Types<a class="anchor" href="#card-types" aria-hidden="true">#</a></h3>
+<p>In order for Anki to create cards based on our notes, we need to give it
+a blueprint that says which fields should be displayed on the front or
+back of each card. This blueprint is called a <em>card type</em>. Each type of
+note can have one or more card types; when you add a note, Anki will
+create one card for each card type.</p>
+<p>All card types have two <em>templates</em>, one for the question and one for the
+answer. In the previous French example, we wanted the back of our recognition card to
+look like this:</p>
+<pre><code class="language-text">    Q: Bonjour
+    A: Hello
+       Page #12</code></pre>
+<p>To do this, we can set the answer template to:</p>
+<pre><code class="language-text">    Q: {{French}}
+    A: {{English}}&lt;br&gt;
+       Page #{{Page}}</code></pre>
+<p>In card templates, field names are wrapped in double curly brackets, like <code>{{French}}</code> or <code>{{English}}</code>. Anki replaces those with the actual text the fields contain. This is called a <a href="templates/fields.html">&quot;Field replacement&quot;</a>. Text not wrapped in double curly brackets appears the same on each card. For example, we won't need to add &quot;Page #&quot; on every note because the template will add it automatically to every card. The <code>&lt;br /&gt;</code> tag is
+a special code that tells Anki to move to the next line. For details, see the <a href="templates/intro.html">templates</a> section.</p>
+<p>The production card's templates will also work in a similar way:</p>
+<pre><code class="language-text">    Q: {{English}}
+    A: {{French}}&lt;br&gt;
+       Page #{{Page}}</code></pre>
+<p>After a card type has been created, every time you add a new note, a card
+will be created based on that card type. Card types make it easy to keep
+the formatting of your cards consistent and can greatly reduce the
+amount of effort involved in adding information. They also mean Anki can
+ensure related cards don't appear too close to each other, and they
+allow you to fix a typing mistake or factual error once and have all the
+related cards update at once.</p>
+<p>To add and edit card types, click the <strong>Cards...</strong> button while adding or
+editing notes. For more information on card types, see the <a href="templates/intro.html">Cards and Templates</a> section.</p>
+<h3 id="note-types">Note Types<a class="anchor" href="#note-types" aria-hidden="true">#</a></h3>
+<p>Anki allows you to create different types of notes for different
+material. Each type of note has its own set of fields and card types.
+It's a good idea to create a separate note type for each broad topic
+you're studying. In the previous French example, we might create a note
+type called &quot;French&quot; for that. If we wanted to learn capital cities, we
+could create a note type for that as well, with fields such as
+&quot;Country&quot; and &quot;Capital City&quot;.</p>
+<p>Anki comes with some standard
+note types included. These note types are provided to make Anki easier for
+new users, but in the long run it's recommended you create your own note
+types specifically for the content you are learning. The standard note types are:</p>
+<ul>
+<li><strong>Basic</strong><br>
+Has &quot;Front&quot; and &quot;Back&quot; fields, and will create one card. Text you enter in
+&quot;Front&quot; will appear on the front of the card, and text you enter in &quot;Back&quot;
+will appear on the back of the card.</li>
+<li><strong>Basic (and reversed card)</strong><br>
+Like &quot;Basic&quot;, but creates two cards for the text you enter:
+front→back and back→front.</li>
+<li><strong>Basic (optional reversed card)</strong><br>
+Like &quot;Basic&quot;, but has a third field called &quot;Add Reverse&quot;. If you enter any text into
+that field, a reversed card (back→front) will also be created. For details, see the <a href="templates/intro.html">Cards and Templates</a> section.</li>
+<li><strong>Basic (type in the answer)</strong><br>
+This is essentially &quot;Basic&quot;, with an extra text box on the front where you
+can type your answer in. When you reveal the back, Anki will show you any differences between your input and the actual answer. For details, see the
+<a href="templates/fields.html#checking-your-answer">Checking Your Answer</a> section.</li>
+<li><strong>Cloze</strong><br>
+A note type that allows you to select text and turn it into a cloze
+deletion (e.g. &quot;Humans landed on the moon in […​]&quot; → &quot;Humans landed on the
+moon in 1969&quot;). For details, see the <a href="editing.html#cloze-deletion">cloze deletion</a> section.</li>
+<li><strong>Image Occlusion</strong><br>
+Like the cloze note type, but it works with images instead of text,
+which is especially useful when studying material that heavily relies on images,
+such as anatomy and geography. For details, see the <a href="editing.html#image-occlusion">Image Occlusion</a>
+section of the manual.</li>
+</ul>
+<p>To add your own note types and modify existing ones, you can use <strong>Tools &gt; Manage Note Types</strong>
+from the main Anki window.</p>
+<p>Notes and note types are common to your whole collection rather than
+limited to an individual deck. This means you can use different
+note types in a single deck, or have cards generated from the
+same note put into different decks. When you add notes using the
+Add window, you can select what note type to use and what deck to use,
+and these choices are completely independent of each other. You can also
+<a href="browsing.html#notes">change the note type of notes</a> after you've already created them.</p>
+<h3 id="collection">Collection<a class="anchor" href="#collection" aria-hidden="true">#</a></h3>
+<p>Your <em>collection</em> is all the material stored in Anki: your cards,
+notes, decks, note types, deck options, and so on.</p>
+<h2 id="shared-decks">Shared Decks<a class="anchor" href="#shared-decks" aria-hidden="true">#</a></h2>
+<p>You can watch a video about <a href="http://www.youtube.com/watch?v=QS2G-k2hQyg&amp;yt:cc=on" rel="noopener">Shared Decks and Review Basics</a> on YouTube.</p>
+<p>The easiest way to get started with Anki is to download a deck of cards
+someone else has shared:</p>
+<ol>
+<li>Click the <strong>Get Shared</strong> button at the bottom of the deck list.</li>
+<li>When you've found a deck you're interested in, click the <strong>Download</strong>
+button to download a deck package.</li>
+<li>Double-click the downloaded package to import it into Anki, or go to
+<strong>File &gt; Import</strong>.</li>
+</ol>
+<p>Note: It’s not currently possible to add shared decks
+directly to your AnkiWeb account. You need to first import them to the
+desktop app, AnkiMobile, or AnkiDroid, then <a href="syncing.html">synchronize</a> to upload the decks to AnkiWeb.</p>
+<p>Creating your own deck is the most effective way to learn a complex
+subject. Subjects like languages and the sciences can’t be understood
+simply by memorizing facts — you need explanation and context to
+learn them effectively. Furthermore, inputting the information yourself
+forces you to decide what the key points are, leading to a better
+understanding.</p>
+<p>If you are a language learner, you may be tempted to download a long
+list of words and their translations, but this won’t teach you a
+language any more than memorizing scientific equations will teach you
+astrophysics. To learn properly, you might need textbooks, teachers, or
+exposure to real-world sentences.</p>
+<pre><code class="language-text">    Do not learn if you do not understand.
+    --SuperMemo</code></pre>
+<p>Most shared decks are created by people who are learning material
+outside Anki, such as from textbooks, classes, TV, etc. They select the
+interesting points from what they learn and put them into Anki. They
+might not make any effort to add background information or explanations to the
+cards, because they already understand the material. So when someone
+else downloads their deck and tries to use it, they might find it very
+difficult as the background information and explanations are missing.</p>
+<p>That is not to say shared decks are useless. If you’re studying textbook ABC and
+someone has shared a deck of ideas from ABC, that’s a great way to save
+some time. And for simple subjects that are basically a list of facts,
+such as capital city names or country flags, you probably don’t need any
+external material. However, for complex subjects, shared decks should be used as a <em>supplement</em> to external material, not as a <em>replacement</em> for it.</p>
+
+</article>
+<div class="pager"><a class="prev" href="intro.html">← Introduction</a><a class="next" href="background.html">Background →</a></div>
+</main>
+<nav class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="d2"><a href="#installing--upgrading">Installing &amp; Upgrading</a></li><li class="d2"><a href="#videos">Videos</a></li><li class="d2"><a href="#key-concepts">Key Concepts</a></li><li class="d3"><a href="#cards">Cards</a></li><li class="d3"><a href="#decks">Decks</a></li><li class="d3"><a href="#notes--fields">Notes &amp; Fields</a></li><li class="d3"><a href="#card-types">Card Types</a></li><li class="d3"><a href="#note-types">Note Types</a></li><li class="d3"><a href="#collection">Collection</a></li><li class="d2"><a href="#shared-decks">Shared Decks</a></li></ul></nav>
+</div>
+</body>
+</html>

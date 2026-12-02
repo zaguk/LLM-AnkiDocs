@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>學習 · 非官方 AI 翻譯版 Anki 說明文件</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/studying.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/studying">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/studying.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/studying.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/studying.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/studying.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/studying.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/studying.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/studying.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/studying.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/studying.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/studying.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/studying.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/studying.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/studying">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="zh-Hant" data-root="../../" data-noresults="沒有結果" data-unmark="搜尋的字詞。點選其中一個或按 Esc 鍵可清除醒目提示">
+<header class="top">
+<button class="menu" aria-label="選單" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="選單">☰</a></noscript>
+<a class="brand" href="../index.html">非官方 AI 翻譯版 Anki 說明文件</a>
+<div class="search"><input type="search" placeholder="搜尋" aria-label="搜尋" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="語言" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/studying.html" data-lang="en" data-same>English</option><option value="../../ja/manual/studying.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/studying.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/studying.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/studying.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/studying.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/studying.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/studying.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/studying.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/studying.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/studying.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/studying.html" data-lang="pl" data-same>Polski</option><option value="studying.html" data-lang="zh-Hant" data-same selected>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="語言">繁體中文</summary><ul><li><a href="../../manual/studying.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/studying.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/studying.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/studying.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/studying.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/studying.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/studying.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/studying.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/studying.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/studying.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/studying.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/studying.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="studying.html" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Anki 官方文件（英文）</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="選單"><details class="tab" open><summary class="tab-title">電腦版使用手冊</summary><ul><li><a href="intro.html">簡介</a></li><li><a href="getting-started.html">入門指南</a></li><li><a href="background.html">背景知識</a></li><li class="group"><details><summary>各平台說明</summary><ul><li><a href="platform/intro.html">各平台說明</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">安裝與升級</a></li><li><a href="platform/windows/installation-issues.html">安裝問題</a></li><li><a href="platform/windows/startup-issues.html">啟動問題</a></li><li><a href="platform/windows/display-issues.html">顯示問題</a></li><li><a href="platform/windows/copy-and-paste.html">複製與貼上問題</a></li><li><a href="platform/windows/text-size.html">文字大小</a></li><li><a href="platform/windows/permission-problems.html">權限問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">安裝與升級</a></li><li><a href="platform/mac/display-issues.html">顯示問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">安裝與升級</a></li><li><a href="platform/linux/missing-libraries.html">缺少程式庫</a></li><li><a href="platform/linux/display-issues.html">顯示問題</a></li><li><a href="platform/linux/blank-window.html">主視窗空白</a></li><li><a href="platform/linux/distro-packages.html">Linux 發行版套件</a></li><li><a href="platform/linux/gtk-theme.html">GTK 佈景主題不正確</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">輸入法</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">取得協助</a></li><li><a href="studying.html" aria-current="page" class="current">學習</a></li><li><a href="editing.html">新增/編輯</a></li><li class="group"><details><summary>卡片模板</summary><ul><li><a href="templates/intro.html">卡片模板</a></li><li><a href="templates/fields.html">欄位取代</a></li><li><a href="templates/generation.html">產生卡片</a></li><li><a href="templates/styling.html">樣式與 HTML</a></li><li><a href="templates/errors.html">檢查與錯誤</a></li></ul></details></li><li><a href="preferences.html">偏好設定</a></li><li><a href="deck-options.html">牌組選項</a></li><li><a href="syncing.html">與 AnkiWeb 同步</a></li><li><a href="profiles.html">設定檔</a></li><li><a href="browsing.html">瀏覽</a></li><li><a href="filtered-decks.html">篩選牌組</a></li><li><a href="searching.html">搜尋</a></li><li class="group"><details><summary>匯入</summary><ul><li><a href="importing/intro.html">匯入</a></li><li><a href="importing/text-files.html">文字檔</a></li><li><a href="importing/packaged-decks.html">封裝牌組</a></li></ul></details></li><li><a href="exporting.html">匯出</a></li><li><a href="backups.html">備份</a></li><li><a href="files.html">管理檔案</a></li><li><a href="stats.html">統計資料</a></li><li><a href="media.html">媒體</a></li><li><a href="math.html">數學與符號</a></li><li><a href="leeches.html">低效卡</a></li><li><a href="addons.html">附加元件</a></li><li><a href="troubleshooting.html">疑難排解</a></li><li><a href="sync-server.html">同步伺服器</a></li><li><a href="misc.html">其他</a></li><li><a href="contrib.html">參與貢獻</a></li><li><a href="resources.html">資源</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">簡介</a></li><li><a href="../ankimobile/support.html">技術支援</a></li><li><a href="../ankimobile/interface-language.html">使用者介面語言</a></li><li><a href="../ankimobile/syncing.html">雲端同步</a></li><li><a href="../ankimobile/shared-decks.html">共享牌組</a></li><li><a href="../ankimobile/deck-list.html">牌組清單</a></li><li><a href="../ankimobile/study-screen.html">學習畫面</a></li><li><a href="../ankimobile/study-tools.html">學習工具</a></li><li><a href="../ankimobile/editing.html">新增與編輯</a></li><li><a href="../ankimobile/preferences.html">偏好設定</a></li><li><a href="../ankimobile/collection-transfer.html">集合傳輸</a></li><li><a href="../ankimobile/tts.html">文字轉語音</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">自訂字型</a></li><li><a href="../ankimobile/night-mode.html">夜間模式樣式</a></li><li><a href="../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../ankimobile/reinstalling.html">在多部裝置上安裝 AnkiMobile</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile Beta 測試</a></li><li><a href="../ankimobile/more.html">更多功能</a></li></ul></details><details class="tab"><summary class="tab-title">常見問題</summary><ul><li><a href="../faqs/intro.html">簡介</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">回復自動備份（救回遺失的資料）</a></li><li class="group"><details><summary>卡片與筆記</summary><ul><li><a href="../faqs/linking-cards-together.html">可以把卡片連結在一起嗎？</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">可以逐一顯示卡片的各個部分嗎？</a></li><li><a href="../faqs/card-template-has-a-problem.html">卡片模板有問題</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">卡片正反顛倒／出現兩次</a></li><li><a href="../faqs/characters-are-cut-off.html">字元顯示不完整</a></li><li><a href="../faqs/customizing-mathjax.html">自訂 MathJax</a></li><li><a href="../faqs/errors-when-recording.html">錄音時發生錯誤</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">卡片上出現多餘的字元</a></li><li><a href="../faqs/multiple-choice-questions.html">選擇題</a></li><li><a href="../faqs/no-cloze-found-on-card.html">卡片上找不到克漏字</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">列印集合中的卡片</a></li><li><a href="../faqs/removing-duplicate-note-types.html">移除重複的筆記類型</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「由於首次匯入筆記後修改過筆記類型，且未啟用『合併筆記類型』，因此筆記未被更新」</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">音訊/影像媒體檔不見了！</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">將一個欄位拆分成多個欄位</a></li><li><a href="../faqs/text-to-speech-support.html">文字轉語音支援</a></li><li><a href="../faqs/sticky-fields.html">新增卡片時，有些欄位沒有清空！</a></li></ul></details></li><li class="group"><details><summary>牌組</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">我想要的牌組從 AnkiWeb 上消失了</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共享牌組沒有顯示影像或播放音訊</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">卡片被放進「預設」牌組</a></li><li><a href="../faqs/hiding-decks.html">隱藏牌組</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">如何與他人合作製作牌組？</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">如何在牌組之間移動卡片？</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">合併/整合兩個牌組</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Javascript 無法正常運作的共享牌組</a></li><li><a href="../faqs/timestamps-in-the-future.html">匯入/匯出因未來的時間戳記而失敗</a></li></ul></details></li><li class="group"><details><summary>排程</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki 沒有顯示我所有的卡片！</a></li><li><a href="../faqs/study-in-a-particular-order.html">可以依照特定順序學習卡片嗎？</a></li><li><a href="../faqs/due-times-after-a-break.html">中斷學習後的到期時間</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">同一張卡片出現了多餘的副本</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">「困難」/「良好」的間隔比「良好」/「簡單」更長</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">我要去度假了，可以暫停排程器嗎？</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">學習階段被略過或重複</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">重置牌組的學習進度</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">使用 Anki 準備大型考試的設定</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 排程器</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki V3 排程器</a></li><li><a href="../faqs/timezone-handling-changes.html">時區處理方式的變更</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki 使用哪種間隔重複演算法？</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS 常見問題</a></li></ul></details></li><li class="group"><details><summary>同步與 AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb 帳號刪除</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb 對檔案大小有上限嗎？</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">可以只同步部分牌組嗎？</a></li><li><a href="../faqs/email-verification.html">電子郵件驗證</a></li><li><a href="../faqs/emails-not-being-received.html">收不到電子郵件</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">同步時出現「發生網路錯誤。」</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">媒體檔可能需要一段時間才能同步完成</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com 會悄悄丟棄電子郵件</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">同步多個設定檔</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同步時出現「連線逾時。」錯誤</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">音訊/影像無法在 AnkiWeb 或行動版應用程式上顯示</a></li></ul></details></li><li class="group"><details><summary>Anki 電腦版</summary><ul><li><a href="../faqs/shortcut-not-working.html">快速鍵沒有作用</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki 必須能連線到本機連接埠</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki 顯示我的時鐘有誤</a></li><li><a href="../faqs/changing-the-font.html">更改字型</a></li><li><a href="../faqs/changing-the-interface-language.html">更改介面語言</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">防毒軟體說 Anki 感染了病毒！</a></li><li><a href="../faqs/running-from-python.html">從 Python 執行 Anki</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina 顯示器上的螢幕截圖又大又模糊</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">申請 AnkiMobile 退款</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">取得 AnkiMobile 的當機記錄</a></li></ul></details></li><li class="group"><details><summary>其他應用程式</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid 有獨立的支援網站</a></li><li><a href="../faqs/anki-knockoffs.html">Anki 仿冒應用程式</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">這裡不提供 AnkiUniversal 的支援</a></li><li><a href="../faqs/we-do-not-make-robots.html">我們不製造機器人</a></li></ul></details></li><li class="group"><details><summary>其他問題</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 已停止支援</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 附加元件</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">可以在公司或學校中使用 Anki 嗎？</a></li><li><a href="../faqs/how-can-i-donate.html">如何捐款？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">關於本站翻譯</a></div></nav>
+<main>
+<article>
+<h1>學習</h1>
+
+<div class="callout callout-info" role="note"><p>本頁是非官方的 AI 翻譯，由 Claude 根據 Anki 說明文件的<a href="https://docs.ankiweb.net/manual/studying" rel="noopener">英文原始頁面</a>（英文版本 db1458ced9）製作而成，與 Ankitects 沒有隸屬關係。授權條款：<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../about.html">關於本站翻譯及錯誤回報</a>。</p>
+</div>
+<p>找到喜歡的牌組，或在牌組中輸入了一些筆記之後，就可以開始學習了。</p>
+<h2 id="decks">牌組<a class="anchor" href="#decks" aria-hidden="true">#</a></h2>
+<p>在 Anki 中，學習範圍僅限於目前選取的牌組及其包含的所有子牌組。</p>
+<p>在牌組畫面中，牌組和子牌組會以清單形式顯示。當天的<a href="getting-started.html#card-states">新卡片、學習中和到期（待複習）</a>卡片數量也會顯示在這裡。</p>
+<p><img src="../../media/zh-Hant/decks_screen.webp" alt="牌組畫面" loading="lazy"></p>
+<p>按一下某個牌組後，該牌組就會成為「當前牌組」，Anki 也會切換到學習畫面。隨時都可以按一下主視窗頂部的「牌組」，回到牌組清單。（也可以使用選單中的「學習牌組」動作，用鍵盤選擇新的牌組；或者按下 <kbd>S</kbd> 鍵，學習目前選取的牌組。）</p>
+<p>按一下牌組右側的齒輪按鈕，可以重新命名或刪除牌組、更改牌組的<a href="deck-options.html">選項</a>，或<a href="exporting.html">匯出</a>牌組。</p>
+<h2 id="study-overview">學習概覽<a class="anchor" href="#study-overview" aria-hidden="true">#</a></h2>
+<p>按一下要學習的牌組後，會出現一個畫面，顯示今天有多少張卡片到期。這個畫面稱為「牌組概覽」畫面：</p>
+<p><img src="../../media/zh-Hant/study_overview.webp" alt="概覽畫面" loading="lazy"></p>
+<p>卡片分為<a href="getting-started.html#card-states">三種類型</a>：新卡片、學習中和待複習。如果在牌組選項中啟用了<a href="studying.html#siblings-and-burying">推遲關聯卡片</a>，就可能會看到以灰色顯示的數字，表示有多少張卡片會推遲：</p>
+<p><img src="../../media/zh-Hant/study_overview_buried_cards.webp" alt="概覽畫面中已推遲的卡片" loading="lazy"></p>
+<p>按一下<strong>開始學習</strong>按鈕，即可開始這一輪學習。Anki 會一張接一張顯示卡片，直到當天要學的卡片都學完為止。</p>
+<p>學習時，可以按下鍵盤上的 <kbd>S</kbd> 鍵返回概覽畫面。</p>
+<h2 id="questions">問題<a class="anchor" href="#questions" aria-hidden="true">#</a></h2>
+<p>卡片出現時，一開始只會顯示問題。想好答案後，按一下<strong>顯示答案</strong>按鈕，或按下 <kbd>Space</kbd>，就會顯示答案。花一點時間才想起答案也沒關係，但一般來說，如果大約 10 秒內還答不出來，與其繼續苦思，不如直接顯示答案，繼續往下學習。</p>
+<h2 id="answer-buttons">回答按鈕<a class="anchor" href="#answer-buttons" aria-hidden="true">#</a></h2>
+<p>顯示答案後，將你想到的答案與顯示的答案比較，然後選擇以下其中一個按鈕。</p>
+<ul>
+<li><p><strong>重來</strong>：答錯或想不起答案時選擇這個按鈕。如果答案只對了一部分，請對自己嚴格一點：如果在 Anki 以外的實際情境中這算是答錯，那麼在 Anki 中也算答錯。通常大約有 5-20% 的時候會使用這個按鈕。</p>
+<p>快速鍵：<kbd>1</kbd></p>
+</li>
+<li><p><strong>困難</strong>：答案正確，但你對答案沒有把握，或花了很長時間才想起來時，選擇這個按鈕。</p>
+<p>快速鍵：<kbd>2</kbd></p>
+</li>
+<li><p><strong>良好</strong>：答案正確，但需要費點心思才想起來時，選擇這個按鈕。正確使用 Anki 時，這應該是最常用的按鈕。通常大約有 80-95% 的時候會使用這個按鈕。</p>
+<p>快速鍵：<kbd>3</kbd>、<kbd>Space</kbd>、<kbd>Enter</kbd></p>
+</li>
+<li><p><strong>簡單</strong>：答案正確，而且不費任何心思就想起來時，選擇這個按鈕。</p>
+<p>快速鍵：<kbd>4</kbd></p>
+</li>
+</ul>
+<p>如果覺得四個回答按鈕不好用，也可以只使用<strong>重來</strong>和<strong>良好</strong>這兩個按鈕：答錯時按<strong>重來</strong>，答對時按<strong>良好</strong>。</p>
+<p>每個回答按鈕上都會顯示，按下這個按鈕後，卡片下次什麼時候再複習。關於控制下次複習間隔的設定，請參閱「牌組選項」一節中的<a href="deck-options.html#learning-steps">學習階段</a>、<a href="deck-options.html#lapses">遺忘</a>、<a href="deck-options.html#fsrs">FSRS</a>和<a href="deck-options.html#advanced">進階選項</a>等主題。</p>
+<h2 id="fuzz-factor">隨機擾動因子<a class="anchor" href="#fuzz-factor" aria-hidden="true">#</a></h2>
+<p>在複習卡上選擇回答按鈕時，Anki 也會加入少量隨機的「擾動」（fuzz），以免同時開始學習、評等也相同的卡片一直綁在一起，總是在同一天出現在複習中。</p>
+<p>學習中的卡片也會額外增加最多 5 分鐘的延遲，讓這些卡片不會總是以相同的順序出現，但回答按鈕上不會反映這段延遲。這項功能無法關閉。</p>
+<h2 id="editing-and-more">編輯及其他功能<a class="anchor" href="#editing-and-more" aria-hidden="true">#</a></h2>
+<p>按一下左下方的<strong>編輯</strong>按鈕，即可編輯當前筆記。編輯完成後，就會回到學習畫面。編輯視窗的用法與<a href="editing.html">新增筆記</a>時的視窗非常相似。</p>
+<p>學習畫面的右下方有一個標示為<strong>更多</strong>的按鈕。透過這個按鈕，可以對當前卡片或筆記執行其他一些操作：</p>
+<ul>
+<li><a href="editing.html#using-flags"><strong>為卡片加上旗標</strong></a>：為卡片加上彩色標記，或取消標記。旗標會在學習時顯示，也可以在「瀏覽」視窗中搜尋加上旗標的卡片。如果想日後再對卡片做些處理，例如回家後再查某個單字，就可以使用這項功能。如果使用的是 Anki 2.1.45 以上版本，也可以在「<a href="browsing.html">瀏覽</a>」視窗中重新命名旗標。</li>
+<li><strong>推遲卡片/筆記</strong>：在明天之前，暫時不讓這張卡片或該筆記的所有卡片出現在複習中。（如果想在那之前取消推遲，可以按一下<a href="studying.html#study-overview">牌組概覽</a>畫面上的「取消推遲」按鈕。）如果暫時無法回答這張卡片，或想改天再處理，就可以使用這項功能。同一則筆記的卡片也可能會<a href="studying.html#siblings-and-burying">自動推遲</a>。</li>
+<li><p><strong>重置卡片</strong>：將當前卡片移到<a href="browsing.html#cards">新卡片佇列的末尾</a>。</p>
+<p>啟用「如可能，回復原始順序」選項後，重置卡片時會將卡片恢復到原本的順序。</p>
+<p>啟用「重設重複和遺忘次數」選項後，卡片的複習次數和遺忘次數會歸零。但這不會移除卡片資訊視窗底部顯示的複習歷程。</p>
+</li>
+<li><strong>設定到期日</strong>：將卡片放入複習佇列，並<a href="browsing.html#cards">讓卡片在指定的日期到期</a>。</li>
+<li><strong>擱置卡片/筆記</strong>：暫時不讓這張卡片或該筆記的所有卡片出現在複習中，直到手動取消擱置（在「瀏覽」視窗中按一下擱置按鈕）為止。如果想暫時不複習這則筆記，又不想刪除，就可以使用這項功能。</li>
+<li><strong>選項</strong>：編輯當前牌組的<a href="deck-options.html">選項</a>。</li>
+<li><strong>卡片資訊</strong>：顯示這張卡片的<a href="stats.html#card-info">統計資訊</a>。</li>
+<li><strong>上一張卡片資訊</strong>：顯示上一張卡片的<a href="stats.html#card-info">統計資訊</a>。</li>
+<li><a href="editing.html#the-marked-tag"><strong>標記筆記</strong></a>：為當前筆記加上「marked」標籤，方便在「瀏覽」視窗中找到。這與為個別卡片加上旗標類似，但使用的是標籤，因此如果筆記有多張卡片，搜尋 marked 標籤時，所有卡片都會出現。大多數使用者會比較想改用旗標。</li>
+<li><strong>建立複本</strong>：在編輯器中打開當前筆記的<a href="browsing.html#finding-duplicates">複本</a>，稍加修改，就能輕鬆製作出卡片的不同版本。預設情況下，複本卡片會建立在與原卡片相同的牌組中。</li>
+<li><strong>刪除筆記</strong>：刪除這則筆記及其所有卡片。</li>
+<li><strong>重播音訊</strong>：如果卡片的正面或背面有音訊，就再播放一次。</li>
+<li><strong>暫停音訊</strong>：如果正在播放音訊，就暫停播放。</li>
+<li><strong>音訊倒轉 5 秒/音訊快轉 5 秒</strong>：讓正在播放的音訊往回或往前跳 5 秒。</li>
+<li><strong>錄音</strong>：用麥克風錄下自己的聲音，以便檢查發音。這段錄音是暫時的，移到下一張卡片時就會消失。如果想將音訊永久加入卡片，可以在編輯視窗中操作。</li>
+<li><strong>重播錄音</strong>：重新播放上一段自己的錄音（一般會在顯示答案之後使用）。</li>
+</ul>
+<h2 id="display-order">顯示順序<a class="anchor" href="#display-order" aria-hidden="true">#</a></h2>
+<p>學習時，會顯示所選牌組及其包含的所有牌組中的卡片。因此，如果選擇「French」牌組，「French::Vocab」和「French::My Textbook::Lesson 1」這兩個子牌組的卡片也會顯示。</p>
+<p>預設情況下，Anki 會依字母順序從各牌組收集新卡片。因此在上面的例子中，會先出現「French」的卡片，接著是「My Textbook」，最後是「Vocab」。你可以利用這一點控制卡片出現的順序，把優先度高的卡片放在清單中位置較前面的牌組裡。電腦依字母順序排序文字時，「-」字元會排在字母之前，「~」則會排在字母之後。因此，可以將牌組命名為「-Vocab」，讓這些卡片最先出現；也可以將另一個牌組命名為「~My Textbook」，讓這個牌組排在所有牌組之後。</p>
+<div class="callout callout-note" role="note"><p>Anki 排序牌組名稱時會逐字比較，且不區分大小寫。因此，波浪號（~）會排在字母 A 到 Z 之後，但會排在帶變音符號的字母（例如 É 或 Ü）之前，也會排在西里爾文、希臘文、阿拉伯文、中文、日文等其他文字的字元之前。如果有牌組名稱以這類字元開頭，想把某個牌組移到清單最底部時，請改在該牌組的名稱前面加上全形波浪號（～），例如「～未使用」。只有以表情符號開頭的名稱，仍會排在這個牌組後面。中文輸入法打出的波浪號可能是外觀相似的「〜」（U+301C），這個字元會排在中文字之前，因此請確認輸入的是「～」而不是「〜」。</p>
+</div>
+<p>新卡片和複習卡是分開收集的，而且 Anki 不會等到兩個佇列都清空才移到下一個牌組，因此你可能會看到某個牌組的新卡片，同時又看到另一個牌組的複習卡，反之亦然。如果不希望這樣，請直接按一下要學習的牌組，而不是按一下母牌組。</p>
+<p>由於學習中的卡片對時間比較敏感，這些卡片會一次從所有牌組中取出，並依到期順序顯示。</p>
+<p>如要控制卡片出現的順序，請參閱<a href="deck-options.html#display-order">顯示順序</a>。如要更細緻地排列新卡片的順序，可以在「<a href="browsing.html">瀏覽</a>」視窗中更改順序。</p>
+<h2 id="siblings-and-burying">關聯卡片與推遲<a class="anchor" href="#siblings-and-burying" aria-hidden="true">#</a></h2>
+<p><a href="getting-started.html">入門指南</a>中提過，Anki 可以為你輸入的每項內容建立多張卡片，例如一張「正面→背面」卡片和一張「背面→正面」卡片，或從同一段文字建立兩個不同的克漏字空格。這些相關的卡片稱為「關聯卡片」。</p>
+<p>回答一張卡片時，Anki 可以自動推遲它的關聯卡片，避免在同一輪學習中出現。已推遲的卡片會暫時不出現在複習中，直到進入新的一天，或你使用<a href="studying.html#study-overview">牌組概覽</a>畫面底部的「取消推遲」按鈕手動取消推遲為止。即使關聯卡片不在同一個牌組中（例如使用了<a href="templates/intro.html">覆蓋牌組</a>功能時），Anki 也會推遲這些關聯卡片。</p>
+<p>可以在<a href="deck-options.html">牌組選項</a>視窗中啟用推遲功能，新卡片和複習卡各有獨立的設定。</p>
+<p>Anki 只會推遲屬於新卡片或複習卡的關聯卡片；學習中的卡片則不會推遲，因為這類卡片講求時效。另一方面，回答學習中的卡片時，屬於新卡片或複習卡的關聯卡片都會推遲。</p>
+<p>另外請注意，卡片無法同時處於推遲和擱置狀態。擱置已推遲的卡片時，會取消推遲；已擱置的卡片則無法推遲。</p>
+<h2 id="keyboard-shortcuts">快速鍵<a class="anchor" href="#keyboard-shortcuts" aria-hidden="true">#</a></h2>
+<p>Anki 中大多數常用操作都有快速鍵，而且大多可以在介面中找到：選單項目旁邊會列出快速鍵，將滑鼠游標停在按鈕上，通常也會在工具提示中顯示該按鈕的快速鍵。</p>
+<p>學習時，按下 <kbd>Space</kbd> 或 <kbd>Enter</kbd> 都會顯示答案。顯示答案後，可以按 <kbd>Space</kbd> 或 <kbd>Enter</kbd> 選擇「良好」按鈕。也可以用 <kbd>1</kbd>-<kbd>4</kbd> 鍵選擇特定的回答按鈕。許多人習慣用 <kbd>Space</kbd> 回答大多數卡片，同時把一根手指放在 <kbd>1</kbd> 上，忘記答案時就按這個鍵，覺得這樣很方便。</p>
+<p>透過「工具」選單中的「學習牌組」項目，可以用鍵盤快速切換到某個牌組。按下 <kbd>/</kbd> 鍵也能開啟這項功能。開啟後，會顯示你的所有牌組，頂部還有一個篩選區域。輸入字元時，Anki 只會顯示符合所輸入字元的牌組。可以用空格分隔多個搜尋字詞，Anki 只會顯示符合所有字詞的牌組。因此，「ja 1」和「on1 ja」都會找到名為「Japanese::Lesson1」的牌組。</p>
+<h2 id="falling-behind">進度落後<a class="anchor" href="#falling-behind" aria-hidden="true">#</a></h2>
+<p>複習進度落後時，Anki 預設會優先顯示等待最久的卡片。這種排序方式可以確保每張卡片都不會無限期地等下去，但也表示如果你開始學習新卡片，這些卡片的複習要等到你清完積壓的卡片後才會出現。</p>
+<p>回答已經等了一段時間的卡片時，Anki 會把這段延遲考慮進去，再決定下次什麼時候顯示。也就是說，如果你隔了很久才回到 Anki，不必從頭開始，可以直接從上次中斷的地方繼續。</p>
+
+</article>
+<div class="pager"><a class="prev" href="getting-help.html">← 取得協助</a><a class="next" href="editing.html">新增/編輯 →</a></div>
+</main>
+<nav class="toc" aria-label="本頁內容"><div class="toc-title">本頁內容</div><ul><li class="d2"><a href="#decks">牌組</a></li><li class="d2"><a href="#study-overview">學習概覽</a></li><li class="d2"><a href="#questions">問題</a></li><li class="d2"><a href="#answer-buttons">回答按鈕</a></li><li class="d2"><a href="#fuzz-factor">隨機擾動因子</a></li><li class="d2"><a href="#editing-and-more">編輯及其他功能</a></li><li class="d2"><a href="#display-order">顯示順序</a></li><li class="d2"><a href="#siblings-and-burying">關聯卡片與推遲</a></li><li class="d2"><a href="#keyboard-shortcuts">快速鍵</a></li><li class="d2"><a href="#falling-behind">進度落後</a></li></ul></nav>
+</div>
+</body>
+</html>

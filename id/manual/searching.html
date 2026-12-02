@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pencarian · Dokumentasi Anki tidak resmi hasil terjemahan AI</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/searching.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/searching.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/searching.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/searching.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/searching.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="id" data-stem="1" data-root="../../" data-noresults="Tidak ada hasil" data-unmark="Kata yang dicari. Klik salah satunya atau tekan Esc untuk menghapus sorotan">
+<header class="top">
+<button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menu">☰</a></noscript>
+<a class="brand" href="../index.html">Dokumentasi Anki tidak resmi hasil terjemahan AI</a>
+<div class="search"><input type="search" placeholder="Cari" aria-label="Cari" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Bahasa" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="searching.html" data-lang="id" data-same selected>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/searching.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Bahasa">Bahasa Indonesia</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="searching.html" hreflang="id" lang="id" aria-current="true">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/searching.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Dokumentasi resmi Anki (dalam bahasa Inggris)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menu"><details class="tab" open><summary class="tab-title">Panduan Anki versi desktop</summary><ul><li><a href="intro.html">Pendahuluan</a></li><li><a href="getting-started.html">Memulai</a></li><li><a href="background.html">Latar belakang</a></li><li class="group"><details><summary>Informasi khusus platform</summary><ul><li><a href="platform/intro.html">Informasi khusus platform</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Menginstal &amp; memperbarui</a></li><li><a href="platform/windows/installation-issues.html">Masalah instalasi</a></li><li><a href="platform/windows/startup-issues.html">Masalah saat menjalankan Anki</a></li><li><a href="platform/windows/display-issues.html">Masalah tampilan</a></li><li><a href="platform/windows/copy-and-paste.html">Masalah salin dan tempel</a></li><li><a href="platform/windows/text-size.html">Ukuran teks</a></li><li><a href="platform/windows/permission-problems.html">Masalah izin</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Menginstal &amp; memperbarui</a></li><li><a href="platform/mac/display-issues.html">Masalah tampilan</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Menginstal &amp; memperbarui</a></li><li><a href="platform/linux/missing-libraries.html">Pustaka yang hilang</a></li><li><a href="platform/linux/display-issues.html">Masalah tampilan</a></li><li><a href="platform/linux/blank-window.html">Jendela utama kosong</a></li><li><a href="platform/linux/distro-packages.html">Paket distro Linux</a></li><li><a href="platform/linux/gtk-theme.html">Tema GTK yang salah</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Metode input</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Mendapatkan bantuan</a></li><li><a href="studying.html">Belajar</a></li><li><a href="editing.html">Penambahan/pengeditan</a></li><li class="group"><details><summary>Templat kartu</summary><ul><li><a href="templates/intro.html">Templat kartu</a></li><li><a href="templates/fields.html">Pengganti bidang</a></li><li><a href="templates/generation.html">Pembuatan kartu</a></li><li><a href="templates/styling.html">Penataan dan HTML</a></li><li><a href="templates/errors.html">Pemeriksaan dan kesalahan</a></li></ul></details></li><li><a href="preferences.html">Preferensi</a></li><li><a href="deck-options.html">Opsi Dek</a></li><li><a href="syncing.html">Sinkronisasi dengan AnkiWeb</a></li><li><a href="profiles.html">Profil</a></li><li><a href="browsing.html">Penelusuran</a></li><li><a href="filtered-decks.html">Dek yang difilter</a></li><li><a href="searching.html" aria-current="page" class="current">Pencarian</a></li><li class="group"><details><summary>Mengimpor</summary><ul><li><a href="importing/intro.html">Mengimpor</a></li><li><a href="importing/text-files.html">File teks</a></li><li><a href="importing/packaged-decks.html">Paket dek</a></li></ul></details></li><li><a href="exporting.html">Mengekspor</a></li><li><a href="backups.html">Pencadangan</a></li><li><a href="files.html">Mengelola file</a></li><li><a href="stats.html">Statistik</a></li><li><a href="media.html">Media</a></li><li><a href="math.html">Matematika &amp; simbol</a></li><li><a href="leeches.html">Kartu bandel</a></li><li><a href="addons.html">Add-on</a></li><li><a href="troubleshooting.html">Pemecahan masalah</a></li><li><a href="sync-server.html">Server sinkronisasi</a></li><li><a href="misc.html">Lain-lain</a></li><li><a href="contrib.html">Berkontribusi</a></li><li><a href="resources.html">Sumber daya</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Pendahuluan</a></li><li><a href="../ankimobile/support.html">Dukungan</a></li><li><a href="../ankimobile/interface-language.html">Bahasa antarmuka pengguna</a></li><li><a href="../ankimobile/syncing.html">Sinkronisasi cloud</a></li><li><a href="../ankimobile/shared-decks.html">Dek yang dibagikan</a></li><li><a href="../ankimobile/deck-list.html">Daftar dek</a></li><li><a href="../ankimobile/study-screen.html">Layar Belajar</a></li><li><a href="../ankimobile/study-tools.html">Alat belajar</a></li><li><a href="../ankimobile/editing.html">Penambahan &amp; pengeditan</a></li><li><a href="../ankimobile/preferences.html">Preferensi</a></li><li><a href="../ankimobile/collection-transfer.html">Transfer koleksi</a></li><li><a href="../ankimobile/tts.html">Teks ke ucapan</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Font kustom</a></li><li><a href="../ankimobile/night-mode.html">Penataan untuk mode malam</a></li><li><a href="../ankimobile/url-schemes.html">Skema URL</a></li><li><a href="../ankimobile/reinstalling.html">Menginstal AnkiMobile di beberapa perangkat</a></li><li><a href="../ankimobile/beta-testing.html">Pengujian beta AnkiMobile</a></li><li><a href="../ankimobile/more.html">Fitur lainnya</a></li></ul></details><details class="tab"><summary class="tab-title">FAQ</summary><ul><li><a href="../faqs/intro.html">Pendahuluan</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Memulihkan cadangan otomatis (mengatasi kehilangan data)</a></li><li class="group"><details><summary>Kartu dan catatan</summary><ul><li><a href="../faqs/linking-cards-together.html">Dapatkah saya menghubungkan kartu satu sama lain?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Dapatkah saya menampilkan bagian kartu satu per satu?</a></li><li><a href="../faqs/card-template-has-a-problem.html">Templat kartu bermasalah</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Kartu terbalik / muncul dua kali</a></li><li><a href="../faqs/characters-are-cut-off.html">Karakter terpotong</a></li><li><a href="../faqs/customizing-mathjax.html">Menyesuaikan MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Kesalahan saat merekam</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Karakter tambahan muncul di kartu</a></li><li><a href="../faqs/multiple-choice-questions.html">Soal pilihan ganda</a></li><li><a href="../faqs/no-cloze-found-on-card.html">Tidak ada rumpang ditemukan pada kartu</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Mencetak kartu di koleksi Anda</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Menghapus jenis catatan duplikat</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">&quot;Catatan tidak diperbarui, karena tipe catatan telah dimodifikasi sejak Anda pertama kali mengimpor catatan, dan 'Gabung jenis catatan' tidak diaktifkan.&quot;</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">File media berupa suara atau gambar hilang!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Memecah satu bidang menjadi beberapa bidang</a></li><li><a href="../faqs/text-to-speech-support.html">Dukungan teks ke ucapan</a></li><li><a href="../faqs/sticky-fields.html">Saat menambahkan kartu baru, sebagian bidang tidak dikosongkan!</a></li></ul></details></li><li class="group"><details><summary>Dek</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Dek yang saya inginkan hilang dari AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">Dek yang dibagikan tidak menampilkan gambar/memutar audio</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Kartu ditempatkan di dek &quot;Bawaan&quot;</a></li><li><a href="../faqs/hiding-decks.html">Menyembunyikan dek</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Bagaimana saya dapat bekerja sama dengan orang lain untuk membuat dek?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">Bagaimana saya memindahkan kartu dari satu dek ke dek lain?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Menggabungkan/menyatukan dua dek</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Dek yang dibagikan dengan Javascript yang rusak</a></li><li><a href="../faqs/timestamps-in-the-future.html">Impor/ekspor gagal karena stempel waktu di masa depan</a></li></ul></details></li><li class="group"><details><summary>Penjadwalan</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki tidak menampilkan semua kartu saya!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Dapatkah saya mempelajari kartu saya dalam urutan tertentu?</a></li><li><a href="../faqs/due-times-after-a-break.html">Waktu jatuh tempo setelah rehat belajar</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Salinan tambahan kartu muncul</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">Interval Sulit/Baik lebih panjang daripada Baik/Mudah</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Saya akan berlibur. Dapatkah saya menjeda penjadwal?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Langkah pembelajaran terlewati atau terulang</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Mengatur ulang progres di dek</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Pengaturan Anki untuk persiapan ujian besar</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Penjadwal Anki 2.1</a></li><li><a href="../faqs/the-2021-scheduler.html">Penjadwal v3 Anki</a></li><li><a href="../faqs/timezone-handling-changes.html">Perubahan penanganan zona waktu</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Algoritma pengulangan berjeda apa yang digunakan Anki?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Pertanyaan yang sering diajukan tentang FSRS</a></li></ul></details></li><li class="group"><details><summary>Sinkronisasi dan AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">Penghapusan akun AnkiWeb</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Apakah ada batasan ukuran file di AnkiWeb?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Dapatkah saya menyinkronkan sebagian dek saja?</a></li><li><a href="../faqs/email-verification.html">Verifikasi email</a></li><li><a href="../faqs/emails-not-being-received.html">Email tidak diterima</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">Pesan &quot;Terjadi galat jaringan&quot; saat menyinkronkan</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Sinkronisasi file media mungkin memerlukan waktu</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com diam-diam membuang email</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Menyinkronkan beberapa profil</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Kesalahan &quot;Koneksi terputus karena waktu habis.&quot; saat menyinkronkan</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Suara/gambar tidak muncul di AnkiWeb atau aplikasi seluler</a></li></ul></details></li><li class="group"><details><summary>Anki versi desktop</summary><ul><li><a href="../faqs/shortcut-not-working.html">Tombol pintasan tidak berfungsi</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki harus dapat terhubung ke port lokal</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki mengatakan jam saya salah</a></li><li><a href="../faqs/changing-the-font.html">Mengubah font</a></li><li><a href="../faqs/changing-the-interface-language.html">Mengubah bahasa antarmuka</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">Program antivirus saya menyatakan Anki terinfeksi!</a></li><li><a href="../faqs/running-from-python.html">Menjalankan Anki dari Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Tangkapan layar tampak besar dan buram di layar Retina</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Meminta pengembalian dana untuk AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Mengambil log crash AnkiMobile</a></li></ul></details></li><li class="group"><details><summary>Aplikasi lain</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid memiliki situs dukungan tersendiri</a></li><li><a href="../faqs/anki-knockoffs.html">Tiruan Anki</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal tidak didukung di sini</a></li><li><a href="../faqs/we-do-not-make-robots.html">Kami tidak membuat robot</a></li></ul></details></li><li class="group"><details><summary>Lain-lain</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Dukungan untuk Anki 2.0 telah berakhir</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Add-on Anki 2.0</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Dapatkah saya menggunakan Anki di perusahaan atau sekolah?</a></li><li><a href="../faqs/how-can-i-donate.html">Bagaimana saya dapat berdonasi?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">Tentang terjemahan ini</a></div></nav>
+<main>
+<article>
+<h1>Pencarian</h1>
+
+<div class="callout callout-info" role="note"><p>Halaman ini merupakan terjemahan AI yang tidak resmi, dibuat oleh Claude berdasarkan <a href="https://docs.ankiweb.net/manual/searching" rel="noopener">halaman asli dokumentasi Anki dalam bahasa Inggris</a> (versi db1458ced9). Terjemahan ini tidak berafiliasi dengan Ankitects. Lisensi: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Tentang terjemahan ini dan cara melaporkan kesalahan</a>.</p>
+</div>
+<p>Layar Telusur dan fitur dek yang difilter di Anki menggunakan cara yang sama untuk mencari kartu/catatan tertentu. Cara ini juga dapat digunakan untuk menyesuaikan cakupan optimasi FSRS.</p>
+<h2 id="simple-searches">Pencarian sederhana<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
+<p>Saat Anda mengetik teks di kotak pencarian, Anki akan menemukan catatan yang cocok dan menampilkan kartunya. Anki mencari di semua bidang catatan, tetapi tidak mencari tag (lihat <a href="searching.html#tags-decks-cards-and-notes">bagian di bawah</a> untuk mencari tag). Beberapa contoh:</p>
+<p><code>dog</code><br>
+mencari &quot;dog&quot;, dan juga akan cocok dengan kata seperti &quot;doggy&quot; dan &quot;underdog&quot;.</p>
+<p><code>dog cat</code><br>
+menemukan catatan yang berisi &quot;dog&quot; dan &quot;cat&quot; sekaligus, seperti &quot;raining cats and dogs&quot;.</p>
+<p><code>dog or cat</code><br>
+menemukan catatan yang berisi &quot;dog&quot; atau &quot;cat&quot;.</p>
+<p><code>dog (cat or mouse)</code><br>
+menemukan catatan yang berisi &quot;dog&quot; dan &quot;cat&quot;, atau &quot;dog&quot; dan &quot;mouse&quot;.</p>
+<p><code>-cat</code><br>
+menemukan catatan yang tidak berisi &quot;cat&quot;.</p>
+<p><code>-cat -mouse</code><br>
+menemukan catatan yang tidak berisi &quot;cat&quot; maupun &quot;mouse&quot;.</p>
+<p><code>-(cat or mouse)</code><br>
+sama dengan contoh di atas.</p>
+<p><code>&quot;a dog&quot;</code><br>
+menemukan catatan yang berisi urutan karakter &quot;a dog&quot; secara persis, seperti &quot;atta dog&quot;, tetapi tidak &quot;dog a&quot; atau &quot;adog&quot;.</p>
+<p><code>-&quot;a dog&quot;</code><br>
+menemukan catatan yang tidak berisi urutan karakter &quot;a dog&quot; secara persis.</p>
+<p><code>d_g</code><br>
+menemukan catatan yang berisi d, &lt;satu karakter&gt;, g, seperti dog, dig, dug, dan sebagainya.</p>
+<p><code>d*g</code><br>
+menemukan catatan yang berisi d, &lt;nol karakter atau lebih&gt;, g, seperti dg, dog, dung, dll.</p>
+<p><code>w:dog</code><br>
+mencari kata &quot;dog&quot;, bukan urutan karakter, sehingga akan cocok dengan &quot;dog&quot;, tetapi tidak dengan &quot;doggy&quot; atau &quot;underdog&quot;. Memerlukan Anki 2.1.24+, AnkiMobile 2.1.61+, atau AnkiDroid 2.17+. Perhatikan bahwa perubahan format dapat dianggap sebagai batas kata. Misalnya, pencarian <code>w:exam</code> akan cocok dengan <strong>exam</strong>ple, karena bagian &quot;exam&quot; dari kata example ditulis tebal.</p>
+<p><code>w:dog*</code><br>
+akan cocok dengan &quot;dog&quot; dan &quot;doggy&quot;, tetapi tidak dengan &quot;underdog&quot;.</p>
+<p><code>w:*dog</code><br>
+akan cocok dengan &quot;dog&quot; dan &quot;underdog&quot;, tetapi tidak dengan &quot;doggy&quot;.</p>
+<p>Yang perlu diperhatikan dari contoh di atas:</p>
+<ul>
+<li>Kriteria pencarian dipisahkan dengan spasi.</li>
+<li>Jika ada beberapa kriteria pencarian, Anki mencari catatan yang cocok dengan semua kriteria tersebut; secara tersirat, <code>and</code> disisipkan di antara setiap kriteria. Di Anki 2.1.24+, AnkiMobile 2.0.60+, dan AnkiDroid 2.17+, Anda dapat menuliskannya secara eksplisit jika mau (<code>dog and cat</code> sama dengan <code>dog cat</code>), tetapi versi Anki yang lebih lama akan menganggap <code>and</code> sebagai kata biasa yang ikut dicari.</li>
+<li>Anda dapat menggunakan <code>or</code> jika cukup salah satu kriteria yang cocok.</li>
+<li>Anda dapat menambahkan tanda minus (<code>-</code>) di depan suatu kriteria untuk menemukan catatan yang tidak cocok dengan kriteria tersebut.</li>
+<li>Anda dapat mengelompokkan kriteria pencarian dengan menaruhnya di dalam tanda kurung, seperti pada contoh <code>dog (cat or mouse)</code>. Pengelompokan ini menjadi penting saat menggabungkan pencarian OR dan AND. Pada contoh tersebut, dengan tanda kurung, pencarian akan cocok dengan &quot;dog cat&quot; atau &quot;dog mouse&quot;, sedangkan tanpa tanda kurung, pencarian akan cocok dengan &quot;dog and cat&quot; atau &quot;mouse&quot;.</li>
+<li>Teks yang formatnya berubah di tengah kata hanya dapat ditemukan Anki di <a href="editing.html#customizing-fields">bidang pengurutan</a> yang telah Anda atur. Misalnya, jika Anda menambahkan &quot;<strong>exa</strong>mple&quot; ke salah satu bidang, dengan bagian &quot;exa&quot; ditulis tebal, kata tersebut tidak akan ditemukan saat mencari <code>example</code>, kecuali bidang tersebut adalah bidang pengurutan. Jika suatu kata tidak diformat, atau formatnya tidak berubah di tengah kata, Anki akan dapat menemukannya di bidang mana pun.</li>
+<li>Pencarian standar tidak membedakan huruf besar dan kecil untuk karakter Latin: a-z akan cocok dengan A-Z, begitu pula sebaliknya. Untuk karakter lain seperti Sirilik, pencarian standar membedakan huruf besar dan kecil, tetapi Anda dapat mengabaikan perbedaan itu dengan mencari berdasarkan batas kata atau ekspresi reguler (<code>w:</code>, <code>re:</code>).</li>
+</ul>
+<h2 id="limiting-to-a-field">Membatasi pencarian pada bidang tertentu<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
+<p>Anda juga dapat meminta Anki agar hanya menganggap catatan cocok jika bidang tertentu berisi suatu teks. Berbeda dengan contoh pencarian sebelumnya, pencarian dalam bidang secara default memerlukan kecocokan persis.</p>
+<div class="callout callout-note" role="note"><p>Pencarian di halaman ini menggunakan nama bahasa Inggris untuk jenis catatan, bidang, dan preset opsi bawaan Anki, seperti Basic, Front, dan Default. Pencarian harus menggunakan nama yang ada di koleksi Anda sendiri: jika Anki membuatnya saat diatur ke bahasa Indonesia, nama-nama tersebut berbahasa Indonesia, jadi gunakan nama itu dalam pencarian, misalnya &quot;Depan:dog&quot; sebagai ganti front:dog, &quot;note:Dasar&quot; sebagai ganti note:basic, dan &quot;preset:Bawaan&quot; sebagai ganti preset:&quot;Default&quot;.</p>
+</div>
+<p><code>front:dog</code><br>
+menemukan catatan yang bidang Front-nya berisi persis &quot;dog&quot;. Bidang yang berisi &quot;a dog&quot; tidak akan cocok.</p>
+<p><code>&quot;animal front:a dog&quot;</code><br>
+menemukan catatan yang bidang &quot;Animal Front&quot;-nya berisi persis &quot;a dog&quot;. Tanda kutip ganda wajib digunakan: lihat <a href="searching.html#matching-special-characters">bagian di bawah</a>.</p>
+<p><code>front:*dog*</code><br>
+menemukan catatan yang bidang Front-nya mengandung dog di bagian mana pun.</p>
+<p><code>front:</code><br>
+menemukan catatan yang bidang Front-nya kosong.</p>
+<p><code>front:_*</code><br>
+menemukan catatan yang bidang Front-nya tidak kosong.</p>
+<p><code>front:*</code><br>
+menemukan catatan yang memiliki bidang Front, baik kosong maupun tidak.</p>
+<p><code>fr*:text</code><br>
+menemukan catatan yang cocok di bidang yang namanya diawali dengan &quot;fr&quot;. Memerlukan Anki 2.1.24+, AnkiMobile 2.1.60+, atau AnkiDroid 2.17+.</p>
+<h2 id="tags-decks-cards-and-notes">Tag, dek, kartu, dan catatan<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><code>tag:animal</code><br>
+menemukan catatan dengan tag &quot;animal&quot;, atau subtag seperti &quot;animal::mammal&quot;.</p>
+<p><code>tag:none</code><br>
+menemukan catatan tanpa tag.</p>
+<p><code>tag:ani*</code><br>
+menemukan catatan dengan tag yang diawali &quot;ani&quot;.</p>
+<p><code>deck:french</code><br>
+menemukan kartu di dek tingkat atas bernama &quot;French&quot;, atau di subdeknya seperti &quot;French::Words&quot;. Pencarian ini tidak akan cocok dengan subdek yang bernama sama, seperti &quot;Languages::French&quot;.</p>
+<p><code>deck:french::words</code><br>
+menemukan kartu di subdek &quot;French::Words&quot;.</p>
+<p><code>deck:french -deck:french::*</code><br>
+menemukan kartu di &quot;French&quot;, tetapi tidak di subdeknya.</p>
+<p><code>deck:&quot;french words&quot;</code><br>
+cara mencari jika nama dek mengandung spasi.</p>
+<p><code>&quot;deck:french words&quot;</code><br>
+sama dengan sebelumnya.</p>
+<p><code>deck:filtered</code><br>
+hanya dek yang difilter.</p>
+<p><code>-deck:filtered</code><br>
+hanya dek biasa.</p>
+<p><code>preset:&quot;Default&quot;</code><br>
+kartu di semua dek yang menggunakan preset opsi dek &quot;Default&quot;. Memerlukan Anki 23.10+, AnkiMobile 23.10+, atau AnkiDroid 2.17+.</p>
+<p><code>card:forward</code><br>
+menemukan kartu yang dibuat oleh jenis kartu bernama &quot;Forward&quot;.</p>
+<p><code>card:1</code><br>
+mencari kartu berdasarkan nomor jenis kartu; misalnya, untuk menemukan penghapusan rumpang kedua dari suatu catatan, gunakan <code>card:2</code></p>
+<p><code>note:basic</code><br>
+mencari kartu yang dibuat dengan jenis catatan bernama &quot;Basic&quot;.</p>
+<h2 id="ignoring-accentscombining-characters">Mengabaikan aksen/karakter penggabung<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
+<p>Memerlukan Anki 2.1.24+, AnkiMobile 2.0.60+, atau AnkiDroid 2.17+.</p>
+<p>Anda dapat menggunakan <code>nc:</code> (nc adalah singkatan dari &quot;no combining&quot;) agar Anki mengabaikan karakter penggabung. Contohnya:</p>
+<p><code>nc:uber</code><br>
+cocok dengan catatan yang berisi &quot;uber&quot;, &quot;über&quot;, &quot;Über&quot;, dan sebagainya.</p>
+<p><code>nc:は</code><br>
+cocok dengan &quot;は&quot;, &quot;ば&quot;, dan &quot;ぱ&quot;.</p>
+<p><code>nc:heisen</code> atau <code>nc:heißen</code><br>
+cocok dengan catatan yang berisi &quot;heißen&quot; maupun &quot;heisen&quot;, karena ß dianggap sebagai s (bukan ss) dan s dianggap sebagai ß.</p>
+<p>Pencarian yang mengabaikan karakter penggabung lebih lambat daripada pencarian biasa.</p>
+<h2 id="searching-in-cloze-deletions">Mencari dalam penghapusan rumpang<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
+<p>Memerlukan Anki 25.07+.</p>
+<p>Anda dapat menggunakan <code>sc:</code> (sc adalah singkatan dari &quot;strip clozes&quot;) untuk mencari di seluruh teks catatan yang berisi penghapusan rumpang, dengan mengabaikan markup rumpang. Contohnya:</p>
+<p><code>sc:mnemonic</code><br>
+cocok dengan catatan yang berisi <code>{{c1::mn}}{{c2::e}}monic</code>.</p>
+<p><code>sc:capital of France</code><br>
+cocok dengan catatan yang berisi <code>The {{c1::capital}} of {{c2::France}}</code>.</p>
+<p>Pencarian yang membuang markup penghapusan rumpang lebih lambat daripada pencarian biasa.</p>
+<h2 id="regular-expressions">Ekspresi reguler<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
+<p>Anki 2.1.24+, AnkiMobile 2.0.60+, dan AnkiDroid 2.17+ mendukung pencarian dalam catatan dengan &quot;ekspresi reguler&quot;, cara standar yang ampuh untuk mencari dalam teks.</p>
+<p>Awali pencarian dengan <code>re:</code> untuk mencari menggunakan ekspresi reguler. Agar lebih mudah, Anki akan memperlakukan teks setelahnya sebagai <a href="searching.html#raw-input">input mentah</a>, jadi perhatikan aturan yang tercantum di sana.</p>
+<p>Beberapa contoh:</p>
+<p><code>&quot;re:(some|another).*thing&quot;</code><br>
+menemukan catatan yang berisi &quot;some&quot; atau &quot;another&quot;, diikuti 0 karakter atau lebih, lalu &quot;thing&quot;.</p>
+<p><code>re:\d{3}</code><br>
+menemukan catatan yang berisi 3 angka berturut-turut.</p>
+<p>Ekspresi reguler juga dapat dibatasi pada bidang tertentu. Perhatikan bahwa, berbeda dengan pencarian biasa pada bidang tertentu, ekspresi reguler dalam bidang tidak memerlukan kecocokan persis:</p>
+<p><code>front:re:[a-c]1</code><br>
+cocok dengan a1, B1, atau c1, baik huruf besar maupun kecil, yang muncul di bagian mana pun dalam bidang &quot;Front&quot;.</p>
+<p><code>front:re:^[a-c]1$</code><br>
+sama dengan contoh sebelumnya, tetapi tidak akan cocok jika ada teks lain sebelum atau sesudah a1/b1/c1.</p>
+<p>Anki 2.1.50+ mendukung ekspresi reguler untuk tag:</p>
+<p><code>tag:re:^parent$</code><br>
+menemukan catatan dengan tag &quot;parent&quot; secara persis, tanpa memperhitungkan tag anak seperti &quot;parent::child&quot;.</p>
+<p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
+menemukan catatan dengan tag &quot;lesson-17&quot; hingga &quot;lesson-25&quot;.</p>
+<p>Untuk informasi lebih lanjut tentang ekspresi reguler, lihat <a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">situs web ini</a> (dalam bahasa Inggris).</p>
+<p>Beberapa hal yang perlu diperhatikan:</p>
+<ul>
+<li>Secara default, pencarian tidak membedakan huruf besar dan kecil; gunakan <code>(?-i)</code> di awal untuk membedakannya.</li>
+<li>Beberapa teks seperti spasi dan baris baru mungkin ditulis secara berbeda dalam HTML. Anda dapat menggunakan HTML Editor di layar pengeditan untuk melihat isi HTML yang sebenarnya.</li>
+<li>Untuk detail dukungan regex di Anki, lihat <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">dokumentasi crate regex</a> (dalam bahasa Inggris).</li>
+</ul>
+<h2 id="card-state">Status kartu<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
+<p><code>is:due</code><br>
+kartu ulasan dan kartu pembelajaran yang menunggu untuk dipelajari.</p>
+<p><code>is:new</code><br>
+kartu baru.</p>
+<p><code>is:learn</code><br>
+kartu yang sedang dipelajari.</p>
+<p><code>is:review</code><br>
+kartu ulasan (baik yang sudah jatuh tempo maupun belum) dan kartu yang mengalami selang.</p>
+<p><code>is:suspended</code><br>
+kartu yang ditangguhkan secara <a href="leeches.html">otomatis</a> atau manual.</p>
+<p><code>is:buried</code><br>
+kartu yang dikubur, baik secara <a href="studying.html#siblings-and-burying">otomatis</a> maupun manual.</p>
+<p><code>is:buried-sibling</code><br>
+kartu yang dikubur secara otomatis.</p>
+<p><code>is:buried-manually</code><br>
+kartu yang dikubur secara manual.</p>
+<p>Kartu yang <a href="deck-options.html#lapses">mengalami selang</a> termasuk dalam beberapa kategori di atas, jadi Anda dapat menggabungkan beberapa kriteria pencarian agar hasilnya lebih tepat:</p>
+<p><code>is:learn is:review</code><br>
+kartu yang mengalami selang dan sedang menunggu untuk dipelajari ulang.</p>
+<p><code>-is:learn is:review</code><br>
+kartu ulasan, tidak termasuk kartu yang mengalami selang.</p>
+<p><code>is:learn -is:review</code><br>
+kartu yang sedang dipelajari untuk pertama kalinya.</p>
+<h2 id="flags">Penanda<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
+<p><code>flag:0</code><br>
+kartu tanpa penanda.</p>
+<p><code>flag:1</code><br>
+kartu dengan penanda merah.</p>
+<p><code>flag:2</code><br>
+kartu dengan penanda oranye.</p>
+<p><code>flag:3</code><br>
+kartu dengan penanda hijau.</p>
+<p><code>flag:4</code><br>
+kartu dengan penanda biru.</p>
+<p><code>flag:5</code><br>
+kartu dengan penanda pink.</p>
+<p><code>flag:6</code><br>
+kartu dengan penanda pirus (turquoise).</p>
+<p><code>flag:7</code><br>
+kartu dengan penanda ungu.</p>
+<h2 id="card-properties">Properti kartu<a class="anchor" href="#card-properties" aria-hidden="true">#</a></h2>
+<p><code>prop:ivl&gt;=10</code><br>
+kartu dengan interval 10 hari atau lebih.</p>
+<p><code>prop:due=1</code><br>
+kartu yang jatuh tempo besok.</p>
+<p><code>prop:due=-1</code><br>
+kartu yang jatuh tempo kemarin dan belum dijawab.</p>
+<p><code>prop:due&gt;=1</code><br>
+semua kartu yang jatuh tempo di masa mendatang, termasuk besok.</p>
+<p><code>prop:due&lt;=-1</code><br>
+semua kartu yang terlambat.</p>
+<p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
+kartu yang jatuh tempo kemarin, hari ini, dan besok.</p>
+<p><code>prop:reps&lt;10</code><br>
+kartu yang telah dijawab kurang dari 10 kali.</p>
+<p><code>prop:lapses&gt;3</code><br>
+kartu yang telah mengalami selang lebih dari 3 kali.</p>
+<p><code>prop:ease!=2.5</code><br>
+kartu yang lebih mudah atau lebih sulit daripada Ease default.</p>
+<p><code>prop:pos&lt;=100</code><br>
+kartu baru dengan posisi dalam antrean kurang dari atau sama dengan 100.</p>
+<p>Pencarian berikut memerlukan Anki 23.10+ dengan FSRS diaktifkan:</p>
+<p><code>prop:s&gt;21</code><br>
+kartu dengan stabilitas lebih dari 21 hari.</p>
+<p><code>prop:d&gt;0.3</code><br>
+kartu dengan tingkat kesulitan lebih dari 0.3.</p>
+<p><code>prop:r&lt;0.9</code><br>
+kartu dengan kemampuan mengingat kurang dari 0.9.</p>
+<h2 id="recent-events">Peristiwa terbaru<a class="anchor" href="#recent-events" aria-hidden="true">#</a></h2>
+<h3 id="added">Ditambahkan<a class="anchor" href="#added" aria-hidden="true">#</a></h3>
+<p><code>added:1</code><br>
+kartu yang ditambahkan hari ini.</p>
+<p><code>added:7</code><br>
+kartu yang ditambahkan dalam 7 hari terakhir.</p>
+<p>Pemeriksaan ini didasarkan pada waktu pembuatan kartu, bukan waktu pembuatan catatan, sehingga kartu yang dibuat dalam rentang waktu tersebut akan disertakan meskipun catatannya sudah ditambahkan sejak lama.</p>
+<h3 id="edited">Diedit<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
+<p><code>edited:n</code><br>
+kartu yang teks catatannya ditambahkan/diedit dalam n hari terakhir.</p>
+<p>Pencarian ini memerlukan Anki 2.1.28+ atau AnkiMobile 2.0.64+.</p>
+<h3 id="answered">Dijawab<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
+<p><code>rated:1</code><br>
+kartu yang dijawab hari ini.</p>
+<p><code>rated:1:2</code><br>
+kartu yang dijawab Sulit (2) hari ini.</p>
+<p><code>rated:7:1</code><br>
+kartu yang dijawab Lagi (1) dalam 7 hari terakhir.</p>
+<p><code>rated:31:4</code><br>
+kartu yang dijawab Mudah (4) dalam 31 hari terakhir.</p>
+<p>Anki 2.1.39+ mendukung pencarian rating untuk rentang lebih dari 31 hari.</p>
+<p>Perhatikan bahwa untuk mencari kartu yang dijawab pada hari tertentu, <code>rated:n -rated:(n-1)</code> mungkin tidak selalu berhasil. Sebagai gantinya, gunakan pencarian berikut:</p>
+<p><code>prop:rated=0</code><br>
+kartu yang dijawab hari ini.</p>
+<p><code>prop:rated=-1</code><br>
+kartu yang dijawab satu hari yang lalu.</p>
+<p><code>prop:rated=-7</code><br>
+kartu yang dijawab 7 hari yang lalu.</p>
+<h3 id="first-answered">Pertama kali dijawab<a class="anchor" href="#first-answered" aria-hidden="true">#</a></h3>
+<p>Memerlukan Anki 2.1.45+.</p>
+<p><code>introduced:1</code><br>
+kartu yang dijawab untuk pertama kalinya hari ini.</p>
+<p><code>introduced:365</code><br>
+kartu yang dijawab untuk pertama kalinya dalam 365 hari terakhir.</p>
+<h2 id="matching-special-characters">Mencari karakter khusus<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
+<p>Jika Anda menggunakan Anki versi sebelum 2.1.36, pencarian berikut mungkin tidak berfungsi.</p>
+<p>Seperti yang ditunjukkan di bagian sebelumnya, beberapa karakter seperti <code>*</code>, <code>_</code>, dan <code>&quot;</code> memiliki arti khusus dalam pencarian. Jika perlu mencari karakter tersebut, Anda harus memberi tahu Anki agar tidak memperlakukannya secara khusus. Cara ini disebut &quot;meloloskan karakter&quot; (escaping), dan terutama dilakukan dengan tanda kutip ganda dan garis miring terbalik (backslash).</p>
+<ul>
+<li><em>Spasi</em><br>
+Untuk mencari teks yang mengandung spasi, apit seluruh kriteria dengan tanda kutip ganda: <code>&quot;entire term&quot;</code>. Untuk pencarian dengan titik dua, Anda juga dapat memberi tanda kutip hanya pada bagian setelah titik dua: <code>part:&quot;after the colon&quot;</code>.</li>
+<li><code>And</code>/<code>Or</code><br>
+Untuk mencari kedua kata ini, apit dengan tanda kutip ganda. Misalnya, <code>dog &quot;and&quot; cat</code> mencari &quot;dog&quot;, &quot;cat&quot;, dan kata &quot;and&quot;. Jika Anda mengapit seluruh kriteria pencarian dengan tanda kutip seperti pada contoh sebelumnya, <code>and</code> atau <code>or</code> tidak perlu diloloskan.</li>
+<li><code>&quot;</code>, <code>*</code>, dan <code>_</code><br>
+Tambahkan garis miring terbalik sebelum karakter ini agar karakter tersebut diperlakukan apa adanya. Misalnya, <code>_</code> akan cocok dengan satu karakter apa pun, tetapi <code>\_</code> hanya cocok dengan karakter garis bawah itu sendiri.</li>
+<li><code>\</code><br>
+Karena garis miring terbalik digunakan untuk menghilangkan arti khusus karakter lain, karakter ini juga diperlakukan secara khusus. Jika Anda perlu mencari garis miring terbalik itu sendiri, gunakan <code>\\</code>, bukan <code>\</code>.</li>
+<li><code>(</code> dan <code>)</code><br>
+Anda dapat mencari tanda kurung dengan mengapit seluruh kriteria dalam tanda kutip, dengan menggunakan garis miring terbalik, atau dengan keduanya sekaligus. Misalnya, <code>&quot;(text)&quot;</code>, <code>\(text\)</code>, dan <code>&quot;\(text\)&quot;</code> adalah pencarian yang setara, dan semuanya mencari <code>(text)</code>.</li>
+<li><code>-</code><br>
+Awalan <code>-</code> pada kriteria pencarian biasanya berarti mengecualikan kriteria tersebut: misalnya, <code>-dog</code> cocok dengan apa pun kecuali dog. Jika justru ingin mencari tanda hubung itu sendiri, Anda dapat menggunakan garis miring terbalik atau mengapit teks dengan tanda kutip. Misalnya, <code>\-free</code> atau <code>&quot;-free&quot;</code> akan cocok dengan &quot;guilt-free&quot; dan &quot;cruelty-free&quot;.</li>
+<li><code>:</code><br>
+Titik dua harus diloloskan dengan garis miring terbalik, kecuali jika didahului titik dua lain yang tidak diloloskan. Misalnya, <code>w:3:30</code> mencari &quot;3:30&quot; pada batas kata, dan Anda tidak perlu menggunakan garis miring terbalik. Namun, jika tidak menggunakan pencarian berawalan seperti pada contoh tadi, titik dua harus diloloskan seperti ini: <code>3\:30</code>.</li>
+<li><code>&amp;</code>, <code>&lt;</code>, dan <code>&gt;</code><br>
+<code>&amp;</code>, <code>&lt;</code>, dan <code>&gt;</code> diperlakukan sebagai HTML saat mencari di Anki, sehingga pencarian yang mengandung karakter ini tidak berfungsi seperti yang diharapkan. Namun, Anda dapat mencarinya dengan menggunakan nama entitas HTML yang sesuai (<code>&amp;amp;</code> untuk <code>&amp;</code>, <code>&amp;lt;</code> untuk <code>&lt;</code>, dan <code>&amp;gt;</code> untuk <code>&gt;</code>). Misalnya, mencari <code>&amp;amp;text</code> akan menemukan catatan yang berisi <code>&amp;text</code> di salah satu bidangnya.</li>
+</ul>
+<h3 id="raw-input">Input mentah<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
+<p>Teks yang didahului kata kunci tertentu (seperti <code>re:</code>) akan diperlakukan sebagai input mentah. Artinya, karakter yang tercantum di atas sebagian besar kehilangan arti khususnya. Dalam konteks seperti ini, karakter hanya perlu diloloskan seminimal mungkin untuk mencegah ambiguitas:</p>
+<ul>
+<li>Tanda kutip ganda (<code>&quot;</code>) harus diloloskan.</li>
+<li>Jika ada spasi atau tanda kurung yang tidak diloloskan, kriteria pencarian harus diapit tanda kutip.</li>
+<li>Kriteria pencarian tidak boleh diakhiri dengan garis miring terbalik dalam jumlah ganjil.</li>
+</ul>
+<h2 id="object-ids">ID objek<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
+<p><code>nid:123</code><br>
+catatan dengan ID catatan 123.</p>
+<p><code>cid:123,456,789</code><br>
+semua kartu dengan ID kartu 123, 456, atau 789.</p>
+<p>ID catatan dan ID kartu dapat dilihat di dialog <a href="stats.html">Info Kartu</a> di penelusur. Pencarian ini juga dapat berguna saat mengembangkan add-on atau saat bekerja langsung dengan basis data.</p>
+<h2 id="custom-data">Data kustom<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
+<p>Di Anki, sejumlah kecil data kustom dapat disimpan pada kartu. Fitur ini dapat dimanfaatkan untuk keperluan tingkat lanjut, seperti penjadwal kustom. Salah satu contoh yang menonjol adalah FSRS versi awal, yang menggunakan fitur ini. Di Anki 23.10+, ada beberapa cara untuk mencari data kustom tersebut:</p>
+<p><code>has-cd:v</code><br>
+kartu yang memiliki properti <code>v</code> dalam data kustom.</p>
+<p><code>prop:cdn:d&gt;5</code><br>
+kartu dengan nilai <code>d</code> dalam data kustom (biasanya merujuk pada tingkat kesulitan di FSRS) lebih dari 5.</p>
+<p><code>prop:cds:v=reschedule</code><br>
+kartu dengan string <code>v</code> dalam data kustom yang bernilai <code>reschedule</code>.</p>
+<h2 id="other-searches">Pencarian lainnya<a class="anchor" href="#other-searches" aria-hidden="true">#</a></h2>
+<p><code>prop:due=1 is:learn</code><br>
+kartu pembelajaran antarhari yang jatuh tempo besok.</p>
+<p><code>prop:due=0 is:learn -introduced:1</code><br>
+kartu pembelajaran antarhari yang jatuh tempo hari ini.</p>
+<p><code>prop:resched=0</code><br>
+kartu yang dijadwalkan ulang hari ini, baik melalui <strong>Atur Jatuh tempo</strong> maupun <strong>Jadwalkan ulang kartu jika terjadi perubahan</strong>.</p>
+
+</article>
+<div class="pager"><a class="prev" href="filtered-decks.html">← Dek yang difilter</a><a class="next" href="importing/intro.html">Mengimpor →</a></div>
+</main>
+<nav class="toc" aria-label="Di halaman ini"><div class="toc-title">Di halaman ini</div><ul><li class="d2"><a href="#simple-searches">Pencarian sederhana</a></li><li class="d2"><a href="#limiting-to-a-field">Membatasi pencarian pada bidang tertentu</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">Tag, dek, kartu, dan catatan</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">Mengabaikan aksen/karakter penggabung</a></li><li class="d2"><a href="#searching-in-cloze-deletions">Mencari dalam penghapusan rumpang</a></li><li class="d2"><a href="#regular-expressions">Ekspresi reguler</a></li><li class="d2"><a href="#card-state">Status kartu</a></li><li class="d2"><a href="#flags">Penanda</a></li><li class="d2"><a href="#card-properties">Properti kartu</a></li><li class="d2"><a href="#recent-events">Peristiwa terbaru</a></li><li class="d3"><a href="#added">Ditambahkan</a></li><li class="d3"><a href="#edited">Diedit</a></li><li class="d3"><a href="#answered">Dijawab</a></li><li class="d3"><a href="#first-answered">Pertama kali dijawab</a></li><li class="d2"><a href="#matching-special-characters">Mencari karakter khusus</a></li><li class="d3"><a href="#raw-input">Input mentah</a></li><li class="d2"><a href="#object-ids">ID objek</a></li><li class="d2"><a href="#custom-data">Data kustom</a></li><li class="d2"><a href="#other-searches">Pencarian lainnya</a></li></ul></nav>
+</div>
+</body>
+</html>

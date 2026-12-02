@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>カード管理 · 非公式・AI 翻訳の Anki ドキュメント</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/browsing.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/browsing">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/browsing.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/browsing.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/browsing.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/browsing.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/browsing.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/browsing.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/browsing.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/browsing.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/browsing.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/browsing.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/browsing.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/browsing.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/browsing">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ja" data-root="../../" data-noresults="見つかりませんでした" data-unmark="検索した語句です。クリックするか Esc キーを押すと強調表示が消えます">
+<header class="top">
+<button class="menu" aria-label="メニュー" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="メニュー">☰</a></noscript>
+<a class="brand" href="../index.html">非公式・AI 翻訳の Anki ドキュメント</a>
+<div class="search"><input type="search" placeholder="検索" aria-label="検索" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="言語" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/browsing.html" data-lang="en" data-same>English</option><option value="browsing.html" data-lang="ja" data-same selected>日本語</option><option value="../../pt-BR/manual/browsing.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/browsing.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/browsing.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/browsing.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/browsing.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/browsing.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/browsing.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/browsing.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/browsing.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/browsing.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/browsing.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="言語">日本語</summary><ul><li><a href="../../manual/browsing.html" hreflang="en" lang="en">English</a></li><li><a href="browsing.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="../../pt-BR/manual/browsing.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/browsing.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/browsing.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/browsing.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/browsing.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/browsing.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/browsing.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/browsing.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/browsing.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/browsing.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/browsing.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">公式 Anki ドキュメント (英語)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="メニュー"><details class="tab" open><summary class="tab-title">パソコン版マニュアル</summary><ul><li><a href="intro.html">はじめに</a></li><li><a href="getting-started.html">入門</a></li><li><a href="background.html">背景</a></li><li class="group"><details><summary>プラットフォーム別の注意事項</summary><ul><li><a href="platform/intro.html">プラットフォーム別の注意事項</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">インストールとアップグレード</a></li><li><a href="platform/windows/installation-issues.html">インストールの問題</a></li><li><a href="platform/windows/startup-issues.html">起動時の問題</a></li><li><a href="platform/windows/display-issues.html">表示の問題</a></li><li><a href="platform/windows/copy-and-paste.html">コピーと貼り付けの問題</a></li><li><a href="platform/windows/text-size.html">文字サイズ</a></li><li><a href="platform/windows/permission-problems.html">権限の問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">インストールとアップグレード</a></li><li><a href="platform/mac/display-issues.html">表示の問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">インストールとアップグレード</a></li><li><a href="platform/linux/missing-libraries.html">不足しているライブラリ</a></li><li><a href="platform/linux/display-issues.html">表示の問題</a></li><li><a href="platform/linux/blank-window.html">空白のメインウィンドウ</a></li><li><a href="platform/linux/distro-packages.html">Linux ディストリビューションのパッケージ</a></li><li><a href="platform/linux/gtk-theme.html">GTK テーマが正しくない</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">インプットメソッド</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">困ったときは</a></li><li><a href="studying.html">学習</a></li><li><a href="editing.html">追加と編集</a></li><li class="group"><details><summary>カードテンプレート</summary><ul><li><a href="templates/intro.html">カードテンプレート</a></li><li><a href="templates/fields.html">フィールドの参照</a></li><li><a href="templates/generation.html">カードの生成</a></li><li><a href="templates/styling.html">スタイルと HTML</a></li><li><a href="templates/errors.html">検査とエラー</a></li></ul></details></li><li><a href="preferences.html">環境設定</a></li><li><a href="deck-options.html">デッキオプション</a></li><li><a href="syncing.html">AnkiWeb との同期</a></li><li><a href="profiles.html">プロファイル</a></li><li><a href="browsing.html" aria-current="page" class="current">カード管理</a></li><li><a href="filtered-decks.html">フィルターデッキ</a></li><li><a href="searching.html">検索</a></li><li class="group"><details><summary>読み込み</summary><ul><li><a href="importing/intro.html">読み込み</a></li><li><a href="importing/text-files.html">テキストファイル</a></li><li><a href="importing/packaged-decks.html">パッケージ化されたデッキ</a></li></ul></details></li><li><a href="exporting.html">書き出し</a></li><li><a href="backups.html">バックアップ</a></li><li><a href="files.html">ファイルの管理</a></li><li><a href="stats.html">統計</a></li><li><a href="media.html">メディア</a></li><li><a href="math.html">数式と記号</a></li><li><a href="leeches.html">定着しにくいカード</a></li><li><a href="addons.html">アドオン</a></li><li><a href="troubleshooting.html">トラブルシューティング</a></li><li><a href="sync-server.html">同期サーバー</a></li><li><a href="misc.html">その他</a></li><li><a href="contrib.html">貢献</a></li><li><a href="resources.html">リソース</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">はじめに</a></li><li><a href="../ankimobile/support.html">サポート</a></li><li><a href="../ankimobile/interface-language.html">表示言語</a></li><li><a href="../ankimobile/syncing.html">クラウド同期</a></li><li><a href="../ankimobile/shared-decks.html">共有デッキ</a></li><li><a href="../ankimobile/deck-list.html">デッキ一覧</a></li><li><a href="../ankimobile/study-screen.html">学習画面</a></li><li><a href="../ankimobile/study-tools.html">学習ツール</a></li><li><a href="../ankimobile/editing.html">追加と編集</a></li><li><a href="../ankimobile/preferences.html">環境設定</a></li><li><a href="../ankimobile/collection-transfer.html">コレクションの転送</a></li><li><a href="../ankimobile/tts.html">音声合成 (TTS)</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">カスタムフォント</a></li><li><a href="../ankimobile/night-mode.html">ダークモードのスタイル設定</a></li><li><a href="../ankimobile/url-schemes.html">URL スキーム</a></li><li><a href="../ankimobile/reinstalling.html">AnkiMobile を複数の端末にインストールする</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile のベータテスト</a></li><li><a href="../ankimobile/more.html">その他の機能</a></li></ul></details><details class="tab"><summary class="tab-title">よくある質問</summary><ul><li><a href="../faqs/intro.html">はじめに</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">自動バックアップの復元 (データ消失からの回復)</a></li><li class="group"><details><summary>カードとノート</summary><ul><li><a href="../faqs/linking-cards-together.html">カード同士を関連付けることはできますか？</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">カードの一部を 1 つずつ表示できますか？</a></li><li><a href="../faqs/card-template-has-a-problem.html">カードテンプレートに問題がある</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">カードが反転している/2 回表示される</a></li><li><a href="../faqs/characters-are-cut-off.html">文字の一部が欠ける</a></li><li><a href="../faqs/customizing-mathjax.html">MathJax のカスタマイズ</a></li><li><a href="../faqs/errors-when-recording.html">録音時のエラー</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">カードに余分な文字が表示される</a></li><li><a href="../faqs/multiple-choice-questions.html">多肢選択問題</a></li><li><a href="../faqs/no-cloze-found-on-card.html">カードに穴埋めがないと表示される</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">コレクションのカードの印刷</a></li><li><a href="../faqs/removing-duplicate-note-types.html">重複したノートタイプの削除</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「最初の読み込み以降にノートタイプが変更され、[ノートタイプを統合する] が無効なため、ノートを更新しませんでした。」</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">音声や画像のメディアファイルがなくなった</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">1 つのフィールドを複数のフィールドに分割する</a></li><li><a href="../faqs/text-to-speech-support.html">音声合成 (TTS) への対応</a></li><li><a href="../faqs/sticky-fields.html">新しいカードを追加すると、一部のフィールドがリセットされない</a></li></ul></details></li><li class="group"><details><summary>デッキ</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">使いたいデッキが AnkiWeb から消えた</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共有デッキの画像が表示されない/音声が再生されない</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">カードが「既定」デッキに入ってしまう</a></li><li><a href="../faqs/hiding-decks.html">デッキを非表示にする</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">ほかの人と共同でデッキを作るにはどうすればよいですか？</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">カードを別のデッキに移動するにはどうすればよいですか？</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">2 つのデッキの統合</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">JavaScript が動かない共有デッキ</a></li><li><a href="../faqs/timestamps-in-the-future.html">未来のタイムスタンプが原因で読み込み/書き出しに失敗する</a></li></ul></details></li><li class="group"><details><summary>スケジュール</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki がすべてのカードを表示してくれない</a></li><li><a href="../faqs/study-in-a-particular-order.html">カードを特定の順番で学習できますか？</a></li><li><a href="../faqs/due-times-after-a-break.html">しばらく学習を休んだあとの復習予定</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">同じカードの余分なコピーが表示される</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">「難しい」/「正解」の間隔が「正解」/「簡単」より長い</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">休暇に出かけます。スケジューラーを一時停止できますか？</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">学習ステップが飛ばされる/繰り返される</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">デッキの学習進捗のリセット</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">大きな試験の準備に Anki を使うための設定</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 のスケジューラー</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki の V3 スケジューラー</a></li><li><a href="../faqs/timezone-handling-changes.html">タイムゾーンの扱いの変更</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki はどの間隔反復アルゴリズムを使っていますか？</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS についてのよくある質問</a></li></ul></details></li><li class="group"><details><summary>同期と AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb アカウントの削除</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb にファイルサイズの上限はありますか？</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">一部のデッキだけを同期できますか？</a></li><li><a href="../faqs/email-verification.html">メールアドレスの確認</a></li><li><a href="../faqs/emails-not-being-received.html">メールが届かない</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">同期時に「ネットワークエラーが発生しました。」と表示される</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">メディアファイルの同期には時間がかかることがある</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com でメールが知らないうちに破棄される</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">複数のプロファイルの同期</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同期時の「接続がタイムアウトしました。」エラー</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">AnkiWeb やモバイル版で音声や画像が再生・表示されない</a></li></ul></details></li><li class="group"><details><summary>パソコン版 Anki</summary><ul><li><a href="../faqs/shortcut-not-working.html">ショートカットキーが効かない</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki はローカルのポートに接続できる必要がある</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki で時計が正しくないと表示される</a></li><li><a href="../faqs/changing-the-font.html">フォントの変更</a></li><li><a href="../faqs/changing-the-interface-language.html">表示言語の変更</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">ウイルス対策ソフトウェアが Anki の感染を警告する</a></li><li><a href="../faqs/running-from-python.html">Python から実行する</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina ディスプレイでスクリーンショットが大きくぼやけて表示される</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">AnkiMobile の返金の申請</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">AnkiMobile のクラッシュログの取得</a></li></ul></details></li><li class="group"><details><summary>他のアプリ</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid には専用のサポートサイトがある</a></li><li><a href="../faqs/anki-knockoffs.html">Anki の模倣アプリ</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal はここではサポート対象外</a></li><li><a href="../faqs/we-do-not-make-robots.html">ロボットは製造していません</a></li></ul></details></li><li class="group"><details><summary>その他</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 のサポート終了</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 用のアドオン</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">会社や学校で Anki を使えますか？</a></li><li><a href="../faqs/how-can-i-donate.html">寄付をするにはどうすればよいですか？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">この翻訳について</a></div></nav>
+<main>
+<article>
+<h1>カード管理</h1>
+
+<div class="callout callout-info" role="note"><p>このページは、Anki ドキュメントの<a href="https://docs.ankiweb.net/manual/browsing" rel="noopener">英語の原文ページ</a>をもとに Claude が作成した非公式の AI 翻訳です (英語版 db1458ced9)。Ankitects とは関係ありません。ライセンス: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../about.html">この翻訳について・誤りの報告</a>。</p>
+</div>
+<p>カード管理画面では、カードやノートを検索して編集できます。メインウィンドウで<strong>カード管理</strong>をクリックするか、</p>
+<p><kbd>B</kbd> を押すと開きます。カード管理画面は、左側の<em>サイドバー</em>、右上の<em>カード/ノートの表</em>、右下の<em>編集エリア</em>の 3 つのセクションで構成されています。セクションの境目をドラッグすると、片方を広げてもう片方を狭められます。</p>
+<h2 id="table-modes">表のモード<a class="anchor" href="#table-modes" aria-hidden="true">#</a></h2>
+<p><img src="../../media/ja/browser_table_modes.webp" alt="表のモード" loading="lazy"></p>
+<p>Anki 2.1.45 以降には 2 つのモードがあり、データの表にはカードかノートのどちらかが表示されます。上部の検索エリアの左にあるスイッチをクリックするか、<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd> または</p>
+<p><kbd>Cmd</kbd>+<kbd>Opt</kbd>+<kbd>T</kbd> を押すと、現在のモードを切り替えられます。スイッチを見ると、いま表示されているのが<strong>カード</strong>か<strong>ノート</strong>かもわかります。 </p>
+<p><strong>注意</strong>: わかりやすくするため、このマニュアルでは基本的にカードモードが有効になっているものとして説明します。「カード」を選択する、検索する、などと書かれている箇所は、「有効なモードに応じてカードまたはノート」と読み替えてください。</p>
+<h2 id="sidebar">サイドバー<a class="anchor" href="#sidebar" aria-hidden="true">#</a></h2>
+<p>左側の<em>サイドバー</em>を使うと、よく使う検索条件にすばやくアクセスできます。Anki 2.1.45 以降では、サイドバーに検索バーもあり、タグやデッキを編集したり、2 種類のツールを使い分けたりすることもできます (ツールについては以降のセクションで説明します)。ツールは、サイドバー上部のツールバーか、次のショートカットキーで切り替えられます:</p>
+<p><kbd>Alt</kbd>+<kbd>1</kbd>/<kbd>2</kbd>.</p>
+<h3 id="search-tool">検索ツール<a class="anchor" href="#search-tool" aria-hidden="true">#</a></h3>
+<p><img src="../../media/ja/browser_search_tool.webp" alt="検索ツール" loading="lazy"></p>
+<p>このツールでは、サイドバーは以前のバージョンと同じように動作します。項目をクリックすると、その項目で検索します。</p>
+<p><kbd>Ctrl</kbd> (Mac では <kbd>Command</kbd>) を押しながらクリックすると、新しく検索を始める代わりに、クリックした項目を AND 条件で現在の検索に追加できます。たとえば、ドイツ語デッキにある<em>学習中</em>のカードを表示したい場合は、「学習中」をクリックしてから、「ドイツ語」を <kbd>Ctrl</kbd> を押しながらクリックします。</p>
+<p><kbd>Shift</kbd> を押しながらクリックすると、AND ではなく OR の検索になります。たとえば、あるデッキをクリックしてから、別のデッキを <kbd>Shift</kbd> を押しながらクリックすると、どちらかのデッキにあるカードを同じ画面に表示できます。</p>
+<p><kbd>Alt</kbd> (Mac では <kbd>Option</kbd>) を押しながらクリックすると、検索を反転できます (先頭に <code>-</code> を付けます)。たとえば、現在のデッキにあるカードのうち、特定のタグが付いて<em>いない</em>カードをすべて表示できます。<kbd>Alt</kbd>/<kbd>Option</kbd> は <kbd>Ctrl</kbd> や <kbd>Shift</kbd> と組み合わせることもできます (たとえば <kbd>Ctrl</kbd>+<kbd>Alt</kbd> を押しながらクリックすると、否定した検索条件が新たに追加されます)。</p>
+<p>Anki 2.1.39 以降では、<kbd>Ctrl</kbd> と</p>
+<p><kbd>Shift</kbd> を両方押しながら検索条件をクリックすると、同じ種類の検索をすべて新しい検索条件に置き換えることもできます。たとえば、以前に <code>deck:Swahili (is:due or tag:important)</code> のような複雑な検索式を入力していて、同じ検索を Urdu デッキに対して行いたいとします。<kbd>Ctrl</kbd>+<kbd>Shift</kbd> を押しながらサイドバーで Urdu デッキをクリックすると、次の検索式になります: <code>deck:Urdu (is:due or tag:important)</code>。</p>
+<h3 id="selection-tool">選択ツール<a class="anchor" href="#selection-tool" aria-hidden="true">#</a></h3>
+<p><img src="../../media/ja/browser_selection_tool2.webp" alt="選択ツール" loading="lazy"></p>
+<p>選択ツールでは、<kbd>Ctrl</kbd> または <kbd>Shift</kbd> を押しながらクリックして、複数の項目を同時に選択できます。また、ドラッグ&amp;ドロップでデッキやタグを並べ替えることもできます。</p>
+<p>たとえば、<code>Math</code>、<code>Calculus</code>、<code>Algebra</code> というタグがあるとします。<code>Calculus</code> タグをクリックしてから、<code>Algebra</code> タグを <kbd>Ctrl</kbd> を押しながらクリックします。これで両方のタグが選択されたので、どちらか一方をクリックして <code>Math</code> タグの上にドラッグすると、両方ともこのタグの子になります。内部的には、Anki は 2 つのタグの名前をそれぞれ <code>Math::Calculus</code> と <code>Math::Algebra</code> に変更し、それに合わせてノートを更新しています。</p>
+<p>複数の項目を選択して検索することもできます。選択した項目を右クリックすると、<strong>検索 &gt; 選択したすべての条件/選択したいずれかの条件</strong>を選べます。これを<a href="browsing.html#search-tool">検索ツール</a>で説明した修飾キーと組み合わせると、その検索を現在の検索に追加できます。</p>
+<h3 id="saved-searches">保存済み検索<a class="anchor" href="#saved-searches" aria-hidden="true">#</a></h3>
+<p>同じ検索をよく行う場合は、サイドバーの一番上の項目を右クリックし、<strong>現在の検索条件を保存</strong>を選んで名前を入力すると、現在の検索を保存できます。また、サイドバーの項目を保存済み検索の欄にドラッグ&amp;ドロップすると、同じ内容の保存済み検索が追加されるので、その項目を一番上に固定しておけます。</p>
+<h3 id="editing-items">項目の編集<a class="anchor" href="#editing-items" aria-hidden="true">#</a></h3>
+<p>タグ、デッキ、保存済み検索は、サイドバーから直接、右クリックメニューから、またはショートカットキー (Windows では <kbd>Del</kbd> と</p>
+<p><kbd>F2</kbd>) を使って、削除したり名前を変更したりできます。削除は複数の項目に対して一度に行うこともできます (<a href="browsing.html#selection-tool">選択ツール</a>を参照)。</p>
+<h3 id="finding-items">項目を探す<a class="anchor" href="#finding-items" aria-hidden="true">#</a></h3>
+<p>サイドバーのツリーから特定の項目を探すには、上部の検索バーに名前の一部を入力します。</p>
+<h2 id="search-box">検索ボックス<a class="anchor" href="#search-box" aria-hidden="true">#</a></h2>
+<p>カード一覧の上には検索ボックスがあります。ここにさまざまな内容を入力して、カードを検索できます。検索の構文については、<a href="searching.html">検索</a>をご覧ください。</p>
+<h2 id="cardnote-table">カード/ノートの表<a class="anchor" href="#cardnote-table" aria-hidden="true">#</a></h2>
+<p>表の各行は、現在の検索に一致するカードまたはノートを表します。行をクリックすると、対応するノートが下のセクションに表示されます。</p>
+<h3 id="rows">行<a class="anchor" href="#rows" aria-hidden="true">#</a></h3>
+<p>マウスをドラッグするか、<kbd>Ctrl</kbd> または <kbd>Command</kbd> を押しながら複数の行を選択すると、エディターは一時的に非表示になります。さまざまな操作 (デッキの変更など) は、有効なモードにかかわらず、複数のカードやノートに対して一度に実行できます。そのため、カードモードでは、あるノートのカードが 1 枚でも選択されていれば、そのノートも選択されているものとして扱われます。ノートモードでは、ノートが選択されていれば、そのノートのカードも選択されているものとして扱われます。</p>
+<p>それ以外の操作 (カード情報の表示など) は、1 枚のカードまたは 1 つのノートに対してのみ行われます。これを<em>現在の</em>カードまたはノートと呼び、通常は最後に選択またはクリックしたものです。同様に、カードモードでは現在のカードが属するノートが現在のノートになり、ノートモードでは現在のノートの最初のカードが現在のカードになります。</p>
+<p>行の背景色は、カードやノートの状態によって変わります。カードモードでは、次のうち最初に当てはまるものの色になります:</p>
+<ol>
+<li>カードが<strong>フラグ付き</strong>の場合は、フラグの色</li>
+<li>カードが<strong>休止中</strong>の場合は、黄色</li>
+<li>カードのノートが<strong>マークされている</strong>場合は、紫色</li>
+</ol>
+<p>ノートモードでは、色はマークされたノートにのみ付きます。<br>
+マークされたノートと休止中のカードについて詳しくは、<a href="studying.html#editing-and-more">編集などの操作</a>をご覧ください。</p>
+<h3 id="columns">列<a class="anchor" href="#columns" aria-hidden="true">#</a></h3>
+<p>表示する列は自由に変更できます。列を右クリック (Mac では <kbd>Ctrl</kbd> を押しながらクリック) して、表示したい列を選びます。列の順番はドラッグで入れ替えられます。列をクリックするとその列で並べ替えられ、もう一度クリックすると並べ替え順が逆になります。なお、「問題」と「解答」の列では並べ替えできません。</p>
+<p>すべての列は<a href="browsing.html#table-modes">カードモードとノートモード</a>の両方で使えますが、名前やデータが少し異なる場合があります。次の表は、両モードでの動作をまとめたものです。</p>
+<div class="table-wrap"><table><thead><tr><th>列</th><th>カードモード</th><th>ノートモード</th></tr></thead><tbody><tr><td>解答</td><td>カードの裏面から問題部分を取り除き、1 行で表示したものです。なお、カードタイプエディターで<a href="templates/styling.html#browser-appearance">独自の書式</a>を指定して表示を変えることもできます。</td><td>カードモードと同じですが、ノートの最初のカードについて表示します。</td></tr>
+<tr><td>カードタイプ / カード </td><td>カードテンプレートの名前です。</td><td>ノートから生成されたカードの枚数です。</td></tr>
+<tr><td>カードの更新日時</td><td>カードに最後に変更が加えられた日時です (例: カードを復習して、復習履歴と間隔が更新されたとき)。</td><td>ノートのいずれかのカードに最後に変更が加えられた日時です。</td></tr>
+<tr><td>作成日時</td><td>カードが属するノートについて、ノートモードと同じ内容を表示します。</td><td>ノートが作成された日時です。</td></tr>
+<tr><td>デッキ</td><td>カードが入っているデッキの名前です。</td><td>ノートのカードが入っているデッキの数です。すべてのカードが同じデッキに入っている場合は、そのデッキ名です。</td></tr>
+<tr><td>期限 / 位置</td><td>復習中または (再) 学習中のカードでは復習日、新規カードではキュー内の位置です。カードが休止中または今日の学習から除外されている場合は、表示が括弧で囲まれます。並べ替えると、まずカードの種類順に、次に日付または位置の順に並びます。</td><td>ノートのカードのうち、次に期限を迎える復習カードまたは (再) 学習カードの復習日です。休止中のカード、今日の学習から除外されたカード、フィルターデッキ内のカードは対象外です。</td></tr>
+<tr><td>間隔係数/平均間隔係数</td><td>新規でないカードの場合、そのカードの間隔係数です。</td><td>ノートのカードのうち、新規でないカードの間隔係数の平均です。</td></tr>
+<tr><td>間隔/平均間隔</td><td>カードが復習中または再学習中の場合、そのカードの間隔です。</td><td>ノートのカードのうち、復習中または再学習中のカードの間隔の平均です。</td></tr>
+<tr><td>忘却</td><td>カードが「もう一度」と評価された回数です。</td><td>ノートのすべてのカードの忘却回数の合計です。</td></tr>
+<tr><td>ノートタイプ</td><td>カードが属するノートについて、ノートモードと同じ内容を表示します。</td><td>ノートに使用されているノートタイプの名前です。</td></tr>
+<tr><td>ノートの更新日時</td><td>カードが属するノートについて、ノートモードと同じ内容を表示します。</td><td>ノート (フィールドの内容など) が最後に編集された日時です。</td></tr>
+<tr><td>問題</td><td>カードの表面を 1 行で表示したものです。なお、カードタイプエディターで<a href="templates/styling.html#browser-appearance">独自の書式</a>を指定して表示を変えることもできます。</td><td>カードモードと同じですが、ノートの最初のカードについて表示します。</td></tr>
+<tr><td>復習カード</td><td>カードが復習された回数です。</td><td>ノートのすべてのカードの復習回数の合計です。</td></tr>
+<tr><td>並べ替えフィールド</td><td>カードが属するノートについて、ノートモードと同じ内容を表示します。</td><td>ノートタイプの並べ替えフィールドとして定義されている、ノートのフィールドの内容です。表示や並べ替えに使えるのは、この 1 つのフィールドだけです。並べ替えフィールドは、編集エリアの <strong>フィールド...</strong> をクリックして変更できます。</td></tr>
+<tr><td>タグ</td><td>カードが属するノートについて、ノートモードと同じ内容を表示します。</td><td>ノートのタグです。</td></tr></tbody></table></div>
+<h2 id="editing-area">編集エリア<a class="anchor" href="#editing-area" aria-hidden="true">#</a></h2>
+<p>右下のエリアには、現在選択されている行のノートが表示されます。カードとノートについて詳しくは、<a href="getting-started.html">入門</a>をご覧ください。書式設定ボタンについて詳しくは、<a href="editing.html">編集</a>をご覧ください。</p>
+<p>編集エリアの上部にある<strong>プレビュー</strong>ボタンをクリックすると、現在選択されているカードが復習時にどのように表示されるかをプレビューできます。なお、プレビューには解答入力欄が表示されないので、カードを手早く確認できます。ノートモードでは、選択したノートの最初のカードのプレビューが表示されます。</p>
+<h2 id="menus-and-actions">メニューと操作<a class="anchor" href="#menus-and-actions" aria-hidden="true">#</a></h2>
+<p>カード管理画面の上部にはツールバーがあり、そのメニューからさまざまな操作を実行できます。</p>
+<h3 id="edit">編集<a class="anchor" href="#edit" aria-hidden="true">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>名前</th><th>操作</th></tr></thead><tbody><tr><td>元に戻す</td><td>直前に行った操作を取り消します。</td></tr>
+<tr><td>すべて選択</td><td>表示されている行をすべて選択します。</td></tr>
+<tr><td>ノートを選択</td><td>現在選択されているノートだけを表示し、すべての行を選択します。</td></tr>
+<tr><td>選択を反転</td><td>選択されていない行を選択し、現在選択されている行の選択を解除します。</td></tr>
+<tr><td>フィルターデッキを作成</td><td><a href="filtered-decks.html#creating-manually">フィルターデッキ</a>のダイアログを表示し、カード管理画面の現在の検索条件をフィルターとして設定します。<kbd>Alt</kbd> / <kbd>Option</kbd> を押しながら選ぶと、代わりに 2 つ目のフィルターとして設定されます。</td></tr></tbody></table></div>
+<h3 id="notes">ノート<a class="anchor" href="#notes" aria-hidden="true">#</a></h3>
+<p>以下の操作のほとんどは、選択したノートに対して行われます。ノートモードでは、選択した行を右クリックしたときのコンテキストメニューからも利用できます。カードモードでは、コンテキストメニューのサブメニューにあります。</p>
+<div class="table-wrap"><table><thead><tr><th>名前</th><th>操作</th></tr></thead><tbody><tr><td>ノートを追加</td><td><a href="editing.html#adding-cards-and-notes">追加</a>ダイアログを開きます。</td></tr>
+<tr><td>複製を作成</td><td>現在のノートの<a href="browsing.html#finding-duplicates">複製</a>を<a href="editing.html#adding-cards-and-notes">エディター</a>で開きます。少し変更するだけで、カードのバリエーションを簡単に作れます。既定では、複製したカードは元のカードと同じデッキに作成されます。</td></tr>
+<tr><td>ノートを書き出す</td><td><a href="exporting.html">書き出す</a>ダイアログを開きます。</td></tr>
+<tr><td>タグを追加</td><td>指定したタグを、選択したすべてのノートに追加します。</td></tr>
+<tr><td>タグを削除</td><td>タグを入力し、選択したすべてのノートからそのタグを削除します。</td></tr>
+<tr><td>未使用のタグを消去</td><td>どのノートにも使われていないタグを、サイドバーからすべて削除します。</td></tr>
+<tr><td>マークを切り替え</td><td>現在のノートがマークされている (つまり <em>Marked</em> タグが付いている) 場合は、選択したすべてのノートのマークを外します。現在のノートがマークされていない場合は、選択したすべてのノートをマークします。</td></tr>
+<tr><td>ノートタイプを変更</td><td>選択したノートを、あるノートタイプから別のノートタイプに変換します。たとえば、<em>ロシア語</em>ノートタイプと<em>コンピューター</em>ノートタイプがあり、誤ってコンピューター関連のテキストを<em>ロシア語</em>のノートに追加してしまったとします。この操作で、その間違いを直せます。カードのスケジュールには影響しません。ノートのタイプを変更すると、一方向の同期が必要になります。</td></tr>
+<tr><td>重複を検索</td><td><a href="browsing.html#finding-duplicates">重複</a>ダイアログを開きます。</td></tr>
+<tr><td>検索と置換</td><td><a href="browsing.html#find-and-replace">検索と置換</a>ダイアログを開きます。</td></tr>
+<tr><td>ノートタイプを管理</td><td><a href="editing.html#adding-a-note-type">ノートタイプ</a>ダイアログを開きます。</td></tr>
+<tr><td>削除</td><td>選択したすべてのノートとそのカードを削除します。カードは<a href="templates/intro.html">テンプレート</a>によって決まるため、一部のカードだけを削除することはできません。</td></tr></tbody></table></div>
+<h3 id="cards">カード<a class="anchor" href="#cards" aria-hidden="true">#</a></h3>
+<p>以下の操作は、現在選択されているカードに対して行われます。カードモードでは、選択した行を右クリックしたときのコンテキストメニューからも利用できます。ノートモードでは、コンテキストメニューのサブメニューにあります。</p>
+<div class="table-wrap"><table><thead><tr><th>名前</th><th>操作</th></tr></thead><tbody><tr><td>デッキを変更</td><td>現在選択されているカードを別のデッキに移動します。</td></tr>
+<tr><td>復習日を設定</td><td>選択したカードが特定の日に期限を迎えるようにします (新規カードは復習カードに変わります)。学習の予定が中断されたときに、カードを数日前倒ししたり先送りしたりするのに便利です。<code>60-90</code> のような範囲を入力すると、選択したカードは今日から 60〜90 日後の間に期限を迎えるようになります。新規カードの間隔は、期限までの日数に設定されますが、復習カードは、範囲の末尾に感嘆符 (<code>!</code>) を付けない限り、現在の間隔を変えずに日程だけが変更されます。なお、カードの日程を手動で変更した場合、解答時間は記録されません。この操作は復習中でなくても実行できるので、そのときどのカードが表示されているかが Anki にはわからないためです。</td></tr>
+<tr><td>新規カードに戻す</td><td>現在選択されているカードを、新規カードのキューの末尾に移動します。既存の復習履歴は保持されます。2.1.50 以降では、カードを元の位置に戻すことや、忘却回数と復習回数をリセットすることも選べます。</td></tr>
+<tr><td>新規カードの順番を変更</td><td>新規カードが表示される順番を変更します。現在の位置は、上の<a href="browsing.html#cardnote-table">表</a>のセクションで説明したように、<em>期限 / 位置</em>の列を有効にすると確認できます。複数のカードを選択した状態で順番の変更を実行すると、各カードに順に大きくなる番号が割り当てられます。既定では番号はカードごとに 1 ずつ増えますが、「増分」の設定を変更して調整できます。<strong>既存カードの位置をずらす</strong>オプションを使うと、既存のカードの間にカードを挿入し、既存のカードを後ろへずらすことができます。たとえば、5 枚のカードがあり、3、4、5 を 1 と 2 の間に移動したい場合、この設定を選択すると、カードは 1、3、4、5、2 の順になります。一方、このオプションをオフにすると、1 と 2 は同じ位置番号になります (そのため、同じ番号のカードのうちどれが先に表示されるかは予測できません)。なお、このオプションを有効にすると、挿入した位置より後ろにあるカードはすべて位置番号が変わり、変更されたカードはすべて次回の同期時に送信する必要があります。</td></tr>
+<tr><td>休止/休止解除</td><td>現在のカードが休止中かどうかに応じて、選択したすべてのカードを<a href="studying.html#editing-and-more">休止</a>または休止解除します。</td></tr>
+<tr><td>フラグ</td><td>選択したすべてのカードのフラグを切り替えます。フラグが付くか外れるかは、現在のカードに選んだフラグが付いているかどうかで決まります。</td></tr>
+<tr><td>情報</td><td>現在のカードについて、復習履歴を含むさまざまな情報を表示します。詳しくは、<a href="stats.html#card-info">カード情報</a>をご覧ください。</td></tr></tbody></table></div>
+<h3 id="go">移動<a class="anchor" href="#go" aria-hidden="true">#</a></h3>
+<p>このメニューには、カード管理画面のさまざまな部分に移動したり、カード一覧を上下に移動したりするためのキーボードショートカットがあります。</p>
+<h2 id="find-and-replace">検索と置換<a class="anchor" href="#find-and-replace" aria-hidden="true">#</a></h2>
+<p>このダイアログでは、ノートのテキストを置換できます。前述のとおり、ツールバーと表のコンテキストメニューから利用できます。</p>
+<p>1 つ目の入力欄には置換される文字列を、2 つ目の入力欄には置換後の文字列を入力します。その次にあるドロップダウンメニューでは、置換するテキストを探す場所を指定します。ノートのタグ (Anki 2.1.45 以降が必要)、すべてのフィールド、または特定のフィールド (選択したノートに属するフィールドだけが一覧表示されます) から選べます。</p>
+<p>既定では、選択したノートだけが対象になります。この制限をなくしたい場合は、「選択したノートのみ」チェックボックスをオフにします (Anki 2.1.45 以降が必要)。</p>
+<p>正規表現のオプションを使うと、複雑な置換を行えます。たとえば、フィールドに次のテキストがあるとします:</p>
+<pre><code class="language-text">    &lt;img src=&quot;pic.jpg&quot; /&gt;</code></pre>
+<p>次のように設定します:</p>
+<p><img src="../../media/ja/find_and_replace.webp" alt="検索と置換ダイアログ" loading="lazy"></p>
+<p>(2.1.28 より前の Anki のバージョンでは、<code>${1}</code> を <code>\1</code> に置き換える必要があります。)</p>
+<p>すると、このフィールドの内容は次のように変わります:</p>
+<pre><code class="language-text">    pic.jpg</code></pre>
+<p>正規表現の詳しい説明は、このドキュメントでは省きます。ウェブ上には構文のガイドがいくつもあります:</p>
+<ul>
+<li>Anki 2.1.28 以降については、<a href="https://docs.rs/regex/latest/regex/index.html#syntax" rel="noopener">https://docs.rs/regex/latest/regex/index.html#syntax</a> (英語) をご覧ください。</li>
+<li>それより前の Anki のバージョンについては、<a href="http://docs.python.org/library/re.html" rel="noopener">http://docs.python.org/library/re.html</a> (英語) をご覧ください。</li>
+</ul>
+<h2 id="finding-duplicates">重複の検索<a class="anchor" href="#finding-duplicates" aria-hidden="true">#</a></h2>
+<p><strong>ノート &gt; 重複を検索</strong>を選ぶと、内容が同じノートを検索できます。ウィンドウを開くと、Anki はすべてのノートタイプを調べ、そのフィールドをすべて一覧に表示します。<em>裏面</em>フィールドで重複を探したい場合は、一覧からそれを選択し、<strong>検索</strong>をクリックします。</p>
+<p>既定では、指定したフィールドを持つすべてのノートタイプが検索されます。これは、カードを手動で追加するときの重複チェックとは異なります。そちらは 1 つのノートタイプに限られます。</p>
+<p><strong>任意のフィルター</strong>テキストボックスを使うと、Anki が重複を探す範囲を絞り込めます。「French Vocab」と「French Verbs」のノートタイプだけで重複を検索したい場合は、次のように入力します:</p>
+<pre><code class="language-text">    &quot;note:french vocab&quot; or &quot;note:french verbs&quot;</code></pre>
+<p>または、特定のデッキだけで重複を探したい場合は、次のように入力します:</p>
+<pre><code class="language-text">    &quot;deck:myDeck&quot;</code></pre>
+<p>検索の構文は、カード管理画面で検索するときと同じです。詳しくは、<a href="searching.html">検索</a>をご覧ください。</p>
+<p>検索結果の一覧にあるリンクをクリックすると、その組の重複ノートが表示されます。検索で大量の重複が見つかった場合は、代わりに<strong>重複ノートにタグを付ける</strong>ボタンをクリックするとよいでしょう。一致するすべてのノートに<em>重複</em>タグが付きます。その後、カード管理画面でこのタグを検索し、同じ画面ですべてまとめて処理できます。 </p>
+
+</article>
+<div class="pager"><a class="prev" href="profiles.html">← プロファイル</a><a class="next" href="filtered-decks.html">フィルターデッキ →</a></div>
+</main>
+<nav class="toc" aria-label="このページの内容"><div class="toc-title">このページの内容</div><ul><li class="d2"><a href="#table-modes">表のモード</a></li><li class="d2"><a href="#sidebar">サイドバー</a></li><li class="d3"><a href="#search-tool">検索ツール</a></li><li class="d3"><a href="#selection-tool">選択ツール</a></li><li class="d3"><a href="#saved-searches">保存済み検索</a></li><li class="d3"><a href="#editing-items">項目の編集</a></li><li class="d3"><a href="#finding-items">項目を探す</a></li><li class="d2"><a href="#search-box">検索ボックス</a></li><li class="d2"><a href="#cardnote-table">カード/ノートの表</a></li><li class="d3"><a href="#rows">行</a></li><li class="d3"><a href="#columns">列</a></li><li class="d2"><a href="#editing-area">編集エリア</a></li><li class="d2"><a href="#menus-and-actions">メニューと操作</a></li><li class="d3"><a href="#edit">編集</a></li><li class="d3"><a href="#notes">ノート</a></li><li class="d3"><a href="#cards">カード</a></li><li class="d3"><a href="#go">移動</a></li><li class="d2"><a href="#find-and-replace">検索と置換</a></li><li class="d2"><a href="#finding-duplicates">重複の検索</a></li></ul></nav>
+</div>
+</body>
+</html>

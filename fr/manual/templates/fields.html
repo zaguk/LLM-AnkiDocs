@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Remplacements de champ · Documentation non officielle d’Anki traduite par IA</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/templates/fields.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/templates/fields">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/templates/fields.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/templates/fields.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/templates/fields.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/templates/fields.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/templates/fields.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/templates/fields.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/templates/fields.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/templates/fields.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/templates/fields.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/templates/fields.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/templates/fields.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/templates/fields.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/templates/fields">
+<link rel="icon" href="../../../favicon.svg">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="fr" data-stem="1" data-root="../../../" data-noresults="Aucun résultat" data-unmark="Mots recherchés. Cliquez sur l’un d’eux ou appuyez sur Échap pour retirer la surbrillance">
+<header class="top">
+<button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menu">☰</a></noscript>
+<a class="brand" href="../../index.html">Documentation non officielle d’Anki traduite par IA</a>
+<div class="search"><input type="search" placeholder="Rechercher" aria-label="Rechercher" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Langue" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../../manual/templates/fields.html" data-lang="en" data-same>English</option><option value="../../../ja/manual/templates/fields.html" data-lang="ja" data-same>日本語</option><option value="../../../pt-BR/manual/templates/fields.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../../ru/manual/templates/fields.html" data-lang="ru" data-same>Русский</option><option value="../../../zh-Hans/manual/templates/fields.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../../id/manual/templates/fields.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../../de/manual/templates/fields.html" data-lang="de" data-same>Deutsch</option><option value="../../../es/manual/templates/fields.html" data-lang="es" data-same>Español</option><option value="fields.html" data-lang="fr" data-same selected>Français</option><option value="../../../uk/manual/templates/fields.html" data-lang="uk" data-same>Українська</option><option value="../../../it/manual/templates/fields.html" data-lang="it" data-same>Italiano</option><option value="../../../pl/manual/templates/fields.html" data-lang="pl" data-same>Polski</option><option value="../../../zh-Hant/manual/templates/fields.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Langue">Français</summary><ul><li><a href="../../../manual/templates/fields.html" hreflang="en" lang="en">English</a></li><li><a href="../../../ja/manual/templates/fields.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../../pt-BR/manual/templates/fields.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../../ru/manual/templates/fields.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../../zh-Hans/manual/templates/fields.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../id/manual/templates/fields.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../de/manual/templates/fields.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../es/manual/templates/fields.html" hreflang="es" lang="es">Español</a></li><li><a href="fields.html" hreflang="fr" lang="fr" aria-current="true">Français</a></li><li><a href="../../../uk/manual/templates/fields.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../../it/manual/templates/fields.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../../pl/manual/templates/fields.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../../zh-Hant/manual/templates/fields.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Documentation officielle d’Anki (en anglais)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menu"><details class="tab" open><summary class="tab-title">Manuel d’Anki pour ordinateur</summary><ul><li><a href="../intro.html">Introduction</a></li><li><a href="../getting-started.html">Premiers pas</a></li><li><a href="../background.html">Principes de base</a></li><li class="group"><details><summary>Remarques par plateforme</summary><ul><li><a href="../platform/intro.html">Remarques par plateforme</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html">Windows</a></li><li><a href="../platform/windows/installing.html">Installation et mise à jour</a></li><li><a href="../platform/windows/installation-issues.html">Problèmes d’installation</a></li><li><a href="../platform/windows/startup-issues.html">Problèmes de démarrage</a></li><li><a href="../platform/windows/display-issues.html">Problèmes d’affichage</a></li><li><a href="../platform/windows/copy-and-paste.html">Problèmes de copier-coller</a></li><li><a href="../platform/windows/text-size.html">Taille du texte</a></li><li><a href="../platform/windows/permission-problems.html">Problèmes d’autorisations</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="../platform/mac/intro.html">macOS</a></li><li><a href="../platform/mac/installing.html">Installation et mise à jour</a></li><li><a href="../platform/mac/display-issues.html">Problèmes d’affichage</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html">Linux</a></li><li><a href="../platform/linux/installing.html">Installation et mise à jour</a></li><li><a href="../platform/linux/missing-libraries.html">Bibliothèques manquantes</a></li><li><a href="../platform/linux/display-issues.html">Problèmes d’affichage</a></li><li><a href="../platform/linux/blank-window.html">Fenêtre principale vide</a></li><li><a href="../platform/linux/distro-packages.html">Paquets des distributions Linux</a></li><li><a href="../platform/linux/gtk-theme.html">Thème GTK incorrect</a></li><li><a href="../platform/linux/wayland.html">Wayland</a></li><li><a href="../platform/linux/input-methods.html">Méthodes de saisie</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">Obtenir de l’aide</a></li><li><a href="../studying.html">Étudier</a></li><li><a href="../editing.html">Ajouter et modifier</a></li><li class="group"><details open><summary>Modèles de carte</summary><ul><li><a href="intro.html">Modèles de carte</a></li><li><a href="fields.html" aria-current="page" class="current">Remplacements de champ</a></li><li><a href="generation.html">Génération des cartes</a></li><li><a href="styling.html">Mise en forme et HTML</a></li><li><a href="errors.html">Vérifications et erreurs</a></li></ul></details></li><li><a href="../preferences.html">Préférences</a></li><li><a href="../deck-options.html">Options du paquet</a></li><li><a href="../syncing.html">Synchronisation avec AnkiWeb</a></li><li><a href="../profiles.html">Profils</a></li><li><a href="../browsing.html">Parcourir</a></li><li><a href="../filtered-decks.html">Paquets filtrés</a></li><li><a href="../searching.html">Recherche</a></li><li class="group"><details><summary>Importation</summary><ul><li><a href="../importing/intro.html">Importation</a></li><li><a href="../importing/text-files.html">Fichiers texte</a></li><li><a href="../importing/packaged-decks.html">Archives de paquets</a></li></ul></details></li><li><a href="../exporting.html">Exportation</a></li><li><a href="../backups.html">Sauvegardes</a></li><li><a href="../files.html">Gestion des fichiers</a></li><li><a href="../stats.html">Statistiques</a></li><li><a href="../media.html">Médias</a></li><li><a href="../math.html">Maths et symboles</a></li><li><a href="../leeches.html">Sangsues</a></li><li><a href="../addons.html">Greffons</a></li><li><a href="../troubleshooting.html">Dépannage</a></li><li><a href="../sync-server.html">Serveur de synchronisation</a></li><li><a href="../misc.html">Divers</a></li><li><a href="../contrib.html">Contribuer</a></li><li><a href="../resources.html">Ressources</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">Introduction</a></li><li><a href="../../ankimobile/support.html">Assistance</a></li><li><a href="../../ankimobile/interface-language.html">Langue de l’interface utilisateur</a></li><li><a href="../../ankimobile/syncing.html">Synchronisation dans le cloud</a></li><li><a href="../../ankimobile/shared-decks.html">Paquets partagés</a></li><li><a href="../../ankimobile/deck-list.html">La liste des paquets</a></li><li><a href="../../ankimobile/study-screen.html">L’écran de révision</a></li><li><a href="../../ankimobile/study-tools.html">Outils de révision</a></li><li><a href="../../ankimobile/editing.html">Ajouter et modifier</a></li><li><a href="../../ankimobile/preferences.html">Préférences</a></li><li><a href="../../ankimobile/collection-transfer.html">Transfert de la collection</a></li><li><a href="../../ankimobile/tts.html">Synthèse vocale</a></li><li><a href="../../ankimobile/mathjax.html">MathJax</a></li><li><a href="../../ankimobile/custom-fonts.html">Polices personnalisées</a></li><li><a href="../../ankimobile/night-mode.html">Mise en forme en mode nuit</a></li><li><a href="../../ankimobile/url-schemes.html">Schémas d’URL</a></li><li><a href="../../ankimobile/reinstalling.html">Installer AnkiMobile sur plusieurs appareils</a></li><li><a href="../../ankimobile/beta-testing.html">Tests bêta d’AnkiMobile</a></li><li><a href="../../ankimobile/more.html">Autres fonctionnalités</a></li></ul></details><details class="tab"><summary class="tab-title">FAQ</summary><ul><li><a href="../../faqs/intro.html">Introduction</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Restaurer une sauvegarde automatique (en cas de perte de données)</a></li><li class="group"><details><summary>Cartes et notes</summary><ul><li><a href="../../faqs/linking-cards-together.html">Puis-je relier des cartes entre elles ?</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Puis-je révéler les parties d’une carte une par une ?</a></li><li><a href="../../faqs/card-template-has-a-problem.html">Le modèle de carte a un problème</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">Les cartes sont inversées ou apparaissent deux fois</a></li><li><a href="../../faqs/characters-are-cut-off.html">Des caractères sont tronqués</a></li><li><a href="../../faqs/customizing-mathjax.html">Personnaliser MathJax</a></li><li><a href="../../faqs/errors-when-recording.html">Erreurs lors de l’enregistrement</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">Des caractères en trop apparaissent sur les cartes</a></li><li><a href="../../faqs/multiple-choice-questions.html">Questions à choix multiples</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">Aucun trou détecté sur la carte</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">Imprimer les cartes de votre collection</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">Supprimer les types de note en double</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">« La note n'a pas été mise à jour, car le type de note a été modifié depuis que vous avez importé la note pour la première fois, et “Fusionner les types de notes” n'était pas activé »</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">Des fichiers médias (sons, images) ont disparu !</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">Scinder un champ en plusieurs champs</a></li><li><a href="../../faqs/text-to-speech-support.html">Prise en charge de la synthèse vocale</a></li><li><a href="../../faqs/sticky-fields.html">Quand j’ajoute une nouvelle carte, certains champs ne se vident pas !</a></li></ul></details></li><li class="group"><details><summary>Paquets</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Un paquet que je voulais a disparu d’AnkiWeb</a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">Un paquet partagé n’affiche pas les images ou ne lit pas l’audio</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">Les cartes sont placées dans le paquet « Par défaut »</a></li><li><a href="../../faqs/hiding-decks.html">Cacher des paquets</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Comment créer un paquet avec quelqu’un d’autre ?</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">Comment déplacer des cartes d’un paquet à un autre ?</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">Fusionner ou combiner deux paquets</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">Paquets partagés au JavaScript défectueux</a></li><li><a href="../../faqs/timestamps-in-the-future.html">L’importation ou l’exportation échoue à cause d’horodatages dans le futur</a></li></ul></details></li><li class="group"><details><summary>Planification</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html">Anki ne me montre pas toutes mes cartes !</a></li><li><a href="../../faqs/study-in-a-particular-order.html">Puis-je étudier mes cartes dans un ordre précis ?</a></li><li><a href="../../faqs/due-times-after-a-break.html">Échéances après une pause</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">Des copies en trop d’une carte apparaissent</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">L’intervalle de « Difficile »/« Correct » est plus long que celui de « Correct »/« Facile »</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Je pars en vacances. Puis-je mettre le planificateur en pause ?</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">Des étapes d’apprentissage sont sautées ou répétées</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">Réinitialiser la progression d’un paquet</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Réglages pour préparer un examen important avec Anki</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">Le planificateur d’Anki 2.1</a></li><li><a href="../../faqs/the-2021-scheduler.html">Le planificateur v3 d’Anki</a></li><li><a href="../../faqs/timezone-handling-changes.html">Changements dans la gestion des fuseaux horaires</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">Quel algorithme de répétition espacée Anki utilise-t-il ?</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">Questions fréquentes sur FSRS</a></li></ul></details></li><li class="group"><details><summary>Synchronisation et AnkiWeb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">Suppression des comptes AnkiWeb</a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Y a-t-il des limites de taille de fichier sur AnkiWeb ?</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">Puis-je ne synchroniser que certains de mes paquets ?</a></li><li><a href="../../faqs/email-verification.html">Vérification de l’adresse électronique</a></li><li><a href="../../faqs/emails-not-being-received.html">Courriers électroniques non reçus</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">« Une erreur de réseau a eu lieu. » pendant la synchronisation</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">La synchronisation des fichiers médias peut prendre du temps</a></li><li><a href="../../faqs/outlook-silently-discards-email.html">Outlook.com supprime des courriers électroniques sans prévenir</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">Synchroniser plusieurs profils</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Erreurs « La connexion a expiré. » pendant la synchronisation</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Les sons ou les images ne s’affichent pas sur AnkiWeb ou dans les applications mobiles</a></li></ul></details></li><li class="group"><details><summary>Anki pour ordinateur</summary><ul><li><a href="../../faqs/shortcut-not-working.html">Un raccourci clavier ne fonctionne pas</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki doit pouvoir se connecter à un port local</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">Anki indique que mon horloge est mal réglée</a></li><li><a href="../../faqs/changing-the-font.html">Changer la police</a></li><li><a href="../../faqs/changing-the-interface-language.html">Changer la langue de l’interface</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">Mon logiciel antivirus indique qu’Anki est infecté !</a></li><li><a href="../../faqs/running-from-python.html">Lancer Anki depuis Python</a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">Captures d’écran trop grandes et floues sur les écrans Retina</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">Demander le remboursement d’AnkiMobile</a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">Récupérer les journaux de plantage d’AnkiMobile</a></li></ul></details></li><li class="group"><details><summary>Autres applications</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid a son propre site d’assistance</a></li><li><a href="../../faqs/anki-knockoffs.html">Les imitations d’Anki</a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal n’est pas pris en charge ici</a></li><li><a href="../../faqs/we-do-not-make-robots.html">Nous ne fabriquons pas de robots</a></li></ul></details></li><li class="group"><details><summary>Divers</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">Fin de la prise en charge d’Anki 2.0</a></li><li><a href="../../faqs/anki-2.0-add-ons.html">Greffons pour Anki 2.0</a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">Puis-je utiliser Anki dans une entreprise ou une école ?</a></li><li><a href="../../faqs/how-can-i-donate.html">Comment faire un don ?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">À propos de ces traductions</a></div></nav>
+<main>
+<article>
+<h1>Remplacements de champ</h1>
+
+<div class="callout callout-info" role="note"><p>Cette page est une traduction non officielle par IA, que Claude a réalisée à partir de la <a href="https://docs.ankiweb.net/manual/templates/fields" rel="noopener">page originale en anglais</a> de la documentation d’Anki (version db1458ced9). Elle n’est pas affiliée à Ankitects. Licence : <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../../about.html">À propos de ces traductions et du signalement des erreurs</a>.</p>
+</div>
+<h2 id="basic-replacements">Remplacements simples<a class="anchor" href="#basic-replacements" aria-hidden="true">#</a></h2>
+<p>Le modèle le plus simple ressemble à ceci :</p>
+<pre><code class="language-text">    {{Recto}}</code></pre>
+<div class="callout callout-note" role="note"><p>Les noms de champ de ces exemples, comme Recto, Verso et Texte, sont ceux qu’Anki donne aux champs de ses types de note intégrés quand il les crée en français. Les types de note créés alors qu’Anki était réglé sur une autre langue, par exemple dans une ancienne collection ou un paquet partagé, peuvent avoir d’autres noms de champ, comme les noms anglais Front et Back. Utilisez les noms de champ qu’affiche votre type de note.</p>
+</div>
+<p>Quand vous placez du texte entre accolades, Anki cherche un champ portant ce nom et remplace le texte par le contenu réel du champ.</p>
+<p>Les noms de champ sont sensibles à la casse. Si vous avez un champ nommé <code>Front</code>, écrire <code>{{front}}</code> ne fonctionnera pas correctement.</p>
+<p>Vos modèles ne se limitent pas à une liste de champs : vous pouvez aussi y mettre n’importe quel texte. Par exemple, si vous étudiez les capitales et que vous avez créé un type de note avec un champ « Pays », vous pouvez créer un modèle du recto comme celui-ci :</p>
+<pre><code class="language-text">    Quelle est la capitale de {{Pays}} ?</code></pre>
+<p>Le modèle du verso par défaut ressemble à ceci :</p>
+<pre><code class="language-text">    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{Verso}}</code></pre>
+<p>Cela signifie : « afficher le texte du recto, puis une ligne de séparation, puis le champ Verso ».</p>
+<p>La partie « id=answer » indique à Anki où se trouve la séparation entre la question et la réponse. Ainsi, quand vous appuyez sur <strong>Afficher la réponse</strong> sur une carte longue, Anki peut faire défiler la page automatiquement jusqu’au début de la réponse (particulièrement pratique sur les appareils mobiles à petit écran). Si vous ne voulez pas de ligne horizontale au début de la réponse, vous pouvez utiliser à la place un autre élément HTML, comme un paragraphe ou une div.</p>
+<h2 id="newlines">Retours à la ligne<a class="anchor" href="#newlines" aria-hidden="true">#</a></h2>
+<p>Les modèles de carte fonctionnent comme des pages web : il faut une commande spéciale pour créer une nouvelle ligne. Par exemple, si vous écrivez ceci dans le modèle :</p>
+<pre><code class="language-text">    un
+    deux</code></pre>
+<p>L’aperçu afficherait en fait :</p>
+<pre><code class="language-text">    un deux</code></pre>
+<p>Pour passer à la ligne, ajoutez le code &lt;br&gt; à la fin de la ligne, comme ceci :</p>
+<pre><code class="language-text">    un&lt;br&gt;
+    deux</code></pre>
+<p>Le code br est l’abréviation de l’anglais « (line) br(eak) » (saut de ligne).</p>
+<p>Il en va de même pour les champs. Pour afficher deux champs, chacun sur sa propre ligne, il faut écrire</p>
+<pre><code class="language-text">    {{Field 1}}&lt;br&gt;
+    {{Field 2}}</code></pre>
+<h2 id="text-to-speech-for-individual-fields">Synthèse vocale d’un champ<a class="anchor" href="#text-to-speech-for-individual-fields" aria-hidden="true">#</a></h2>
+<p>Cette fonction nécessite Anki 2.1.20, AnkiMobile 2.0.56 ou AnkiDroid 2.17.</p>
+<p>Pour qu’Anki lise le champ Recto avec une voix en anglais américain, vous pouvez mettre ceci dans votre modèle de carte :</p>
+<pre><code class="language-text">    {{tts en_US:Recto}}</code></pre>
+<p>Sous Windows, macOS et iOS, Anki utilise les voix intégrées au système.</p>
+<p>Sous Linux, Anki n’est pas fourni avec un moteur de synthèse vocale. Les cartes qui contiennent des balises <code>{{tts}}</code> affichent <code>no players found for TTSTag(...)</code> tant que vous n’avez pas installé de greffon de synthèse vocale. Un greffon comme <a href="https://ankiweb.net/shared/info/391644525" rel="noopener">gTTS text to speech support</a> (en anglais) suffit à beaucoup de gens :</p>
+<ol>
+<li><strong>Outils → Greffons → Acquérir des greffons…</strong></li>
+<li>Collez <code>391644525</code> et cliquez sur OK.</li>
+<li>Redémarrez Anki.</li>
+</ol>
+<p>Redémarrez Anki après l’installation : vous pourrez alors utiliser dans les balises TTS les langues que le greffon prend en charge.</p>
+<p>Pour voir la liste de toutes les langues et voix disponibles, placez ceci dans votre modèle de carte :</p>
+<pre><code class="language-text">    {{tts-voices:}}</code></pre>
+<p>Si la langue choisie dispose de plusieurs voix, vous pouvez indiquer celles que vous souhaitez sous forme de liste : Anki prendra la première disponible. Par exemple :</p>
+<pre><code class="language-text">    {{tts ja_JP voices=Apple_Otoya,Microsoft_Haruka:Field}}</code></pre>
+<p>Ici, Anki utilisera Otoya sur un appareil Apple et Haruka sur un PC Windows.</p>
+<p>Certains moteurs de synthèse vocale permettent d’indiquer une autre vitesse :</p>
+<pre><code class="language-text">    {{tts fr_FR speed=0.8:SomeField}}</code></pre>
+<p>La vitesse et les voix sont facultatives, mais la langue est obligatoire.</p>
+<p>Sur Mac, vous pouvez personnaliser les voix disponibles :</p>
+<ul>
+<li>Ouvrez les Réglages Système (Préférences Système dans les anciennes versions de macOS). </li>
+<li>Cliquez sur « Accessibilité ».</li>
+<li>Cliquez sur « Lire et énoncer » (« Contenu énoncé » dans les anciennes versions de macOS). </li>
+<li>Cliquez sur le bouton « Infos » à côté de « Voix système » (dans les anciennes versions de macOS, choisissez « Gérer les voix » ou « Personnaliser » dans le menu « Voix système »). </li>
+</ul>
+<p>Certaines voix sont meilleures que d’autres : faites des essais pour trouver celle que vous préférez. Seules les applications d’Apple peuvent utiliser la voix de Siri. Après avoir installé de nouvelles voix, redémarrez Anki pour pouvoir les utiliser.</p>
+<p>Sous Windows, certaines voix, comme celle de Cortana, ne peuvent pas être sélectionnées, car Microsoft ne les met pas à la disposition des autres applications.</p>
+<p>Avec un type de note texte à trous, vous pouvez utiliser le filtre <code>cloze-only</code> pour qu’Anki ne lise que les parties masquées, comme ceci :</p>
+<pre><code class="language-text">    {{tts en_US:cloze-only:Texte}}</code></pre>
+<p>Le filtre cloze-only est pris en charge à partir d’Anki 2.1.29, d’AnkiMobile 2.0.65 et d’AnkiDroid 2.17.</p>
+<h2 id="text-to-speech-for-multiple-fields-and-static-text">Synthèse vocale de plusieurs champs et de texte fixe<a class="anchor" href="#text-to-speech-for-multiple-fields-and-static-text" aria-hidden="true">#</a></h2>
+<p>Cette fonction nécessite Anki 2.1.50+, AnkiMobile 2.0.84+ ou AnkiDroid 2.17+.</p>
+<p>Pour faire lire par la synthèse vocale plusieurs champs ou du texte fixe inclus dans le modèle, vous pouvez utiliser ceci :</p>
+<pre><code>[anki:tts lang=fr_FR] Ce texte doit être lu. Voici {{Field1}} et {{Field2}}[/anki:tts]
+
+Ceci est un autre texte du modèle. Il se trouve en dehors des balises : il ne doit donc pas être lu.</code></pre>
+<h2 id="special-fields">Champs spéciaux<a class="anchor" href="#special-fields" aria-hidden="true">#</a></h2>
+<p>Vous pouvez inclure quelques champs spéciaux dans vos modèles :</p>
+<pre><code class="language-text">    Les étiquettes de la note : {{Tags}}
+
+    Le type de note : {{Type}}
+
+    Le paquet de la carte : {{Deck}}
+
+    Le sous-paquet de la carte : {{Subdeck}}
+
+    Le marqueur de la carte : {{CardFlag}}
+
+    Le type de carte (« Carte 1 », etc.) : {{Card}}
+
+    Le contenu du modèle du recto
+    (valable seulement dans le modèle du verso) : {{FrontSide}}</code></pre>
+<p>FrontSide ne lit pas automatiquement les sons présents au recto de la carte. Si vous voulez que les mêmes sons soient lus automatiquement au recto et au verso, vous devez inclure vous-même les champs audio au verso également.</p>
+<p>Comme pour les autres champs, les noms des champs spéciaux sont sensibles à la casse : vous devez par exemple écrire <code>{{Tags}}</code> et non <code>{{tags}}</code>.</p>
+<h2 id="hint-fields">Champs d’indice<a class="anchor" href="#hint-fields" aria-hidden="true">#</a></h2>
+<p>Vous pouvez ajouter un champ au recto ou au verso d’une carte tout en le gardant caché jusqu’à ce que vous l’affichiez explicitement. C’est ce qu’on appelle un <em>champ d’indice</em>. Avant d’ajouter un indice, gardez à l’esprit que plus vous rendez une question facile dans Anki, moins vous avez de chances de savoir y répondre quand vous la rencontrerez dans la vraie vie. Lisez d’abord ce que dit l’article <a href="https://super-memory.com/articles/20rules.htm" rel="noopener">https://super-memory.com/articles/20rules.htm</a> (en anglais) sur le « principe de l’information minimale ».</p>
+<p>Commencez par ajouter un champ qui contiendra l’indice, si ce n’est pas déjà fait. Si vous ne savez pas comment faire, consultez la section <a href="../editing.html#customizing-fields">Personnaliser les champs</a>.</p>
+<p>Si vous avez créé un champ appelé MyField, vous pouvez demander à Anki de l’inclure dans la carte tout en le masquant par défaut, en ajoutant ceci à votre modèle :</p>
+<pre><code class="language-text">    {{hint:MyField}}</code></pre>
+<p>Un lien portant le nom du champ (ici MyField) s’affiche alors ; quand vous cliquez dessus, le contenu du champ apparaît sur la carte. (Si MyField est vide, rien ne s’affiche.) </p>
+<p>Si vous faites apparaître l’indice pendant la question, il est de nouveau masqué quand vous affichez la réponse. Si vous voulez que l’indice soit toujours visible quand la réponse est affichée, vous devez retirer <code>{{FrontSide}}</code> de votre modèle du verso et y ajouter vous-même les champs que vous voulez voir apparaître.</p>
+<p>Pour l’instant, il n’est pas possible d’utiliser un champ d’indice pour l’audio : le son est lu, que vous ayez cliqué ou non sur le lien de l’indice.</p>
+<p>Pour personnaliser l’apparence ou le comportement du champ d’indice, vous devrez le programmer vous-même. Nous ne pouvons apporter aucune aide à ce sujet, mais le code suivant devrait vous servir de point de départ :</p>
+<pre><code class="language-text">    {{#Verso}}
+    &lt;a class=hint href=&quot;#&quot;
+    onclick=&quot;this.style.display='none';document.getElementById('hint4753594160').style.display='inline-block';return false;&quot;&gt;
+    Afficher le verso&lt;/a&gt;&lt;div id=&quot;hint4753594160&quot; class=hint style=&quot;display: none&quot;&gt;{{Verso}}&lt;/div&gt;
+    {{/Verso}}</code></pre>
+<h2 id="dictionary-links">Liens vers un dictionnaire<a class="anchor" href="#dictionary-links" aria-hidden="true">#</a></h2>
+<p>Les remplacements de champ servent aussi à créer des liens vers un dictionnaire. Imaginez que vous étudiez une langue et que votre dictionnaire en ligne préféré permette de chercher du texte avec une URL comme celle-ci :</p>
+<pre><code class="language-text">    http://example.com/search?q=myword</code></pre>
+<p>Vous pouvez ajouter un lien automatique en écrivant ceci dans votre modèle :</p>
+<pre><code class="language-text">    {{Expression}}
+
+    &lt;a href=&quot;http://example.com/search?q={{Expression}}&quot;&gt;vérifier dans le dictionnaire&lt;/a&gt;</code></pre>
+<p>Avec ce modèle, vous pouvez chercher l’expression de chaque note en cliquant sur le lien pendant la révision. Il y a toutefois une réserve : consultez la section suivante.</p>
+<h2 id="html-stripping">Suppression du HTML<a class="anchor" href="#html-stripping" aria-hidden="true">#</a></h2>
+<p>Comme les modèles, les champs sont enregistrés en HTML. Dans l’exemple de lien vers un dictionnaire ci-dessus, si l’expression contenait le mot « myword » sans aucune mise en forme, le HTML serait identique : « myword ». Mais quand vous mettez en forme le contenu de vos champs, du HTML supplémentaire est ajouté. Si « myword » était en gras, par exemple, le HTML réel serait « &lt;b&gt;myword&lt;/b&gt; ».</p>
+<p>Cela peut poser problème, par exemple pour les liens vers un dictionnaire. Dans l’exemple ci-dessus, le lien deviendrait :</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q=&lt;b&gt;myword&lt;/b&gt;&quot;&gt;vérifier dans le dictionnaire&lt;/a&gt;</code></pre>
+<p>Les caractères en trop dans le lien perturberaient sans doute le site du dictionnaire, et vous n’obtiendriez probablement aucun résultat.</p>
+<p>Pour résoudre ce problème, Anki peut retirer la mise en forme des champs au moment de leur remplacement. Si vous faites précéder le nom du champ de text:, Anki n’inclut aucune mise en forme. Un lien vers un dictionnaire qui fonctionne même avec du texte mis en forme s’écrirait donc :</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q={{text:Expression}}&quot;&gt;vérifier dans le dictionnaire&lt;/a&gt;</code></pre>
+<h2 id="right-to-left-text">Texte de droite à gauche<a class="anchor" href="#right-to-left-text" aria-hidden="true">#</a></h2>
+<p>Si vous utilisez une langue qui s’écrit de droite à gauche, vous devez adapter le modèle comme ceci :</p>
+<pre><code class="language-text">    &lt;div dir=rtl&gt;{{FieldThatHasRTLTextInIt}}&lt;/div&gt;</code></pre>
+<h2 id="ruby-characters">Caractères ruby<a class="anchor" href="#ruby-characters" aria-hidden="true">#</a></h2>
+<p>Certaines langues utilisent couramment des annotations au-dessus du texte pour indiquer la prononciation des caractères. Ces annotations s’appellent des <a href="https://en.wikipedia.org/wiki/Ruby_character" rel="noopener">caractères ruby</a> (en anglais). En japonais, on les appelle <a href="https://en.wikipedia.org/wiki/Furigana" rel="noopener">furigana</a> (en anglais).</p>
+<p>Dans Anki, vous pouvez afficher des caractères ruby avec la syntaxe suivante :</p>
+<pre><code class="language-text">    Text[Ruby]</code></pre>
+<p>Supposons que le texte ci-dessus se trouve dans MyField. Par défaut, si vous utilisez simplement <code>{{Myfield}}</code>, le champ s’affiche tel quel. Pour placer correctement les caractères ruby au-dessus du texte, utilisez le filtre <code>furigana</code> dans les modèles, comme ceci :</p>
+<pre><code class="language-text">    {{furigana:MyField}}</code></pre>
+<p>Voici quelques exemples :</p>
+<div class="table-wrap"><table><thead><tr><th>Texte brut</th><th>Texte affiché</th></tr></thead><tbody><tr><td><code>Text[Ruby]</code></td><td><ruby><rb>Text</rb><rt>Ruby</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>世[よ]の 中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby>の<ruby><rb>中</rb><rt>なか</rt></ruby></td></tr>
+<tr><td><code>世[よ]の中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby><ruby><rb>の中</rb><rt>なか</rt></ruby> <em>(incorrect !)</em></td></tr></tbody></table></div>
+<p>Remarquez l’espace avant le caractère 中 dans le troisième exemple. Elle est nécessaire pour indiquer que le texte ruby ne s’applique qu’à ce caractère. Sans cette espace, le texte ruby se retrouve mal placé, au-dessus du caractère の, comme le montre le quatrième exemple.</p>
+<h3 id="additional-ruby-character-filters">Autres filtres pour les caractères ruby<a class="anchor" href="#additional-ruby-character-filters" aria-hidden="true">#</a></h3>
+<p>En plus du filtre <code>furigana</code>, les filtres <code>kana</code> et <code>kanji</code> permettent de n’afficher que certaines parties du texte ruby. Le filtre <code>kana</code> n’affiche que le texte ruby, tandis que le filtre <code>kanji</code> le supprime entièrement.</p>
+<div class="table-wrap"><table><thead><tr><th>Texte brut</th><th>Filtre de champ</th><th>Texte affiché</th></tr></thead><tbody><tr><td><code>日本語[にほんご]</code></td><td><code>{{furigana:MyField}}</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kana:MyField}}</code></td><td>にほんご</td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kanji:MyField}}</code></td><td>日本語</td></tr></tbody></table></div>
+<p>Ces noms sont, là encore, empruntés au japonais. Le terme <a href="https://en.wikipedia.org/wiki/Kana" rel="noopener">kana</a> (en anglais) désigne le système phonétique qui sert à noter la prononciation des mots, tandis que le terme <a href="https://en.wikipedia.org/wiki/Kanji" rel="noopener">kanji</a> (en anglais) désigne les caractères chinois de la langue.</p>
+<h2 id="media--latex">Médias et LaTeX<a class="anchor" href="#media--latex" aria-hidden="true">#</a></h2>
+<p>Anki ne cherche pas de références vers les médias dans les modèles, car cette recherche est lente. Cela a des conséquences quand vous incluez des médias dans un modèle.</p>
+<h3 id="static-soundsimages">Sons et images fixes<a class="anchor" href="#static-soundsimages" aria-hidden="true">#</a></h3>
+<p>Pour inclure des images ou des sons identiques sur toutes vos cartes (par exemple le logo d’une entreprise en haut de chacune) :</p>
+<ol>
+<li>Renommez le fichier pour que son nom commence par un trait de soulignement, par exemple « _logo.jpg ». Ce trait de soulignement indique à Anki que le fichier est utilisé par le modèle et qu’il doit être exporté quand vous partagez le paquet.</li>
+<li>Ajoutez une référence vers ce média dans votre modèle du recto ou du verso, comme ceci :</li>
+</ol>
+<pre><code class="language-text">    &lt;img src=&quot;_logo.jpg&quot;&gt;</code></pre>
+<h3 id="field-references">Références à des champs<a class="anchor" href="#field-references" aria-hidden="true">#</a></h3>
+<p>Les références vers les médias qui utilisent des champs ne sont pas prises en charge. Elles peuvent s’afficher ou non pendant la révision, et ne fonctionnent pas lors de la recherche des médias inutilisés, de l’importation ou de l’exportation, etc. Exemples qui ne fonctionnent pas :</p>
+<pre><code class="language-text">    &lt;img src=&quot;{{Expression}}.jpg&quot;&gt;
+
+    [sound:{{Mot}}]
+
+    [latex]{{Field 1}}[/latex]</code></pre>
+<p>Placez plutôt les références vers les médias dans le champ lui-même. Pour en savoir plus, consultez la section <a href="../importing/text-files.html#importing-media">Importer des médias</a>.</p>
+<h2 id="checking-your-answer">Vérifier votre réponse<a class="anchor" href="#checking-your-answer" aria-hidden="true">#</a></h2>
+<p>Vous pouvez regarder sur YouTube <a href="http://www.youtube.com/watch?v=5tYObQ3ocrw&amp;yt:cc=on" rel="noopener">une vidéo sur cette fonction</a> (en anglais).</p>
+<p>Pour vérifier votre réponse, le plus simple est de cliquer sur « Basique » en haut à gauche de la fenêtre « Ajouter », puis de choisir « Basique (saisissez la réponse) ».</p>
+<p>Si vous avez téléchargé un paquet partagé et que vous voulez y saisir les réponses, vous pouvez modifier son modèle de carte. S’il a un modèle comme celui-ci :</p>
+<pre><code class="language-text">    {{Mot en français}}
+
+    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{Mot étranger}}</code></pre>
+<p>Pour saisir le mot étranger et vérifier si votre réponse est juste, modifiez votre modèle du recto pour qu’il ressemble à ceci :</p>
+<pre><code class="language-text">    {{Mot en français}}
+    {{type:Mot étranger}}</code></pre>
+<p>Ici, nous avons ajouté <code>type:</code> devant le champ à comparer. Comme FrontSide figure au verso de la carte, la zone de saisie de la réponse apparaîtra aussi au verso.</p>
+<p>Pendant la révision, Anki affiche une zone de texte où vous pouvez taper la réponse ; quand vous appuyez sur <kbd>Enter</kbd> ou affichez la réponse, Anki vous montre les parties de votre réponse qui sont justes et celles qui sont fausses. La taille de la police de la zone de texte est celle que vous avez configurée pour ce champ (avec le bouton « Champs » lors de la modification).</p>
+<p>Les zones de saisie de la réponse n’apparaissent ni dans la fenêtre d’aperçu ni sur AnkiWeb.</p>
+<p>Cette fonction ne change pas la façon de répondre aux cartes : c’est toujours à vous de juger dans quelle mesure vous vous êtes souvenu de la réponse.</p>
+<p>Une carte ne peut contenir qu’une seule comparaison de saisie. Si vous ajoutez le texte ci-dessus plusieurs fois, cela ne fonctionnera pas. La comparaison ne gère en outre qu’une seule ligne : elle n’est donc d’aucune utilité pour un champ de plusieurs lignes.</p>
+<p>Anki utilise une police à chasse fixe pour la comparaison des réponses, afin que la réponse saisie et la réponse correcte soient alignées. Pour utiliser une autre police dans cette comparaison, ajoutez ceci à la fin de votre partie « Styles » :</p>
+<pre><code class="language-text">    code#typeans { font-family: &quot;myfontname&quot;; }</code></pre>
+<p>Ce style s’appliquera au HTML suivant, qui affiche la comparaison des réponses :</p>
+<pre><code class="language-text">    &lt;code id=typeans&gt;...&lt;/code&gt;</code></pre>
+<p>Les utilisateurs avancés peuvent remplacer les couleurs par défaut de la saisie de la réponse avec les classes CSS « typeGood », « typeBad » et « typeMissed ». AnkiMobile prend en charge « typeGood » et « typeBad », mais pas « typeMissed ».</p>
+<p>Si vous voulez changer la taille de la zone de saisie sans modifier la police dans la fenêtre « Champs », vous pouvez remplacer le style en ligne par défaut avec <code>!important</code>, comme ceci :</p>
+<pre><code class="language-python">    #typeans { font-size: 50px !important; }</code></pre>
+<p>Vous pouvez aussi saisir la réponse des cartes à trous. Pour cela, ajoutez <code>{{type:cloze:Texte}}</code> aux modèles du recto et du verso, pour que le verso ressemble à ceci :</p>
+<pre><code class="language-text">    {{cloze:Texte}}
+    {{type:cloze:Texte}}
+    {{Verso Extra}}
+</code></pre>
+<p>S’il y a plusieurs parties masquées, séparez les réponses par une virgule dans la zone de texte.</p>
+<h3 id="ignoring-diacritics">Ignorer les signes diacritiques<a class="anchor" href="#ignoring-diacritics" aria-hidden="true">#</a></h3>
+<p>Si vous ne voulez pas qu’Anki tienne compte des accents quand il compare votre saisie à la bonne réponse, utilisez <code>type:nc</code> dans vos champs.</p>
+<pre><code class="language-text">    {{type:nc:Recto}}</code></pre>
+<p>Ainsi, Anki ne compte pas une différence d’accents comme une erreur. Par exemple, <code>بطيخ</code> est traité comme <code>بَطِّيخ</code>, et <code>elite</code> comme <code>élite</code>.</p>
+<h3 id="ignoring-capitalization">Ignorer les majuscules<a class="anchor" href="#ignoring-capitalization" aria-hidden="true">#</a></h3>
+<p>Si vous ne voulez pas que les majuscules comptent, utilisez <code>type:ci</code> pour que la comparaison ne tienne pas compte de la casse.</p>
+<pre><code class="language-text">{{type:ci:Recto}}</code></pre>
+<p>Ainsi, si vous tapez <code>paris</code> alors que le champ contient <code>Paris</code>, la réponse n’est pas comptée comme fausse. La bonne réponse s’affiche toujours avec ses majuscules d’origine.</p>
+<p>Ces modificateurs peuvent être combinés, dans n’importe quel ordre, pour ignorer à la fois les accents et les majuscules :</p>
+<pre><code class="language-text">{{type:nc:ci:Recto}}</code></pre>
+<p>On peut aussi les combiner avec <code>cloze</code>, par exemple <code>{{type:cloze:ci:Texte}}</code>.</p>
+
+</article>
+<div class="pager"><a class="prev" href="intro.html">← Modèles de carte</a><a class="next" href="generation.html">Génération des cartes →</a></div>
+</main>
+<nav class="toc" aria-label="Sur cette page"><div class="toc-title">Sur cette page</div><ul><li class="d2"><a href="#basic-replacements">Remplacements simples</a></li><li class="d2"><a href="#newlines">Retours à la ligne</a></li><li class="d2"><a href="#text-to-speech-for-individual-fields">Synthèse vocale d’un champ</a></li><li class="d2"><a href="#text-to-speech-for-multiple-fields-and-static-text">Synthèse vocale de plusieurs champs et de texte fixe</a></li><li class="d2"><a href="#special-fields">Champs spéciaux</a></li><li class="d2"><a href="#hint-fields">Champs d’indice</a></li><li class="d2"><a href="#dictionary-links">Liens vers un dictionnaire</a></li><li class="d2"><a href="#html-stripping">Suppression du HTML</a></li><li class="d2"><a href="#right-to-left-text">Texte de droite à gauche</a></li><li class="d2"><a href="#ruby-characters">Caractères ruby</a></li><li class="d3"><a href="#additional-ruby-character-filters">Autres filtres pour les caractères ruby</a></li><li class="d2"><a href="#media--latex">Médias et LaTeX</a></li><li class="d3"><a href="#static-soundsimages">Sons et images fixes</a></li><li class="d3"><a href="#field-references">Références à des champs</a></li><li class="d2"><a href="#checking-your-answer">Vérifier votre réponse</a></li><li class="d3"><a href="#ignoring-diacritics">Ignorer les signes diacritiques</a></li><li class="d3"><a href="#ignoring-capitalization">Ignorer les majuscules</a></li></ul></nav>
+</div>
+</body>
+</html>

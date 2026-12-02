@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>字段替换 · 非官方 AI 翻译版 Anki 文档</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/templates/fields.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/templates/fields">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/templates/fields.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/templates/fields.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/templates/fields.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/templates/fields.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/templates/fields.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/templates/fields.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/templates/fields.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/templates/fields.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/templates/fields.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/templates/fields.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/templates/fields.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/templates/fields.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/templates/fields">
+<link rel="icon" href="../../../favicon.svg">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="zh-Hans" data-root="../../../" data-noresults="没有结果" data-unmark="搜索的词语。点击其中一个或按 Esc 键可清除高亮">
+<header class="top">
+<button class="menu" aria-label="菜单" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="菜单">☰</a></noscript>
+<a class="brand" href="../../index.html">非官方 AI 翻译版 Anki 文档</a>
+<div class="search"><input type="search" placeholder="搜索" aria-label="搜索" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="语言" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../../manual/templates/fields.html" data-lang="en" data-same>English</option><option value="../../../ja/manual/templates/fields.html" data-lang="ja" data-same>日本語</option><option value="../../../pt-BR/manual/templates/fields.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../../ru/manual/templates/fields.html" data-lang="ru" data-same>Русский</option><option value="fields.html" data-lang="zh-Hans" data-same selected>简体中文</option><option value="../../../id/manual/templates/fields.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../../de/manual/templates/fields.html" data-lang="de" data-same>Deutsch</option><option value="../../../es/manual/templates/fields.html" data-lang="es" data-same>Español</option><option value="../../../fr/manual/templates/fields.html" data-lang="fr" data-same>Français</option><option value="../../../uk/manual/templates/fields.html" data-lang="uk" data-same>Українська</option><option value="../../../it/manual/templates/fields.html" data-lang="it" data-same>Italiano</option><option value="../../../pl/manual/templates/fields.html" data-lang="pl" data-same>Polski</option><option value="../../../zh-Hant/manual/templates/fields.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="语言">简体中文</summary><ul><li><a href="../../../manual/templates/fields.html" hreflang="en" lang="en">English</a></li><li><a href="../../../ja/manual/templates/fields.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../../pt-BR/manual/templates/fields.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../../ru/manual/templates/fields.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="fields.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li><li><a href="../../../id/manual/templates/fields.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../de/manual/templates/fields.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../es/manual/templates/fields.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/manual/templates/fields.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../uk/manual/templates/fields.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../../it/manual/templates/fields.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../../pl/manual/templates/fields.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../../zh-Hant/manual/templates/fields.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Anki 官方文档（英文）</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="菜单"><details class="tab" open><summary class="tab-title">电脑版手册</summary><ul><li><a href="../intro.html">简介</a></li><li><a href="../getting-started.html">入门指南</a></li><li><a href="../background.html">背景</a></li><li class="group"><details><summary>各平台说明</summary><ul><li><a href="../platform/intro.html">各平台说明</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html">Windows</a></li><li><a href="../platform/windows/installing.html">安装与升级</a></li><li><a href="../platform/windows/installation-issues.html">安装问题</a></li><li><a href="../platform/windows/startup-issues.html">启动问题</a></li><li><a href="../platform/windows/display-issues.html">显示问题</a></li><li><a href="../platform/windows/copy-and-paste.html">复制和粘贴问题</a></li><li><a href="../platform/windows/text-size.html">文字大小</a></li><li><a href="../platform/windows/permission-problems.html">权限问题</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="../platform/mac/intro.html">macOS</a></li><li><a href="../platform/mac/installing.html">安装与升级</a></li><li><a href="../platform/mac/display-issues.html">显示问题</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html">Linux</a></li><li><a href="../platform/linux/installing.html">安装与升级</a></li><li><a href="../platform/linux/missing-libraries.html">缺少库</a></li><li><a href="../platform/linux/display-issues.html">显示问题</a></li><li><a href="../platform/linux/blank-window.html">主窗口空白</a></li><li><a href="../platform/linux/distro-packages.html">Linux 发行版软件包</a></li><li><a href="../platform/linux/gtk-theme.html">GTK 主题不正确</a></li><li><a href="../platform/linux/wayland.html">Wayland</a></li><li><a href="../platform/linux/input-methods.html">输入法</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">获取帮助</a></li><li><a href="../studying.html">学习</a></li><li><a href="../editing.html">添加/编辑</a></li><li class="group"><details open><summary>内容模板</summary><ul><li><a href="intro.html">内容模板</a></li><li><a href="fields.html" aria-current="page" class="current">字段替换</a></li><li><a href="generation.html">卡片生成</a></li><li><a href="styling.html">样式与 HTML</a></li><li><a href="errors.html">检查与错误</a></li></ul></details></li><li><a href="../preferences.html">设置</a></li><li><a href="../deck-options.html">牌组选项</a></li><li><a href="../syncing.html">与 AnkiWeb 同步</a></li><li><a href="../profiles.html">账户</a></li><li><a href="../browsing.html">浏览</a></li><li><a href="../filtered-decks.html">筛选牌组</a></li><li><a href="../searching.html">搜索</a></li><li class="group"><details><summary>导入</summary><ul><li><a href="../importing/intro.html">导入</a></li><li><a href="../importing/text-files.html">文本文件</a></li><li><a href="../importing/packaged-decks.html">打包的牌组</a></li></ul></details></li><li><a href="../exporting.html">导出</a></li><li><a href="../backups.html">备份</a></li><li><a href="../files.html">管理文件</a></li><li><a href="../stats.html">统计数据</a></li><li><a href="../media.html">媒体</a></li><li><a href="../math.html">数学与符号</a></li><li><a href="../leeches.html">记忆难点</a></li><li><a href="../addons.html">插件</a></li><li><a href="../troubleshooting.html">故障排除</a></li><li><a href="../sync-server.html">同步服务器</a></li><li><a href="../misc.html">杂项</a></li><li><a href="../contrib.html">参与贡献</a></li><li><a href="../resources.html">资源</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">简介</a></li><li><a href="../../ankimobile/support.html">支持</a></li><li><a href="../../ankimobile/interface-language.html">用户界面语言</a></li><li><a href="../../ankimobile/syncing.html">云同步</a></li><li><a href="../../ankimobile/shared-decks.html">共享牌组</a></li><li><a href="../../ankimobile/deck-list.html">牌组列表</a></li><li><a href="../../ankimobile/study-screen.html">学习界面</a></li><li><a href="../../ankimobile/study-tools.html">学习工具</a></li><li><a href="../../ankimobile/editing.html">添加与编辑</a></li><li><a href="../../ankimobile/preferences.html">设置</a></li><li><a href="../../ankimobile/collection-transfer.html">集合传输</a></li><li><a href="../../ankimobile/tts.html">文字转语音</a></li><li><a href="../../ankimobile/mathjax.html">MathJax</a></li><li><a href="../../ankimobile/custom-fonts.html">自定义字体</a></li><li><a href="../../ankimobile/night-mode.html">夜间模式样式</a></li><li><a href="../../ankimobile/url-schemes.html">URL 协议</a></li><li><a href="../../ankimobile/reinstalling.html">在多台设备上安装 AnkiMobile</a></li><li><a href="../../ankimobile/beta-testing.html">AnkiMobile 测试版</a></li><li><a href="../../ankimobile/more.html">更多功能</a></li></ul></details><details class="tab"><summary class="tab-title">常见问题</summary><ul><li><a href="../../faqs/intro.html">简介</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">恢复自动备份（找回丢失的数据）</a></li><li class="group"><details><summary>卡片与笔记</summary><ul><li><a href="../../faqs/linking-cards-together.html">可以把卡片关联在一起吗？</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">可以逐步显示卡片的各个部分吗？</a></li><li><a href="../../faqs/card-template-has-a-problem.html">内容模板存在问题</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">卡片被翻转 / 出现两次</a></li><li><a href="../../faqs/characters-are-cut-off.html">字符显示不全</a></li><li><a href="../../faqs/customizing-mathjax.html">自定义 MathJax</a></li><li><a href="../../faqs/errors-when-recording.html">录音时出错</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">卡片上出现多余的字符</a></li><li><a href="../../faqs/multiple-choice-questions.html">选择题</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">未在此卡片上找到填空</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">打印集合中的卡片</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">删除重复的笔记模板</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「由于笔记模板在首次导入笔记后已被修改，同时『合并笔记模板』未被启用，因此笔记未能被更新。」</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">声音/图片媒体文件不见了！</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">将一个字段拆分为多个字段</a></li><li><a href="../../faqs/text-to-speech-support.html">文字转语音支持</a></li><li><a href="../../faqs/sticky-fields.html">添加新卡片时，有些字段没有清空！</a></li></ul></details></li><li class="group"><details><summary>牌组</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">我想要的牌组从 AnkiWeb 上消失了</a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共享牌组不显示图片/不播放音频</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">卡片被放进了「系统默认」牌组</a></li><li><a href="../../faqs/hiding-decks.html">隐藏牌组</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">如何与他人合作制作牌组？</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">如何在牌组之间移动卡片？</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">合并/整合两个牌组</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">共享牌组中的 Javascript 无法正常工作</a></li><li><a href="../../faqs/timestamps-in-the-future.html">导入/导出因时间戳为未来日期而失败</a></li></ul></details></li><li class="group"><details><summary>排程</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html">Anki 没有显示我的全部卡片！</a></li><li><a href="../../faqs/study-in-a-particular-order.html">可以按特定顺序学习卡片吗？</a></li><li><a href="../../faqs/due-times-after-a-break.html">中断学习后的到期时间</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">同一张卡片出现了多余的副本</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">「困难」/「良好」的间隔比「良好」/「简单」更长</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">我要去度假，可以暂停排程吗？</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">初学间隔被跳过或重复</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">重置牌组中的学习进度</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">使用 Anki 备考大型考试的设置</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">Anki 2.1 排程算法</a></li><li><a href="../../faqs/the-2021-scheduler.html">Anki V3 排程算法</a></li><li><a href="../../faqs/timezone-handling-changes.html">时区处理方式的变更</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">Anki 使用的是哪种间隔重复算法？</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">关于 FSRS 的常见问题</a></li></ul></details></li><li class="group"><details><summary>同步与 AnkiWeb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">AnkiWeb 账号删除</a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb 对文件大小有限制吗？</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">可以只同步部分牌组吗？</a></li><li><a href="../../faqs/email-verification.html">电子邮件验证</a></li><li><a href="../../faqs/emails-not-being-received.html">收不到邮件</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">同步时出现「发生网络错误。」</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">媒体文件的同步可能需要一些时间</a></li><li><a href="../../faqs/outlook-silently-discards-email.html">Outlook.com 会悄无声息地丢弃邮件</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">同步多个账户</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同步时出现「连接超时，请更换网络后重试。」错误</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">声音/图片在 AnkiWeb 或移动端上无法显示</a></li></ul></details></li><li class="group"><details><summary>Anki 电脑版</summary><ul><li><a href="../../faqs/shortcut-not-working.html">某个快捷键不起作用</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki 必须能够连接到本地端口</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">Anki 提示我的时钟不正确</a></li><li><a href="../../faqs/changing-the-font.html">更改字体</a></li><li><a href="../../faqs/changing-the-interface-language.html">更改界面语言</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">我的杀毒软件说 Anki 感染了病毒！</a></li><li><a href="../../faqs/running-from-python.html">通过 Python 运行</a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">截图在 Retina 显示屏上又大又模糊</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">申请 AnkiMobile 退款</a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">获取 AnkiMobile 的崩溃日志</a></li></ul></details></li><li class="group"><details><summary>其他应用</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid 有单独的支持网站</a></li><li><a href="../../faqs/anki-knockoffs.html">Anki 仿冒应用</a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">此处不提供 AnkiUniversal 支持</a></li><li><a href="../../faqs/we-do-not-make-robots.html">我们不生产机器人</a></li></ul></details></li><li class="group"><details><summary>其他</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">Anki 2.0 的支持已终止</a></li><li><a href="../../faqs/anki-2.0-add-ons.html">Anki 2.0 插件</a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">可以在公司或学校中使用 Anki 吗？</a></li><li><a href="../../faqs/how-can-i-donate.html">如何捐赠？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">关于本站翻译</a></div></nav>
+<main>
+<article>
+<h1>字段替换</h1>
+
+<div class="callout callout-info" role="note"><p>本页面是由 Claude 根据 Anki 文档的<a href="https://docs.ankiweb.net/manual/templates/fields" rel="noopener">英文原文</a>制作的非官方 AI 翻译（英文版本 db1458ced9）。本翻译与 Ankitects 无关。许可协议：<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../../about.html">关于本站翻译及报告错误</a>。</p>
+</div>
+<h2 id="basic-replacements">基本替换<a class="anchor" href="#basic-replacements" aria-hidden="true">#</a></h2>
+<p>最简单的内容模板大致如下：</p>
+<pre><code class="language-text">    {{正面}}</code></pre>
+<div class="callout callout-note" role="note"><p>这些示例中的字段名称（如「正面」「背面」和「文字」）是 Anki 以中文创建内置笔记模板时给字段起的。如果笔记模板是在 Anki 设为其他语言时创建的（例如较早的集合或共享牌组里的），字段名称就可能不同，比如英文的 Front 和 Back。请使用您的笔记模板中显示的字段名称。</p>
+</div>
+<p>当您把文本放在花括号中时，Anki 会查找与之同名的字段，并用这个字段的实际内容替换这段文本。</p>
+<p>字段名称区分大小写。如果字段名为 <code>Front</code>，写成 <code>{{front}}</code> 就无法正常生效。</p>
+<p>内容模板里不是只能放字段，还可以加入任意文本。例如，如果您在学习各国首都，并创建了一个带有「国家」字段的笔记模板，就可以把正面内容模板写成这样：</p>
+<pre><code class="language-text">    {{国家}}的首都是哪里？</code></pre>
+<p>默认的背面内容模板大致如下：</p>
+<pre><code class="language-text">    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{背面}}</code></pre>
+<p>这表示：「先显示正面的文本，接着是一条分隔线，最后是『背面』字段」。</p>
+<p>「id=answer」这部分告诉 Anki 问题和答案之间的分隔线在哪里。这样，当您在较长的卡片上按下<strong>显示答案</strong>时，Anki 就能自动滚动到答案开始的位置（在屏幕较小的移动设备上尤其有用）。如果您不想在答案的开头显示一条水平线，可以改用其他 HTML 元素，例如段落或 div。</p>
+<h2 id="newlines">换行<a class="anchor" href="#newlines" aria-hidden="true">#</a></h2>
+<p>内容模板和网页一样，要用特殊命令才能换行。例如，如果您在内容模板中写了以下内容：</p>
+<pre><code class="language-text">    一
+    二</code></pre>
+<p>在预览中，您实际看到的会是：</p>
+<pre><code class="language-text">    一 二</code></pre>
+<p>要换行，您需要在行尾加上 &lt;br&gt; 代码，像这样：</p>
+<pre><code class="language-text">    一&lt;br&gt;
+    二</code></pre>
+<p>br 代码是「(line) br(eak)」（换行）的缩写。</p>
+<p>字段也是如此。如果您想显示两个字段，每行一个，可以这样写：</p>
+<pre><code class="language-text">    {{Field 1}}&lt;br&gt;
+    {{Field 2}}</code></pre>
+<h2 id="text-to-speech-for-individual-fields">单个字段的文字转语音<a class="anchor" href="#text-to-speech-for-individual-fields" aria-hidden="true">#</a></h2>
+<p>此功能需要 Anki 2.1.20、AnkiMobile 2.0.56 或 AnkiDroid 2.17。</p>
+<p>要让 Anki 用美式英语语音朗读「正面」字段，可以在内容模板中加入以下内容：</p>
+<pre><code class="language-text">    {{tts en_US:正面}}</code></pre>
+<p>在 Windows、macOS 和 iOS 上，Anki 会使用操作系统的内置语音。</p>
+<p>在 Linux 上，Anki 没有附带 TTS 引擎。安装 TTS 插件之前，带有 <code>{{tts}}</code> 标签的卡片会显示 <code>no players found for TTSTag(...)</code>。很多情况下，作为示例提供的 <a href="https://ankiweb.net/shared/info/391644525" rel="noopener">gTTS text to speech support</a>（英文） 插件就够用了：</p>
+<ol>
+<li><strong>工具 → 插件 → 获取插件…</strong></li>
+<li>粘贴 <code>391644525</code>，然后点击「确定」。</li>
+<li>重启 Anki。</li>
+</ol>
+<p>安装插件后，请重启 Anki。之后，就可以在 TTS 标签中使用该插件支持的语言了。</p>
+<p>要查看所有可用语言/语音的列表，请在内容模板中加入以下内容：</p>
+<pre><code class="language-text">    {{tts-voices:}}</code></pre>
+<p>如果您选择的语言有多个语音，可以把想用的语音写成一个列表，Anki 会选择其中第一个可用的。例如：</p>
+<pre><code class="language-text">    {{tts ja_JP voices=Apple_Otoya,Microsoft_Haruka:Field}}</code></pre>
+<p>这样，在 Apple 设备上会使用 Otoya，在 Windows 电脑上会使用 Haruka。</p>
+<p>某些 TTS 实现还支持指定语速：</p>
+<pre><code class="language-text">    {{tts fr_FR speed=0.8:SomeField}}</code></pre>
+<p>语速和语音都可以省略，但必须指定语言。</p>
+<p>在 Mac 上，您可以自定义可用的语音：</p>
+<ul>
+<li>打开「系统设置」（旧版 macOS 为「系统偏好设置」）。 </li>
+<li>点击「无障碍」（旧版 macOS 为「辅助功能」）。</li>
+<li>点击「阅读与朗读」（旧版 macOS 为「朗读内容」）。 </li>
+<li>点击「系统声音」旁边的「信息」按钮（旧版 macOS 则从「系统声音」菜单中选择「管理声音」或「自定」）。 </li>
+</ul>
+<p>有些语音会比其他的好听，所以请多试几个，选出您喜欢的。请注意，Siri 语音只能在 Apple 自家的应用中使用。安装新语音后，需要重启 Anki 才能使用。</p>
+<p>在 Windows 上，有些语音（如 Cortana）无法选择，因为 Microsoft 没有向其他应用程序开放这些语音。</p>
+<p>在填空题笔记模板中，可以使用 <code>cloze-only</code> 过滤器让 Anki 只朗读被挖空的部分，写法如下：</p>
+<pre><code class="language-text">    {{tts en_US:cloze-only:文字}}</code></pre>
+<p>支持 cloze-only 过滤器的版本：Anki 2.1.29 及以上、AnkiMobile 2.0.65 及以上、AnkiDroid 2.17 及以上。</p>
+<h2 id="text-to-speech-for-multiple-fields-and-static-text">多个字段和静态文本的文字转语音<a class="anchor" href="#text-to-speech-for-multiple-fields-and-static-text" aria-hidden="true">#</a></h2>
+<p>此功能需要 Anki 2.1.50+、AnkiMobile 2.0.84+ 或 AnkiDroid 2.17+。</p>
+<p>如果您希望 TTS 朗读多个字段或内容模板中包含的静态文本，可以使用以下写法：</p>
+<pre><code>[anki:tts lang=zh_CN] 这段文本应当被朗读。这里是 {{Field1}} 和 {{Field2}}[/anki:tts]
+
+这是内容模板上的其他文本。它位于标签之外，所以不应被朗读。</code></pre>
+<h2 id="special-fields">特殊字段<a class="anchor" href="#special-fields" aria-hidden="true">#</a></h2>
+<p>您可以在内容模板中加入一些特殊字段：</p>
+<pre><code class="language-text">    笔记的标签：{{Tags}}
+
+    笔记模板：{{Type}}
+
+    卡片所在的牌组：{{Deck}}
+
+    卡片所在的子牌组：{{Subdeck}}
+
+    卡片的旗标：{{CardFlag}}
+
+    卡片模板（「卡片 1」等）：{{Card}}
+
+    正面内容模板的内容
+    （仅在背面内容模板中有效）：{{FrontSide}}</code></pre>
+<p>FrontSide 不会自动播放卡片正面上的任何音频。如果您希望卡片的正面和背面都自动播放同一段音频，需要手动将音频字段也加入背面。</p>
+<p>与其他字段一样，特殊字段的名称也区分大小写——例如，您必须使用 <code>{{Tags}}</code>，而不是 <code>{{tags}}</code>。</p>
+<h2 id="hint-fields">提示字段<a class="anchor" href="#hint-fields" aria-hidden="true">#</a></h2>
+<p>您可以在卡片的正面或背面添加一个默认隐藏的字段，只有在您主动打开时才会显示。我们称之为<em>提示字段</em>。在添加提示之前，请记住：您在 Anki 中把问题变得越容易回答，在现实生活中遇到这个问题时就越不容易记起来。在继续之前，请先阅读 <a href="https://super-memory.com/articles/20rules.htm" rel="noopener">https://super-memory.com/articles/20rules.htm</a>（英文） 上关于「最小信息原则」的内容。</p>
+<p>首先，如果您还没有用来存放提示的字段，需要先添加一个。如果您不确定该怎么做，请参阅<a href="../editing.html#customizing-fields">自定义字段</a>一节。</p>
+<p>假设您已经创建了一个名为 MyField 的字段，在内容模板中加入以下内容，就能把它放在卡片上并默认隐藏：</p>
+<pre><code class="language-text">    {{hint:MyField}}</code></pre>
+<p>这会显示一个标有该字段名称（此处为「MyField」）的链接；点击它后，该字段的内容就会显示在卡片上。（如果 MyField 为空，则不会显示任何内容。） </p>
+<p>如果您在问题面显示了提示，然后再显示答案，提示会被重新隐藏。如果您希望在显示答案时提示始终可见，需要从背面内容模板中删除 <code>{{FrontSide}}</code>，然后手动加入您希望显示的字段。</p>
+<p>目前无法对音频使用提示字段——无论您是否点击了提示链接，音频都会播放。</p>
+<p>如果您想自定义外观或行为，需要自己实现提示字段。我们无法为此提供任何支持，但您可以参考下面的代码：</p>
+<pre><code class="language-text">    {{#背面}}
+    &lt;a class=hint href=&quot;#&quot;
+    onclick=&quot;this.style.display='none';document.getElementById('hint4753594160').style.display='inline-block';return false;&quot;&gt;
+    显示背面&lt;/a&gt;&lt;div id=&quot;hint4753594160&quot; class=hint style=&quot;display: none&quot;&gt;{{背面}}&lt;/div&gt;
+    {{/背面}}</code></pre>
+<h2 id="dictionary-links">词典链接<a class="anchor" href="#dictionary-links" aria-hidden="true">#</a></h2>
+<p>您还可以使用字段替换来创建词典链接。假设您在学习一门语言，而您常用的在线词典可以用类似下面的网址来搜索：</p>
+<pre><code class="language-text">    http://example.com/search?q=myword</code></pre>
+<p>您可以在内容模板中这样写，来添加一个自动生成的链接：</p>
+<pre><code class="language-text">    {{词语}}
+
+    &lt;a href=&quot;http://example.com/search?q={{词语}}&quot;&gt;在词典中查询&lt;/a&gt;</code></pre>
+<p>有了上面的内容模板，您就可以在复习时点击链接，搜索每条笔记的「词语」字段内容。不过有一点需要注意，请参阅下一节。</p>
+<h2 id="html-stripping">去除 HTML<a class="anchor" href="#html-stripping" aria-hidden="true">#</a></h2>
+<p>与内容模板一样，字段也以 HTML 形式存储。在上面的词典链接示例中，如果「词语」字段中的「myword」一词没有任何格式，那么 HTML 也是一样的：「myword」。但如果您在字段中使用了格式，就会包含额外的 HTML。例如，如果「myword」被设为粗体，实际的 HTML 会是「&lt;b&gt;myword&lt;/b&gt;」。</p>
+<p>这可能会给词典链接之类的东西带来问题。在上面的例子中，词典链接最终会变成：</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q=&lt;b&gt;myword&lt;/b&gt;&quot;&gt;在词典中查询&lt;/a&gt;</code></pre>
+<p>链接里多出的字符多半会让词典网站无法识别，结果很可能什么也搜不到。</p>
+<p>为此，Anki 可以在替换字段时去除格式。如果您在字段名称前加上 text:，Anki 就不会包含任何格式。因此，词典链接应写成下面这样，即使文本带有格式也能正常使用：</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q={{text:词语}}&quot;&gt;在词典中查询&lt;/a&gt;</code></pre>
+<h2 id="right-to-left-text">从右到左的文本<a class="anchor" href="#right-to-left-text" aria-hidden="true">#</a></h2>
+<p>如果您使用的是从右向左阅读的语言，需要像这样调整内容模板：</p>
+<pre><code class="language-text">    &lt;div dir=rtl&gt;{{FieldThatHasRTLTextInIt}}&lt;/div&gt;</code></pre>
+<h2 id="ruby-characters">注音标记<a class="anchor" href="#ruby-characters" aria-hidden="true">#</a></h2>
+<p>有些语言常常在文字上方加注，用来显示字符的读音。这些注释称为<a href="https://en.wikipedia.org/wiki/Ruby_character" rel="noopener">注音标记（ruby）</a>（英文）。在日语中，它们被称为<a href="https://en.wikipedia.org/wiki/Furigana" rel="noopener">振假名（furigana）</a>（英文）。</p>
+<p>在 Anki 中，您可以使用以下语法来显示注音标记：</p>
+<pre><code class="language-text">    Text[Ruby]</code></pre>
+<p>假设上面的文本写在 MyField 中。默认情况下，如果您只是使用 <code>{{Myfield}}</code>，字段会按原样显示。要将注音标记正确地放在文字上方，请在内容模板中使用 <code>furigana</code> 过滤器，像这样：</p>
+<pre><code class="language-text">    {{furigana:MyField}}</code></pre>
+<p>下面是一些示例：</p>
+<div class="table-wrap"><table><thead><tr><th>原始文本</th><th>显示效果</th></tr></thead><tbody><tr><td><code>Text[Ruby]</code></td><td><ruby><rb>Text</rb><rt>Ruby</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>世[よ]の 中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby>の<ruby><rb>中</rb><rt>なか</rt></ruby></td></tr>
+<tr><td><code>世[よ]の中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby><ruby><rb>の中</rb><rt>なか</rt></ruby> <em>（错误！）</em></td></tr></tbody></table></div>
+<p>请注意，第三个示例在「中」字前面有一个空格。这是为了指明注音只作用于这个字符。如果没有空格，注音就会错放到「の」字上方，如第四个示例所示。</p>
+<h3 id="additional-ruby-character-filters">其他注音过滤器<a class="anchor" href="#additional-ruby-character-filters" aria-hidden="true">#</a></h3>
+<p>除了 <code>furigana</code> 过滤器外，您还可以使用 <code>kana</code> 和 <code>kanji</code> 过滤器，只显示注音文本的某些部分。<code>kana</code> 过滤器只显示注音，而 <code>kanji</code> 过滤器则会完全去除注音。</p>
+<div class="table-wrap"><table><thead><tr><th>原始文本</th><th>字段过滤器</th><th>显示效果</th></tr></thead><tbody><tr><td><code>日本語[にほんご]</code></td><td><code>{{furigana:MyField}}</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kana:MyField}}</code></td><td>にほんご</td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kanji:MyField}}</code></td><td>日本語</td></tr></tbody></table></div>
+<p>这些名称同样借用自日语。<a href="https://en.wikipedia.org/wiki/Kana" rel="noopener">假名（kana）</a>（英文）指用来描述单词读音的表音系统，而<a href="https://en.wikipedia.org/wiki/Kanji" rel="noopener">汉字（kanji）</a>（英文）指日语中使用的汉字。</p>
+<h2 id="media--latex">媒体与 LaTeX<a class="anchor" href="#media--latex" aria-hidden="true">#</a></h2>
+<p>Anki 不会扫描内容模板中的媒体引用，因为这样做很慢。这会影响在内容模板中加入媒体的方式。</p>
+<h3 id="static-soundsimages">静态声音/图片<a class="anchor" href="#static-soundsimages" aria-hidden="true">#</a></h3>
+<p>如果您想在所有卡片上放同一张图片或同一段声音（例如每张卡片顶部的公司标志），步骤如下：</p>
+<ol>
+<li>将文件重命名，使其以下划线开头，例如「_logo.jpg」。下划线告诉 Anki 该文件由内容模板使用，在分享牌组时应将其一并导出。</li>
+<li>在正面或背面内容模板中加入对该媒体的引用，例如：</li>
+</ol>
+<pre><code class="language-text">    &lt;img src=&quot;_logo.jpg&quot;&gt;</code></pre>
+<h3 id="field-references">字段引用<a class="anchor" href="#field-references" aria-hidden="true">#</a></h3>
+<p>媒体引用中不支持使用字段。这类引用在复习时可能显示，也可能不显示，而且在检查未使用的媒体文件、导入/导出等操作中都会失效。以下示例都无法正常工作：</p>
+<pre><code class="language-text">    &lt;img src=&quot;{{词语}}.jpg&quot;&gt;
+
+    [sound:{{单词}}]
+
+    [latex]{{Field 1}}[/latex]</code></pre>
+<p>您应当把媒体引用放在字段中。更多信息请参阅<a href="../importing/text-files.html#importing-media">导入媒体文件</a>一节。</p>
+<h2 id="checking-your-answer">检查答案<a class="anchor" href="#checking-your-answer" aria-hidden="true">#</a></h2>
+<p>您可以在 YouTube 上观看<a href="http://www.youtube.com/watch?v=5tYObQ3ocrw&amp;yt:cc=on" rel="noopener">关于此功能的视频</a>（英文）。</p>
+<p>检查答案最简单的方法，是点击添加卡片界面左上角的「问答题」，然后选择「问答题（输入答案）」。</p>
+<p>如果您下载了共享牌组，想在学习时输入答案，可以修改其内容模板。假如原来的内容模板是这样的：</p>
+<pre><code class="language-text">    {{母语单词}}
+
+    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{外语单词}}</code></pre>
+<p>要输入外语单词并检查是否正确，您需要将正面内容模板编辑成这样：</p>
+<pre><code class="language-text">    {{母语单词}}
+    {{type:外语单词}}</code></pre>
+<p>这里，我们在要比较的字段前面加上了 <code>type:</code>。由于 FrontSide 位于卡片背面，输入答案框也会出现在背面。</p>
+<p>复习时，Anki 会显示一个文本框，您可以在其中输入答案；按下 <kbd>Enter</kbd> 或显示答案后，Anki 会告诉您哪些部分答对了，哪些部分答错了。文本框的字体大小就是您为该字段设置的大小（在编辑时通过「字段」按钮设置）。</p>
+<p>请注意，输入答案框不会出现在预览对话框或 AnkiWeb 中。</p>
+<p>此功能不会改变回答卡片的方式，因此仍然需要您自己判断记得好不好。</p>
+<p>一张卡片上只能有一处输入答案比较。如果多次加入上面的内容，就无法正常使用。这项功能也只支持单行文本，因此不适合用来与包含多行内容的字段进行比较。</p>
+<p>Anki 在答案比较中使用等宽字体，以便让「您输入的」和「正确的」部分对齐。如果您希望覆盖答案比较所用的字体，可以在「样式」部分的末尾加入以下内容：</p>
+<pre><code class="language-text">    code#typeans { font-family: &quot;myfontname&quot;; }</code></pre>
+<p>这会影响答案比较所用的以下 HTML：</p>
+<pre><code class="language-text">    &lt;code id=typeans&gt;...&lt;/code&gt;</code></pre>
+<p>高级用户可以使用 CSS 类「typeGood」「typeBad」和「typeMissed」来覆盖默认的输入答案颜色。AnkiMobile 支持「typeGood」和「typeBad」，但不支持「typeMissed」。</p>
+<p>如果您想自定义输入框的大小，又不想在「字段」对话框中更改字体，可以使用 <code>!important</code> 覆盖默认的内联样式，像这样：</p>
+<pre><code class="language-python">    #typeans { font-size: 50px !important; }</code></pre>
+<p>填空卡片也可以输入答案。为此，请在正面和背面内容模板中都加入 <code>{{type:cloze:文字}}</code>，使背面看起来类似这样：</p>
+<pre><code class="language-text">    {{cloze:文字}}
+    {{type:cloze:文字}}
+    {{背面额外}}
+</code></pre>
+<p>如果有多个被挖空的部分，您可以在文本框中用逗号分隔各个答案。</p>
+<h3 id="ignoring-diacritics">忽略变音符号<a class="anchor" href="#ignoring-diacritics" aria-hidden="true">#</a></h3>
+<p>如果您希望 Anki 在比较答案时忽略重音符号，可以在字段中使用 <code>type:nc</code>。</p>
+<pre><code class="language-text">    {{type:nc:正面}}</code></pre>
+<p>这样可以确保 Anki 不会把重音上的差异标记为错误。例如，<code>بطيخ</code> 会被视为与 <code>بَطِّيخ</code> 相同，<code>elite</code> 会被视为与 <code>élite</code> 相同。</p>
+<h3 id="ignoring-capitalization">忽略大小写<a class="anchor" href="#ignoring-capitalization" aria-hidden="true">#</a></h3>
+<p>如果您考察的不是大小写，可以使用 <code>type:ci</code> 让比较不区分大小写。</p>
+<pre><code class="language-text">{{type:ci:正面}}</code></pre>
+<p>这样，当字段内容为 <code>Paris</code> 时，输入 <code>paris</code> 不会被标记为错误。正确答案仍会以其原本的大小写形式显示。</p>
+<p>这些修饰符可以按任意顺序组合使用，从而同时忽略重音和大小写：</p>
+<pre><code class="language-text">{{type:nc:ci:正面}}</code></pre>
+<p>它们也可以与 <code>cloze</code> 组合使用，例如 <code>{{type:cloze:ci:文字}}</code>。</p>
+
+</article>
+<div class="pager"><a class="prev" href="intro.html">← 内容模板</a><a class="next" href="generation.html">卡片生成 →</a></div>
+</main>
+<nav class="toc" aria-label="本页内容"><div class="toc-title">本页内容</div><ul><li class="d2"><a href="#basic-replacements">基本替换</a></li><li class="d2"><a href="#newlines">换行</a></li><li class="d2"><a href="#text-to-speech-for-individual-fields">单个字段的文字转语音</a></li><li class="d2"><a href="#text-to-speech-for-multiple-fields-and-static-text">多个字段和静态文本的文字转语音</a></li><li class="d2"><a href="#special-fields">特殊字段</a></li><li class="d2"><a href="#hint-fields">提示字段</a></li><li class="d2"><a href="#dictionary-links">词典链接</a></li><li class="d2"><a href="#html-stripping">去除 HTML</a></li><li class="d2"><a href="#right-to-left-text">从右到左的文本</a></li><li class="d2"><a href="#ruby-characters">注音标记</a></li><li class="d3"><a href="#additional-ruby-character-filters">其他注音过滤器</a></li><li class="d2"><a href="#media--latex">媒体与 LaTeX</a></li><li class="d3"><a href="#static-soundsimages">静态声音/图片</a></li><li class="d3"><a href="#field-references">字段引用</a></li><li class="d2"><a href="#checking-your-answer">检查答案</a></li><li class="d3"><a href="#ignoring-diacritics">忽略变音符号</a></li><li class="d3"><a href="#ignoring-capitalization">忽略大小写</a></li></ul></nav>
+</div>
+</body>
+</html>

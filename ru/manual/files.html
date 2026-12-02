@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Управление файлами и коллекцией · Неофициальная документация Anki в переводе ИИ</title>
+<meta name="description" content="Управление файлами">
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/files.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/files">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/files.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/files.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/files.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/files.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/files.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/files.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/files.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/files.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/files.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/files.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/files.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/files.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/files">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ru" data-stem="1" data-root="../../" data-noresults="Ничего не найдено" data-unmark="Искомые слова. Щёлкните по любому из них или нажмите Esc, чтобы убрать выделение">
+<header class="top">
+<button class="menu" aria-label="Меню" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Меню">☰</a></noscript>
+<a class="brand" href="../index.html">Неофициальная документация Anki в переводе ИИ</a>
+<div class="search"><input type="search" placeholder="Поиск" aria-label="Поиск" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Язык" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/files.html" data-lang="en" data-same>English</option><option value="../../ja/manual/files.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/files.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="files.html" data-lang="ru" data-same selected>Русский</option><option value="../../zh-Hans/manual/files.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/files.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/files.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/files.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/files.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/files.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/files.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/files.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/files.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Язык">Русский</summary><ul><li><a href="../../manual/files.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/files.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/files.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="files.html" hreflang="ru" lang="ru" aria-current="true">Русский</a></li><li><a href="../../zh-Hans/manual/files.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/files.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/files.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/files.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/files.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/files.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/files.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/files.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/files.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Официальная документация Anki (англ.)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Меню"><details class="tab" open><summary class="tab-title">Руководство по Anki для компьютера</summary><ul><li><a href="intro.html">Введение</a></li><li><a href="getting-started.html">Начало работы</a></li><li><a href="background.html">Теоретические основы</a></li><li class="group"><details><summary>Особенности платформ</summary><ul><li><a href="platform/intro.html">Особенности платформ</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Установка и обновление</a></li><li><a href="platform/windows/installation-issues.html">Проблемы при установке</a></li><li><a href="platform/windows/startup-issues.html">Проблемы при запуске</a></li><li><a href="platform/windows/display-issues.html">Проблемы с отображением</a></li><li><a href="platform/windows/copy-and-paste.html">Проблемы с копированием и вставкой</a></li><li><a href="platform/windows/text-size.html">Размер текста</a></li><li><a href="platform/windows/permission-problems.html">Проблемы с правами доступа</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Установка и обновление</a></li><li><a href="platform/mac/display-issues.html">Проблемы с отображением</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Установка и обновление</a></li><li><a href="platform/linux/missing-libraries.html">Отсутствующие библиотеки</a></li><li><a href="platform/linux/display-issues.html">Проблемы с отображением</a></li><li><a href="platform/linux/blank-window.html">Пустое главное окно</a></li><li><a href="platform/linux/distro-packages.html">Пакеты дистрибутивов Linux</a></li><li><a href="platform/linux/gtk-theme.html">Неправильная тема GTK</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Способы ввода</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Получение помощи</a></li><li><a href="studying.html">Изучение</a></li><li><a href="editing.html">Добавление и редактирование</a></li><li class="group"><details><summary>Шаблоны карточек</summary><ul><li><a href="templates/intro.html">Шаблоны карточек</a></li><li><a href="templates/fields.html">Замена полей</a></li><li><a href="templates/generation.html">Создание карточек</a></li><li><a href="templates/styling.html">Стили и HTML</a></li><li><a href="templates/errors.html">Проверки и ошибки</a></li></ul></details></li><li><a href="preferences.html">Настройки</a></li><li><a href="deck-options.html">Параметры колоды</a></li><li><a href="syncing.html">Синхронизация с AnkiWeb</a></li><li><a href="profiles.html">Профили</a></li><li><a href="browsing.html">Просмотр</a></li><li><a href="filtered-decks.html">Фильтрованные колоды</a></li><li><a href="searching.html">Поиск</a></li><li class="group"><details><summary>Импорт</summary><ul><li><a href="importing/intro.html">Импорт</a></li><li><a href="importing/text-files.html">Текстовые файлы</a></li><li><a href="importing/packaged-decks.html">Упакованные колоды</a></li></ul></details></li><li><a href="exporting.html">Экспорт</a></li><li><a href="backups.html">Резервные копии</a></li><li><a href="files.html" aria-current="page" class="current">Управление файлами</a></li><li><a href="stats.html">Статистика</a></li><li><a href="media.html">Медиафайлы</a></li><li><a href="math.html">Математика и символы</a></li><li><a href="leeches.html">Приставучие карточки</a></li><li><a href="addons.html">Дополнения</a></li><li><a href="troubleshooting.html">Устранение неполадок</a></li><li><a href="sync-server.html">Сервер синхронизации</a></li><li><a href="misc.html">Разное</a></li><li><a href="contrib.html">Участие в проекте</a></li><li><a href="resources.html">Ресурсы</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Введение</a></li><li><a href="../ankimobile/support.html">Поддержка</a></li><li><a href="../ankimobile/interface-language.html">Язык интерфейса</a></li><li><a href="../ankimobile/syncing.html">Облачная синхронизация</a></li><li><a href="../ankimobile/shared-decks.html">Общие колоды</a></li><li><a href="../ankimobile/deck-list.html">Список колод</a></li><li><a href="../ankimobile/study-screen.html">Экран изучения</a></li><li><a href="../ankimobile/study-tools.html">Инструменты для изучения</a></li><li><a href="../ankimobile/editing.html">Добавление и редактирование</a></li><li><a href="../ankimobile/preferences.html">Настройки</a></li><li><a href="../ankimobile/collection-transfer.html">Перенос коллекции</a></li><li><a href="../ankimobile/tts.html">Озвучивание текста</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Свои шрифты</a></li><li><a href="../ankimobile/night-mode.html">Стили для тёмного режима</a></li><li><a href="../ankimobile/url-schemes.html">URL-схемы</a></li><li><a href="../ankimobile/reinstalling.html">Установка AnkiMobile на несколько устройств</a></li><li><a href="../ankimobile/beta-testing.html">Бета-тестирование AnkiMobile</a></li><li><a href="../ankimobile/more.html">Другие возможности</a></li></ul></details><details class="tab"><summary class="tab-title">Частые вопросы</summary><ul><li><a href="../faqs/intro.html">Введение</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Восстановление из автоматической резервной копии (после потери данных)</a></li><li class="group"><details><summary>Карточки и записи</summary><ul><li><a href="../faqs/linking-cards-together.html">Можно ли связывать карточки между собой?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Можно ли открывать части карточки по одной?</a></li><li><a href="../faqs/card-template-has-a-problem.html">Проблема с шаблоном карточки</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Карточки показываются в обратном направлении или появляются дважды</a></li><li><a href="../faqs/characters-are-cut-off.html">Символы обрезаются</a></li><li><a href="../faqs/customizing-mathjax.html">Настройка MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Ошибки при записи звука</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">На карточках появляются лишние символы</a></li><li><a href="../faqs/multiple-choice-questions.html">Вопросы с выбором ответа</a></li><li><a href="../faqs/no-cloze-found-on-card.html">Задание с пропусками не найдено в карточке</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Печать карточек из коллекции</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Удаление дубликатов типов записей</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">«Запись не обновлена, так как тип записи был изменен с момента первого импорта этой записи, а „Объединить типы записей“ не был включен»</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Пропали медиафайлы: звуки или изображения!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Разделение поля на несколько полей</a></li><li><a href="../faqs/text-to-speech-support.html">Поддержка озвучивания текста</a></li><li><a href="../faqs/sticky-fields.html">При добавлении новой карточки некоторые поля не очищаются!</a></li></ul></details></li><li class="group"><details><summary>Колоды</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Нужная мне колода исчезла с AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">В общей колоде не показываются изображения или не воспроизводится звук</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Карточки попадают в колоду «По умолчанию»</a></li><li><a href="../faqs/hiding-decks.html">Скрытие колод</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Как создавать колоду вместе с кем-то ещё?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">Как перемещать карточки между колодами?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Слияние/объединение двух колод</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Общие колоды с неработающим Javascript</a></li><li><a href="../faqs/timestamps-in-the-future.html">Импорт или экспорт не удаётся из-за отметок времени в будущем</a></li></ul></details></li><li class="group"><details><summary>Расписание</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki показывает мне не все карточки!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Можно ли изучать карточки в определённом порядке?</a></li><li><a href="../faqs/due-times-after-a-break.html">Сроки повторения после перерыва</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Появляются лишние копии карточки</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">Интервал «Трудно»/«Хорошо» длиннее, чем «Хорошо»/«Легко»</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Я уезжаю в отпуск. Можно ли приостановить планировщик?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Шаги изучаемых пропускаются или повторяются</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Сброс прогресса в колоде</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Настройки Anki для подготовки к большому экзамену</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Планировщик Anki 2.1</a></li><li><a href="../faqs/the-2021-scheduler.html">Планировщик V3 в Anki</a></li><li><a href="../faqs/timezone-handling-changes.html">Изменения в обработке часовых поясов</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Какой алгоритм интервального повторения использует Anki?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Частые вопросы о FSRS</a></li></ul></details></li><li class="group"><details><summary>Синхронизация и AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">Удаление учётной записи AnkiWeb</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Есть ли на AnkiWeb ограничения на размер файлов?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Можно ли синхронизировать только некоторые колоды?</a></li><li><a href="../faqs/email-verification.html">Подтверждение адреса электронной почты</a></li><li><a href="../faqs/emails-not-being-received.html">Письма не приходят</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">«Произошла сетевая ошибка.» при синхронизации</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Синхронизация медиафайлов может занять время</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com молча удаляет письма</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Синхронизация нескольких профилей</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Ошибки «Время ожидания подключения истекло.» при синхронизации</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Звуки и изображения не отображаются на AnkiWeb или в мобильных приложениях</a></li></ul></details></li><li class="group"><details><summary>Anki для компьютера</summary><ul><li><a href="../faqs/shortcut-not-working.html">Не работает сочетание клавиш</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki нужен доступ к локальному порту</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki пишет, что часы установлены неправильно</a></li><li><a href="../faqs/changing-the-font.html">Изменение шрифта</a></li><li><a href="../faqs/changing-the-interface-language.html">Изменение языка интерфейса</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">Антивирус сообщает, что Anki заражена!</a></li><li><a href="../faqs/running-from-python.html">Запуск из Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Скриншоты на дисплеях Retina слишком большие и размытые</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Запрос возврата денег за AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Получение журналов сбоев AnkiMobile</a></li></ul></details></li><li class="group"><details><summary>Другие приложения</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">У AnkiDroid есть отдельный сайт поддержки</a></li><li><a href="../faqs/anki-knockoffs.html">Подделки под Anki</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal здесь не поддерживается</a></li><li><a href="../faqs/we-do-not-make-robots.html">Мы не делаем роботов</a></li></ul></details></li><li class="group"><details><summary>Разное</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Поддержка Anki 2.0 прекращена</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Дополнения для Anki 2.0</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Можно ли использовать Anki в компании или учебном заведении?</a></li><li><a href="../faqs/how-can-i-donate.html">Как сделать пожертвование?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">О переводах</a></div></nav>
+<main>
+<article>
+<h1>Управление файлами и коллекцией</h1>
+<p class="lead">Управление файлами</p>
+<div class="callout callout-info" role="note"><p>Эта страница — неофициальный перевод <a href="https://docs.ankiweb.net/manual/files" rel="noopener">английской страницы</a> документации Anki (версия db1458ced9), выполненный ИИ Claude. Перевод не связан с Ankitects. Лицензия: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Об этих переводах и о том, как сообщить об ошибке</a>.</p>
+</div>
+<div class="callout callout-note" role="note"><p>Названия с пометкой <abbr class="en-tag" title="Название на английском">EN</abbr> даны так, как их показывает английская версия приложения. Причина в том, что либо их официальный русский перевод подтвердить не удалось (например, тексты интерфейса самого AnkiMobile не опубликованы), либо само приложение показывает их по-английски. Иногда для удобства после названия в скобках дан перевод. В вашем приложении они могут называться иначе.</p>
+</div>
+<h2 id="checking-your-collection">Проверка коллекции<a class="anchor" href="#checking-your-collection" aria-hidden="true">#</a></h2>
+<p>Время от времени полезно проверять файл коллекции на наличие проблем. Это можно сделать с помощью пункта меню «Инструменты &gt; Проверить базу данных». При проверке базы данных Anki убеждается, что файл не повреждён, перестраивает некоторые внутренние структуры и оптимизирует его.</p>
+<p>При проверке базы данных также перестраивается список меток. Когда вы удаляете отдельные колоды или карточки, Anki не обновляет список используемых меток, так как это неэффективно. Если вы хотите убрать из списка старые метки, которые больше не используются, можно, например, проверить базу данных.</p>
+<div class="callout callout-note" role="note"><p>При синхронизации удаление неиспользуемых меток не переносится на другие устройства вместе с остальной коллекцией, поэтому команду <em>Проверить базу данных</em> нужно выполнить отдельно на каждом устройстве.</p>
+</div>
+<p>Обратите внимание: раз в 2 недели Anki автоматически оптимизирует коллекцию, чтобы она работала быстро, но при этом не ищет ошибки и не перестраивает список меток.</p>
+<span id="file-locations"></span><h2 id="user-data">Данные пользователя<a class="anchor" href="#user-data" aria-hidden="true">#</a></h2>
+<p>В <strong>Windows</strong> последние версии Anki хранят файлы коллекции в папке appdata. Чтобы открыть её, запустите файловый менеджер и введите <code>%APPDATA%\Anki2</code> в адресной строке. Старые версии Anki хранили файлы в папке <code>Anki</code> внутри папки <code>Documents</code>.</p>
+<p>На компьютерах <strong>Mac</strong> последние версии Anki хранят все данные пользователя в папке <code>~/Library/Application Support/Anki2</code>. Символ <code>~</code> обозначает вашу домашнюю папку. Чтобы открыть папку Anki:</p>
+<ol>
+<li>Откройте Finder и выберите в строке меню <strong>Переход → Переход к папке</strong> или нажмите <kbd>Shift</kbd>+<kbd>Command</kbd>+<kbd>G</kbd>.</li>
+<li>Вставьте <code>~/Library/Application Support/Anki2</code> и нажмите <kbd>Return</kbd>.</li>
+<li>Откройте папку с именем вашего профиля Anki. Например, медиафайлы профиля <code>1-й пользователь</code> находятся в папке <code>Anki2/1-й пользователь/collection.media</code>.</li>
+</ol>
+<p>Этот способ работает, хотя папка Library по умолчанию скрыта. Папку Library можно открыть и через меню <strong>Переход</strong> в Finder: удерживая <kbd>Option</kbd>, выберите пункт <strong>Библиотека</strong>, а затем откройте <strong>Application Support → Anki2</strong>. В старых версиях Anki файлы находятся в папке <code>Documents/Anki</code>.</p>
+<p>В <strong>Linux</strong> последние версии Anki хранят данные пользователя в <code>~/.local/share/Anki2</code> или в <code>$XDG_DATA_HOME/Anki2</code>, если вы задали свой путь к данным. Если вы используете стороннюю сборку <strong>Flatpak</strong>, файлы будут в <code>~/.var/app/net.ankiweb.Anki/data/Anki2/</code>. Старые версии Anki хранили файлы в <code>~/Documents/Anki</code> или <code>~/Anki</code>.</p>
+<p>Настройки программы и профилей хранятся в файле <code>prefs.db</code> в папке Anki.</p>
+<p>Кроме того, для каждого профиля есть отдельная папка. В ней находятся:</p>
+<ul>
+<li>Ваши записи, колоды, карточки и прочее — в файле <code>collection.anki2</code></li>
+<li>Звуки и изображения — в папке <code>collection.media</code></li>
+<li>Папка с резервными копиями</li>
+<li>Некоторые системные файлы</li>
+</ul>
+<p>Никогда не копируйте и не перемещайте коллекцию, пока работает Anki: это может её повредить. Другие файлы в этой папке тоже не перемещайте и не изменяйте.</p>
+<h2 id="program-files">Файлы программы<a class="anchor" href="#program-files" aria-hidden="true">#</a></h2>
+<p>По умолчанию Anki устанавливается в следующие папки:</p>
+<ul>
+<li>Windows: <code>%LOCALAPPDATA%\Programs\Anki</code></li>
+<li>macOS: <code>/Applications/Anki.app</code></li>
+<li>Linux: <code>/usr/local/share/anki</code></li>
+</ul>
+<p>Anki версий с 25.07 по 25.09.4 при установке или обновлении скачивает вспомогательные файлы и помещает их в следующие папки:</p>
+<ul>
+<li>Windows: <code>%LOCALAPPDATA%\AnkiProgramFiles</code></li>
+<li>macOS: <code>~/Library/Application Support/AnkiProgramFiles</code></li>
+<li>Linux: <code>~/.local/share/AnkiProgramFiles</code></li>
+</ul>
+<p>Если удалить эту папку, программа запуска будет вести себя как при новой установке.</p>
+<p>Папка <code>AnkiProgramFiles</code> содержит все файлы, необходимые для работы Anki, кроме программы запуска. Её можно скопировать в другую папку или на другую систему и запускать Anki из нового места, открывая <code>AnkiProgramFiles/.venv/bin/anki</code> (или <code>AnkiProgramFiles\.venv\scripts\anki</code> в Windows). Если поместить её в стандартное место на новом компьютере, программа запуска тоже сможет использовать уже имеющиеся файлы — нужно только, чтобы при копировании сохранились даты их изменения.</p>
+<p>Подробнее см. ниже в разделе о флешке.</p>
+<h2 id="startup-options">Параметры запуска<a class="anchor" href="#startup-options" aria-hidden="true">#</a></h2>
+<p>Если на одном компьютере вы внесли изменения, которые испортили данные, а на другом компьютере осталась неповреждённая копия, возможно, вы захотите запустить Anki так, чтобы она не синхронизировалась при запуске: тогда можно будет выполнить одностороннюю синхронизацию, не скачивая сначала изменения. А если с Anki что-то не так, может понадобиться (или вас могут попросить) временно отключить дополнения, чтобы проверить, не в одном ли из них дело. Чтобы сделать и то и другое сразу, можно открыть Anki в безопасном режиме: для этого удерживайте клавишу <kbd>Shift</kbd> при запуске Anki. Не отпускайте <kbd>Shift</kbd>, пока на экране не появится сообщение о том, что Anki работает в безопасном режиме. Если у вас Linux и это не сработало, выполните 'anki --safemode'.</p>
+<p>При запуске можно указать другое место для папки Anki. Это функция для опытных пользователей, предназначенная в первую очередь для переносных установок; в большинстве случаев мы рекомендуем оставить папку на стандартном месте.</p>
+<p>Другая папка указывается так:</p>
+<pre><code class="language-text">    anki -b /path/to/anki/folder</code></pre>
+<ul>
+<li>Если у вас несколько профилей, можно передать -p &lt;имя&gt;, чтобы загрузить нужный профиль.</li>
+<li>Если передать несуществующее имя, например -p some-fake-name, Anki при запуске покажет окно «Профили». Если профиль не указан, загружается последний использованный профиль.</li>
+<li>Чтобы сменить язык интерфейса, используйте -l &lt;код языка ISO 639-1&gt;, например «-l ja» для японского.</li>
+</ul>
+<p>Если вы хотите, чтобы Anki всегда использовала другую папку, можно изменить ярлык Anki. В Windows щёлкните ярлык правой кнопкой мыши, выберите «Свойства», откройте вкладку «Ярлык» и добавьте «-b \path\to\data\folder» после пути к программе. Должно получиться примерно так:</p>
+<pre><code class="language-text">    &quot;C:\Program Files\Anki\anki.exe&quot; -b &quot;C:\AnkiDataFolder&quot;</code></pre>
+<p>Этот же приём можно использовать с параметром -l, чтобы легко запускать Anki на разных языках.</p>
+<p>В Windows используйте обратную косую черту (\), а не прямую (/).</p>
+<p>На Mac непросто изменить то, что происходит при щелчке по значку Anki, но из терминала программу можно запустить с другой базовой папкой:</p>
+<pre><code class="language-text">    open /Applications/Anki.app --args -b ~/myankifolder</code></pre>
+<p>Также можно задать переменную среды «ANKI_BASE». В Windows это делается так:</p>
+<pre><code class="language-text">    set &quot;ANKI_BASE=C:/path/to/AnkiDataFolder&quot;</code></pre>
+<p>В Linux и macOS — так:</p>
+<pre><code class="language-text">    export ANKI_BASE=&quot;/path/to/AnkiDataFolder&quot;</code></pre>
+<h2 id="dropbox-and-file-syncing">DropBox и синхронизация файлов<a class="anchor" href="#dropbox-and-file-syncing" aria-hidden="true">#</a></h2>
+<p>Мы не рекомендуем синхронизировать папку Anki напрямую через сторонние сервисы: если файлы синхронизируются, пока Anki с ними работает, база данных может повредиться.</p>
+<p>Если вы хотите синхронизировать только медиафайлы, можно добавить в сервисы вроде DropBox ссылки на внешние папки. Подробнее см. DropboxWiki: синхронизация папок за пределами Dropbox (archive.org).</p>
+<p>Если вы хотите синхронизировать и коллекцию, настоятельно рекомендуем написать сценарий, который копирует файлы из синхронизируемой папки в локальную, запускает Anki, а после закрытия Anki копирует файлы обратно. Так файлы никогда не будут синхронизироваться, пока они открыты.</p>
+<h2 id="network-filesystems">Сетевые файловые системы<a class="anchor" href="#network-filesystems" aria-hidden="true">#</a></h2>
+<p>Настоятельно рекомендуем хранить файлы Anki на локальном жёстком диске: сетевые файловые системы могут привести к повреждению базы данных. Если сетевая файловая система — единственный вариант, рекомендуем регулярно выполнять «Инструменты &gt; Проверить базу данных», чтобы обнаруживать повреждения.</p>
+<h2 id="running-from-a-flash-drive">Запуск с флешки<a class="anchor" href="#running-from-a-flash-drive" aria-hidden="true">#</a></h2>
+<p>В Windows Anki можно установить на USB-накопитель (флешку) и запускать как переносное приложение. В примере ниже предполагается, что USB-накопитель — это диск E; при необходимости замените букву.</p>
+<ul>
+<li>Скопируйте папку %LOCALAPPDATA%\Programs\Anki на флешку, чтобы получилась папка вроде E:\Anki.</li>
+<li><p>Создайте текстовый файл E:\anki.bat со следующим текстом:</p>
+<p>E:\anki\anki.exe -b E:\ankidata</p>
+</li>
+</ul>
+<p>Если вы не хотите, чтобы чёрное окно командной строки оставалось открытым, используйте вместо этого:</p>
+<pre><code class="language-text">    start /b E:\anki\anki.exe -b E:\ankidata</code></pre>
+<ul>
+<li>Если дважды щёлкнуть anki.bat, Anki должна запуститься с данными пользователя из E:\ankidata.</li>
+</ul>
+<p>Нужен полный путь вместе с буквой диска: если вместо него указать <code>\anki\anki.exe</code>, синхронизация перестанет работать.</p>
+<p>ВНИМАНИЕ: буква диска должна быть одинаковой на всех устройствах. Если вы настроили всё для диска E, то, например, с флешкой, подключённой как диск D, это работать не будет.</p>
+<p>ВНИМАНИЕ: синхронизация медиафайлов с AnkiWeb может не работать, если флешка отформатирована в FAT32. Чтобы медиафайлы синхронизировались правильно, отформатируйте её в NTFS.</p>
+<h3 id="anki-launcher">Программа запуска Anki<a class="anchor" href="#anki-launcher" aria-hidden="true">#</a></h3>
+<p>Эти инструкции относятся к версиям Anki с 25.07 по 25.09.4:</p>
+<ol>
+<li>Скачайте последнюю версию программы запуска Anki и установите её в другую папку — <code>E:\Anki\Launcher</code>, а не <code>E:\Anki\Launcher\Anki</code>.</li>
+<li>Когда появится окно программы запуска, закройте его, ничего не устанавливая.</li>
+<li>Поместите следующий текст в файл <code>E:\Anki\Anki.bat</code>:</li>
+</ol>
+<pre><code class="language-bat">@echo off
+echo Starting Anki...
+set USB_ROOT=%~dp0
+set ANKI_LAUNCHER_VENV_ROOT=%USB_ROOT%\AnkiProgramFiles
+set ANKI_LAUNCHER=%USB_ROOT%\Launcher\anki
+set ANKI_BASE=%USB_ROOT%\AnkiData
+start /b %ANKI_LAUNCHER%</code></pre>
+<ol start="4">
+<li>Дважды щёлкните созданный файл .bat и установите Anki как обычно.</li>
+<li>Теперь Anki можно запускать на других компьютерах двойным щелчком по файлу .bat.</li>
+</ol>
+<p>Пункт «Инструменты &gt; Upgrade/Downgrade» <abbr class="en-tag" title="Название на английском">EN</abbr> (обновление или откат версии) продолжит работать, но только когда у компьютера есть доступ к интернету.</p>
+<h2 id="backups">Резервные копии<a class="anchor" href="#backups" aria-hidden="true">#</a></h2>
+<p>См. <a href="backups.html">этот раздел</a>.</p>
+<h2 id="inaccessible-harddisk">Нет доступа к жёсткому диску<a class="anchor" href="#inaccessible-harddisk" aria-hidden="true">#</a></h2>
+<p>Если Anki не может записывать файлы в <a href="files.html#user-data">папке Anki</a>, при запуске появится сообщение, что записать данные на жёсткий диск невозможно, и программа закроется. Если вы не знаете, как исправить права доступа, попросите помочь кого-нибудь из знакомых, кто разбирается в компьютерах.</p>
+<h2 id="permissions-of-temp-folder">Права доступа к временной папке<a class="anchor" href="#permissions-of-temp-folder" aria-hidden="true">#</a></h2>
+<p>Anki хранит временные данные во временной папке системы. Если вредоносная программа или некорректно работающий антивирус изменили стандартные права доступа к этой папке, Anki не будет работать правильно.</p>
+<p>Если у вас Windows 7, ниже в общих чертах описано, как решить проблему. Это довольно сложно, поэтому, если вы не уверены, попросите помощи у того, кто разбирается в Windows.</p>
+<ol>
+<li>Нажмите кнопку «Пуск», введите %temp% (вместе со знаками процента) и нажмите <kbd>Enter</kbd>.</li>
+<li>Перейдите на уровень выше и найдите папку temp. Щёлкните её правой кнопкой мыши и выберите «Свойства».</li>
+<li>На вкладке «Безопасность» нажмите кнопку «Дополнительно».</li>
+<li>Откройте вкладку «Владелец». Если владельцем указаны не вы, нажмите кнопку, чтобы стать владельцем.</li>
+<li>На вкладке «Разрешения» убедитесь, что у вас есть полный доступ. В стандартной установке Windows 7 этот доступ на самом деле наследуется от c:\users\your-username.</li>
+</ol>
+<h2 id="corrupt-collections">Повреждённые коллекции<a class="anchor" href="#corrupt-collections" aria-hidden="true">#</a></h2>
+<p>Anki использует формат файлов, устойчивый к сбоям программы и компьютера, но коллекция всё же может повредиться, если файлы изменяются во время работы Anki, хранятся на сетевом диске или испорчены из-за ошибки в программе.</p>
+<p>Если при выполнении «Инструменты &gt; Проверить базу данных» Anki обнаружит, что файл повреждён, появится сообщение об этом. <strong>Лучше всего в этом случае восстановить данные из последней <a href="files.html#backups">автоматической резервной копии</a></strong>, но если резервная копия слишком старая, можно попробовать исправить повреждение.</p>
+<p>В Linux убедитесь, что установлен sqlite3. На Mac он уже должен быть установлен. В Windows скачайте <a href="http://www.sqlite.org/sqlite-3_6_23.zip" rel="noopener">http://www.sqlite.org/sqlite-3_6_23.zip</a>.</p>
+<p>Затем создайте резервную копию файла collection.anki2 на случай, если при выполнении следующих шагов что-то пойдёт не так.</p>
+<h3 id="linuxmacos">Linux/macOS<a class="anchor" href="#linuxmacos" aria-hidden="true">#</a></h3>
+<p>Откройте терминал, перейдите в папку, где находится коллекция, и введите:</p>
+<pre><code class="language-text">    sqlite3 collection.anki2 .dump &gt; dump.txt</code></pre>
+<p>Откройте полученный файл dump.txt в текстовом редакторе и посмотрите на последнюю строку. Если в ней написано «rollback;», замените на «commit;»</p>
+<p>Затем выполните в терминале следующее:</p>
+<pre><code class="language-text">    cat dump.txt | sqlite3 temp.file</code></pre>
+<p>Обязательно используйте temp.file — не указывайте collection.anki2 в правой части команды, иначе вы сотрёте содержимое файла. После этого переходите к последнему шагу.</p>
+<h3 id="windows">Windows<a class="anchor" href="#windows" aria-hidden="true">#</a></h3>
+<p>Скопируйте программу <code>sqlite3.exe</code> и файл коллекции на рабочий стол. Затем откройте <strong>Пуск &gt; Выполнить</strong> и введите <code>cmd.exe</code>. </p>
+<p>В новых версиях Windows командная строка может открыться не в папке рабочего стола. Если в приглашении командной строки не указана папка Desktop, введите примерно следующее, заменив «administrator» на своё имя пользователя.</p>
+<pre><code class="language-text">    cd C:\Users\Administrator\Desktop</code></pre>
+<p>Затем введите:</p>
+<pre><code class="language-text">    sqlite3 collection.anki2 .dump &gt; dump.txt</code></pre>
+<p>Откройте полученный файл dump.txt в текстовом редакторе и посмотрите на последнюю строку. Если в ней написано «rollback;», замените на «commit;»</p>
+<p>Затем выполните в терминале следующее:</p>
+<pre><code class="language-text">    type dump.txt | sqlite3 temp.file</code></pre>
+<p>Обязательно используйте temp.file — не указывайте collection.anki2 в правой части команды, иначе вы сотрёте содержимое файла. После этого переходите к последнему шагу.</p>
+<h3 id="final-step">Последний шаг<a class="anchor" href="#final-step" aria-hidden="true">#</a></h3>
+<p>Убедитесь, что не появилось сообщения об ошибке и что файл temp.file не пустой. Эта процедура заодно оптимизирует коллекцию, поэтому новый файл вполне может быть немного меньше старого.</p>
+<p>Убедившись, что файл не пустой:</p>
+<ul>
+<li>переименуйте исходный файл collection.anki2 во что-нибудь другое;</li>
+<li>переименуйте temp.file в collection.anki2;</li>
+<li>переместите collection.anki2 обратно в папку коллекции, заменив старую версию;</li>
+<li>запустите Anki и выберите «Инструменты &gt; Проверить базу данных», чтобы убедиться, что коллекция успешно восстановлена.</li>
+</ul>
+
+</article>
+<div class="pager"><a class="prev" href="backups.html">← Резервные копии</a><a class="next" href="stats.html">Статистика →</a></div>
+</main>
+<nav class="toc" aria-label="На этой странице"><div class="toc-title">На этой странице</div><ul><li class="d2"><a href="#checking-your-collection">Проверка коллекции</a></li><li class="d2"><a href="#user-data">Данные пользователя</a></li><li class="d2"><a href="#program-files">Файлы программы</a></li><li class="d2"><a href="#startup-options">Параметры запуска</a></li><li class="d2"><a href="#dropbox-and-file-syncing">DropBox и синхронизация файлов</a></li><li class="d2"><a href="#network-filesystems">Сетевые файловые системы</a></li><li class="d2"><a href="#running-from-a-flash-drive">Запуск с флешки</a></li><li class="d3"><a href="#anki-launcher">Программа запуска Anki</a></li><li class="d2"><a href="#backups">Резервные копии</a></li><li class="d2"><a href="#inaccessible-harddisk">Нет доступа к жёсткому диску</a></li><li class="d2"><a href="#permissions-of-temp-folder">Права доступа к временной папке</a></li><li class="d2"><a href="#corrupt-collections">Повреждённые коллекции</a></li><li class="d3"><a href="#linuxmacos">Linux/macOS</a></li><li class="d3"><a href="#windows">Windows</a></li><li class="d3"><a href="#final-step">Последний шаг</a></li></ul></nav>
+</div>
+</body>
+</html>

@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opcje talii · Nieoficjalna dokumentacja Anki w tłumaczeniu AI</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/deck-options.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/deck-options">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/deck-options.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/deck-options.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/deck-options.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/deck-options.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/deck-options.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/deck-options.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/deck-options.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/deck-options.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/deck-options.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/deck-options.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/deck-options.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/deck-options.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/deck-options">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="pl" data-stem="1" data-root="../../" data-noresults="Brak wyników" data-unmark="Wyszukiwane słowa. Kliknij jedno z nich lub naciśnij Esc, aby usunąć podświetlenie">
+<header class="top">
+<button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menu">☰</a></noscript>
+<a class="brand" href="../index.html">Nieoficjalna dokumentacja Anki w tłumaczeniu AI</a>
+<div class="search"><input type="search" placeholder="Szukaj" aria-label="Szukaj" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Język" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/deck-options.html" data-lang="en" data-same>English</option><option value="../../ja/manual/deck-options.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/deck-options.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/deck-options.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/deck-options.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/deck-options.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/deck-options.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/deck-options.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/deck-options.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/deck-options.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/deck-options.html" data-lang="it" data-same>Italiano</option><option value="deck-options.html" data-lang="pl" data-same selected>Polski</option><option value="../../zh-Hant/manual/deck-options.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Język">Polski</summary><ul><li><a href="../../manual/deck-options.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/deck-options.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/deck-options.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/deck-options.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/deck-options.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/deck-options.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/deck-options.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/deck-options.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/deck-options.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/deck-options.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/deck-options.html" hreflang="it" lang="it">Italiano</a></li><li><a href="deck-options.html" hreflang="pl" lang="pl" aria-current="true">Polski</a></li><li><a href="../../zh-Hant/manual/deck-options.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Oficjalna dokumentacja Anki (po angielsku)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menu"><details class="tab" open><summary class="tab-title">Podręcznik Anki na komputer</summary><ul><li><a href="intro.html">Wprowadzenie</a></li><li><a href="getting-started.html">Pierwsze kroki</a></li><li><a href="background.html">Podstawy</a></li><li class="group"><details><summary>Uwagi dotyczące systemów operacyjnych</summary><ul><li><a href="platform/intro.html">Uwagi dotyczące systemów operacyjnych</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Instalacja i aktualizacja</a></li><li><a href="platform/windows/installation-issues.html">Problemy z instalacją</a></li><li><a href="platform/windows/startup-issues.html">Problemy z uruchamianiem</a></li><li><a href="platform/windows/display-issues.html">Problemy z wyświetlaniem</a></li><li><a href="platform/windows/copy-and-paste.html">Problemy z kopiowaniem i wklejaniem</a></li><li><a href="platform/windows/text-size.html">Rozmiar tekstu</a></li><li><a href="platform/windows/permission-problems.html">Problemy z uprawnieniami</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Instalacja i aktualizacja</a></li><li><a href="platform/mac/display-issues.html">Problemy z wyświetlaniem</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Instalacja i aktualizacja</a></li><li><a href="platform/linux/missing-libraries.html">Brakujące biblioteki</a></li><li><a href="platform/linux/display-issues.html">Problemy z wyświetlaniem</a></li><li><a href="platform/linux/blank-window.html">Puste okno główne</a></li><li><a href="platform/linux/distro-packages.html">Pakiety dystrybucji Linuksa</a></li><li><a href="platform/linux/gtk-theme.html">Nieprawidłowy motyw GTK</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Metody wprowadzania</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Jak uzyskać pomoc</a></li><li><a href="studying.html">Nauka</a></li><li><a href="editing.html">Dodawanie i edytowanie</a></li><li class="group"><details><summary>Szablony kart</summary><ul><li><a href="templates/intro.html">Szablony kart</a></li><li><a href="templates/fields.html">Podstawienia pól</a></li><li><a href="templates/generation.html">Generowanie kart</a></li><li><a href="templates/styling.html">Styl i HTML</a></li><li><a href="templates/errors.html">Sprawdzanie i błędy</a></li></ul></details></li><li><a href="preferences.html">Ustawienia</a></li><li><a href="deck-options.html" aria-current="page" class="current">Opcje talii</a></li><li><a href="syncing.html">Synchronizacja z AnkiWeb</a></li><li><a href="profiles.html">Profile</a></li><li><a href="browsing.html">Przeglądanie</a></li><li><a href="filtered-decks.html">Talie filtrowane</a></li><li><a href="searching.html">Wyszukiwanie</a></li><li class="group"><details><summary>Importowanie</summary><ul><li><a href="importing/intro.html">Importowanie</a></li><li><a href="importing/text-files.html">Pliki tekstowe</a></li><li><a href="importing/packaged-decks.html">Spakowane talie</a></li></ul></details></li><li><a href="exporting.html">Eksportowanie</a></li><li><a href="backups.html">Kopie zapasowe</a></li><li><a href="files.html">Zarządzanie plikami</a></li><li><a href="stats.html">Statystyki</a></li><li><a href="media.html">Pliki multimedialne</a></li><li><a href="math.html">Matematyka i symbole</a></li><li><a href="leeches.html">Pijawki</a></li><li><a href="addons.html">Dodatki</a></li><li><a href="troubleshooting.html">Rozwiązywanie problemów</a></li><li><a href="sync-server.html">Serwer synchronizacji</a></li><li><a href="misc.html">Różne</a></li><li><a href="contrib.html">Współtworzenie</a></li><li><a href="resources.html">Materiały</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Wprowadzenie</a></li><li><a href="../ankimobile/support.html">Pomoc techniczna</a></li><li><a href="../ankimobile/interface-language.html">Język interfejsu</a></li><li><a href="../ankimobile/syncing.html">Synchronizacja w chmurze</a></li><li><a href="../ankimobile/shared-decks.html">Udostępnione talie</a></li><li><a href="../ankimobile/deck-list.html">Lista talii</a></li><li><a href="../ankimobile/study-screen.html">Ekran nauki</a></li><li><a href="../ankimobile/study-tools.html">Narzędzia do nauki</a></li><li><a href="../ankimobile/editing.html">Dodawanie i edytowanie</a></li><li><a href="../ankimobile/preferences.html">Ustawienia</a></li><li><a href="../ankimobile/collection-transfer.html">Przenoszenie kolekcji</a></li><li><a href="../ankimobile/tts.html">Zamiana tekstu na mowę</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Własne czcionki</a></li><li><a href="../ankimobile/night-mode.html">Styl w trybie nocnym</a></li><li><a href="../ankimobile/url-schemes.html">Schematy URL</a></li><li><a href="../ankimobile/reinstalling.html">Instalowanie AnkiMobile na kilku urządzeniach</a></li><li><a href="../ankimobile/beta-testing.html">Testy wersji beta AnkiMobile</a></li><li><a href="../ankimobile/more.html">Więcej funkcji</a></li></ul></details><details class="tab"><summary class="tab-title">Najczęstsze pytania</summary><ul><li><a href="../faqs/intro.html">Wprowadzenie</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Przywracanie automatycznej kopii zapasowej (odzyskiwanie utraconych danych)</a></li><li class="group"><details><summary>Karty i notatki</summary><ul><li><a href="../faqs/linking-cards-together.html">Czy mogę powiązać ze sobą karty?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Czy mogę odsłaniać części karty jedną po drugiej?</a></li><li><a href="../faqs/card-template-has-a-problem.html">Problem z szablonem karty</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Karty są odwrócone lub pojawiają się dwukrotnie</a></li><li><a href="../faqs/characters-are-cut-off.html">Znaki są ucięte</a></li><li><a href="../faqs/customizing-mathjax.html">Dostosowywanie MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Błędy podczas nagrywania</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Na kartach pojawiają się dodatkowe znaki</a></li><li><a href="../faqs/multiple-choice-questions.html">Pytania wielokrotnego wyboru</a></li><li><a href="../faqs/no-cloze-found-on-card.html">Nie znaleziono luki na karcie</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Drukowanie kart z kolekcji</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Usuwanie zduplikowanych typów notatek</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">„Notatka nie została zaktualizowana, ponieważ typ notatki został zmodyfikowany od czasu kiedy pierwszy raz zaimportowałeś tę notatkę oraz opcja «Połącz typy notatek» nie była włączona.”</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Zniknęły pliki multimedialne z dźwiękami lub obrazami!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Dzielenie pola na kilka pól</a></li><li><a href="../faqs/text-to-speech-support.html">Obsługa zamiany tekstu na mowę</a></li><li><a href="../faqs/sticky-fields.html">Przy dodawaniu nowej karty niektóre pola nie są czyszczone!</a></li></ul></details></li><li class="group"><details><summary>Talie</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Talia, której szukam, zniknęła z AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">W udostępnionej talii nie wyświetlają się obrazy / nie odtwarza się dźwięk</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Karty trafiają do talii „Domyślna”</a></li><li><a href="../faqs/hiding-decks.html">Ukrywanie talii</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Jak mogę tworzyć talię wspólnie z kimś innym?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">Jak przenosić karty między taliami?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Scalanie/łączenie dwóch talii</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Udostępnione talie z wadliwym Javascriptem</a></li><li><a href="../faqs/timestamps-in-the-future.html">Import lub eksport kończy się błędem z powodu dat z przyszłości</a></li></ul></details></li><li class="group"><details><summary>Planowanie</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki nie pokazuje mi wszystkich kart!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Czy mogę uczyć się kart w określonej kolejności?</a></li><li><a href="../faqs/due-times-after-a-break.html">Terminy powtórek po dłuższej nieobecności</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Pojawiają się dodatkowe kopie karty</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">Przerwa dla „Trudna”/„Dobra” jest dłuższa niż dla „Dobra”/„Łatwa”</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Wyjeżdżam na urlop. Czy mogę wstrzymać planowanie powtórek?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Kroki nauki są pomijane lub powtarzane</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Resetowanie postępów w talii</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Ustawienia Anki przy przygotowaniach do dużego egzaminu</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Algorytm planowania Anki 2.1</a></li><li><a href="../faqs/the-2021-scheduler.html">Algorytm planowania V3 w Anki</a></li><li><a href="../faqs/timezone-handling-changes.html">Zmiany w obsłudze stref czasowych</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Jakiego algorytmu powtórek rozłożonych w czasie używa Anki?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Najczęstsze pytania o FSRS</a></li></ul></details></li><li class="group"><details><summary>Synchronizacja i AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">Usuwanie konta AnkiWeb</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Czy AnkiWeb ma limity rozmiaru plików?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Czy mogę synchronizować tylko niektóre talie?</a></li><li><a href="../faqs/email-verification.html">Weryfikacja adresu e-mail</a></li><li><a href="../faqs/emails-not-being-received.html">Wiadomości e-mail nie docierają</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">„Wystąpił błąd sieci” przy synchronizacji</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Synchronizacja plików multimedialnych może trochę potrwać</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com po cichu odrzuca wiadomości e-mail</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Synchronizacja kilku profili</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Błędy „Przekroczono limit czasu połączenia.” przy synchronizacji</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Dźwięki lub obrazy nie pojawiają się w AnkiWeb ani w aplikacjach mobilnych</a></li></ul></details></li><li class="group"><details><summary>Anki na komputer</summary><ul><li><a href="../faqs/shortcut-not-working.html">Skrót klawiszowy nie działa</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki musi móc połączyć się z portem lokalnym</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki twierdzi, że mój zegar jest źle ustawiony</a></li><li><a href="../faqs/changing-the-font.html">Zmiana czcionki</a></li><li><a href="../faqs/changing-the-interface-language.html">Zmiana języka interfejsu</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">Mój program antywirusowy twierdzi, że Anki jest zainfekowane!</a></li><li><a href="../faqs/running-from-python.html">Uruchamianie z Pythona</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Zrzuty ekranu są duże i rozmazane na wyświetlaczach Retina</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Prośba o zwrot pieniędzy za AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Pobieranie dzienników awarii AnkiMobile</a></li></ul></details></li><li class="group"><details><summary>Inne aplikacje</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid ma osobną stronę wsparcia technicznego</a></li><li><a href="../faqs/anki-knockoffs.html">Podróbki Anki</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">Nie udzielamy tu wsparcia dla AnkiUniversal</a></li><li><a href="../faqs/we-do-not-make-robots.html">Nie produkujemy robotów</a></li></ul></details></li><li class="group"><details><summary>Różne</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Zakończono wsparcie dla Anki 2.0</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Dodatki do Anki 2.0</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Czy mogę używać Anki w firmie lub szkole?</a></li><li><a href="../faqs/how-can-i-donate.html">Jak mogę przekazać darowiznę?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">O tłumaczeniach</a></div></nav>
+<main>
+<article>
+<h1>Opcje talii</h1>
+
+<div class="callout callout-info" role="note"><p>Ta strona jest nieoficjalnym tłumaczeniem <a href="https://docs.ankiweb.net/manual/deck-options" rel="noopener">angielskiej strony</a> dokumentacji Anki (wersja db1458ced9), przygotowanym przez AI Claude. Tłumaczenie nie jest powiązane z Ankitects. Licencja: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">O tych tłumaczeniach i zgłaszaniu błędów</a>.</p>
+</div>
+<div class="callout callout-note" role="note"><p>Etykiety oznaczone <abbr class="en-tag" title="Nazwa pozostawiona po angielsku">EN</abbr> są podane po angielsku, tak jak w wersji angielskiej, ponieważ nie udało się potwierdzić ich oficjalnego tłumaczenia na ten język (na przykład własne teksty interfejsu AnkiMobile nie są publicznie dostępne) albo dlatego, że sama aplikacja pokazuje je po angielsku. Tam, gdzie to pomaga, w nawiasie podano tłumaczenie. W twojej aplikacji etykiety mogą brzmieć inaczej.</p>
+</div>
+<p>Opcje talii decydują przede wszystkim o tym, jak Anki planuje karty. Zalecamy, aby przez kilka tygodni korzystać z ustawień domyślnych i wyczuć, jak działa Anki, a dopiero potem zacząć zmieniać opcje. Zanim zmienisz jakąś opcję, upewnij się, że ją rozumiesz: błędy mogą obniżyć skuteczność Anki.</p>
+<p>Aby otworzyć opcje talii na komputerze, wykonaj jedną z poniższych czynności:</p>
+<ul>
+<li>Kliknij ikonę koła zębatego na ekranie Talie.</li>
+<li>Wybierz talię na ekranie Talie, a następnie kliknij przycisk <strong>Opcje</strong> na dole ekranu.</li>
+<li>Na ekranie nauki kliknij <strong>Więcej &gt; Opcje</strong>.</li>
+<li>Na ekranie nauki naciśnij <kbd>O</kbd>.</li>
+</ul>
+<p>Oto kilka wcześniejszych wpisów członków społeczności na temat opcji talii:</p>
+<ul>
+<li><a href="https://forums.ankiweb.net/t/deck-options-explained/213" rel="noopener">Opcje talii — objaśnienie</a> (po angielsku)</li>
+<li><a href="https://forums.ankiweb.net/t/deck-options-in-a-mental-map/15757" rel="noopener">Opcje talii na mapie myśli</a> (po angielsku)</li>
+</ul>
+<h2 id="presets">Zestawy opcji<a class="anchor" href="#presets" aria-hidden="true">#</a></h2>
+<p>W Anki możesz współdzielić opcje między różnymi taliami, dzięki czemu łatwiej je zmienić w wielu taliach naraz. W tym celu opcje grupuje się w <em>zestawy</em>. Jeśli zmienisz opcję w zestawie, zmiana obejmie wszystkie talie, które korzystają z tego samego zestawu. Wszystkie nowo utworzone talie korzystają z zestawu o nazwie „Domyślna”.</p>
+<p>Aby zmienić opcje jednej talii bez zmieniania innych, kliknij ikonę strzałki w prawym górnym rogu okna Opcje talii. Do wyboru masz następujące polecenia:</p>
+<ul>
+<li><strong>Zapisz</strong>: Zapisuje wszystkie zmiany wprowadzone w opcjach talii.</li>
+<li><strong>Dodaj opcje</strong>: Dodaje dla tej talii nowy zestaw opcji o wartościach domyślnych.</li>
+<li><strong>Klonuj opcje</strong>: Tworzy kopię aktualnego zestawu. Przydaje się, gdy chcesz zmienić niektóre opcje, a resztę zostawić bez zmian.</li>
+<li><strong>Zmień nazwę opcji</strong>: Zmienia nazwę aktualnego zestawu.</li>
+<li><strong>Usuń opcje</strong>: Usuwa aktualny zestaw. Następna synchronizacja będzie wtedy <a href="syncing.html#conflicts">synchronizacją w jedną stronę</a>.</li>
+<li><strong>Zapisz do wszystkich podtalii</strong>: Działa jak <strong>Zapisz</strong>, ale dodatkowo przypisuje ten zestaw wszystkim podtaliom aktualnej talii.</li>
+</ul>
+<p>Opcje talii nie działają wstecz. Jeśli na przykład zmienisz opcję, która określa opóźnienie po pomyłce, karty, przy których pomyliłeś się przed tą zmianą, zachowają stare opóźnienie zamiast nowego.</p>
+<h2 id="subdecks">Podtalie<a class="anchor" href="#subdecks" aria-hidden="true">#</a></h2>
+<p>Jeśli talia ma podtalie i chcesz, żeby co najmniej jedna z nich miała inne ustawienia niż talia nadrzędna, możesz przypisać te podtalie do osobnych zestawów opcji. Gdy Anki pokazuje kartę, sprawdza, w której podtalii jest karta, i używa opcji tej talii. Są od tego dwa wyjątki:</p>
+<ul>
+<li><a href="deck-options.html#daily-limits">Limity</a> <strong>Nowe karty/dzień</strong> i <strong>Maksymalnie powtórek/dzień</strong> ustawione w podtalii wpływają na to, ile kart można zebrać z tej podtalii. Jednak łączną liczbę kart, które zobaczysz podczas sesji nauki, określają limity talii wybranej do nauki.</li>
+<li>Opcje z sekcji <a href="deck-options.html#display-order">Kolejność wyświetlania</a> są pobierane z talii wybranej do nauki, a nie z talii, do której należy aktualna karta.</li>
+</ul>
+<p>Załóżmy na przykład, że masz taką kolekcję:</p>
+<pre><code class="language-text">    - Talia A (Zestaw 1)
+      - Talia A::Podtalia B (Zestaw 2)</code></pre>
+<p>Zestaw 1 i Zestaw 2 są identyczne, z dwoma wyjątkami:</p>
+<ul>
+<li>Zestaw 1:<ul>
+<li><strong>Kroki nauki</strong>: <code>1m 10m</code></li>
+<li><strong>Kolejność nowych/powtórek</strong>: <code>Mix with reviews</code> (Mieszaj z powtórkami)</li>
+</ul>
+</li>
+<li>Zestaw 2:<ul>
+<li><strong>Kroki nauki</strong>: <code>20m 2h</code></li>
+<li><strong>Kolejność nowych/powtórek</strong>: <code>Show after reviews</code> (Pokaż po powtórkach)</li>
+</ul>
+</li>
+</ul>
+<p>Jeśli wybierzesz do nauki Podtalię B:</p>
+<ul>
+<li>Kroki nauki dla wszystkich nowych kart będą wynosić <code>20m 2h</code> (obowiązuje Zestaw 2).</li>
+<li>Wszystkie nowe karty będą pokazywane po powtórkach (obowiązuje Zestaw 2).</li>
+</ul>
+<p>Jeśli wybierzesz do nauki Talię A:</p>
+<ul>
+<li>Kroki nauki dla nowych kart z Talii A będą wynosić <code>1m 10m</code> (obowiązuje Zestaw 1).</li>
+<li>Kroki nauki dla nowych kart z Podtalii B będą wynosić <code>20m 2h</code> (obowiązuje Zestaw 2).</li>
+<li>Wszystkie nowe karty będą mieszane z powtórkami (obowiązuje Zestaw 1).</li>
+</ul>
+<h2 id="daily-limits">Dzienne limity<a class="anchor" href="#daily-limits" aria-hidden="true">#</a></h2>
+<h3 id="new-cardsday">Nowe karty/dzień<a class="anchor" href="#new-cardsday" aria-hidden="true">#</a></h3>
+<p>Ta opcja określa, ile nowych kart Anki może pokazać każdego dnia, w którym otwierasz program. Jeśli przerobisz mniej kart, niż wynosi limit, albo opuścisz dzień, następnego dnia liczniki wrócą do pierwotnego ustawienia: nie dostaniesz więcej kart, niż pozwala limit.</p>
+<p>Gdy uczysz się z talii, która zawiera podtalie, limity ustawione w każdej podtalii określają, ile najwyżej kart zostanie z niej pobranych, a limity wybranej talii – ile kart zostanie pokazanych łącznie.</p>
+<p>Jak działało to we wcześniejszych wersjach Anki, opisuje <a href="../faqs/the-anki-2.1-scheduler.html">ta strona z najczęstszymi pytaniami</a>.</p>
+<p>Nauka nowych kart tymczasowo zwiększa liczbę powtórek, które musisz wykonać każdego dnia, ponieważ świeżo poznany materiał trzeba powtórzyć kilka razy, zanim przerwa między powtórkami wyraźnie się wydłuży. Jeśli regularnie uczysz się 20 nowych kart dziennie, możesz się spodziewać mniej więcej 200 powtórek dziennie. Liczbę wymaganych powtórek możesz zmniejszyć, ucząc się każdego dnia mniej nowych kart, dopóki obciążenie powtórkami nie spadnie. Niejeden użytkownik Anki w pierwszych dniach korzystania z programu z entuzjazmem przerobił setki nowych kart, a potem przytłoczyła go liczba wymaganych powtórek.</p>
+<h3 id="maximum-reviewsday">Maksymalnie powtórek/dzień<a class="anchor" href="#maximum-reviewsday" aria-hidden="true">#</a></h3>
+<p>Ta opcja określa, ile najwyżej kart powtarzanych Anki pokazuje każdego dnia. Po osiągnięciu limitu do końca dnia nie pojawią się już kolejne powtarzane karty, nawet jeśli czekają następne. Jeśli uczysz się regularnie, to ustawienie może pomóc wygładzić sporadyczne skoki liczby oczekujących kart i oszczędzić ci zawału serca, gdy wrócisz do Anki po tygodniu wolnego. Gdy przez tę opcję część powtórek zostanie ukryta, na ekranie z gratulacjami pojawi się komunikat z propozycją, żeby zwiększyć limit, jeśli masz czas.</p>
+<p>Gdy uczysz się z talii, która zawiera podtalie, limit powtórek działa podobnie jak limit nowych kart.</p>
+<p>Anki wlicza do liczby powtórek wszystkie karty w nauce, których krok <a href="preferences.html#scheduler">trwa jeszcze, gdy zaczyna się nowy dzień</a> (wielodniowe karty w nauce), więc również te karty podlegają limitowi powtórek.</p>
+<h3 id="per-deck-daily-limits">Dzienne limity dla poszczególnych talii<a class="anchor" href="#per-deck-daily-limits" aria-hidden="true">#</a></h3>
+<p>Ten sam zestaw opcji może być używany w różnych taliach, a każda z nich może mieć własne limity. Dzięki temu nie trzeba tworzyć klonów zestawu tylko w tym celu, a podtaliom łatwiej ustawić osobne limity.</p>
+<p>Anki udostępnia trzy rodzaje dziennych limitów:</p>
+<ul>
+<li><strong>Opcje</strong>: limit dotyczy wszystkich talii, które korzystają z danego zestawu opcji.</li>
+<li><strong>Ta talia</strong>: limit dotyczy tylko danej talii.</li>
+<li><strong>Tylko dziś</strong>: limit dotyczy tylko danej talii i jest tymczasowy.</li>
+</ul>
+<h3 id="new-cards-ignore-review-limit">Nowe karty nie są liczone do limitu powtórek<a class="anchor" href="#new-cards-ignore-review-limit" aria-hidden="true">#</a></h3>
+<p>Domyślnie limit powtórek dotyczy również nowych kart: gdy zostanie osiągnięty, nowe karty nie są już pokazywane. Po włączeniu tej opcji nowe karty są pokazywane bez względu na limit powtórek.</p>
+<p>Jeśli masz zaległe karty do powtórki, zalecamy wstrzymać naukę nowych kart, dopóki nie nadrobisz zaległości. Jeśli mimo to będziesz dalej uczyć się nowych kart, zaległości mogą jeszcze urosnąć.</p>
+<h3 id="limits-start-from-top">Limity liczone od najwyższego poziomu<a class="anchor" href="#limits-start-from-top" aria-hidden="true">#</a></h3>
+<p>Domyślnie dzienne limity talii wyższego poziomu nie obowiązują, jeśli wybierzesz jedną z jej podtalii. Załóżmy, że talia nadrzędna ma limit 10 nowych kart dziennie, a jej podtalie – 20. Limity ustawione w talii nadrzędnej nie wpływają na liczbę nowych kart, których możesz się uczyć z jej podtalii.</p>
+<p>Po włączeniu tej opcji limity talii wyższego poziomu obowiązują także wtedy, gdy wybierzesz którąś z ich podtalii. W poprzednim przykładzie będziesz mieć wtedy do nauki z podtalii tylko 10 nowych kart zamiast 20.</p>
+<p>Ta opcja może się przydać, jeśli chcesz uczyć się z pojedynczych podtalii, a zarazem utrzymać łączny limit kart dla nich wszystkich.</p>
+<h2 id="new-cards">Nowe karty<a class="anchor" href="#new-cards" aria-hidden="true">#</a></h2>
+<p>Opcje z tej sekcji dotyczą tylko nowych kart i <a href="getting-started.html#card-states">kart w nauce</a>. Gdy karta zakończy naukę (czyli przejdzie wszystkie kroki nauki), opcje z tej sekcji przestają jej dotyczyć.</p>
+<h3 id="learning-steps">Kroki nauki<a class="anchor" href="#learning-steps" aria-hidden="true">#</a></h3>
+<p>Określa liczbę powtórzeń w trakcie nauki i opóźnienia między nimi. Trzeba wpisać jedno lub więcej opóźnień oddzielonych spacjami. Za każdym razem, gdy podczas powtórki klikniesz przycisk <strong>Dobra</strong>, karta przechodzi do następnego kroku. Za każdym razem, gdy klikniesz przycisk <strong>Powtórz</strong>, karta wraca do pierwszego kroku.</p>
+<p>Załóżmy na przykład, że kroki nauki to <code>1m 10m 1d</code>.</p>
+<ul>
+<li>Gdy klikniesz przycisk <strong>Powtórz</strong>, karta trafia na pierwszy krok i pojawia się ponownie po 1 minucie.</li>
+<li>Gdy klikniesz przycisk <strong>Dobra</strong> przy nowej karcie lub po 1-minutowym kroku, karta przechodzi do następnego kroku i pojawia się ponownie po 10 minutach.</li>
+<li>Gdy po 10-minutowym kroku klikniesz przycisk <strong>Dobra</strong>, karta zostaje odłożona do następnego dnia.</li>
+<li>Gdy następnego dnia klikniesz przycisk <strong>Dobra</strong>, karta kończy naukę i staje się kartą powtarzaną. Pojawi się ponownie po czasie ustawionym w opcji <em>Przerwa dla kart po nauce</em>.</li>
+</ul>
+<p>Przycisk <strong>Trudna</strong> działa różnie w zależności od tego, na którym kroku jesteś.</p>
+<ul>
+<li>Na pierwszym kroku przycisk <strong>Trudna</strong> pokazuje opóźnienie <code>6m</code>. Te <code>6m</code> to średnia z dwóch pierwszych kroków: <code>1m</code> i <code>10m</code>.<ul>
+<li>Wyjątek: gdy jest tylko jeden krok nauki, przycisk <strong>Trudna</strong> pokazuje opóźnienie 1,5 raza dłuższe niż ten krok. To opóźnienie jest co najwyżej o 1 dzień dłuższe od kroku nauki.</li>
+</ul>
+</li>
+<li>Na każdym innym kroku przycisk <strong>Trudna</strong> powtarza bieżący krok.</li>
+</ul>
+<p>Jeśli nie ma nic innego do nauki, Anki domyślnie pokazuje karty w nauce nawet do 20 minut przed czasem. Aby to wyłączyć albo zmienić to wyprzedzenie, zajrzyj do rozdziału <a href="preferences.html">Ustawienia</a>.</p>
+<h4 id="day-boundaries">Początek nowego dnia<a class="anchor" href="#day-boundaries" aria-hidden="true">#</a></h4>
+<p>Anki inaczej traktuje krótkie kroki, a inaczej kroki, które <a href="preferences.html#review">trwają jeszcze, gdy zaczyna się nowy dzień</a>. Przy krótkich krokach karty są pokazywane, gdy tylko minie opóźnienie, i mają pierwszeństwo przed kartami powtarzanymi i nowymi. Chodzi o to, żeby odpowiedź na kartę padła jak najbliżej ustawionego opóźnienia. Natomiast jeśli krok trwa jeszcze, gdy zaczyna się nowy dzień, opóźnienie jest automatycznie zamieniane na dni. Jeśli na przykład nowy dzień zaczyna się za 5 godzin, a opóźnienie wynosi 6 godzin, Anki zamieni je na 1 dzień.</p>
+<h3 id="graduating-interval">Przerwa dla kart po nauce<a class="anchor" href="#graduating-interval" aria-hidden="true">#</a></h3>
+<p>Liczba dni, po których karta zostanie pokazana ponownie, gdy w ostatnim kroku nauki użyjesz przycisku „Dobra”. Jest to więc pierwsza przerwa po zakończeniu nauki karty. Zobacz przykład opisany <a href="deck-options.html#learning-steps">wcześniej w tym rozdziale</a>.</p>
+<h3 id="easy-interval">Przerwa dla łatwych<a class="anchor" href="#easy-interval" aria-hidden="true">#</a></h3>
+<p>Liczba dni, po których karta zostanie pokazana ponownie, gdy odpowiesz na nią przyciskiem „Łatwa”.</p>
+<p>Przycisk <strong>Łatwa</strong> zamienia karty w nauce w karty powtarzane bez względu na to, na którym kroku jesteś, i przypisuje im przerwę ustawioną w tej opcji. Przerwa dla łatwych powinna być zawsze co najmniej tak długa jak przerwa dla kart po nauce, a zwykle o kilka dni dłuższa.</p>
+<h3 id="insertion-order">Kolejność wstawiania<a class="anchor" href="#insertion-order" aria-hidden="true">#</a></h3>
+<p>Określa, czy Anki ma dodawać nowe karty do talii w losowej kolejności, czy po kolei. Gdy zmienisz tę opcję, talie należące do aktualnego zestawu opcji zostaną od nowa posortowane.</p>
+<p>W nowszych wersjach Anki zostaw tę opcję ustawioną na <code>Sequential</code> (Po kolei), a zamiast niej dostosuj opcje z sekcji <a href="deck-options.html#display-order">Kolejność wyświetlania</a>.</p>
+<h2 id="lapses">Pomyłki<a class="anchor" href="#lapses" aria-hidden="true">#</a></h2>
+<p>Kliknięcie przycisku <strong>Powtórz</strong> przy karcie powtarzanej to tak zwana <em>pomyłka</em>. Opcje opisane w tej sekcji dotyczą właśnie takich kart.</p>
+<h3 id="relearning-steps">Kroki ponownej nauki<a class="anchor" href="#relearning-steps" aria-hidden="true">#</a></h3>
+<p>Działa tak samo jak kroki nauki, ale dotyczy kart, przy których nastąpiła pomyłka. Gdy pomylisz się przy karcie powtarzanej (naciśniesz przycisk <strong>Powtórz</strong>), karta przechodzi przez <em>kroki ponownej nauki</em>, zanim znów stanie się kartą powtarzaną.</p>
+<p>Jeśli pozostawisz kroki puste, karta pominie ponowną naukę i domyślnie dostanie nową przerwę wynoszącą 1 dzień.</p>
+<h3 id="minimum-interval">Minimalna przerwa<a class="anchor" href="#minimum-interval" aria-hidden="true">#</a></h3>
+<p>Określa minimalną liczbę dni, przez które karta ma czekać po zakończeniu ponownej nauki. Wartość domyślna to jeden dzień: karta, która zakończyła ponowną naukę, pojawi się znowu następnego dnia.</p>
+<h3 id="leeches">Pijawki<a class="anchor" href="#leeches" aria-hidden="true">#</a></h3>
+<p>Określa, jak Anki postępuje z pijawkami. Szczegóły znajdziesz w rozdziale <a href="leeches.html">Pijawki</a>.</p>
+<h2 id="display-order">Kolejność wyświetlania<a class="anchor" href="#display-order" aria-hidden="true">#</a></h2>
+<p>Opcje z tej sekcji są pobierane z talii wybranej do nauki, a nie z talii aktualnie wyświetlanej karty.</p>
+<p>Więcej informacji o kolejności wyświetlania znajdziesz w rozdziale <a href="studying.html#display-order">Nauka</a>.</p>
+<h3 id="new-card-gather-order">Kolejność zbierania nowych kart<a class="anchor" href="#new-card-gather-order" aria-hidden="true">#</a></h3>
+<p>Określa, jak Anki zbiera nowe karty z talii. Dostępne opcje:</p>
+<ul>
+<li><p><strong>Talia</strong>: Zbiera karty z kolejnych podtalii, zaczynając od góry. Karty z każdej podtalii są zbierane według rosnącej pozycji. Gdy wybrana talia osiągnie dzienny limit, Anki może przerwać zbieranie, zanim sprawdzi wszystkie podtalie. Ta kolejność jest najszybsza w dużych kolekcjach i pozwala nadać pierwszeństwo podtaliom znajdującym się bliżej góry.</p>
+<p>Talie i podtalie są zawsze uporządkowane alfabetycznie, więc możesz nadać im przedrostek liczbowy, np. 001, aby określić kolejność, w jakiej się pojawiają. Możesz też użyć przedrostka <code>_</code> lub <code>~</code>, aby umieścić elementy na górze lub na dole listy.</p>
+<p>Choć kolejność według pozycji zależy początkowo od opcji Kolejność wstawiania, pozycję kart możesz też ręcznie <a href="browsing.html#cards">zmieniać</a> na różne sposoby.</p>
+</li>
+<li><strong>Talia, potem losowe notatki</strong>: Zbiera karty z kolejnych podtalii, zaczynając od góry. Karty z każdej podtalii są zbierane z losowo wybranych notatek.</li>
+<li><strong>Pozycja rosnąco</strong>: Zbiera karty według rosnącej pozycji (due #), czyli zwykle najpierw te dodane najwcześniej.</li>
+<li><strong>Pozycja malejąco</strong>: Zbiera karty według malejącej pozycji (due #), czyli zazwyczaj najpierw te dodane ostatnio.</li>
+<li><strong>Losowe notatki</strong>: Zbiera karty z losowo wybranych notatek.</li>
+<li><strong>Losowe karty</strong>: Zbiera karty w losowej kolejności.</li>
+</ul>
+<h3 id="new-card-sort-order">Kolejność nowych kart<a class="anchor" href="#new-card-sort-order" aria-hidden="true">#</a></h3>
+<p>Określa, jak nowe karty są sortowane po zebraniu. Dostępne opcje:</p>
+<ul>
+<li><strong>Typ karty</strong>: Pokazuje karty według numeru typu karty. Karty z tym samym numerem typu pojawiają się w kolejności, w jakiej zostały zebrane. Jeśli zakopywanie podobnych jest wyłączone, masz dzięki temu pewność, że wszystkie karty przód→tył zobaczysz przed jakąkolwiek kartą tył→przód. Ta kolejność przydaje się, jeśli nie chcesz, żeby karty podobne pojawiały się zbyt blisko siebie.</li>
+<li><strong>Kolejność zebrania</strong>: Pokazuje karty dokładnie w takiej kolejności, w jakiej zostały zebrane. Jeśli zakopywanie podobnych jest wyłączone, zwykle oznacza to, że wszystkie karty podobne pojawiają się jedna po drugiej.</li>
+<li><strong>Typ karty, następnie losowo</strong>: Pokazuje karty według numeru typu karty, ale tasuje karty o tym samym numerze typu. Ta kolejność przydaje się, jeśli nie chcesz, żeby karty podobne pojawiały się zbyt blisko siebie, ale wciąż zależy ci na losowej kolejności kart.</li>
+<li><strong>Losowa notatka, następnie typ karty</strong>: Wybiera notatki losowo, a potem pokazuje po kolei wszystkie karty podobne z każdej z nich.</li>
+<li><strong>Losowo</strong>: Całkowicie tasuje zebrane karty.</li>
+</ul>
+<h3 id="newreview-order">Kolejność nowych/powtórek<a class="anchor" href="#newreview-order" aria-hidden="true">#</a></h3>
+<p>Określa, czy nowe karty mają być mieszane z kartami powtarzanymi, pokazywane przed nimi, czy po nich.</p>
+<h3 id="interday-learningreview-order">Kolejność nauki/powtórek wielodniowych<a class="anchor" href="#interday-learningreview-order" aria-hidden="true">#</a></h3>
+<p>Określa, czy karty w nauce i w ponownej nauce, których krok trwa jeszcze, gdy zaczyna się nowy dzień, mają być mieszane z kartami powtarzanymi, pokazywane przed nimi, czy po nich. Ponieważ karty w nauce są zwykle trudniejsze od kart powtarzanych, niektórzy użytkownicy wolą oglądać je na końcu (żeby najpierw uporać się z łatwiejszym materiałem) albo na początku (żeby mieć więcej czasu na powtórzenie zapomnianych kart).</p>
+<h3 id="review-sort-order">Kolejność przeglądania<a class="anchor" href="#review-sort-order" aria-hidden="true">#</a></h3>
+<p>Określa, jak sortowane są karty powtarzane. Dostępne opcje:</p>
+<ul>
+<li><strong>Zaplanowana data, potem losowa</strong>: Ta domyślna kolejność daje pierwszeństwo kartom, które czekają dłużej. Jest zalecana, gdy jesteś na bieżąco lub masz tylko niewielkie zaległości. Po dłuższym odpoczynku od nauki albo gdy nie nadążasz z powtórkami, warto na jakiś czas zmienić kolejność sortowania.</li>
+<li><strong>Zaplanowana data, potem talia</strong>: Również daje pierwszeństwo kartom, które czekają dłużej, a następnie pokazuje karty powtarzane z kolejnych podtalii.</li>
+<li><strong>Talia, potem zaplanowana data</strong>: Pokazuje karty powtarzane z kolejnych podtalii. Zwykle nie zalecamy tej kolejności. Gdy materiał pojawia się stale w tej samej kolejności, łatwiej zgadnąć odpowiedź z kontekstu, a to prowadzi do słabszego zapamiętania.</li>
+<li><strong>Po rosnącej przerwie</strong>: Najpierw pokazuje karty z krótszymi przerwami.</li>
+<li><strong>Po malejącej przerwie</strong>: Najpierw pokazuje karty z dłuższymi przerwami.</li>
+<li><strong>Po rosnącej łatwości</strong>: Najpierw pokazuje trudniejsze karty.</li>
+<li><strong>Po malejącej łatwości</strong>: Najpierw pokazuje łatwiejsze karty.</li>
+<li><p><strong>Według względnego spóźnienia</strong>: Najpierw pokazuje karty, które najprawdopodobniej wypadły ci już z pamięci. Ta kolejność jest zwykle zalecana, gdy masz duże zaległości, których nadrobienie może trochę potrwać, i chcesz zmniejszyć ryzyko zapomnienia kolejnych kart.</p>
+<p>Przy algorytmie SM-2 spóźnienie ustala się, porównując liczbę dni spóźnienia karty z długością jej przerwy. Na przykład karta z aktualną przerwą 5 dni, spóźniona o 2 dni, jest pokazywana przed kartą z aktualną przerwą 10 dni, spóźnioną o 3 dni.</p>
+<p>Gdy FSRS jest włączony, ta kolejność sortowania jest niedostępna; jej odpowiednikiem w FSRS jest <strong>Rosnąca przywoływalność</strong>, obliczana na podstawie przywoływalności każdej karty (prawdopodobieństwa przypomnienia) i pożądanego zapamiętywania ustawionego w zestawie opcji.</p>
+</li>
+</ul>
+<h2 id="burying">Zakopywanie<a class="anchor" href="#burying" aria-hidden="true">#</a></h2>
+<p>Anki zbiera najpierw karty uczone w ten sam dzień, następnie wielodniowe karty w nauce, potem karty powtarzane, a na końcu nowe karty. Wpływa to na działanie zakopywania:</p>
+<ul>
+<li>Jeśli wszystkie opcje zakopywania są włączone, pokazywana jest ta karta podobna, która znajduje się najwcześniej na tej liście. Na przykład karta powtarzana ma pierwszeństwo przed nową kartą.</li>
+<li>Karty podobne położone dalej na liście nie mogą zakopywać wcześniejszych rodzajów kart. Jeśli na przykład wyłączysz zakopywanie nowych kart i będziesz się uczyć nowej karty, nie zakopie ona żadnych wielodniowych kart w nauce ani kart powtarzanych, więc w tej samej sesji możesz zobaczyć zarówno powtarzaną, jak i nową kartę podobną.</li>
+</ul>
+<p>Dostępne opcje:</p>
+<ul>
+<li><strong>Zakop nowe podobne do następnego dnia</strong>: Określa, czy inne nowe karty tej samej notatki (np. karty odwrotne, sąsiednie luki) mają być odkładane do następnego dnia.</li>
+<li><strong>Zakop przeglądane podobne do następnego dnia</strong>: Określa, czy inne karty powtarzane tej samej notatki mają być odkładane do następnego dnia.</li>
+<li><strong>Zakop podobne z wielodniowych w nauce</strong>: Określa, czy inne karty w nauce z tej samej notatki, których krok przekroczył początek nowego dnia, mają być odkładane do następnego dnia.</li>
+</ul>
+<p>Więcej informacji o zakopywaniu kart znajdziesz w <a href="studying.html#siblings-and-burying">tym rozdziale</a> podręcznika.</p>
+<h2 id="audio">Dźwięk<a class="anchor" href="#audio" aria-hidden="true">#</a></h2>
+<ul>
+<li><strong>Nie odtwarzaj automatycznie dźwięku</strong>: Domyślnie Anki automatycznie odtwarza wszystkie nagrania dźwiękowe z kart. Po włączeniu tej opcji dźwięk nie będzie odtwarzany, dopóki nie naciśniesz klawisza ponownego odtwarzania, <kbd>R</kbd> lub <kbd>F5</kbd>.</li>
+<li><strong>Pomiń pytanie przy ponownym odtwarzaniu odpowiedzi</strong>: Określa, czy dźwięk ze strony pytania jest odtwarzany, gdy na stronie odpowiedzi używasz polecenia ponownego odtworzenia. Pamiętaj, że Anki <a href="templates/fields.html#special-fields">nie odtwarza automatycznie</a> dźwięku z pola <code>{{FrontSide}}</code>. Ta opcja nie wpływa na automatyczne odtwarzanie.</li>
+</ul>
+<h2 id="timers">Czasomierz<a class="anchor" href="#timers" aria-hidden="true">#</a></h2>
+<a id="timer"></a><p>Anki mierzy, jak długo odpowiadasz na każdą kartę, i dzięki temu może pokazać, ile czasu każdego dnia poświęcasz na naukę. Zmierzony czas nie wpływa na planowanie.</p>
+<h3 id="internal-timer">Wewnętrzny czasomierz<a class="anchor" href="#internal-timer" aria-hidden="true">#</a></h3>
+<ul>
+<li>Maksymalnie sekund na odpowiedź: domyślny limit wynosi 60 sekund. Jeśli odpowiadasz dłużej, Anki zakłada, że nie ma cię przy komputerze albo coś cię rozproszyło, i zapisuje najwyżej 60 sekund, żeby statystyki nie były niedokładne.</li>
+<li>Ten wewnętrzny czasomierz działa od chwili pokazania pytania do momentu, gdy naciśniesz przycisk, aby ocenić odpowiedź. Jeśli regularnie spędzasz nad kartą ponad 60 sekund, warto podnieść ten limit albo, jeszcze lepiej, uprościć karty.</li>
+</ul>
+<h3 id="on-screen-timer">Czasomierz na ekranie<a class="anchor" href="#on-screen-timer" aria-hidden="true">#</a></h3>
+<ul>
+<li>Pokaż czas odpowiedzi: Na ekranie nauki wyświetla czasomierz, który mierzy, ile czasu zajmuje ci nauka każdej karty. (Zatrzymuje się po osiągnięciu wartości Maksymalnie sekund na odpowiedź, ustawionej dla wewnętrznego czasomierza.)</li>
+<li>Zatrzymaj czasomierz po odpowiedzi: Określa, czy czasomierz na ekranie ma dalej działać od chwili pokazania odpowiedzi do naciśnięcia przycisku, którym oceniasz odpowiedź. Ta opcja nie wpływa na czas zapisywany w statystykach.</li>
+</ul>
+<h2 id="auto-advance">Auto-postęp<a class="anchor" href="#auto-advance" aria-hidden="true">#</a></h2>
+<p>Wymaga Anki w wersji 23.12 lub nowszej. Funkcja Auto-postęp może po upływie określonego czasu automatycznie wykonywać pewne działania. Aby z niej skorzystać, najpierw ustaw niezerowy czas w opcji <strong>Czas pokazywania pytania</strong> i/lub <strong>Czas pokazywania odpowiedzi</strong>. Następnie na ekranie nauki wybierz polecenie Auto-postęp z menu przycisku <strong>Więcej</strong>, aby uruchomić automatyczne przechodzenie.</p>
+<h2 id="easy-days">Lżejsze dni<a class="anchor" href="#easy-days" aria-hidden="true">#</a></h2>
+<p>Jeśli w niektóre dni tygodnia, np. w niedziele, chcesz poświęcać mniej czasu na Anki, ta funkcja może ci w tym pomóc. Anki nieznacznie koryguje obliczoną przerwę i w ten sposób przesuwa termin następnej powtórki. Pamiętaj, że ustawienie wszystkich dni na „Mniej” lub „Minimalnie” daje takie samo obciążenie jak ustawienie wszystkich dni na „Normalnie”. Ta funkcja działa zarówno z FSRS, jak i ze starszym algorytmem SM-2. Gdy zmienisz ustawienia opcji Lżejsze dni, istniejące przerwy pozostaną bez zmian; nowe ustawienia wpłyną tylko na przyszłe przerwy. Mówiąc prościej: liczba kart oczekujących na powtórkę nie zmieni się od razu.</p>
+<h2 id="fsrs">FSRS<a class="anchor" href="#fsrs" aria-hidden="true">#</a></h2>
+<p><a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki/ABC-of-FSRS" rel="noopener">Free Spaced Repetition Scheduler (FSRS)</a> (po angielsku) to alternatywa dla starszego algorytmu Anki, SuperMemo 2 (SM-2). Ponieważ dokładniej określa, ile informacji prawdopodobnie zapomnisz, może pomóc ci zapamiętać więcej materiału w tym samym czasie.</p>
+<p>Po włączeniu FSRS pojawiają się nowe opcje, a opcje specyficzne dla SM-2, takie jak <strong>Przerwa dla kart po nauce</strong> czy <strong>Premia odpowiedzi Łatwa</strong>, zostają ukryte. Ustawienie FSRS jest wspólne dla wszystkich zestawów opcji.</p>
+<p><strong>Przed włączeniem</strong></p>
+<ul>
+<li>Upewnij się, że wszystkie aplikacje Anki, z których korzystasz, obsługują FSRS. FSRS działa w Anki 23.10, AnkiMobile 23.10 i AnkiWeb, a w AnkiDroid od wersji 2.17. Jeśli któraś z twoich aplikacji go nie obsługuje, nie wszystko będzie działać poprawnie.</li>
+<li>Jeśli wcześniej FSRS działał u ciebie w wersji opartej na opcji „Własne planowanie”, przed włączeniem FSRS koniecznie wyczyść sekcję Własne planowanie.</li>
+</ul>
+<h3 id="a-short-guide">Krótki poradnik<a class="anchor" href="#a-short-guide" aria-hidden="true">#</a></h3>
+<ul>
+<li>Włącz FSRS w sekcji „FSRS” na dole okna Opcje talii. FSRS można włączyć tylko globalnie: nie możesz włączyć go dla jednych zestawów opcji, a dla innych wyłączyć.</li>
+<li>Upewnij się, że wszystkie kroki nauki i ponownej nauki są krótsze niż 1d i można je ukończyć tego samego dnia. Nie zalecamy wartości 23h: to wprawdzie mniej niż dzień, ale takiego kroku nie ukończysz w dniu pierwszej powtórki. Dobre są kroki takie jak 10m czy 30m.</li>
+<li>Kliknij przycisk „Optymalizuj” pod polem „Parametry FSRS”. Jeśli zobaczysz komunikat „Parametry FSRS wyglądają obecnie na optymalne”, wszystko jest w porządku.</li>
+<li>Wybierz wartość pożądanego zapamiętywania: odsetek kart, które sobie przypomnisz, gdy nadejdzie ich termin. <strong>To najważniejsze ustawienie w FSRS. Wyższe zapamiętywanie oznacza krótsze przerwy i więcej powtórek dziennie.</strong> Domyślnie jest to 90%, co zapewnia dobrą równowagę między zapamiętywaniem a obciążeniem. Powyżej 90% obciążenie rośnie bardzo szybko, a powyżej 97% może być przytłaczające. Przy wyborze wartości pożądanego zapamiętywania może ci pomóc <a href="deck-options.html#compute-minimum-recommended-retention">„Obliczanie minimalnego zalecanego zapamiętywania”</a>.</li>
+</ul>
+<p>Parametry i pożądane zapamiętywanie są przypisane do zestawu opcji, więc możesz utworzyć kilka zestawów z różnymi ustawieniami.</p>
+<p>FSRS potrafi dostosować się do niemal każdego nawyku z wyjątkiem jednego: naciskania „Trudna” zamiast „Powtórz”, gdy zapomnisz informację. Gdy naciskasz „Trudna”, FSRS zakłada, że udało ci się poprawnie przypomnieć sobie informację (choć z wahaniem i dużym wysiłkiem umysłowym). Jeśli naciskasz „Trudna”, gdy nie udało ci się przypomnieć sobie informacji, wszystkie przerwy będą przesadnie długie. Jeśli więc masz ten nawyk, zmień go: gdy czegoś nie pamiętasz, naciskaj „Powtórz”.</p>
+<p>W kwestii zgodności z dodatkami ogólna zasada brzmi: jeśli dodatek w jakikolwiek sposób wpływa na przerwy i planowanie, nie należy go używać z FSRS.</p>
+<h3 id="desired-retention">Pożądane zapamiętywanie<a class="anchor" href="#desired-retention" aria-hidden="true">#</a></h3>
+<p>Pożądane zapamiętywanie określa, z jakim prawdopodobieństwem przypomnisz sobie karty, gdy nadejdzie zaplanowany termin ich powtórki. Przy domyślnej wartości 90% Anki planuje karty tak, żeby przy kolejnej powtórce szansa, że je sobie przypomnisz, wynosiła 90%. Zwykle powinno to oznaczać, że podczas powtórek pamiętasz około 90% kart, a mylisz się tylko przy około 10%.</p>
+<p>Oto wykres, który pokazuje, jak zmiana pożądanego zapamiętywania wpływa na obciążenie:</p>
+<p><img src="../../media/FSRS_retention.webp" alt="wykres pokazujący wykładniczy wzrost obciążenia, gdy pożądane zapamiętywanie zbliża się do 100%." loading="lazy"></p>
+<p>Dokładny przebieg wykresu jest u każdego inny, ale jego ogólny kształt jest mniej więcej taki sam. Zasadniczo przy niższym pożądanym zapamiętywaniu będziesz mieć znacznie mniej powtórek dziennie, ale też zapomnisz więcej kart. Gdy pożądane zapamiętywanie zbliża się do 100%, obciążenie drastycznie rośnie. Dlatego zalecamy zmieniać tę wartość ostrożnie i utrzymywać ją poniżej 97%.</p>
+<p>W najnowszej wersji Anki możesz ustawić różne wartości pożądanego zapamiętywania dla różnych talii w ramach tego samego zestawu opcji.</p>
+<h3 id="help-me-decide">Pomóż mi zdecydować<a class="anchor" href="#help-me-decide" aria-hidden="true">#</a></h3>
+<p>Za pomocą funkcji <strong>Pomóż mi zdecydować (eksperymentalne)</strong> możesz zasymulować obciążenie przy różnych poziomach zapamiętywania. Inaczej mówiąc, możesz sprawdzić, jak w twoim przypadku wygląda wykres zależności obciążenia od zapamiętywania. Może to pomóc ci wybrać wartość pożądanego zapamiętywania, która najlepiej odpowiada twoim potrzebom.</p>
+<p>Jeśli nie wiesz, co zrobić z tymi informacjami, możesz zadać sobie pytanie: „Ile powtórek dziennie realnie jestem w stanie zrobić?” albo „Ile minut dziennie realnie mogę poświęcić na powtórki?”, i sprawdzić na odpowiednim wykresie obciążenia, przy jakiej wartości pożądanego zapamiętywania obciążenie będzie do zniesienia.</p>
+<p>Możesz też sprawdzić liczbę powtórek dziennie (lub czas dziennie) przy <em>obecnym</em> pożądanym zapamiętywaniu, potem zobaczyć, ile wyniesie przy innym pożądanym zapamiętywaniu, i zadać sobie pytanie: „Czy chcę uczyć się o tyle więcej, żeby zapamiętywać o tyle więcej?” albo „Czy chcę uczyć się o tyle mniej, jeśli w zamian zapamiętam o tyle mniej?”.</p>
+<p>Więcej informacji o symulatorze znajdziesz w <a href="deck-options.html#the-simulator">tym rozdziale</a>.</p>
+<h3 id="fsrs-parameters">Parametry FSRS<a class="anchor" href="#fsrs-parameters" aria-hidden="true">#</a></h3>
+<p>Parametry FSRS wpływają na to, jak planowane są karty. Nie zmieniaj parametrów ręcznie ani nie kopiuj ich od innych osób.</p>
+<p><strong>Optymalizuj parametry FSRS</strong></p>
+<p>Optymalizator FSRS wykorzystuje uczenie maszynowe, aby poznać wzorce twojej pamięci i znaleźć parametry najlepiej dopasowane do twojej historii powtórek. Do dostrojenia parametrów optymalizator potrzebuje pewnej liczby powtórek.</p>
+<p>Gdy klikniesz przycisk <strong>Optymalizuj</strong>, FSRS przeanalizuje twoją historię powtórek i wygeneruje parametry optymalne dla twojej pamięci i materiału, którego się uczysz. Jeśli masz talie, których subiektywna trudność bardzo się różni, zalecamy przypisać im osobne zestawy opcji, ponieważ parametry dla łatwiejszych talii będą inne niż dla trudniejszych. Nie trzeba często optymalizować parametrów: wystarczy raz w miesiącu.</p>
+<p>Domyślnie parametry są obliczane na podstawie historii powtórek wszystkich talii korzystających z aktualnego zestawu opcji. Jeśli chcesz zmienić, które karty zostaną wzięte pod uwagę, przed optymalizacją parametrów możesz <a href="searching.html">dostosować wyszukiwanie</a>.</p>
+<p>Możesz też zoptymalizować parametry wszystkich zestawów opcji naraz, klikając przycisk <strong>Optymalizuj wszystkie opcje FSRS</strong>.</p>
+<p><strong>Sprawdzenie kondycji</strong></p>
+<p>Możesz włączyć opcję <strong>Sprawdź kondycję podczas optymalizacji</strong> (działa wolno), aby zobaczyć, jak dobrze FSRS dopasowuje się do twojej historii powtórek. Oto kilka częstych powodów, dla których FSRS może działać słabo:</p>
+<ul>
+<li>Mała liczba powtórek (mniej niż kilkaset). Jako algorytm uczenia maszynowego FSRS potrzebuje danych, na których może się uczyć.</li>
+<li><a href="studying.html#answer-buttons">Niewłaściwe użycie przycisku „Trudna”</a>. Przycisku „Trudna” <strong>nie</strong> należy używać, gdy zapomnisz odpowiedź: to ocena pozytywna, a nie negatywna.</li>
+<li>Nieużywanie przycisku „Powtórz”, gdy zapomnisz odpowiedź. Anki zakłada, że jeśli zapomnisz odpowiedź, naciśniesz „Powtórz”, a jeśli ją sobie przypomnisz, naciśniesz „Trudna”, „Dobra” lub „Łatwa”.</li>
+</ul>
+<h3 id="reschedule-cards-on-change">Ponownie zaplanuj przy zmianie<a class="anchor" href="#reschedule-cards-on-change" aria-hidden="true">#</a></h3>
+<p>Ta opcja określa, czy Anki ponownie zaplanuje karty, gdy włączysz FSRS albo zmienisz pożądane zapamiętywanie lub parametry. Domyślnie tego nie robi: kolejne terminy będą już wyznaczane według nowych zasad, ale twoje obciążenie nie zmieni się od razu. Jeśli ponowne planowanie jest włączone, terminy powtórek kart zostaną zmienione. W zależności od pożądanego zapamiętywania często skutkuje to dużą liczbą kart do powtórki, dlatego <strong>ta opcja nie jest zalecana</strong> przy pierwszym przejściu z SM-2.</p>
+<p>Używaj tej opcji oszczędnie, bo dodaje do każdej karty wpis powtórki i zwiększa rozmiar kolekcji.</p>
+<p>Jeśli dopiero przechodzisz z SM-2 i mimo to chcesz użyć tej opcji, zalecamy najpierw utworzyć kopię zapasową, a potem włączyć FSRS z ponownym planowaniem; w razie potrzeby możesz wtedy cofnąć zmianę albo przywrócić kopię zapasową.</p>
+<h3 id="compute-minimum-recommended-retention">Obliczanie minimalnego zalecanego zapamiętywania (&lt;25.07)<a class="anchor" href="#compute-minimum-recommended-retention" aria-hidden="true">#</a></h3>
+<div class="callout callout-warning" role="note"><p><em><strong>Usunięta funkcja</strong></em></p>
+<p>Ta funkcja została usunięta w Anki 25.07</p>
+</div>
+<p>Funkcja „Compute minimum recommended retention” <abbr class="en-tag" title="Nazwa pozostawiona po angielsku">EN</abbr> (obliczanie minimalnego zalecanego zapamiętywania), w skrócie CMRR, próbuje znaleźć wartość pożądanego zapamiętywania, przy której nauczysz się najwięcej materiału w najkrótszym czasie. Wynik może ci pomóc zdecydować, jakie pożądane zapamiętywanie ustawić. Możesz wybrać wyższe pożądane zapamiętywanie, jeśli wolisz poświęcić więcej czasu na naukę w zamian za lepsze zapamiętywanie. Ustawianie pożądanego zapamiętywania poniżej minimum nie jest jednak zalecane: przez częstsze zapominanie spędzisz na nauce więcej czasu, niż to konieczne.</p>
+<h3 id="the-simulator">Symulator<a class="anchor" href="#the-simulator" aria-hidden="true">#</a></h3>
+<p>Za pomocą symulatora możesz oszacować swoje obciążenie: liczbę powtórek dziennie albo liczbę minut nauki dziennie.</p>
+<ul>
+<li>Opcja <strong>Dni do zasymulowania</strong> określa długość symulowanej historii nauki.</li>
+<li>Opcja <strong>Dodatkowe nowe karty do symulacji</strong> określa, ile kart symulator ma doliczyć do tych, które już są w tym zestawie opcji. Jeśli na przykład masz obecnie 100 kart w tym zestawie i ustawisz opcję <strong>Dodatkowe nowe karty do symulacji</strong> na 50, symulator uwzględni łącznie 150 kart. Przydaje się to, jeśli planujesz w przyszłości utworzyć więcej nowych kart.</li>
+<li>Opcje <strong>Nowe karty/dzień</strong> i <strong>Maksymalnie powtórek/dzień</strong> określają, ilu nowych kart będziesz się uczyć każdego dnia i ile najwyżej powtórek wykonasz dziennie.</li>
+<li>Opcja <strong>Maksymalna przerwa</strong> określa maksymalną długość przerwy (w dniach).</li>
+</ul>
+<p>Aby symulacja była jak najbardziej realistyczna, symulator uwzględnia rzeczywiste stany pamięci twoich kart (trudność, stabilność, przywoływalność). Korzysta też z twoich parametrów FSRS i wartości pożądanego zapamiętywania, więc jeśli je zmienisz, wpłynie to na wynik symulacji.</p>
+<h4 id="learning-and-relearning-steps">Kroki nauki i kroki ponownej nauki<a class="anchor" href="#learning-and-relearning-steps" aria-hidden="true">#</a></h4>
+<p>Jeśli korzystasz z FSRS, nie zalecamy kroków (ponownej) nauki trwających 1 dzień lub dłużej. Były popularne przy starszym algorytmie SM-2 głównie dlatego, że wielokrotne pomyłki przy karcie, która zakończyła już fazę nauki, mogły bardzo obniżyć jej łatwość, co prowadziło do stanu, który niektórzy nazywają „piekłem łatwości”. FSRS nie ma tego problemu. Jeśli kroki nauki będą krótsze niż jeden dzień, FSRS będzie mógł planować karty na terminy, które obliczył jako optymalne dla twojego materiału i pamięci. Dłuższych kroków nauki nie warto używać także dlatego, że FSRS może zaplanować pierwszą powtórkę na krótszy czas niż ostatni krok nauki, przez co przycisk <strong>Trudna</strong> pokaże dłuższy czas niż przycisk <strong>Dobra</strong>.</p>
+<p>Zalecamy też ograniczyć liczbę kroków nauki do minimum. Badania pokazują, że wielokrotne powtarzanie karty jednego dnia nie wpływa znacząco na pamięć długotrwałą, więc lepiej przeznaczyć ten czas na inne karty albo po prostu skrócić sesję nauki.</p>
+<p>W najnowszej wersji Anki możesz pozwolić FSRS sterować planowaniem krótkoterminowym, pozostawiając pole kroków (ponownej) nauki puste. To funkcja eksperymentalna. Pamiętaj: to, że FSRS-5 <em>może</em> dać ci przerwy krótsze niż jeden dzień, nie oznacza jeszcze, że <em>da</em>. Przerwa dla przycisku <strong>Powtórz</strong> może wynosić jeden dzień albo nawet więcej.</p>
+<h4 id="add-on-compatibility">Zgodność z dodatkami<a class="anchor" href="#add-on-compatibility" aria-hidden="true">#</a></h4>
+<p>Niektóre dodatki mogą powodować konflikty z FSRS. Zasadniczo, jeśli dodatek wpływa na przerwy kart, nie należy go używać z FSRS. Listę popularnych dodatków z informacją o ich zgodności z FSRS znajdziesz w zestawieniu <a href="https://github.com/open-spaced-repetition/fsrs4anki#add-on-compatibility" rel="noopener">Zgodność z dodatkami</a> (po angielsku).</p>
+<h4 id="more">Więcej informacji<a class="anchor" href="#more" aria-hidden="true">#</a></h4>
+<p>Odpowiedzi na kilka częstych pytań o FSRS znajdziesz na stronie <a href="../faqs/frequently-asked-questions-about-fsrs.html">Najczęstsze pytania o FSRS</a>.</p>
+<p>Więcej o FSRS przeczytasz tutaj:</p>
+<ul>
+<li><a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki" rel="noopener">Wiki FSRS4Anki</a> (po angielsku)</li>
+<li><a href="https://github.com/open-spaced-repetition/fsrs4anki" rel="noopener">FSRS4Anki w serwisie GitHub</a> (po angielsku)</li>
+</ul>
+<h2 id="advanced">Zaawansowane<a class="anchor" href="#advanced" aria-hidden="true">#</a></h2>
+<h3 id="maximum-interval">Maksymalna przerwa<a class="anchor" href="#maximum-interval" aria-hidden="true">#</a></h3>
+<p>Maksymalna liczba dni, przez które karta powtarzana będzie czekać, zanim zostanie pokazana ponownie. Gdy powtórki osiągną ten limit, przyciski <strong>Trudna</strong>, <strong>Dobra</strong> i <strong>Łatwa</strong> dadzą taką samą przerwę. Im mniejszą wartość ustawisz, tym większe będzie obciążenie. Domyślnie jest to 100 lat; możesz zmniejszyć tę wartość, jeśli wolisz poświęcić więcej czasu na naukę w zamian za lepsze zapamiętywanie.</p>
+<h3 id="historical-retention">Historyczne zapamiętywanie<a class="anchor" href="#historical-retention" aria-hidden="true">#</a></h3>
+<p>To ustawienie jest ukryte, jeśli FSRS nie jest włączony.</p>
+<p>Gdy brakuje części twojej historii powtórek, FSRS musi uzupełnić braki. Domyślnie zakłada, że podczas tamtych dawnych powtórek udawało ci się przypomnieć sobie 90% materiału. Jeśli dawniej zapamiętywanie było u ciebie wyraźnie wyższe lub niższe niż 90%, zmień tę opcję, a FSRS lepiej oszacuje brakujące powtórki.</p>
+<p>Twoja historia powtórek może być niekompletna z dwóch powodów:</p>
+<ul>
+<li>Używasz opcji <strong>Ignoruj powtórki przed</strong>.</li>
+<li>Wcześniej usunąłeś dzienniki powtórek, aby zwolnić miejsce, albo zaimportowałeś materiał z innego programu SRS.</li>
+</ul>
+<p>To drugie zdarza się dość rzadko, więc o ile nie korzystasz z opcji z pierwszego punktu, prawdopodobnie nie musisz zmieniać tego ustawienia.</p>
+<h3 id="ignore-cards-reviewed-before">Ignoruj powtórki przed<a class="anchor" href="#ignore-cards-reviewed-before" aria-hidden="true">#</a></h3>
+<p>Jeśli ta opcja jest ustawiona, karty powtórzone przed podaną datą są pomijane podczas optymalizacji parametrów FSRS. Może się to przydać, jeśli zaimportowałeś dane planowania innej osoby albo zmieniłeś sposób korzystania z przycisków odpowiedzi.</p>
+<h3 id="starting-ease">Początkowa łatwość<a class="anchor" href="#starting-ease" aria-hidden="true">#</a></h3>
+<p>Określa łatwość, którą karty mają na starcie. Jest ustawiana, gdy karta po raz pierwszy kończy naukę. Domyślnie wynosi 2,50, co oznacza, że gdy skończysz naukę karty, odpowiedź <strong>Dobra</strong> przy kolejnych powtórkach wydłuży przerwę mniej więcej 2,5-krotnie (np. jeśli ostatnia przerwa wynosiła 10 dni, następna wyniesie około 25 dni). W zależności od tego, jak oceniasz kartę przy kolejnych powtórkach, łatwość może rosnąć lub maleć względem wartości początkowej.</p>
+<h3 id="easy-bonus">Premia odpowiedzi Łatwa<a class="anchor" href="#easy-bonus" aria-hidden="true">#</a></h3>
+<p>Dodatkowy mnożnik stosowany do przerwy, gdy na kartę powtarzaną odpowiesz <strong>Łatwa</strong>. Przy domyślnej wartości 1,30 przycisk <strong>Łatwa</strong> da przerwę 1,3 raza dłuższą niż przerwa dla odpowiedzi „Dobra” (np. jeśli przerwa dla „Dobra” wynosi 10 dni, przerwa dla „Łatwa” wyniesie około 13 dni).</p>
+<h3 id="interval-modifier">Modyfikator przerw<a class="anchor" href="#interval-modifier" aria-hidden="true">#</a></h3>
+<p>Dodatkowy mnożnik stosowany do wszystkich powtórek. Przy wartości domyślnej 1,00 nic nie zmienia. Jeśli ustawisz go na 0,80, przerwy będą wynosić 80% swojej normalnej długości (przerwa 10-dniowa skróci się więc do 8 dni). Za pomocą tego mnożnika możesz zatem sprawić, że powtórki będą rzadsze lub częstsze.</p>
+<p>Przy materiale o umiarkowanej trudności przeciętny użytkownik powinien pamiętać około 90% dojrzałych kart, gdy przychodzi czas ich powtórki. Swoje wyniki możesz sprawdzić, otwierając wykresy/statystyki talii i patrząc na wykres Przyciski odpowiedzi — zapamiętywanie dojrzałych kart to procent poprawnych odpowiedzi po prawej stronie wykresu. Jeśli uczysz się od niedawna, możesz nie mieć jeszcze żadnych dojrzałych kart. Wyniki dla nowych i młodszych kart mogą się znacznie różnić, dlatego zanim wyciągniesz wnioski o swoim poziomie zapamiętywania, warto poczekać, aż uzbierasz odpowiednio dużo powtórek dojrzałych kart.</p>
+<p>Na stronie SuperMemo podano sposób na znalezienie odpowiedniego mnożnika dla pożądanego poziomu zapamiętywania. Wzór sprowadza się do:</p>
+<pre><code class="language-text">    log(pożądane zapamiętywanie%) / log(obecne zapamiętywanie%)</code></pre>
+<p>Załóżmy, że obecne zapamiętywanie wynosi 85% i chcemy je zwiększyć do 90%. Modyfikator obliczymy wtedy tak:</p>
+<pre><code class="language-text">    log(90%) / log(85%) = 0.65</code></pre>
+<p>Możesz <a href="https://duckduckgo.com/?q=log(0.90)+%2F+log(0.85)" rel="noopener">obliczyć to w dowolnej wyszukiwarce</a>.</p>
+<p>Jeśli wpiszesz uzyskane 65% w opcji Modyfikator przerw, z czasem twoje zapamiętywanie powinno zbliżać się do pożądanego.</p>
+<p>Trzeba jednak pamiętać o jednej ważnej rzeczy: zależność między czasem nauki a zapamiętywaniem nie jest liniowa. Widać tu, że aby zwiększyć zapamiętywanie o 5 punktów procentowych, musielibyśmy uczyć się o 35% częściej. Jeśli materiał, którego się uczysz, jest bardzo ważny, dodatkowy wysiłek może się opłacić — to oczywiście twoja decyzja. Jeśli po prostu martwisz się, że zapominasz za dużo, być może więcej zyskasz mniejszym wysiłkiem, poświęcając więcej czasu na początkowy etap nauki albo stosując mnemotechniki.</p>
+<p>Na koniec warto wiedzieć, że Anki wymusza, by nowa przerwa była co najmniej o 1 dzień dłuższa od poprzedniej, żeby powtórki nie utknęły na zawsze na tej samej przerwie. Jeśli chcesz powtarzać kartę raz dziennie przez kilka dni, możesz to osiągnąć, ustawiając więcej kroków nauki, zamiast zmieniać ten modyfikator.</p>
+<h3 id="hard-interval">Przerwa dla trudnych<a class="anchor" href="#hard-interval" aria-hidden="true">#</a></h3>
+<p>Mnożnik stosowany, gdy użyjesz przycisku <strong>Trudna</strong>. Wartość ta odnosi się do poprzedniej przerwy: np. przy domyślnym ustawieniu 1,20 karta z przerwą 10-dniową dostanie 12 dni.</p>
+<h3 id="new-interval">Przerwa nowej karty<a class="anchor" href="#new-interval" aria-hidden="true">#</a></h3>
+<p>Mnożnik stosowany, gdy użyjesz przycisku <strong>Powtórz</strong> przy karcie powtarzanej. Domyślna wartość 0,00 oznacza, że gdy zapomnisz kartę powtarzaną, jej przerwa jest zerowana (a po zastosowaniu opcji <a href="deck-options.html#minimum-interval">Minimalna przerwa</a> wynosi 1 dzień).</p>
+<p>Jeśli zmienisz wartość domyślną, zapomniane karty mogą zachować część poprzedniej przerwy. Jeśli na przykład karta miała przerwę 100 dni, a ustawisz opcję <strong>Przerwa nowej karty</strong> na 0,20, nowa przerwa wyniesie 20 dni.</p>
+<p>Choć zachowanie części przerwy wydaje się sensowne, SuperMemo zaobserwowało, że w praktyce <a href="https://supermemo.guru/wiki/Post-lapse_stability" rel="noopener">może to przynosić odwrotny skutek</a> (po angielsku). Dlatego zalecamy zostawić ustawienie domyślne.</p>
+<h3 id="custom-scheduling">Własne planowanie<a class="anchor" href="#custom-scheduling" aria-hidden="true">#</a></h3>
+<p>Własny kod JavaScript w polu Własne planowanie daje ci większą kontrolę nad tym, jak Anki planuje karty. Jest to opcja globalna, więc wpisany tu kod dotyczy każdego zestawu opcji.</p>
+<p>Oto przykładowy skrypt własnego planowania. Pamiętaj, że w wersjach Anki opartych na Qt5 kod trzeba transpilować.</p>
+<pre><code class="language-javascript">// wypisz istniejące stany
+console.log(JSON.stringify(states, null, 4));
+
+// uruchom debuger, jeśli otwarty jest inspektor stron
+debugger;
+
+// jeśli przycisk Trudna prowadzi do kroku nauki, ustaw dla niego
+// opóźnienie 123 minut
+if (states.hard.normal?.learning) {
+    states.hard.normal.learning.scheduledSecs = 123 * 60;
+}
+
+// zastosuj tę samą zmianę w talii filtrowanej z ponownym planowaniem
+if (states.hard.filtered?.rescheduling?.originalState?.learning) {
+    states.hard.filtered.rescheduling.originalState.learning.scheduledSecs = 123 * 60;
+}
+
+// zwiększ współczynnik łatwości o 0.2, gdy na powtórce użyto przycisku Łatwa
+if (states.good.normal?.review) {
+    states.easy.normal.review.easeFactor = states.good.normal.review.easeFactor + 0.2;
+}</code></pre>
+<p>Jako przykład możesz też obejrzeć <a href="https://github.com/open-spaced-repetition/fsrs4anki/blob/main/fsrs4anki_scheduler.js" rel="noopener">kod własnego planowania FSRS</a> (po angielsku).</p>
+<p>Różne stany planowania kart są opisane w <a href="https://github.com/ankitects/anki/blob/main/proto/anki/scheduler.proto" rel="noopener">SchedulingStates</a> (po angielsku).</p>
+
+</article>
+<div class="pager"><a class="prev" href="preferences.html">← Ustawienia</a><a class="next" href="syncing.html">Synchronizacja z AnkiWeb →</a></div>
+</main>
+<nav class="toc" aria-label="Na tej stronie"><div class="toc-title">Na tej stronie</div><ul><li class="d2"><a href="#presets">Zestawy opcji</a></li><li class="d2"><a href="#subdecks">Podtalie</a></li><li class="d2"><a href="#daily-limits">Dzienne limity</a></li><li class="d3"><a href="#new-cardsday">Nowe karty/dzień</a></li><li class="d3"><a href="#maximum-reviewsday">Maksymalnie powtórek/dzień</a></li><li class="d3"><a href="#per-deck-daily-limits">Dzienne limity dla poszczególnych talii</a></li><li class="d3"><a href="#new-cards-ignore-review-limit">Nowe karty nie są liczone do limitu powtórek</a></li><li class="d3"><a href="#limits-start-from-top">Limity liczone od najwyższego poziomu</a></li><li class="d2"><a href="#new-cards">Nowe karty</a></li><li class="d3"><a href="#learning-steps">Kroki nauki</a></li><li class="d3"><a href="#graduating-interval">Przerwa dla kart po nauce</a></li><li class="d3"><a href="#easy-interval">Przerwa dla łatwych</a></li><li class="d3"><a href="#insertion-order">Kolejność wstawiania</a></li><li class="d2"><a href="#lapses">Pomyłki</a></li><li class="d3"><a href="#relearning-steps">Kroki ponownej nauki</a></li><li class="d3"><a href="#minimum-interval">Minimalna przerwa</a></li><li class="d3"><a href="#leeches">Pijawki</a></li><li class="d2"><a href="#display-order">Kolejność wyświetlania</a></li><li class="d3"><a href="#new-card-gather-order">Kolejność zbierania nowych kart</a></li><li class="d3"><a href="#new-card-sort-order">Kolejność nowych kart</a></li><li class="d3"><a href="#newreview-order">Kolejność nowych/powtórek</a></li><li class="d3"><a href="#interday-learningreview-order">Kolejność nauki/powtórek wielodniowych</a></li><li class="d3"><a href="#review-sort-order">Kolejność przeglądania</a></li><li class="d2"><a href="#burying">Zakopywanie</a></li><li class="d2"><a href="#audio">Dźwięk</a></li><li class="d2"><a href="#timers">Czasomierz</a></li><li class="d3"><a href="#internal-timer">Wewnętrzny czasomierz</a></li><li class="d3"><a href="#on-screen-timer">Czasomierz na ekranie</a></li><li class="d2"><a href="#auto-advance">Auto-postęp</a></li><li class="d2"><a href="#easy-days">Lżejsze dni</a></li><li class="d2"><a href="#fsrs">FSRS</a></li><li class="d3"><a href="#a-short-guide">Krótki poradnik</a></li><li class="d3"><a href="#desired-retention">Pożądane zapamiętywanie</a></li><li class="d3"><a href="#help-me-decide">Pomóż mi zdecydować</a></li><li class="d3"><a href="#fsrs-parameters">Parametry FSRS</a></li><li class="d3"><a href="#reschedule-cards-on-change">Ponownie zaplanuj przy zmianie</a></li><li class="d3"><a href="#compute-minimum-recommended-retention">Obliczanie minimalnego zalecanego zapamiętywania (&lt;25.07)</a></li><li class="d3"><a href="#the-simulator">Symulator</a></li><li class="d2"><a href="#advanced">Zaawansowane</a></li><li class="d3"><a href="#maximum-interval">Maksymalna przerwa</a></li><li class="d3"><a href="#historical-retention">Historyczne zapamiętywanie</a></li><li class="d3"><a href="#ignore-cards-reviewed-before">Ignoruj powtórki przed</a></li><li class="d3"><a href="#starting-ease">Początkowa łatwość</a></li><li class="d3"><a href="#easy-bonus">Premia odpowiedzi Łatwa</a></li><li class="d3"><a href="#interval-modifier">Modyfikator przerw</a></li><li class="d3"><a href="#hard-interval">Przerwa dla trudnych</a></li><li class="d3"><a href="#new-interval">Przerwa nowej karty</a></li><li class="d3"><a href="#custom-scheduling">Własne planowanie</a></li></ul></nav>
+</div>
+</body>
+</html>

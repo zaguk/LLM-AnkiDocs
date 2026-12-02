@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>フィールドの参照 · 非公式・AI 翻訳の Anki ドキュメント</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/templates/fields.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/templates/fields">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/templates/fields.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/templates/fields.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/templates/fields.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/templates/fields.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/templates/fields.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/templates/fields.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/templates/fields.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/templates/fields.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/templates/fields.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/templates/fields.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/templates/fields.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/templates/fields.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/templates/fields">
+<link rel="icon" href="../../../favicon.svg">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ja" data-root="../../../" data-noresults="見つかりませんでした" data-unmark="検索した語句です。クリックするか Esc キーを押すと強調表示が消えます">
+<header class="top">
+<button class="menu" aria-label="メニュー" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="メニュー">☰</a></noscript>
+<a class="brand" href="../../index.html">非公式・AI 翻訳の Anki ドキュメント</a>
+<div class="search"><input type="search" placeholder="検索" aria-label="検索" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="言語" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../../manual/templates/fields.html" data-lang="en" data-same>English</option><option value="fields.html" data-lang="ja" data-same selected>日本語</option><option value="../../../pt-BR/manual/templates/fields.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../../ru/manual/templates/fields.html" data-lang="ru" data-same>Русский</option><option value="../../../zh-Hans/manual/templates/fields.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../../id/manual/templates/fields.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../../de/manual/templates/fields.html" data-lang="de" data-same>Deutsch</option><option value="../../../es/manual/templates/fields.html" data-lang="es" data-same>Español</option><option value="../../../fr/manual/templates/fields.html" data-lang="fr" data-same>Français</option><option value="../../../uk/manual/templates/fields.html" data-lang="uk" data-same>Українська</option><option value="../../../it/manual/templates/fields.html" data-lang="it" data-same>Italiano</option><option value="../../../pl/manual/templates/fields.html" data-lang="pl" data-same>Polski</option><option value="../../../zh-Hant/manual/templates/fields.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="言語">日本語</summary><ul><li><a href="../../../manual/templates/fields.html" hreflang="en" lang="en">English</a></li><li><a href="fields.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="../../../pt-BR/manual/templates/fields.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../../ru/manual/templates/fields.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../../zh-Hans/manual/templates/fields.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../id/manual/templates/fields.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../de/manual/templates/fields.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../es/manual/templates/fields.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/manual/templates/fields.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../uk/manual/templates/fields.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../../it/manual/templates/fields.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../../pl/manual/templates/fields.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../../zh-Hant/manual/templates/fields.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">公式 Anki ドキュメント (英語)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="メニュー"><details class="tab" open><summary class="tab-title">パソコン版マニュアル</summary><ul><li><a href="../intro.html">はじめに</a></li><li><a href="../getting-started.html">入門</a></li><li><a href="../background.html">背景</a></li><li class="group"><details><summary>プラットフォーム別の注意事項</summary><ul><li><a href="../platform/intro.html">プラットフォーム別の注意事項</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html">Windows</a></li><li><a href="../platform/windows/installing.html">インストールとアップグレード</a></li><li><a href="../platform/windows/installation-issues.html">インストールの問題</a></li><li><a href="../platform/windows/startup-issues.html">起動時の問題</a></li><li><a href="../platform/windows/display-issues.html">表示の問題</a></li><li><a href="../platform/windows/copy-and-paste.html">コピーと貼り付けの問題</a></li><li><a href="../platform/windows/text-size.html">文字サイズ</a></li><li><a href="../platform/windows/permission-problems.html">権限の問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="../platform/mac/intro.html">macOS</a></li><li><a href="../platform/mac/installing.html">インストールとアップグレード</a></li><li><a href="../platform/mac/display-issues.html">表示の問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html">Linux</a></li><li><a href="../platform/linux/installing.html">インストールとアップグレード</a></li><li><a href="../platform/linux/missing-libraries.html">不足しているライブラリ</a></li><li><a href="../platform/linux/display-issues.html">表示の問題</a></li><li><a href="../platform/linux/blank-window.html">空白のメインウィンドウ</a></li><li><a href="../platform/linux/distro-packages.html">Linux ディストリビューションのパッケージ</a></li><li><a href="../platform/linux/gtk-theme.html">GTK テーマが正しくない</a></li><li><a href="../platform/linux/wayland.html">Wayland</a></li><li><a href="../platform/linux/input-methods.html">インプットメソッド</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">困ったときは</a></li><li><a href="../studying.html">学習</a></li><li><a href="../editing.html">追加と編集</a></li><li class="group"><details open><summary>カードテンプレート</summary><ul><li><a href="intro.html">カードテンプレート</a></li><li><a href="fields.html" aria-current="page" class="current">フィールドの参照</a></li><li><a href="generation.html">カードの生成</a></li><li><a href="styling.html">スタイルと HTML</a></li><li><a href="errors.html">検査とエラー</a></li></ul></details></li><li><a href="../preferences.html">環境設定</a></li><li><a href="../deck-options.html">デッキオプション</a></li><li><a href="../syncing.html">AnkiWeb との同期</a></li><li><a href="../profiles.html">プロファイル</a></li><li><a href="../browsing.html">カード管理</a></li><li><a href="../filtered-decks.html">フィルターデッキ</a></li><li><a href="../searching.html">検索</a></li><li class="group"><details><summary>読み込み</summary><ul><li><a href="../importing/intro.html">読み込み</a></li><li><a href="../importing/text-files.html">テキストファイル</a></li><li><a href="../importing/packaged-decks.html">パッケージ化されたデッキ</a></li></ul></details></li><li><a href="../exporting.html">書き出し</a></li><li><a href="../backups.html">バックアップ</a></li><li><a href="../files.html">ファイルの管理</a></li><li><a href="../stats.html">統計</a></li><li><a href="../media.html">メディア</a></li><li><a href="../math.html">数式と記号</a></li><li><a href="../leeches.html">定着しにくいカード</a></li><li><a href="../addons.html">アドオン</a></li><li><a href="../troubleshooting.html">トラブルシューティング</a></li><li><a href="../sync-server.html">同期サーバー</a></li><li><a href="../misc.html">その他</a></li><li><a href="../contrib.html">貢献</a></li><li><a href="../resources.html">リソース</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">はじめに</a></li><li><a href="../../ankimobile/support.html">サポート</a></li><li><a href="../../ankimobile/interface-language.html">表示言語</a></li><li><a href="../../ankimobile/syncing.html">クラウド同期</a></li><li><a href="../../ankimobile/shared-decks.html">共有デッキ</a></li><li><a href="../../ankimobile/deck-list.html">デッキ一覧</a></li><li><a href="../../ankimobile/study-screen.html">学習画面</a></li><li><a href="../../ankimobile/study-tools.html">学習ツール</a></li><li><a href="../../ankimobile/editing.html">追加と編集</a></li><li><a href="../../ankimobile/preferences.html">環境設定</a></li><li><a href="../../ankimobile/collection-transfer.html">コレクションの転送</a></li><li><a href="../../ankimobile/tts.html">音声合成 (TTS)</a></li><li><a href="../../ankimobile/mathjax.html">MathJax</a></li><li><a href="../../ankimobile/custom-fonts.html">カスタムフォント</a></li><li><a href="../../ankimobile/night-mode.html">ダークモードのスタイル設定</a></li><li><a href="../../ankimobile/url-schemes.html">URL スキーム</a></li><li><a href="../../ankimobile/reinstalling.html">AnkiMobile を複数の端末にインストールする</a></li><li><a href="../../ankimobile/beta-testing.html">AnkiMobile のベータテスト</a></li><li><a href="../../ankimobile/more.html">その他の機能</a></li></ul></details><details class="tab"><summary class="tab-title">よくある質問</summary><ul><li><a href="../../faqs/intro.html">はじめに</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">自動バックアップの復元 (データ消失からの回復)</a></li><li class="group"><details><summary>カードとノート</summary><ul><li><a href="../../faqs/linking-cards-together.html">カード同士を関連付けることはできますか？</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">カードの一部を 1 つずつ表示できますか？</a></li><li><a href="../../faqs/card-template-has-a-problem.html">カードテンプレートに問題がある</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">カードが反転している/2 回表示される</a></li><li><a href="../../faqs/characters-are-cut-off.html">文字の一部が欠ける</a></li><li><a href="../../faqs/customizing-mathjax.html">MathJax のカスタマイズ</a></li><li><a href="../../faqs/errors-when-recording.html">録音時のエラー</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">カードに余分な文字が表示される</a></li><li><a href="../../faqs/multiple-choice-questions.html">多肢選択問題</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">カードに穴埋めがないと表示される</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">コレクションのカードの印刷</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">重複したノートタイプの削除</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「最初の読み込み以降にノートタイプが変更され、[ノートタイプを統合する] が無効なため、ノートを更新しませんでした。」</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">音声や画像のメディアファイルがなくなった</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">1 つのフィールドを複数のフィールドに分割する</a></li><li><a href="../../faqs/text-to-speech-support.html">音声合成 (TTS) への対応</a></li><li><a href="../../faqs/sticky-fields.html">新しいカードを追加すると、一部のフィールドがリセットされない</a></li></ul></details></li><li class="group"><details><summary>デッキ</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">使いたいデッキが AnkiWeb から消えた</a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共有デッキの画像が表示されない/音声が再生されない</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">カードが「既定」デッキに入ってしまう</a></li><li><a href="../../faqs/hiding-decks.html">デッキを非表示にする</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">ほかの人と共同でデッキを作るにはどうすればよいですか？</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">カードを別のデッキに移動するにはどうすればよいですか？</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">2 つのデッキの統合</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">JavaScript が動かない共有デッキ</a></li><li><a href="../../faqs/timestamps-in-the-future.html">未来のタイムスタンプが原因で読み込み/書き出しに失敗する</a></li></ul></details></li><li class="group"><details><summary>スケジュール</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html">Anki がすべてのカードを表示してくれない</a></li><li><a href="../../faqs/study-in-a-particular-order.html">カードを特定の順番で学習できますか？</a></li><li><a href="../../faqs/due-times-after-a-break.html">しばらく学習を休んだあとの復習予定</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">同じカードの余分なコピーが表示される</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">「難しい」/「正解」の間隔が「正解」/「簡単」より長い</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">休暇に出かけます。スケジューラーを一時停止できますか？</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">学習ステップが飛ばされる/繰り返される</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">デッキの学習進捗のリセット</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">大きな試験の準備に Anki を使うための設定</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">Anki 2.1 のスケジューラー</a></li><li><a href="../../faqs/the-2021-scheduler.html">Anki の V3 スケジューラー</a></li><li><a href="../../faqs/timezone-handling-changes.html">タイムゾーンの扱いの変更</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">Anki はどの間隔反復アルゴリズムを使っていますか？</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">FSRS についてのよくある質問</a></li></ul></details></li><li class="group"><details><summary>同期と AnkiWeb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">AnkiWeb アカウントの削除</a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb にファイルサイズの上限はありますか？</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">一部のデッキだけを同期できますか？</a></li><li><a href="../../faqs/email-verification.html">メールアドレスの確認</a></li><li><a href="../../faqs/emails-not-being-received.html">メールが届かない</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">同期時に「ネットワークエラーが発生しました。」と表示される</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">メディアファイルの同期には時間がかかることがある</a></li><li><a href="../../faqs/outlook-silently-discards-email.html">Outlook.com でメールが知らないうちに破棄される</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">複数のプロファイルの同期</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同期時の「接続がタイムアウトしました。」エラー</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">AnkiWeb やモバイル版で音声や画像が再生・表示されない</a></li></ul></details></li><li class="group"><details><summary>パソコン版 Anki</summary><ul><li><a href="../../faqs/shortcut-not-working.html">ショートカットキーが効かない</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki はローカルのポートに接続できる必要がある</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">Anki で時計が正しくないと表示される</a></li><li><a href="../../faqs/changing-the-font.html">フォントの変更</a></li><li><a href="../../faqs/changing-the-interface-language.html">表示言語の変更</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">ウイルス対策ソフトウェアが Anki の感染を警告する</a></li><li><a href="../../faqs/running-from-python.html">Python から実行する</a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina ディスプレイでスクリーンショットが大きくぼやけて表示される</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">AnkiMobile の返金の申請</a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">AnkiMobile のクラッシュログの取得</a></li></ul></details></li><li class="group"><details><summary>他のアプリ</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid には専用のサポートサイトがある</a></li><li><a href="../../faqs/anki-knockoffs.html">Anki の模倣アプリ</a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal はここではサポート対象外</a></li><li><a href="../../faqs/we-do-not-make-robots.html">ロボットは製造していません</a></li></ul></details></li><li class="group"><details><summary>その他</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">Anki 2.0 のサポート終了</a></li><li><a href="../../faqs/anki-2.0-add-ons.html">Anki 2.0 用のアドオン</a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">会社や学校で Anki を使えますか？</a></li><li><a href="../../faqs/how-can-i-donate.html">寄付をするにはどうすればよいですか？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">この翻訳について</a></div></nav>
+<main>
+<article>
+<h1>フィールドの参照</h1>
+
+<div class="callout callout-info" role="note"><p>このページは、Anki ドキュメントの<a href="https://docs.ankiweb.net/manual/templates/fields" rel="noopener">英語の原文ページ</a>をもとに Claude が作成した非公式の AI 翻訳です (英語版 db1458ced9)。Ankitects とは関係ありません。ライセンス: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../../about.html">この翻訳について・誤りの報告</a>。</p>
+</div>
+<h2 id="basic-replacements">基本的な参照<a class="anchor" href="#basic-replacements" aria-hidden="true">#</a></h2>
+<p>最も基本的なテンプレートは、次のようになります:</p>
+<pre><code class="language-text">    {{表面}}</code></pre>
+<div class="callout callout-note" role="note"><p>これらの例のフィールド名 (表面、裏面、テキストなど) は、日本語に設定された Anki が組み込みのノートタイプを作成するときに、そのフィールドに付ける名前です。Anki が別の言語に設定されていたときに作成されたノートタイプ (古いコレクションや共有デッキなど) では、英語の Front や Back のように、フィールド名が異なることがあります。お使いのノートタイプに表示されるフィールド名を使ってください。</p>
+</div>
+<p>波かっこの中にテキストを書くと、Anki はその名前のフィールドを探し、そのテキストをフィールドの実際の内容に置き換えます。</p>
+<p>フィールド名は大文字と小文字が区別されます。<code>Front</code> という名前のフィールドがある場合、<code>{{front}}</code> と書いても正しく機能しません。</p>
+<p>テンプレートに書けるのは、フィールドを並べたものだけではありません。任意のテキストをテンプレートに含めることもできます。たとえば、各国の首都を学習していて、「国」フィールドのあるノートタイプを作成した場合は、次のような表面テンプレートを作成できます:</p>
+<pre><code class="language-text">    {{国}}の首都はどこですか？</code></pre>
+<p>既定の裏面テンプレートは、次のようになります:</p>
+<pre><code class="language-text">    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{裏面}}</code></pre>
+<p>これは、「表面のテキストを表示し、次に区切り線、その後に『裏面』フィールドを表示する」という意味です。</p>
+<p>「id=answer」の部分は、問題と解答の区切りがどこにあるかを Anki に伝えます。これにより、長いカードで<strong>解答を表示</strong>を押したときに、Anki が解答の始まる位置まで自動的にスクロールできます (画面の小さいモバイル端末で特に便利です)。解答の先頭に横線を入れたくない場合は、代わりに段落や div などの別の HTML 要素を使えます。</p>
+<h2 id="newlines">改行<a class="anchor" href="#newlines" aria-hidden="true">#</a></h2>
+<p>カードテンプレートはウェブページのようなもので、改行するには特別なコマンドが必要です。たとえば、テンプレートに次のように書いた場合:</p>
+<pre><code class="language-text">    1 行目
+    2 行目</code></pre>
+<p>プレビューでは、実際には次のように表示されます:</p>
+<pre><code class="language-text">    1 行目 2 行目</code></pre>
+<p>改行を追加するには、次のように行の末尾に &lt;br&gt; コードを追加する必要があります:</p>
+<pre><code class="language-text">    1 行目&lt;br&gt;
+    2 行目</code></pre>
+<p>br というコードは「(line) br(eak)」(改行) を表しています。</p>
+<p>フィールドについても同じです。2 つのフィールドを 1 行に 1 つずつ表示したい場合は、次のようにします:</p>
+<pre><code class="language-text">    {{Field 1}}&lt;br&gt;
+    {{Field 2}}</code></pre>
+<h2 id="text-to-speech-for-individual-fields">個々のフィールドの音声合成 (TTS)<a class="anchor" href="#text-to-speech-for-individual-fields" aria-hidden="true">#</a></h2>
+<p>この機能には、Anki 2.1.20 以降、AnkiMobile 2.0.56 以降、または AnkiDroid 2.17 以降が必要です。</p>
+<p>「表面」フィールドを Anki にアメリカ英語の音声で読み上げさせるには、カードテンプレートに次の内容を入れます:</p>
+<pre><code class="language-text">    {{tts en_US:表面}}</code></pre>
+<p>Windows、macOS、iOS では、Anki は OS に組み込まれた音声を使います。</p>
+<p>Linux 版の Anki には TTS エンジンが付属していません。TTS アドオンをインストールするまで、<code>{{tts}}</code> タグのあるカードには <code>no players found for TTSTag(...)</code> と表示されます。多くの場合は、サンプルとして公開されている <a href="https://ankiweb.net/shared/info/391644525" rel="noopener">gTTS text to speech support</a> (英語) アドオンで十分です:</p>
+<ol>
+<li><strong>ツール → アドオン → アドオンを入手…</strong></li>
+<li><code>391644525</code> を貼り付けて OK をクリックします。</li>
+<li>Anki を再起動します。</li>
+</ol>
+<p>アドオンをインストールしたら、Anki を再起動します。その後、TTS タグでそのアドオンが対応する言語を使えるようになります。</p>
+<p>使用できる言語/音声の一覧を表示するには、カードテンプレートに次の内容を入れます:</p>
+<pre><code class="language-text">    {{tts-voices:}}</code></pre>
+<p>選んだ言語に対応する音声が複数ある場合は、使いたい音声をリストで指定できます。リストのうち、使用できる最初の音声が使われます。例:</p>
+<pre><code class="language-text">    {{tts ja_JP voices=Apple_Otoya,Microsoft_Haruka:Field}}</code></pre>
+<p>この例では、Apple の端末では Otoya が、Windows パソコンでは Haruka が使われます。</p>
+<p>TTS の実装によっては、読み上げ速度も指定できます:</p>
+<pre><code class="language-text">    {{tts fr_FR speed=0.8:SomeField}}</code></pre>
+<p>速度と音声はどちらも省略できますが、言語は必ず指定してください。</p>
+<p>Mac では、利用可能な音声を次の手順で変更できます:</p>
+<ul>
+<li>「システム設定」(古いバージョンの macOS では「システム環境設定」) を開きます。 </li>
+<li>「アクセシビリティ」をクリックします。</li>
+<li>「リーダーと読み上げ」(古いバージョンの macOS では「読み上げコンテンツ」) をクリックします。 </li>
+<li>「システムの声」の横にある「情報」ボタンをクリックします (古いバージョンの macOS では、「システムの声」のメニューから「声を管理」または「カスタマイズ」を選択します)。 </li>
+</ul>
+<p>音声によって聞きやすさが異なるので、いろいろ試して好みのものを選んでください。なお、Siri の音声は Apple のアプリでしか使えません。新しい音声は、インストールした後に Anki を再起動すると使えるようになります。</p>
+<p>Windows では、Cortana などの一部の音声は選択できません。Microsoft が他のアプリケーションから使えるようにしていないためです。</p>
+<p>穴埋め問題のノートタイプでは、次のように <code>cloze-only</code> フィルターを使うと、穴埋めにした部分だけを Anki に読み上げさせることができます:</p>
+<pre><code class="language-text">    {{tts en_US:cloze-only:テキスト}}</code></pre>
+<p>cloze-only フィルターは、Anki 2.1.29 以降、AnkiMobile 2.0.65 以降、AnkiDroid 2.17 以降で使えます。</p>
+<h2 id="text-to-speech-for-multiple-fields-and-static-text">複数のフィールドと固定テキストの音声合成 (TTS)<a class="anchor" href="#text-to-speech-for-multiple-fields-and-static-text" aria-hidden="true">#</a></h2>
+<p>この機能には、Anki 2.1.50 以降、AnkiMobile 2.0.84 以降、または AnkiDroid 2.17 以降が必要です。</p>
+<p>複数のフィールドや、テンプレートに書いた固定のテキストを TTS で読み上げたい場合は、次のようにします:</p>
+<pre><code>[anki:tts lang=ja_JP] このテキストは読み上げられます。ここに {{Field1}} と {{Field2}} があります[/anki:tts]
+
+これはテンプレート上の別のテキストです。タグの外にあるので、読み上げられません。</code></pre>
+<h2 id="special-fields">特殊フィールド<a class="anchor" href="#special-fields" aria-hidden="true">#</a></h2>
+<p>テンプレートには、次のような特殊フィールドを含めることができます:</p>
+<pre><code class="language-text">    ノートのタグ: {{Tags}}
+
+    ノートタイプ: {{Type}}
+
+    カードのデッキ: {{Deck}}
+
+    カードのサブデッキ: {{Subdeck}}
+
+    カードのフラグ: {{CardFlag}}
+
+    カードタイプ (「カード 1」など): {{Card}}
+
+    表面テンプレートの内容
+    (裏面テンプレートでのみ有効): {{FrontSide}}</code></pre>
+<p>FrontSide は、カードの表面にあった音声を自動的には再生しません。カードの表面と裏面の両方で同じ音声を自動再生したい場合は、裏面にも音声のフィールドを手動で含める必要があります。</p>
+<p>ほかのフィールドと同様に、特殊フィールドの名前も大文字と小文字が区別されます。たとえば、<code>{{tags}}</code> ではなく <code>{{Tags}}</code> と書く必要があります。</p>
+<h2 id="hint-fields">ヒントフィールド<a class="anchor" href="#hint-fields" aria-hidden="true">#</a></h2>
+<p>カードの表面や裏面にフィールドを追加して、自分で表示させるまで隠しておくことができます。これを<em>ヒントフィールド</em>と呼びます。Anki で問題に答えやすくするほど、実生活で同じ問題に出会ったときに思い出せる可能性は低くなります。ヒントを追加する前に、このことを心に留めておいてください。先に進む前に、<a href="https://super-memory.com/articles/20rules.htm" rel="noopener">https://super-memory.com/articles/20rules.htm</a> (英語) で「最小情報の原則」(minimum information principle) について読んでおきましょう。</p>
+<p>まず、ヒントを入れるフィールドをまだ追加していない場合は、追加する必要があります。方法がわからない場合は、<a href="../editing.html#customizing-fields">フィールド</a>の節を参照してください。</p>
+<p>MyField というフィールドを作成した場合、テンプレートに次の内容を追加すると、そのフィールドをカードに含めたうえで、既定では隠しておけます:</p>
+<pre><code class="language-text">    {{hint:MyField}}</code></pre>
+<p>これにより、フィールド名 (この例では「MyField」) をラベルにしたリンクが表示され、クリックするとフィールドの内容がカードに表示されます。(MyField が空の場合は、何も表示されません。) </p>
+<p>問題の面でヒントを表示してから解答を表示すると、ヒントは再び隠れます。解答の表示時にヒントを常に表示したい場合は、裏面テンプレートから <code>{{FrontSide}}</code> を削除して、表示したいフィールドを手動で追加する必要があります。</p>
+<p>現在のところ、ヒントフィールドを音声に使うことはできません。ヒントのリンクをクリックしたかどうかに関係なく、音声が再生されます。</p>
+<p>外観や動作をカスタマイズしたい場合は、ヒントフィールドを自分で実装する必要があります。これについてサポートすることはできませんが、次のコードが手始めになるでしょう:</p>
+<pre><code class="language-text">    {{#裏面}}
+    &lt;a class=hint href=&quot;#&quot;
+    onclick=&quot;this.style.display='none';document.getElementById('hint4753594160').style.display='inline-block';return false;&quot;&gt;
+    裏面を表示&lt;/a&gt;&lt;div id=&quot;hint4753594160&quot; class=hint style=&quot;display: none&quot;&gt;{{裏面}}&lt;/div&gt;
+    {{/裏面}}</code></pre>
+<h2 id="dictionary-links">辞書へのリンク<a class="anchor" href="#dictionary-links" aria-hidden="true">#</a></h2>
+<p>フィールドの参照を使って、辞書へのリンクを作成することもできます。たとえば、言語を学習していて、お気に入りのオンライン辞書では次のような URL でテキストを検索できるとします:</p>
+<pre><code class="language-text">    http://example.com/search?q=myword</code></pre>
+<p>テンプレートに次のように書くと、自動的にリンクを追加できます:</p>
+<pre><code class="language-text">    {{表現}}
+
+    &lt;a href=&quot;http://example.com/search?q={{表現}}&quot;&gt;辞書で調べる&lt;/a&gt;</code></pre>
+<p>上のテンプレートを使うと、復習中にリンクをクリックして、各ノートの「表現」の内容を検索できます。ただし注意点があるので、次の節を参照してください。</p>
+<h2 id="html-stripping">HTML の除去<a class="anchor" href="#html-stripping" aria-hidden="true">#</a></h2>
+<p>テンプレートと同じように、フィールドも HTML で保存されています。上の辞書へのリンクの例で、「表現」に書式のない「myword」という単語が入っている場合は、HTML も同じく「myword」になります。しかし、フィールドに書式を付けると、余分な HTML が含まれます。たとえば「myword」が太字になっている場合、実際の HTML は「&lt;b&gt;myword&lt;/b&gt;」になります。</p>
+<p>これは、辞書へのリンクなどで問題になることがあります。上の例では、辞書へのリンクは最終的に次のようになってしまいます:</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q=&lt;b&gt;myword&lt;/b&gt;&quot;&gt;辞書で調べる&lt;/a&gt;</code></pre>
+<p>リンクに余分な文字が入っていると、辞書サイトでうまく検索できず、何も見つからない可能性が高いでしょう。</p>
+<p>これを解決するために、Anki には、フィールドを置き換えるときに書式を取り除く機能があります。フィールド名の前に text: を付けると、Anki は書式を一切含めません。したがって、書式付きのテキストでも機能する辞書へのリンクは次のようになります:</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q={{text:表現}}&quot;&gt;辞書で調べる&lt;/a&gt;</code></pre>
+<h2 id="right-to-left-text">右から左に書くテキスト<a class="anchor" href="#right-to-left-text" aria-hidden="true">#</a></h2>
+<p>右から左に読む言語を使っている場合は、テンプレートを次のように調整する必要があります:</p>
+<pre><code class="language-text">    &lt;div dir=rtl&gt;{{FieldThatHasRTLTextInIt}}&lt;/div&gt;</code></pre>
+<h2 id="ruby-characters">ルビ<a class="anchor" href="#ruby-characters" aria-hidden="true">#</a></h2>
+<p>言語によっては、文字の読み方を示すために、テキストの上に注釈を付けるのが一般的です。この注釈は<a href="https://en.wikipedia.org/wiki/Ruby_character" rel="noopener">ルビ</a> (英語)と呼ばれます。日本語では<a href="https://en.wikipedia.org/wiki/Furigana" rel="noopener">ふりがな</a> (英語)とも呼ばれます。</p>
+<p>Anki では、次の構文を使ってルビを表示できます:</p>
+<pre><code class="language-text">    Text[Ruby]</code></pre>
+<p>上のテキストが MyField に書かれているとします。既定では、単に <code>{{Myfield}}</code> を使うと、フィールドはそのまま表示されます。ルビをテキストの上に正しく配置するには、テンプレートで次のように <code>furigana</code> フィルターを使います:</p>
+<pre><code class="language-text">    {{furigana:MyField}}</code></pre>
+<p>いくつかの例を示します:</p>
+<div class="table-wrap"><table><thead><tr><th>元のテキスト</th><th>表示結果</th></tr></thead><tbody><tr><td><code>Text[Ruby]</code></td><td><ruby><rb>Text</rb><rt>Ruby</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>世[よ]の 中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby>の<ruby><rb>中</rb><rt>なか</rt></ruby></td></tr>
+<tr><td><code>世[よ]の中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby><ruby><rb>の中</rb><rt>なか</rt></ruby> <em>(誤った例)</em></td></tr></tbody></table></div>
+<p>3 番目の例では、「中」の前に半角スペースがあることに注目してください。これは、ルビがその文字だけに付くことを指定するために必要です。スペースがないと、4 番目の例のように、ルビが「の」の上にまでずれて表示されてしまいます。</p>
+<h3 id="additional-ruby-character-filters">その他のルビ用フィルター<a class="anchor" href="#additional-ruby-character-filters" aria-hidden="true">#</a></h3>
+<p><code>furigana</code> フィルターのほかに、<code>kana</code> フィルターと <code>kanji</code> フィルターを使って、ルビのテキストの一部だけを表示することもできます。<code>kana</code> フィルターはルビのテキストだけを表示し、<code>kanji</code> フィルターはルビのテキストを完全に取り除きます。</p>
+<div class="table-wrap"><table><thead><tr><th>元のテキスト</th><th>フィールドのフィルター</th><th>表示結果</th></tr></thead><tbody><tr><td><code>日本語[にほんご]</code></td><td><code>{{furigana:MyField}}</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kana:MyField}}</code></td><td>にほんご</td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kanji:MyField}}</code></td><td>日本語</td></tr></tbody></table></div>
+<p>これらの名前も、やはり日本語から借りたものです。<a href="https://en.wikipedia.org/wiki/Kana" rel="noopener">かな</a> (英語)は語の発音を表す表音文字の体系を指し、<a href="https://en.wikipedia.org/wiki/Kanji" rel="noopener">漢字</a> (英語)は中国に由来する文字を指します。</p>
+<h2 id="media--latex">メディアと LaTeX<a class="anchor" href="#media--latex" aria-hidden="true">#</a></h2>
+<p>処理に時間がかかるため、Anki はテンプレート内のメディアへの参照を調べません。そのため、テンプレートにメディアを含めるときには注意すべき点があります。</p>
+<h3 id="static-soundsimages">固定の音声/画像<a class="anchor" href="#static-soundsimages" aria-hidden="true">#</a></h3>
+<p>すべてのカードで共通の画像や音声をカードに含めたい場合 (たとえば、各カードの上部に会社のロゴを表示する場合) は、次のようにします:</p>
+<ol>
+<li>ファイル名を変更して、アンダースコアで始まるようにします (例: 「_logo.jpg」)。名前がアンダースコアで始まるファイルは、Anki ではテンプレートで使われているファイルとして扱われ、デッキを共有するときに一緒に書き出されます。</li>
+<li>表面テンプレートまたは裏面テンプレートに、次のようにメディアへの参照を追加します:</li>
+</ol>
+<pre><code class="language-text">    &lt;img src=&quot;_logo.jpg&quot;&gt;</code></pre>
+<h3 id="field-references">フィールドを含むメディアの参照<a class="anchor" href="#field-references" aria-hidden="true">#</a></h3>
+<p>フィールドを使ったメディアへの参照には対応していません。復習中に表示される場合もされない場合もあり、未使用のメディアの確認や、読み込み/書き出しなどでは機能しません。機能しない例:</p>
+<pre><code class="language-text">    &lt;img src=&quot;{{表現}}.jpg&quot;&gt;
+
+    [sound:{{単語}}]
+
+    [latex]{{Field 1}}[/latex]</code></pre>
+<p>代わりに、メディアへの参照をフィールドの中に含めてください。詳しくは、<a href="../importing/text-files.html#importing-media">読み込みの節</a>を参照してください。</p>
+<h2 id="checking-your-answer">解答の確認<a class="anchor" href="#checking-your-answer" aria-hidden="true">#</a></h2>
+<p>YouTube で<a href="http://www.youtube.com/watch?v=5tYObQ3ocrw&amp;yt:cc=on" rel="noopener">この機能についての動画</a> (英語)を見られます。</p>
+<p>解答を確認する最も簡単な方法は、カードの追加画面の左上にある「基本」をクリックし、「基本 (解答を入力)」を選択することです。</p>
+<p>共有デッキをダウンロードして、そのデッキで解答を入力したい場合は、カードテンプレートを変更できます。次のようなテンプレートがある場合:</p>
+<pre><code class="language-text">    {{母語の単語}}
+
+    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{外国語の単語}}</code></pre>
+<p>外国語の単語を入力して正しいかどうかを確認するには、表面テンプレートを次のように編集する必要があります:</p>
+<pre><code class="language-text">    {{母語の単語}}
+    {{type:外国語の単語}}</code></pre>
+<p>ここでは、比較したいフィールドの前に <code>type:</code> を追加しています。FrontSide がカードの裏面にあるので、解答の入力欄は裏面にも表示されます。</p>
+<p>復習中、Anki は解答を入力するためのテキストボックスを表示します。<kbd>Enter</kbd> を押すか解答を表示すると、どの部分が合っていて、どの部分が間違っていたかを示します。テキストボックスのフォントサイズは、そのフィールドに設定したサイズ (編集時の「フィールド」ボタンで設定) になります。</p>
+<p>なお、解答の入力欄は、プレビューのダイアログや AnkiWeb には表示されません。</p>
+<p>この機能によってカードの回答方法が変わるわけではないので、どの程度覚えていたかを判断するのは引き続き自分自身です。</p>
+<p>1 枚のカードで使える入力の比較は 1 つだけです。上のテキストを複数回追加しても機能しません。また、1 行にしか対応していないため、複数行からなるフィールドとの比較には向いていません。</p>
+<p>Anki は解答の比較に等幅フォントを使い、「入力した解答」と「正しい解答」の部分がそろうようにしています。解答の比較に使うフォントを変更したい場合は、「スタイル」欄の末尾に次の内容を追加します:</p>
+<pre><code class="language-text">    code#typeans { font-family: &quot;myfontname&quot;; }</code></pre>
+<p>これは、解答の比較に使われる次の HTML に適用されます:</p>
+<pre><code class="language-text">    &lt;code id=typeans&gt;...&lt;/code&gt;</code></pre>
+<p>上級ユーザーは、CSS クラス「typeGood」「typeBad」「typeMissed」を使って、解答入力の既定の色を変更できます。AnkiMobile は「typeGood」と「typeBad」には対応していますが、「typeMissed」には対応していません。</p>
+<p>「フィールド」ダイアログでフォントを変更せずに入力欄のサイズを変更したい場合は、次のように <code>!important</code> を使って既定のインラインスタイルを上書きできます:</p>
+<pre><code class="language-python">    #typeans { font-size: 50px !important; }</code></pre>
+<p>穴埋めカードで解答を入力することもできます。そのためには、表面テンプレートと裏面テンプレートの両方に <code>{{type:cloze:テキスト}}</code> を追加します。裏面は次のようになります:</p>
+<pre><code class="language-text">    {{cloze:テキスト}}
+    {{type:cloze:テキスト}}
+    {{裏面の追加情報}}
+</code></pre>
+<p>穴埋めにした部分が複数ある場合は、テキストボックス内で解答をコンマで区切って入力できます。</p>
+<h3 id="ignoring-diacritics">ダイアクリティカルマークの無視<a class="anchor" href="#ignoring-diacritics" aria-hidden="true">#</a></h3>
+<p>入力した内容を正しい解答と比較するときに、Anki に文字のアクセント記号を区別させたくない場合は、フィールドに <code>type:nc</code> を使います。</p>
+<pre><code class="language-text">    {{type:nc:表面}}</code></pre>
+<p>これにより、アクセント記号の違いは誤りとして扱われなくなります。たとえば、<code>بطيخ</code> は <code>بَطِّيخ</code> と、<code>elite</code> は <code>élite</code> と同じものとして扱われます。</p>
+<h3 id="ignoring-capitalization">大文字・小文字の無視<a class="anchor" href="#ignoring-capitalization" aria-hidden="true">#</a></h3>
+<p>大文字と小文字を区別せずに比較したい場合は、<code>type:ci</code> を使います。</p>
+<pre><code class="language-text">{{type:ci:表面}}</code></pre>
+<p>これにより、フィールドに <code>Paris</code> が入っているときに <code>paris</code> と入力しても、誤りとして扱われません。正しい解答は、元の大文字・小文字のまま表示されます。</p>
+<p>これらの修飾子はどの順序でも組み合わせることができ、アクセント記号と大文字・小文字の両方を無視することもできます:</p>
+<pre><code class="language-text">{{type:nc:ci:表面}}</code></pre>
+<p><code>cloze</code> と組み合わせることもできます (例: <code>{{type:cloze:ci:テキスト}}</code>)。</p>
+
+</article>
+<div class="pager"><a class="prev" href="intro.html">← カードテンプレート</a><a class="next" href="generation.html">カードの生成 →</a></div>
+</main>
+<nav class="toc" aria-label="このページの内容"><div class="toc-title">このページの内容</div><ul><li class="d2"><a href="#basic-replacements">基本的な参照</a></li><li class="d2"><a href="#newlines">改行</a></li><li class="d2"><a href="#text-to-speech-for-individual-fields">個々のフィールドの音声合成 (TTS)</a></li><li class="d2"><a href="#text-to-speech-for-multiple-fields-and-static-text">複数のフィールドと固定テキストの音声合成 (TTS)</a></li><li class="d2"><a href="#special-fields">特殊フィールド</a></li><li class="d2"><a href="#hint-fields">ヒントフィールド</a></li><li class="d2"><a href="#dictionary-links">辞書へのリンク</a></li><li class="d2"><a href="#html-stripping">HTML の除去</a></li><li class="d2"><a href="#right-to-left-text">右から左に書くテキスト</a></li><li class="d2"><a href="#ruby-characters">ルビ</a></li><li class="d3"><a href="#additional-ruby-character-filters">その他のルビ用フィルター</a></li><li class="d2"><a href="#media--latex">メディアと LaTeX</a></li><li class="d3"><a href="#static-soundsimages">固定の音声/画像</a></li><li class="d3"><a href="#field-references">フィールドを含むメディアの参照</a></li><li class="d2"><a href="#checking-your-answer">解答の確認</a></li><li class="d3"><a href="#ignoring-diacritics">ダイアクリティカルマークの無視</a></li><li class="d3"><a href="#ignoring-capitalization">大文字・小文字の無視</a></li></ul></nav>
+</div>
+</body>
+</html>

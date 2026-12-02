@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Field Replacements · Unofficial AI-translated Anki Docs</title>
+
+<link rel="canonical" href="https://docs.ankiweb.net/manual/templates/fields">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="en" data-root="../../" data-noresults="No results" data-unmark="Search words. Click one, or press Esc, to clear the highlighting">
+<header class="top">
+<button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menu">☰</a></noscript>
+<a class="brand" href="../../index.html">Unofficial AI-translated Anki Docs</a>
+<div class="search"><input type="search" placeholder="Search" aria-label="Search" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Language" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="fields.html" data-lang="en" data-same selected>English</option><option value="../../ja/manual/templates/fields.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/templates/fields.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/templates/fields.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/templates/fields.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/templates/fields.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/templates/fields.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/templates/fields.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/templates/fields.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/templates/fields.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/templates/fields.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/templates/fields.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/templates/fields.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Language">English</summary><ul><li><a href="fields.html" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="../../ja/manual/templates/fields.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/templates/fields.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/templates/fields.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/templates/fields.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/templates/fields.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/templates/fields.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/templates/fields.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/templates/fields.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/templates/fields.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/templates/fields.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/templates/fields.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/templates/fields.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Official Anki docs (English)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menu"><details class="tab" open><summary class="tab-title">Desktop Manual</summary><ul><li><a href="../intro.html">Introduction</a></li><li><a href="../getting-started.html">Getting Started</a></li><li><a href="../background.html">Background</a></li><li class="group"><details><summary>Platform Notes</summary><ul><li><a href="../platform/intro.html">Platform Notes</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html">Windows</a></li><li><a href="../platform/windows/installing.html">Install &amp; Upgrade</a></li><li><a href="../platform/windows/installation-issues.html">Installation Issues</a></li><li><a href="../platform/windows/startup-issues.html">Startup Issues</a></li><li><a href="../platform/windows/display-issues.html">Display Issues</a></li><li><a href="../platform/windows/copy-and-paste.html">Copy and paste issues</a></li><li><a href="../platform/windows/text-size.html">Text Size</a></li><li><a href="../platform/windows/permission-problems.html">Permission Problems</a></li></ul></details></li><li class="group"><details><summary>MacOS</summary><ul><li><a href="../platform/mac/intro.html">macOS</a></li><li><a href="../platform/mac/installing.html">Install &amp; Upgrade</a></li><li><a href="../platform/mac/display-issues.html">Display Issues</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html">Linux</a></li><li><a href="../platform/linux/installing.html">Install &amp; Upgrade</a></li><li><a href="../platform/linux/missing-libraries.html">Missing Libraries</a></li><li><a href="../platform/linux/display-issues.html">Display Issues</a></li><li><a href="../platform/linux/blank-window.html">Blank Main Window</a></li><li><a href="../platform/linux/distro-packages.html">Linux Distro Packages</a></li><li><a href="../platform/linux/gtk-theme.html">Incorrect GTK Theme</a></li><li><a href="../platform/linux/wayland.html">Wayland</a></li><li><a href="../platform/linux/input-methods.html">Input Methods</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">Getting help</a></li><li><a href="../studying.html">Studying</a></li><li><a href="../editing.html">Adding/Editing</a></li><li class="group"><details open><summary>Card Templates</summary><ul><li><a href="intro.html">Card Templates</a></li><li><a href="fields.html" aria-current="page" class="current">Field Replacements</a></li><li><a href="generation.html">Card Generation</a></li><li><a href="styling.html">Styling &amp; HTML</a></li><li><a href="errors.html">Checks and Errors</a></li></ul></details></li><li><a href="../preferences.html">Preferences</a></li><li><a href="../deck-options.html">Deck Options</a></li><li><a href="../syncing.html">Syncing with AnkiWeb</a></li><li><a href="../profiles.html">Profiles</a></li><li><a href="../browsing.html">Browsing</a></li><li><a href="../filtered-decks.html">Filtered Decks</a></li><li><a href="../searching.html">Searching</a></li><li class="group"><details><summary>Importing</summary><ul><li><a href="../importing/intro.html">Importing</a></li><li><a href="../importing/text-files.html">Text Files</a></li><li><a href="../importing/packaged-decks.html">Packaged Decks</a></li></ul></details></li><li><a href="../exporting.html">Exporting</a></li><li><a href="../backups.html">Backups</a></li><li><a href="../files.html">Managing Files</a></li><li><a href="../stats.html">Statistics</a></li><li><a href="../media.html">Media</a></li><li><a href="../math.html">Math &amp; Symbols</a></li><li><a href="../leeches.html">Leeches</a></li><li><a href="../addons.html">Add-ons</a></li><li><a href="../troubleshooting.html">Troubleshooting</a></li><li><a href="../sync-server.html">Sync Server</a></li><li><a href="../misc.html">Miscellaneous</a></li><li><a href="../contrib.html">Contributing</a></li><li><a href="../resources.html">Resources</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">Introduction</a></li><li><a href="../../ankimobile/support.html">Support</a></li><li><a href="../../ankimobile/interface-language.html">User Interface Language</a></li><li><a href="../../ankimobile/syncing.html">Cloud Sync</a></li><li><a href="../../ankimobile/shared-decks.html">Shared Decks</a></li><li><a href="../../ankimobile/deck-list.html">The Deck List</a></li><li><a href="../../ankimobile/study-screen.html">The Study Screen</a></li><li><a href="../../ankimobile/study-tools.html">Study Tools</a></li><li><a href="../../ankimobile/editing.html">Adding &amp; Editing</a></li><li><a href="../../ankimobile/preferences.html">Preferences</a></li><li><a href="../../ankimobile/collection-transfer.html">Collection Transfer</a></li><li><a href="../../ankimobile/tts.html">Text to Speech</a></li><li><a href="../../ankimobile/mathjax.html">MathJax</a></li><li><a href="../../ankimobile/custom-fonts.html">Custom Fonts</a></li><li><a href="../../ankimobile/night-mode.html">Night Mode Styling</a></li><li><a href="../../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../../ankimobile/reinstalling.html">Installing AnkiMobile on multiple devices</a></li><li><a href="../../ankimobile/beta-testing.html">AnkiMobile beta testing</a></li><li><a href="../../ankimobile/more.html">More Features</a></li></ul></details><details class="tab"><summary class="tab-title">FAQs</summary><ul><li><a href="../../faqs/intro.html">Introduction</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Restoring an Automatic Backup (Recovering from Data Loss)</a></li><li class="group"><details><summary>Cards and Notes</summary><ul><li><a href="../../faqs/linking-cards-together.html">Can I link cards together?</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Can I reveal parts of a card one at a time?</a></li><li><a href="../../faqs/card-template-has-a-problem.html">Card template has a problem</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">Cards are reversed / appearing twice</a></li><li><a href="../../faqs/characters-are-cut-off.html">Characters are cut off</a></li><li><a href="../../faqs/customizing-mathjax.html">Customizing MathJax</a></li><li><a href="../../faqs/errors-when-recording.html">Errors when recording</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">Extra characters appearing on cards</a></li><li><a href="../../faqs/multiple-choice-questions.html">Multiple choice questions</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">No cloze found on card</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">Printing cards in your collection</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">Removing duplicate note types</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">&quot;Some updates were ignored because note type has changed&quot;</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">Sound/image media files have gone missing!</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">Splitting a field into multiple fields</a></li><li><a href="../../faqs/text-to-speech-support.html">Text to speech support</a></li><li><a href="../../faqs/sticky-fields.html">When adding a new card, some fields do not reset!</a></li></ul></details></li><li class="group"><details><summary>Decks</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">A deck I want has disappeared from AnkiWeb</a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">A shared deck is not showing images/playing audio</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">Cards are being placed in the &quot;Default&quot; deck</a></li><li><a href="../../faqs/hiding-decks.html">Hiding Decks</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">How can I work with someone else to create a deck?</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">How do I move cards between decks?</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">Merging/combining two decks</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">Shared decks with broken Javascript</a></li><li><a href="../../faqs/timestamps-in-the-future.html">Importing/exporting fails due to timestamps in the future</a></li></ul></details></li><li class="group"><details><summary>Scheduling</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html">Anki's not showing me all my cards!</a></li><li><a href="../../faqs/study-in-a-particular-order.html">Can I study my cards in a particular order?</a></li><li><a href="../../faqs/due-times-after-a-break.html">Due times after a break</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">Extra copies of a card are coming up</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">Hard/good interval is longer than good/easy</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">I'm going on vacation. Can I pause the scheduler?</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">Learning steps are skipped or repeated</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">Resetting progress in a deck</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Settings for using Anki to prepare for a large exam</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">The Anki 2.1 scheduler</a></li><li><a href="../../faqs/the-2021-scheduler.html">The Anki v3 Scheduler</a></li><li><a href="../../faqs/timezone-handling-changes.html">Timezone handling changes</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">What spaced repetition algorithm does Anki use?</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">Frequently asked questions about FSRS</a></li></ul></details></li><li class="group"><details><summary>Synchronising and Ankiweb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">AnkiWeb account removal</a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Are there limits on file sizes on AnkiWeb?</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">Can I sync only some of my decks?</a></li><li><a href="../../faqs/email-verification.html">Email verification</a></li><li><a href="../../faqs/emails-not-being-received.html">Emails not being received</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">&quot;Error establishing a secure connection.&quot; when syncing</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">Media files may take time to sync</a></li><li><a href="../../faqs/outlook-silently-discards-email.html">Outlook.com silently discards email</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">Synchronizing multiple profiles</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">'Syncing failed: Connection timed out' errors when syncing</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Sounds/images are not appearing on AnkiWeb or the mobile clients</a></li></ul></details></li><li class="group"><details><summary>Anki Desktop</summary><ul><li><a href="../../faqs/shortcut-not-working.html">A shortcut key is not working</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki must be able to connect to a local port</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">Anki says my clock is wrong</a></li><li><a href="../../faqs/changing-the-font.html">Changing the font</a></li><li><a href="../../faqs/changing-the-interface-language.html">Changing the interface language</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">My antivirus program says Anki is infected!</a></li><li><a href="../../faqs/running-from-python.html">Running from Python</a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">Screenshots large and blurry on retina displays</a></li></ul></details></li><li class="group"><details><summary>Anki Mobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">Requesting a refund for AnkiMobile</a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">Retrieving AnkiMobile crash logs</a></li></ul></details></li><li class="group"><details><summary>Other Apps</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid has a separate support site</a></li><li><a href="../../faqs/anki-knockoffs.html">Anki knockoffs</a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal is not supported here</a></li><li><a href="../../faqs/we-do-not-make-robots.html">We do not make robots</a></li></ul></details></li><li class="group"><details><summary>Misc</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">Anki 2.0 support has ended</a></li><li><a href="../../faqs/anki-2.0-add-ons.html">Anki 2.0 add-ons</a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">Can I use Anki in a company or school?</a></li><li><a href="../../faqs/how-can-i-donate.html">How can I donate?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">About these translations</a></div></nav>
+<main>
+<article>
+<h1>Field Replacements</h1>
+
+<div class="callout callout-note" role="note"><p>This is a copy of the official Anki documentation page, kept here so you can switch languages. The official page is <a href="https://docs.ankiweb.net/manual/templates/fields" rel="noopener">https://docs.ankiweb.net/manual/templates/fields</a>.</p>
+</div>
+<h2 id="basic-replacements">Basic Replacements<a class="anchor" href="#basic-replacements" aria-hidden="true">#</a></h2>
+<p>The most basic template looks something like this:</p>
+<pre><code class="language-text">    {{Front}}</code></pre>
+<p>When you place text within curly brackets, Anki looks for a field by
+that name, and replaces the text with the actual content of the field.</p>
+<p>Field names are case sensitive. If you have a field named <code>Front</code>,
+writing <code>{{front}}</code> will not work properly.</p>
+<p>Your templates are not limited to a list of fields. You can also include
+arbitrary text on your templates. For example, if you’re studying
+capital cities, and you’ve created a note type with a “Country” field,
+you might create a front template like this:</p>
+<pre><code class="language-text">    What's the capital city of {{Country}}?</code></pre>
+<p>The default back template will look something like this:</p>
+<pre><code class="language-text">    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{Back}}</code></pre>
+<p>This means “show me the text that’s on the front side, then a divider
+line, and then the Back field”.</p>
+<p>The &quot;id=answer&quot; part tells Anki where the divider is between the
+question and the answer. This allows Anki to automatically scroll to the
+spot where the answer starts when you press <strong>show answer</strong> on a long card
+(especially useful on mobile devices with small screens). If you don’t
+want a horizontal line at the beginning of the answer, you can use
+another HTML element such as a paragraph or div instead.</p>
+<h2 id="newlines">Newlines<a class="anchor" href="#newlines" aria-hidden="true">#</a></h2>
+<p>Card templates are like web pages, which means a special command is required
+to create a new line. For example, if you wrote the following in the template:</p>
+<pre><code class="language-text">    one
+    two</code></pre>
+<p>In the preview, you’d actually see:</p>
+<pre><code class="language-text">    one two</code></pre>
+<p>To add a new line, you need to add a &lt;br&gt; code to the end of a
+line, like so:</p>
+<pre><code class="language-text">    one&lt;br&gt;
+    two</code></pre>
+<p>The br code stands for &quot;(line) br(eak)&quot;.</p>
+<p>The same applies for fields. If you want to display two fields, one on
+each line, you would use</p>
+<pre><code class="language-text">    {{Field 1}}&lt;br&gt;
+    {{Field 2}}</code></pre>
+<h2 id="text-to-speech-for-individual-fields">Text to Speech for individual fields<a class="anchor" href="#text-to-speech-for-individual-fields" aria-hidden="true">#</a></h2>
+<p>This feature requires Anki 2.1.20, AnkiMobile 2.0.56 or AnkiDroid 2.17.</p>
+<p>To have Anki read the Front field in a US English voice, you can place
+the following in your card template:</p>
+<pre><code class="language-text">    {{tts en_US:Front}}</code></pre>
+<p>On Windows, macOS, and iOS, Anki will use the OS’s built-in voices.</p>
+<p>On Linux, Anki does not ship a TTS engine. Cards with <code>{{tts}}</code> tags will
+show <code>no players found for TTSTag(...)</code> until you install a TTS add-on.
+The sample <a href="https://ankiweb.net/shared/info/391644525" rel="noopener">gTTS text to speech support</a>
+add-on is enough for many people:</p>
+<ol>
+<li><strong>Tools → Add-ons → Get Add-ons…</strong></li>
+<li>Paste <code>391644525</code> and click OK.</li>
+<li>Restart Anki.</li>
+</ol>
+<p>After installing the add-on, restart Anki. TTS tags can then use the
+languages supported by the add-on.</p>
+<p>To see a list of all available languages/voices, place the following on
+your card template:</p>
+<pre><code class="language-text">    {{tts-voices:}}</code></pre>
+<p>If there are multiple voices that support your chosen language, you can
+specify desired voices in a list, and Anki will choose the first
+available voice. For example:</p>
+<pre><code class="language-text">    {{tts ja_JP voices=Apple_Otoya,Microsoft_Haruka:Field}}</code></pre>
+<p>This would use Otoya when on an Apple device, and Haruka when on a
+Windows PC.</p>
+<p>Specifying a different speed is possible in some TTS implementations:</p>
+<pre><code class="language-text">    {{tts fr_FR speed=0.8:SomeField}}</code></pre>
+<p>Both speed and voices are optional, but the language must be included.</p>
+<p>On a Mac, you can customize the available voices:</p>
+<ul>
+<li>Open the System Preferences screen.</li>
+<li>Click on Accessibility.</li>
+<li>Click on Speech.</li>
+<li>Click on the system voice dropdown, and choose Customize.</li>
+</ul>
+<p>Some voices sound better than others, so experiment to choose the one
+you prefer. Note that the Siri voice can only be used by Apple
+apps. Once you’ve installed new voices, you’ll need to restart Anki for
+the new voices to become available.</p>
+<p>On Windows, some voices like Cortana can not be selected, as Microsoft
+does not make those voices available to other applications.</p>
+<p>On a cloze note type, you can make Anki read only the elided sections
+using the <code>cloze-only</code> filter, like so:</p>
+<pre><code class="language-text">    {{tts en_US:cloze-only:Text}}</code></pre>
+<p>The cloze-only filter is supported in Anki 2.1.29+, AnkiMobile 2.0.65+, and AnkiDroid 2.17+.</p>
+<h2 id="text-to-speech-for-multiple-fields-and-static-text">Text to Speech for multiple fields and static text<a class="anchor" href="#text-to-speech-for-multiple-fields-and-static-text" aria-hidden="true">#</a></h2>
+<p>This feature requires Anki 2.1.50+, AnkiMobile 2.0.84+, or AnkiDroid 2.17+.</p>
+<p>If you want TTS to read multiple fields or static text included in the template, you can use the following:</p>
+<pre><code>[anki:tts lang=en_US] This text should be read. Here is {{Field1}} and {{Field2}}[/anki:tts]
+
+This is other text on the template. It is outside of the tags so it should not be read.</code></pre>
+<h2 id="special-fields">Special Fields<a class="anchor" href="#special-fields" aria-hidden="true">#</a></h2>
+<p>There are some special fields you can include in your templates:</p>
+<pre><code class="language-text">    The note's tags: {{Tags}}
+
+    The type of note: {{Type}}
+
+    The card's deck: {{Deck}}
+
+    The card's subdeck: {{Subdeck}}
+
+    The card's flag: {{CardFlag}}
+
+    The type of card (&quot;Forward&quot;, etc): {{Card}}
+
+    The content of the front template
+    (only valid in back template): {{FrontSide}}</code></pre>
+<p>FrontSide will not automatically play any audio that was on the front side
+of the card. If you wish to have the same audio play automatically on both
+the front and back of the card, you’ll need to manually include the audio
+fields on the back as well.</p>
+<p>As with other fields, special field names are case sensitive - you must use
+<code>{{Tags}}</code> rather than <code>{{tags}}</code> for example.</p>
+<h2 id="hint-fields">Hint Fields<a class="anchor" href="#hint-fields" aria-hidden="true">#</a></h2>
+<p>It’s possible to add a field to the front or back of a card, but make it
+hidden until you explicitly show it. We call this a <em>hint field</em>. Before
+adding a hint, bear in mind that the easier you make it to answer
+a question in Anki, the less likely you are to remember that question
+when you encounter it in real life. Have a read about the
+&quot;minimum information principle&quot; on
+<a href="https://super-memory.com/articles/20rules.htm" rel="noopener">https://super-memory.com/articles/20rules.htm</a> before proceeding.</p>
+<p>First, you’ll need to add a field to store the hint in if you have not
+already. See the <a href="../editing.html#customizing-fields">fields</a> section if you’re not sure how
+to do this.</p>
+<p>Assuming you’ve created a field called MyField, you can tell Anki to
+include it on the card but hide it by default by adding the following to
+your template:</p>
+<pre><code class="language-text">    {{hint:MyField}}</code></pre>
+<p>This will show a link labeled “show hint”; when you click it, the
+content of the field will be displayed on the card. (If MyField is
+empty, nothing will be shown.)</p>
+<p>If you show the hint on the question and then reveal the answer, the
+hint will be hidden again. If you want to have the hint always revealed
+when the answer is shown, you will need to remove <code>{{FrontSide}}</code> from
+your back template and manually add the fields you wish to appear.</p>
+<p>It is not currently possible to use a hint field for audio — the audio
+will play regardless of whether you’ve clicked on the hint link.</p>
+<p>If you want to customize the appearance or behaviour, you’ll need to
+implement the hint field yourself. We can not provide any support for
+doing so, but the following code should get you started:</p>
+<pre><code class="language-text">    {{#Back}}
+    &lt;a class=hint href=&quot;#&quot;
+    onclick=&quot;this.style.display='none';document.getElementById('hint4753594160').style.display='inline-block';return false;&quot;&gt;
+    Show Back&lt;/a&gt;&lt;div id=&quot;hint4753594160&quot; class=hint style=&quot;display: none&quot;&gt;{{Back}}&lt;/div&gt;
+    {{/Back}}</code></pre>
+<h2 id="dictionary-links">Dictionary Links<a class="anchor" href="#dictionary-links" aria-hidden="true">#</a></h2>
+<p>You can also use field replacement to create dictionary links. Imagine
+you’re studying a language and your favourite online dictionary allows
+you to search for text using a web URL like:</p>
+<pre><code class="language-text">    http://example.com/search?q=myword</code></pre>
+<p>You could add an automatic link by doing the following in your template:</p>
+<pre><code class="language-text">    {{Expression}}
+
+    &lt;a href=&quot;http://example.com/search?q={{Expression}}&quot;&gt;check in dictionary&lt;/a&gt;</code></pre>
+<p>The template above would allow you to search for each note’s expression
+by clicking on the link while reviewing. There is a caveat however, so
+please see the next section.</p>
+<h2 id="html-stripping">HTML Stripping<a class="anchor" href="#html-stripping" aria-hidden="true">#</a></h2>
+<p>Like templates, fields are stored in HTML. In the dictionary link
+example above, if the expression contained the word &quot;myword&quot; without any
+formatting, then the HTML would be the same: &quot;myword&quot;. But when you
+include formatting in your fields, extra HTML is included. If &quot;myword&quot;
+was bolded for example, the actual HTML would be
+&quot;&lt;b&gt;myword&lt;/b&gt;&quot;.</p>
+<p>This can present a problem for things like dictionary links. In the
+above example, the dictionary link would end up being:</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q=&lt;b&gt;myword&lt;/b&gt;&quot;&gt;check in dictionary&lt;/a&gt;</code></pre>
+<p>The extra characters in the link would likely confuse the dictionary
+site, and you’re likely not to get any matches.</p>
+<p>To solve this, Anki provides the ability to strip formatting from fields
+when they are replaced. If you prefix a field name with text:, Anki will
+not include any formatting. So a dictionary link that worked even with
+formatted text would be:</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q={{text:Expression}}&quot;&gt;check in dictionary&lt;/a&gt;</code></pre>
+<h2 id="right-to-left-text">Right To Left Text<a class="anchor" href="#right-to-left-text" aria-hidden="true">#</a></h2>
+<p>If you’re using a language that reads from right to left, you’ll need
+to adjust the template like so:</p>
+<pre><code class="language-text">    &lt;div dir=rtl&gt;{{FieldThatHasRTLTextInIt}}&lt;/div&gt;</code></pre>
+<h2 id="ruby-characters">Ruby Characters<a class="anchor" href="#ruby-characters" aria-hidden="true">#</a></h2>
+<p>Some languages commonly use annotations above the text to display the
+pronunciation of characters. These annotations are known as
+<a href="https://en.wikipedia.org/wiki/Ruby_character" rel="noopener">ruby characters</a>.
+In Japanese, these are known as <a href="https://en.wikipedia.org/wiki/Furigana" rel="noopener">furigana</a>.</p>
+<p>In Anki, you can display ruby characters by using the following syntax:</p>
+<pre><code class="language-text">    Text[Ruby]</code></pre>
+<p>Suppose the text above is written in MyField. By default, if you simply use
+<code>{{Myfield}}</code>, the field will be displayed as is. To properly position the
+ruby characters above the text, use the <code>furigana</code> filter in the templates
+like so:</p>
+<pre><code class="language-text">    {{furigana:MyField}}</code></pre>
+<p>Here are some examples:</p>
+<div class="table-wrap"><table><thead><tr><th>Raw Text</th><th>Rendered Text</th></tr></thead><tbody><tr><td><code>Text[Ruby]</code></td><td><ruby><rb>Text</rb><rt>Ruby</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>世[よ]の 中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby>の<ruby><rb>中</rb><rt>なか</rt></ruby></td></tr>
+<tr><td><code>世[よ]の中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby><ruby><rb>の中</rb><rt>なか</rt></ruby> <em>(incorrect!)</em></td></tr></tbody></table></div>
+<p>Notice how the third example has a space before the 中 character. This is
+necessary to specify that the ruby text applies only to that character.
+If there was no space, the ruby text will be misplaced above the の character,
+as shown in the fourth example.</p>
+<h3 id="additional-ruby-character-filters">Additional Ruby Character Filters<a class="anchor" href="#additional-ruby-character-filters" aria-hidden="true">#</a></h3>
+<p>In addition to the <code>furigana</code> filter, you can also only show certain parts
+of the ruby text, with the <code>kana</code> and <code>kanji</code> filters. The <code>kana</code> filter will
+only show the ruby text, while the <code>kanji</code> filter removes the ruby text
+entirely.</p>
+<div class="table-wrap"><table><thead><tr><th>Raw Text</th><th>Field Filter</th><th>Rendered Text</th></tr></thead><tbody><tr><td><code>日本語[にほんご]</code></td><td><code>{{furigana:MyField}}</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kana:MyField}}</code></td><td>にほんご</td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kanji:MyField}}</code></td><td>日本語</td></tr></tbody></table></div>
+<p>These names are, again, borrowed from Japanese.
+The term <a href="https://en.wikipedia.org/wiki/Kana" rel="noopener">kana</a> represents the phonetic
+system used to describe how words are pronounced, whereas the term
+<a href="https://en.wikipedia.org/wiki/Kanji" rel="noopener">kanji</a> represents its Chinese characters.</p>
+<h2 id="media--latex">Media &amp; LaTeX<a class="anchor" href="#media--latex" aria-hidden="true">#</a></h2>
+<p>Anki does not scan templates for media references, because it is slow to
+do so. This has implications for including media on the template.</p>
+<h3 id="static-soundsimages">Static Sounds/Images<a class="anchor" href="#static-soundsimages" aria-hidden="true">#</a></h3>
+<p>If you wish to include images or sounds on your cards that are the same
+for every card (e.g. a company logo at the top of each card):</p>
+<ol>
+<li>Rename the file so it starts with an underscore, e.g &quot;_logo.jpg&quot;.
+The underscore tells Anki that the file is used by the template and
+it should be exported when sharing the deck.</li>
+<li>Add a reference to the media on your front or back template, like:</li>
+</ol>
+<pre><code class="language-text">    &lt;img src=&quot;_logo.jpg&quot;&gt;</code></pre>
+<h3 id="field-references">Field References<a class="anchor" href="#field-references" aria-hidden="true">#</a></h3>
+<p>Media references to fields are not supported. They may or may not display
+during review, and will not work when checking for unused media,
+importing/exporting, and so on. Examples that won’t work:</p>
+<pre><code class="language-text">    &lt;img src=&quot;{{Expression}}.jpg&quot;&gt;
+
+    [sound:{{Word}}]
+
+    [latex]{{Field 1}}[/latex]</code></pre>
+<p>Instead, you should include the media references in the field.
+See the <a href="../importing/text-files.html#importing-media">importing section</a> for more information.</p>
+<h2 id="checking-your-answer">Checking Your Answer<a class="anchor" href="#checking-your-answer" aria-hidden="true">#</a></h2>
+<p>You can watch <a href="http://www.youtube.com/watch?v=5tYObQ3ocrw&amp;yt:cc=on" rel="noopener">a video about this feature</a> on
+YouTube.</p>
+<p>The easiest way to check your answer is to click &quot;Basic&quot; at the top
+left of the card adding screen, and select &quot;Basic (type in the answer)&quot;.</p>
+<p>If you have downloaded a shared deck and would like to type in the answer
+with it, you can modify its card template. If it has a template like:</p>
+<pre><code class="language-text">    {{Native Word}}
+
+    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{Foreign Word}}</code></pre>
+<p>To type in the foreign word and check if you are correct, you need to
+edit your front template so that it looks like this:</p>
+<pre><code class="language-text">    {{Native Word}}
+    {{type:Foreign Word}}</code></pre>
+<p>Here, we have added <code>type:</code> in front of the field we want to
+compare. Since FrontSide is on the back of the card, the type answer box
+will appear on the back as well.</p>
+<p>When reviewing, Anki will display a text box where you can type in the
+answer, and upon hitting <kbd>Enter</kbd> or showing the answer, Anki will show you
+which parts you got right and which parts you got wrong. The text box’s
+font size will be the size you configured for that field (via the
+“Fields” button when editing).</p>
+<p>Note that the type answer boxes don't appear in the preview dialog or in AnkiWeb.</p>
+<p>This feature does not change how the cards are answered, so it’s still
+up to you to decide how well you remembered or not.</p>
+<p>Only one typing comparison can be used on a card. If you add the above
+text multiple times, it will not work. It also only supports a single
+line, so it is not useful for comparing against a field that is
+comprised of multiple lines.</p>
+<p>Anki uses a monospaced font for the answer comparison so that the
+“provided” and “correct” sections line up. If you wish to override the
+font for the answer comparison, you can put the following at the bottom
+of your styling section:</p>
+<pre><code class="language-text">    code#typeans { font-family: &quot;myfontname&quot;; }</code></pre>
+<p>Which will affect the following HTML for the answer comparison:</p>
+<pre><code class="language-text">    &lt;code id=typeans&gt;...&lt;/code&gt;</code></pre>
+<p>Advanced users can override the default type-answer colors with the css
+classes &quot;typeGood&quot;, &quot;typeBad&quot; and &quot;typeMissed&quot;. AnkiMobile supports
+&quot;typeGood&quot; and &quot;typeBad&quot;, but not &quot;typeMissed&quot;.</p>
+<p>If you wish to override the size of the typing box and don’t want to
+change the font in the Fields dialog, you can override the default
+inline style using <code>!important</code>, like so:</p>
+<pre><code class="language-python">    #typeans { font-size: 50px !important; }</code></pre>
+<p>It is also possible to type in the answer for cloze deletion cards. To
+do this, add <code>{{type:cloze:Text}}</code> to both the front and back
+template, so the back looks something like this:</p>
+<pre><code class="language-text">    {{cloze:Text}}
+    {{type:cloze:Text}}
+    {{Extra}}
+</code></pre>
+<p>If there are multiple sections elided, you can separate the answers in
+the text box with a comma.</p>
+<h3 id="ignoring-diacritics">Ignoring Diacritics<a class="anchor" href="#ignoring-diacritics" aria-hidden="true">#</a></h3>
+<p>If you don't want Anki to compare accents on characters in your typed input with the correct answer, you can do so by using <code>type:nc</code> in your fields.</p>
+<pre><code class="language-text">    {{type:nc:Front}}</code></pre>
+<p>This makes sure a difference in accents isn't marked as incorrect by Anki.
+For example, <code>بطيخ</code> would be treated the same as <code>بَطِّيخ</code> or <code>elite</code> would be treated same as <code>élite</code>.</p>
+<h3 id="ignoring-capitalization">Ignoring Capitalization<a class="anchor" href="#ignoring-capitalization" aria-hidden="true">#</a></h3>
+<p>If capitalization isn't what you're testing, you can use <code>type:ci</code> to make the
+comparison case-insensitive.</p>
+<pre><code class="language-text">{{type:ci:Front}}</code></pre>
+<p>With this, typing <code>paris</code> when the field contains <code>Paris</code> is not marked as
+incorrect. The correct answer is still shown with its original capitalization.</p>
+<p>The modifiers can be combined, in any order, so that both accents and
+capitalization are ignored:</p>
+<pre><code class="language-text">{{type:nc:ci:Front}}</code></pre>
+<p>They can be combined with <code>cloze</code> as well, e.g. <code>{{type:cloze:ci:Text}}</code>.</p>
+
+</article>
+<div class="pager"><a class="prev" href="intro.html">← Card Templates</a><a class="next" href="generation.html">Card Generation →</a></div>
+</main>
+<nav class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="d2"><a href="#basic-replacements">Basic Replacements</a></li><li class="d2"><a href="#newlines">Newlines</a></li><li class="d2"><a href="#text-to-speech-for-individual-fields">Text to Speech for individual fields</a></li><li class="d2"><a href="#text-to-speech-for-multiple-fields-and-static-text">Text to Speech for multiple fields and static text</a></li><li class="d2"><a href="#special-fields">Special Fields</a></li><li class="d2"><a href="#hint-fields">Hint Fields</a></li><li class="d2"><a href="#dictionary-links">Dictionary Links</a></li><li class="d2"><a href="#html-stripping">HTML Stripping</a></li><li class="d2"><a href="#right-to-left-text">Right To Left Text</a></li><li class="d2"><a href="#ruby-characters">Ruby Characters</a></li><li class="d3"><a href="#additional-ruby-character-filters">Additional Ruby Character Filters</a></li><li class="d2"><a href="#media--latex">Media &amp; LaTeX</a></li><li class="d3"><a href="#static-soundsimages">Static Sounds/Images</a></li><li class="d3"><a href="#field-references">Field References</a></li><li class="d2"><a href="#checking-your-answer">Checking Your Answer</a></li><li class="d3"><a href="#ignoring-diacritics">Ignoring Diacritics</a></li><li class="d3"><a href="#ignoring-capitalization">Ignoring Capitalization</a></li></ul></nav>
+</div>
+</body>
+</html>

@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deck Options · Unofficial AI-translated Anki Docs</title>
+
+<link rel="canonical" href="https://docs.ankiweb.net/manual/deck-options">
+<link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="en" data-root="../" data-noresults="No results" data-unmark="Search words. Click one, or press Esc, to clear the highlighting">
+<header class="top">
+<button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menu">☰</a></noscript>
+<a class="brand" href="../index.html">Unofficial AI-translated Anki Docs</a>
+<div class="search"><input type="search" placeholder="Search" aria-label="Search" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Language" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="deck-options.html" data-lang="en" data-same selected>English</option><option value="../ja/manual/deck-options.html" data-lang="ja" data-same>日本語</option><option value="../pt-BR/manual/deck-options.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../ru/manual/deck-options.html" data-lang="ru" data-same>Русский</option><option value="../zh-Hans/manual/deck-options.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../id/manual/deck-options.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../de/manual/deck-options.html" data-lang="de" data-same>Deutsch</option><option value="../es/manual/deck-options.html" data-lang="es" data-same>Español</option><option value="../fr/manual/deck-options.html" data-lang="fr" data-same>Français</option><option value="../uk/manual/deck-options.html" data-lang="uk" data-same>Українська</option><option value="../it/manual/deck-options.html" data-lang="it" data-same>Italiano</option><option value="../pl/manual/deck-options.html" data-lang="pl" data-same>Polski</option><option value="../zh-Hant/manual/deck-options.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Language">English</summary><ul><li><a href="deck-options.html" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="../ja/manual/deck-options.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../pt-BR/manual/deck-options.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../ru/manual/deck-options.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../zh-Hans/manual/deck-options.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../id/manual/deck-options.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../de/manual/deck-options.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../es/manual/deck-options.html" hreflang="es" lang="es">Español</a></li><li><a href="../fr/manual/deck-options.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../uk/manual/deck-options.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../it/manual/deck-options.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../pl/manual/deck-options.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../zh-Hant/manual/deck-options.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Official Anki docs (English)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menu"><details class="tab" open><summary class="tab-title">Desktop Manual</summary><ul><li><a href="intro.html">Introduction</a></li><li><a href="getting-started.html">Getting Started</a></li><li><a href="background.html">Background</a></li><li class="group"><details><summary>Platform Notes</summary><ul><li><a href="platform/intro.html">Platform Notes</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Install &amp; Upgrade</a></li><li><a href="platform/windows/installation-issues.html">Installation Issues</a></li><li><a href="platform/windows/startup-issues.html">Startup Issues</a></li><li><a href="platform/windows/display-issues.html">Display Issues</a></li><li><a href="platform/windows/copy-and-paste.html">Copy and paste issues</a></li><li><a href="platform/windows/text-size.html">Text Size</a></li><li><a href="platform/windows/permission-problems.html">Permission Problems</a></li></ul></details></li><li class="group"><details><summary>MacOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Install &amp; Upgrade</a></li><li><a href="platform/mac/display-issues.html">Display Issues</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Install &amp; Upgrade</a></li><li><a href="platform/linux/missing-libraries.html">Missing Libraries</a></li><li><a href="platform/linux/display-issues.html">Display Issues</a></li><li><a href="platform/linux/blank-window.html">Blank Main Window</a></li><li><a href="platform/linux/distro-packages.html">Linux Distro Packages</a></li><li><a href="platform/linux/gtk-theme.html">Incorrect GTK Theme</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Input Methods</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Getting help</a></li><li><a href="studying.html">Studying</a></li><li><a href="editing.html">Adding/Editing</a></li><li class="group"><details><summary>Card Templates</summary><ul><li><a href="templates/intro.html">Card Templates</a></li><li><a href="templates/fields.html">Field Replacements</a></li><li><a href="templates/generation.html">Card Generation</a></li><li><a href="templates/styling.html">Styling &amp; HTML</a></li><li><a href="templates/errors.html">Checks and Errors</a></li></ul></details></li><li><a href="preferences.html">Preferences</a></li><li><a href="deck-options.html" aria-current="page" class="current">Deck Options</a></li><li><a href="syncing.html">Syncing with AnkiWeb</a></li><li><a href="profiles.html">Profiles</a></li><li><a href="browsing.html">Browsing</a></li><li><a href="filtered-decks.html">Filtered Decks</a></li><li><a href="searching.html">Searching</a></li><li class="group"><details><summary>Importing</summary><ul><li><a href="importing/intro.html">Importing</a></li><li><a href="importing/text-files.html">Text Files</a></li><li><a href="importing/packaged-decks.html">Packaged Decks</a></li></ul></details></li><li><a href="exporting.html">Exporting</a></li><li><a href="backups.html">Backups</a></li><li><a href="files.html">Managing Files</a></li><li><a href="stats.html">Statistics</a></li><li><a href="media.html">Media</a></li><li><a href="math.html">Math &amp; Symbols</a></li><li><a href="leeches.html">Leeches</a></li><li><a href="addons.html">Add-ons</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li><li><a href="sync-server.html">Sync Server</a></li><li><a href="misc.html">Miscellaneous</a></li><li><a href="contrib.html">Contributing</a></li><li><a href="resources.html">Resources</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Introduction</a></li><li><a href="../ankimobile/support.html">Support</a></li><li><a href="../ankimobile/interface-language.html">User Interface Language</a></li><li><a href="../ankimobile/syncing.html">Cloud Sync</a></li><li><a href="../ankimobile/shared-decks.html">Shared Decks</a></li><li><a href="../ankimobile/deck-list.html">The Deck List</a></li><li><a href="../ankimobile/study-screen.html">The Study Screen</a></li><li><a href="../ankimobile/study-tools.html">Study Tools</a></li><li><a href="../ankimobile/editing.html">Adding &amp; Editing</a></li><li><a href="../ankimobile/preferences.html">Preferences</a></li><li><a href="../ankimobile/collection-transfer.html">Collection Transfer</a></li><li><a href="../ankimobile/tts.html">Text to Speech</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Custom Fonts</a></li><li><a href="../ankimobile/night-mode.html">Night Mode Styling</a></li><li><a href="../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../ankimobile/reinstalling.html">Installing AnkiMobile on multiple devices</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile beta testing</a></li><li><a href="../ankimobile/more.html">More Features</a></li></ul></details><details class="tab"><summary class="tab-title">FAQs</summary><ul><li><a href="../faqs/intro.html">Introduction</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Restoring an Automatic Backup (Recovering from Data Loss)</a></li><li class="group"><details><summary>Cards and Notes</summary><ul><li><a href="../faqs/linking-cards-together.html">Can I link cards together?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Can I reveal parts of a card one at a time?</a></li><li><a href="../faqs/card-template-has-a-problem.html">Card template has a problem</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Cards are reversed / appearing twice</a></li><li><a href="../faqs/characters-are-cut-off.html">Characters are cut off</a></li><li><a href="../faqs/customizing-mathjax.html">Customizing MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Errors when recording</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Extra characters appearing on cards</a></li><li><a href="../faqs/multiple-choice-questions.html">Multiple choice questions</a></li><li><a href="../faqs/no-cloze-found-on-card.html">No cloze found on card</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Printing cards in your collection</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Removing duplicate note types</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">&quot;Some updates were ignored because note type has changed&quot;</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Sound/image media files have gone missing!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Splitting a field into multiple fields</a></li><li><a href="../faqs/text-to-speech-support.html">Text to speech support</a></li><li><a href="../faqs/sticky-fields.html">When adding a new card, some fields do not reset!</a></li></ul></details></li><li class="group"><details><summary>Decks</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">A deck I want has disappeared from AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">A shared deck is not showing images/playing audio</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Cards are being placed in the &quot;Default&quot; deck</a></li><li><a href="../faqs/hiding-decks.html">Hiding Decks</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">How can I work with someone else to create a deck?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">How do I move cards between decks?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Merging/combining two decks</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Shared decks with broken Javascript</a></li><li><a href="../faqs/timestamps-in-the-future.html">Importing/exporting fails due to timestamps in the future</a></li></ul></details></li><li class="group"><details><summary>Scheduling</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki's not showing me all my cards!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Can I study my cards in a particular order?</a></li><li><a href="../faqs/due-times-after-a-break.html">Due times after a break</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Extra copies of a card are coming up</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">Hard/good interval is longer than good/easy</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">I'm going on vacation. Can I pause the scheduler?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Learning steps are skipped or repeated</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Resetting progress in a deck</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Settings for using Anki to prepare for a large exam</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">The Anki 2.1 scheduler</a></li><li><a href="../faqs/the-2021-scheduler.html">The Anki v3 Scheduler</a></li><li><a href="../faqs/timezone-handling-changes.html">Timezone handling changes</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">What spaced repetition algorithm does Anki use?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Frequently asked questions about FSRS</a></li></ul></details></li><li class="group"><details><summary>Synchronising and Ankiweb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb account removal</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Are there limits on file sizes on AnkiWeb?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Can I sync only some of my decks?</a></li><li><a href="../faqs/email-verification.html">Email verification</a></li><li><a href="../faqs/emails-not-being-received.html">Emails not being received</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">&quot;Error establishing a secure connection.&quot; when syncing</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Media files may take time to sync</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com silently discards email</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Synchronizing multiple profiles</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">'Syncing failed: Connection timed out' errors when syncing</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Sounds/images are not appearing on AnkiWeb or the mobile clients</a></li></ul></details></li><li class="group"><details><summary>Anki Desktop</summary><ul><li><a href="../faqs/shortcut-not-working.html">A shortcut key is not working</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki must be able to connect to a local port</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki says my clock is wrong</a></li><li><a href="../faqs/changing-the-font.html">Changing the font</a></li><li><a href="../faqs/changing-the-interface-language.html">Changing the interface language</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">My antivirus program says Anki is infected!</a></li><li><a href="../faqs/running-from-python.html">Running from Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Screenshots large and blurry on retina displays</a></li></ul></details></li><li class="group"><details><summary>Anki Mobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Requesting a refund for AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Retrieving AnkiMobile crash logs</a></li></ul></details></li><li class="group"><details><summary>Other Apps</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid has a separate support site</a></li><li><a href="../faqs/anki-knockoffs.html">Anki knockoffs</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal is not supported here</a></li><li><a href="../faqs/we-do-not-make-robots.html">We do not make robots</a></li></ul></details></li><li class="group"><details><summary>Misc</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 support has ended</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 add-ons</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Can I use Anki in a company or school?</a></li><li><a href="../faqs/how-can-i-donate.html">How can I donate?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">About these translations</a></div></nav>
+<main>
+<article>
+<h1>Deck Options</h1>
+
+<div class="callout callout-note" role="note"><p>This is a copy of the official Anki documentation page, kept here so you can switch languages. The official page is <a href="https://docs.ankiweb.net/manual/deck-options" rel="noopener">https://docs.ankiweb.net/manual/deck-options</a>.</p>
+</div>
+<p>Deck options primarily control the way Anki schedules cards. It is recommended
+that you spend a few weeks with the defaults to get a feel for how Anki works
+before you start adjusting the options. Make sure you understand the options
+before changing them, as mistakes can reduce Anki's effectiveness.</p>
+<p>On your computer, do any of the following to open deck options:</p>
+<ul>
+<li>Click the gear icon on the Decks screen.</li>
+<li>Select a deck on the Decks screen, and then click <strong>Options</strong>
+at the bottom of the screen.</li>
+<li>Click <strong>More &gt; Options</strong> while in review mode.</li>
+<li>Press <kbd>O</kbd> while in review mode.</li>
+</ul>
+<p>Here are some community posts about deck options that have been contributed in the past:</p>
+<ul>
+<li><a href="https://forums.ankiweb.net/t/deck-options-explained/213" rel="noopener">Deck Options Explained</a></li>
+<li><a href="https://forums.ankiweb.net/t/deck-options-in-a-mental-map/15757" rel="noopener">Deck Options in a Mental Map</a></li>
+</ul>
+<h2 id="presets">Presets<a class="anchor" href="#presets" aria-hidden="true">#</a></h2>
+<p>Anki allows you to share options between different decks, to make
+it easier to update options in many decks at once. To do this, options are
+grouped into <em>presets</em>. If you change an option in a preset, the change is applied to all decks that use the same preset. All newly created decks use the &quot;Default&quot; preset.</p>
+<p>To change the options in one deck but not other decks, click the
+arrow icon in the top right of the Deck Options window. You can do the following:</p>
+<ul>
+<li><strong>Save</strong>: Save all modifications you've made in deck options.</li>
+<li><strong>Add Preset</strong>: Add a new preset for this deck, with the default options.</li>
+<li><strong>Clone</strong>: Clone your current preset, which is useful if you
+want to modify some of the options but keep the rest as they are.</li>
+<li><strong>Rename</strong>: Change the name of the current preset.</li>
+<li><strong>Delete</strong>: Delete the current preset. This will make your next sync
+a <a href="syncing.html#conflicts">one-way sync</a>.</li>
+<li><strong>Save to All Subdecks</strong>: Like <strong>Save</strong>, but also assigns the selected preset to all
+subdecks of the currently selected deck.</li>
+</ul>
+<p>Deck options are not retroactive. For example, if you change an option that
+controls the delay after failing a card, cards that you failed before
+changing this option will still have the old delay, not the new one.</p>
+<h2 id="subdecks">Subdecks<a class="anchor" href="#subdecks" aria-hidden="true">#</a></h2>
+<p>If your deck has subdecks, and you wish one or more of them to have different settings from the parent deck, you can assign those subdecks to separate presets.
+When Anki shows a card, it will check which subdeck the card is in, and use the options
+for that deck. There are two exceptions:</p>
+<ul>
+<li>The <strong>New cards/day</strong> and <strong>Maximum reviews/day</strong> <a href="deck-options.html#daily-limits">limits</a> of a subdeck affect the number of cards that can be gathered from that subdeck. But the total number of cards you see during your study session is controlled by the limits of the deck you select to study.</li>
+<li>The <a href="deck-options.html#display-order">display order</a> options are taken from the
+deck you select to study, not the deck of the current card.</li>
+</ul>
+<p>For example, let's say you have this collection:</p>
+<pre><code class="language-text">    - Deck A (Preset 1)
+      - Deck A::Subdeck B (Preset 2)</code></pre>
+<p>Preset 1 and Preset 2 are identical, with two exceptions:</p>
+<ul>
+<li>Preset 1:<ul>
+<li><strong>Learning steps</strong>: <code>1m 10m</code></li>
+<li><strong>New/review order</strong>: <code>Mix with reviews</code></li>
+</ul>
+</li>
+<li>Preset 2:<ul>
+<li><strong>Learning steps</strong>: <code>20m 2h</code></li>
+<li><strong>New/review order</strong>: <code>Show after reviews</code></li>
+</ul>
+</li>
+</ul>
+<p>If you choose to study Subdeck B:</p>
+<ul>
+<li>Learning steps for all new cards will be <code>20m 2h</code> (Preset 2 applies).</li>
+<li>All new cards will be shown after reviews (Preset 2 applies).</li>
+</ul>
+<p>If you choose to study Deck A:</p>
+<ul>
+<li>Learning steps for new cards in Deck A will be <code>1m 10m</code> (Preset 1 applies).</li>
+<li>Learning steps for new cards in Subdeck B will be <code>20m 2h</code> (Preset 2 applies).</li>
+<li>All new cards will be mixed with reviews (Preset 1 applies).</li>
+</ul>
+<h2 id="daily-limits">Daily Limits<a class="anchor" href="#daily-limits" aria-hidden="true">#</a></h2>
+<h3 id="new-cardsday">New Cards/Day<a class="anchor" href="#new-cardsday" aria-hidden="true">#</a></h3>
+<p>This option controls how many new cards can be introduced each day you open the program. If you
+study fewer than the limit, or miss a day, the next day the counts will be back
+to their original setting: you won't be given more cards than your limit allows.</p>
+<p>When studying a deck that has subdecks inside it, the limits set on each subdeck control the maximum number of cards drawn from that particular deck. The selected deck's limits control the total number of cards that will be shown.</p>
+<p>For earlier versions, see <a href="../faqs/the-anki-2.1-scheduler.html">this FAQ page</a>.</p>
+<p>Studying new cards will temporarily increase the number of reviews you need to
+do a day, as newly-learned material needs to be repeated a number of times
+before the delay between repetitions can increase appreciably. If you are
+consistently learning 20 new cards a day, you can expect your daily reviews to
+be roughly about 200 cards/day. You can decrease the reviews required by
+introducing fewer new cards each day until your review burden decreases. More than one Anki user has excitedly studied
+hundreds of new cards over their first few days of using the program, and then has
+become overwhelmed by the reviews required.</p>
+<h3 id="maximum-reviewsday">Maximum Reviews/Day<a class="anchor" href="#maximum-reviewsday" aria-hidden="true">#</a></h3>
+<p>Allows you to set an upper limit on the number of review cards to show each day.
+When this limit is reached, Anki will not show any more review cards for the
+day, even if there are more waiting. If you study consistently, this setting can
+help to smooth out occasional peaks in due card counts, and can save you from a
+heart attack when returning to Anki after taking a week off. When reviews have been
+hidden due to this option, a message will appear in the congratulations screen,
+suggesting you consider increasing the limit if you have time.</p>
+<p>When studying a deck that has subdecks inside it, the review limit behaves similarly to the new card limit.</p>
+<p>Anki includes any learning cards that have <a href="preferences.html#scheduler">crossed the day boundary</a> (interday learning cards) in the review count,
+so those learning cards will be subject to the review limit.</p>
+<h3 id="per-deck-daily-limits">Per-Deck Daily Limits<a class="anchor" href="#per-deck-daily-limits" aria-hidden="true">#</a></h3>
+<p>It is possible to use the same preset for different decks, with customized limits for each of them. This eliminates the need to create cloned presets just for that purpose, and makes it easier to set custom limits on subdecks.</p>
+<p>Anki provides three options for daily limits:</p>
+<ul>
+<li><strong>Preset</strong>: applies to all the decks using a preset.</li>
+<li><strong>This deck</strong>: specific to a particular deck.</li>
+<li><strong>Today only</strong>: specific to a particular deck, and temporary.</li>
+</ul>
+<h3 id="new-cards-ignore-review-limit">New Cards Ignore Review Limit<a class="anchor" href="#new-cards-ignore-review-limit" aria-hidden="true">#</a></h3>
+<p>By default, the review limit also applies to new cards, and no new cards will be shown when the review limit has been reached. If this option is enabled, new cards will be shown regardless of the review limit.</p>
+<p>If you have a backlog of overdue review cards, it is recommended that you stop introducing new cards until you
+catch up with that backlog. Continuing to introduce new cards when you're already behind can
+make the backlog worse.</p>
+<h3 id="limits-start-from-top">Limits Start From Top<a class="anchor" href="#limits-start-from-top" aria-hidden="true">#</a></h3>
+<p>By default, the daily limits of a higher-level deck do not apply if you select one of its subdecks. A parent deck can have a new card limit of 10 cards/day and its subdecks can have a new card limit of 20 cards/day. The limits set on the parent deck do not affect the number of new cards you can study from its subdeck.</p>
+<p>When this option is enabled, the limits set on higher-level decks also apply to their subdecks when a subdeck is selected. In the previous example, you will be able to study only 10 new cards from the subdecks instead of 20 new cards.</p>
+<p>This option can be useful if you wish to study individual subdecks, while enforcing a total limit on cards in all the subdecks.</p>
+<h2 id="new-cards">New Cards<a class="anchor" href="#new-cards" aria-hidden="true">#</a></h2>
+<p>The options here only affect new cards and
+<a href="getting-started.html#card-states">learning cards</a>. Once a card
+has graduated (that is, gone through all the learning steps), the options in this section no longer apply to the card.</p>
+<h3 id="learning-steps">Learning Steps<a class="anchor" href="#learning-steps" aria-hidden="true">#</a></h3>
+<p>Controls the number of learning repetitions, and the delay
+between them. One or more delays, separated by spaces must be entered.
+Each time you click <strong>Good</strong> during review, the card moves to the next step. Each time you click <strong>Again</strong>, the card goes back to the first step.</p>
+<p>For example, let's say that your learning steps are <code>1m 10m 1d</code>.</p>
+<ul>
+<li>When you click <strong>Again</strong>, the card goes through the first step, and is shown
+again 1 minute later.</li>
+<li>When you click <strong>Good</strong> on a new card or after the 1 minute step, it moves
+to the next step, and is shown again in 10 minutes.</li>
+<li>When you click <strong>Good</strong> on a card after the 10 minute step, it is delayed
+until the next day.</li>
+<li>When you click <strong>Good</strong> on the card the next day, it graduates and
+becomes a review card. The card is shown again after the delay configured by the
+<em>graduating interval</em>.</li>
+</ul>
+<p>The <strong>Hard</strong> button works differently depending on which step you're on.</p>
+<ul>
+<li>When you're on the first step, the <strong>Hard</strong> button shows a delay of <code>6m</code>. The <code>6m</code> delay is the average of first two steps: <code>1m</code> and <code>10m</code>.<ul>
+<li>Exception: When there's only one learning step, the <strong>Hard</strong> button shows a delay 1.5 times that step. This delay is at most 1 day longer than the learning step.</li>
+</ul>
+</li>
+<li>When you're on any other step, the <strong>Hard</strong> button repeats that step.</li>
+</ul>
+<p>If there’s nothing else to study, Anki will show learning cards up to 20 minutes
+early by default. To turn this off or change the amount of time to look ahead, see <a href="preferences.html">Preferences</a>.</p>
+<h4 id="day-boundaries">Day Boundaries<a class="anchor" href="#day-boundaries" aria-hidden="true">#</a></h4>
+<p>Anki treats small steps and steps that <a href="preferences.html#review">cross a day boundary</a> differently.
+With small steps, the cards are shown as soon as the delay has passed,
+in preference to review cards and new cards. This is done so that
+you can answer the card as closely to your requested delay as possible.
+In contrast, if the step crosses a day boundary, the delay is automatically converted to days. For example, if the next day starts after 5 hours and the delay is 6 hours, Anki converts the delay to 1 day.</p>
+<h3 id="graduating-interval">Graduating Interval<a class="anchor" href="#graduating-interval" aria-hidden="true">#</a></h3>
+<p>The number of days to wait before showing a card again, after the Good button is used on the final learning step. This means that it is the first interval
+after the learning card graduates. See the example
+from <a href="deck-options.html#learning-steps">earlier in this section</a>.</p>
+<h3 id="easy-interval">Easy Interval<a class="anchor" href="#easy-interval" aria-hidden="true">#</a></h3>
+<p>The number of days to wait before showing a card again, after the Easy button is used on it.</p>
+<p>The <strong>Easy</strong> button turns learning cards into a review cards regardless of which step you're on,
+and assigns them the delay you have configured in this option. Easy interval should always be at least
+as long as the graduating interval, and typically a few days longer.</p>
+<h3 id="insertion-order">Insertion Order<a class="anchor" href="#insertion-order" aria-hidden="true">#</a></h3>
+<p>Controls whether Anki should add new cards into the deck randomly, or sequentially.
+When you change this option, Anki will re-sort the decks in the current preset.</p>
+<p>On recent Anki versions, you should leave this option set to <code>Sequential</code>, and adjust the <a href="deck-options.html#display-order">display order</a> instead.</p>
+<h2 id="lapses">Lapses<a class="anchor" href="#lapses" aria-hidden="true">#</a></h2>
+<p>When you click <strong>Again</strong> on a review card, it is called a <em>lapse</em>. The options listed here affect such lapsed cards.</p>
+<h3 id="relearning-steps">Relearning Steps<a class="anchor" href="#relearning-steps" aria-hidden="true">#</a></h3>
+<p>The same as learning steps, but for lapsed cards. When you fail a review card
+(press <strong>Again</strong>), the card goes through <em>relearning steps</em>, before it becomes a review card again.</p>
+<p>If you leave the steps blank, the card will skip relearning, and will be assigned
+a new interval of 1 day by default.</p>
+<h3 id="minimum-interval">Minimum Interval<a class="anchor" href="#minimum-interval" aria-hidden="true">#</a></h3>
+<p>Specifies a minimum number of days a card should wait after it finishes relearning.
+The default is one day, meaning once relearning is finished, it will be shown again
+the next day.</p>
+<h3 id="leeches">Leeches<a class="anchor" href="#leeches" aria-hidden="true">#</a></h3>
+<p>Control the way Anki handles leeches. For details, see the <a href="leeches.html">leeches</a>
+section.</p>
+<h2 id="display-order">Display Order<a class="anchor" href="#display-order" aria-hidden="true">#</a></h2>
+<p>The options in this section are taken from the deck you select to study, not
+the deck of the currently displayed card.</p>
+<p>Some further information about display order is available in the <a href="studying.html#display-order">studying section</a>.</p>
+<h3 id="new-card-gather-order">New Card Gather Order<a class="anchor" href="#new-card-gather-order" aria-hidden="true">#</a></h3>
+<p>Controls how Anki gathers new cards from a deck. The options are:</p>
+<ul>
+<li><p><strong>Deck</strong>: Gathers cards from each subdeck in order, starting from the top. Cards from
+each subdeck are gathered in ascending position. If the daily limit of the selected
+deck is reached, gathering may stop before all subdecks have been checked. This
+order is fastest in large collections, and allows you to prioritize subdecks that
+are closer to the top.</p>
+<p>Decks/subdecks are always ordered alphabetically, so you can give them a numeric prefix like
+001 to control the order they appear in. You can also use <code>_</code> and <code>~</code> as a
+prefix to place items at the top or bottom.</p>
+<p>Although position order depends initially on the insertion order option, you can manually
+<a href="browsing.html#cards">reposition</a> cards in different
+ways.</p>
+</li>
+<li><strong>Deck, then random notes</strong>: Gathers cards from each subdeck in order, starting from the top.
+Cards from each subdeck are gathered from randomly selected notes.</li>
+<li><strong>Ascending position</strong>: Gathers cards by ascending position (due #), which is typically the oldest-added first.</li>
+<li><strong>Descending position</strong>: Gathers cards by descending position (due #), which is typically the latest-added first.</li>
+<li><strong>Random notes</strong>: Gathers cards from randomly selected notes.</li>
+<li><strong>Random cards</strong>: Gathers cards in a random order.</li>
+</ul>
+<h3 id="new-card-sort-order">New Card Sort Order<a class="anchor" href="#new-card-sort-order" aria-hidden="true">#</a></h3>
+<p>Controls how the new cards are sorted after they have been gathered. The options are:</p>
+<ul>
+<li><strong>Card type, then order gathered</strong>: Shows cards in order of card type number. Cards of each card type number are shown in the order they were gathered. If you have sibling burying disabled, this ensures all front→back cards are seen before any back→front cards.
+This order is useful if you don't want sibling cards to appear too close to each other.</li>
+<li><strong>Order gathered</strong>: Shows cards exactly as they were gathered. If sibling burying is disabled, this typically results in all sibling cards appearing one after the other.</li>
+<li><strong>Card type, then random</strong>: Shows cards in order of card type number, but shuffles the cards of each card type number.
+This order is useful if you don't want sibling cards to appear too close to each other, but still want the cards to appear in a random order.</li>
+<li><strong>Random note, then card type</strong>: Picks notes at random, then shows all of their siblings in order.</li>
+<li><strong>Random</strong>: Fully shuffles the gathered cards.</li>
+</ul>
+<h3 id="newreview-order">New/Review Order<a class="anchor" href="#newreview-order" aria-hidden="true">#</a></h3>
+<p>Whether new cards should be mixed in with review cards, shown before them, or shown after them.</p>
+<h3 id="interday-learningreview-order">Interday Learning/Review Order<a class="anchor" href="#interday-learningreview-order" aria-hidden="true">#</a></h3>
+<p>Whether (re)learning cards that cross a day boundary should be mixed in with review cards,
+shown before them, or shown after them. Because learning cards tend to be harder than
+review cards, some users prefer to see them at the end (getting the easy stuff done
+first), or at the start (allowing more time to review forgotten ones).</p>
+<h3 id="review-sort-order">Review Sort Order<a class="anchor" href="#review-sort-order" aria-hidden="true">#</a></h3>
+<p>Controls how the review cards are sorted. The options are:</p>
+<ul>
+<li><strong>Due date, then random</strong>: The default order prioritizes cards that have been waiting
+longer, and it's the recommended order when you are up to date, or when you only have a small
+backlog. If you have taken an extended break or have fallen behind in your reviews,
+you may want to consider changing the sort order temporarily.</li>
+<li><strong>Due date, then deck</strong>: This also prioritizes cards that have been waiting
+longer, and then shows review cards for each subdeck in turn.</li>
+<li><strong>Deck, then due date</strong>: Shows review cards for each
+subdeck in turn. This order is generally not recommended, as having material appear
+consistently in the same order makes it easier to guess the answer based on context,
+and leads to weaker memories.</li>
+<li><strong>Ascending intervals</strong>: Shows cards with shorter intervals first.</li>
+<li><strong>Descending intervals</strong>: Shows cards with longer intervals first.</li>
+<li><strong>Ascending ease</strong>: Shows more difficult cards first.</li>
+<li><strong>Descending ease</strong>: Shows less difficult cards first.</li>
+<li><p><strong>Relative overdueness</strong>: Shows cards that you're more likely to have forgotten first. This is generally recommended if
+you have a large backlog that may take some time to get through, and you want to
+reduce the chances of forgetting more cards.</p>
+<p>When using the SM-2 algorithm, overdueness is determined by comparing how
+overdue cards are, and how long their interval is. For example, a card with a
+current interval of 5 days that is overdue by 2 days, will display before a card
+with a current interval of 10 days that is overdue by 3 days.</p>
+<p>When FSRS is enabled, this sort order is removed; the FSRS equivalent is <strong>Ascending retrievability</strong>,
+which is calculated based on each card's retrievability (probability of recall) and the desired retention in the preset.</p>
+</li>
+</ul>
+<h2 id="burying">Burying<a class="anchor" href="#burying" aria-hidden="true">#</a></h2>
+<p>When Anki gathers cards, it first gathers intraday learning cards, then interday learning cards, then review cards, and finally new cards. This affects how burying works:</p>
+<ul>
+<li>If you have all burying options enabled, the sibling that comes earliest in that list will be shown. For example, a review card will be shown in preference to a new card.</li>
+<li>Siblings later in the list can not bury earlier card types. For example, if you disable burying of new cards, and study a new card, it will not bury any interday learning or review cards, and you may see both a review sibling and new sibling in the same session.</li>
+</ul>
+<p>The options are:</p>
+<ul>
+<li><strong>Bury new siblings</strong>: Whether other new cards of the same note (e.g. reverse cards, adjacent cloze deletions) will be delayed until the next day.</li>
+<li><strong>Bury review siblings</strong>: Whether other review cards of the same note will be delayed until the next day.</li>
+<li><strong>Bury interday learning siblings</strong>: Whether other learning cards of the same note that crossed a day boundary will be delayed until the next day.</li>
+</ul>
+<p>For more info about burying cards, see <a href="studying.html#siblings-and-burying">this section</a> of the manual.</p>
+<h2 id="audio">Audio<a class="anchor" href="#audio" aria-hidden="true">#</a></h2>
+<ul>
+<li><strong>Don't play audio automatically</strong>: By default, Anki automatically plays any audio you have on
+cards. If you turn on this option Anki will not play audio until you press the replay audio key, <kbd>R</kbd> or <kbd>F5</kbd>.</li>
+<li><strong>Skip question when replaying answer</strong>: Controls whether audio from
+the question side is played when you use replay action on the answer side. Note that, Anki <a href="templates/fields.html#special-fields">does not automatically play</a> audio from the <code>{{FrontSide}}</code> field. This option does not influence the behaviour of automatic play.</li>
+</ul>
+<h2 id="timers">Timers<a class="anchor" href="#timers" aria-hidden="true">#</a></h2>
+<a id="timer"></a><p>Anki monitors how long it takes you to answer each card, so that it
+can show you how long was spent studying each day. The time taken does
+not influence scheduling.</p>
+<h3 id="internal-timer">Internal Timer<a class="anchor" href="#internal-timer" aria-hidden="true">#</a></h3>
+<ul>
+<li>Maximum answer seconds: The default limit is 60 seconds. If you take
+longer than that, Anki assumes you have walked away from your computer
+or have been distracted, and caps the recorded time at 60 seconds, so
+that you don’t end up with inaccurate statistics.</li>
+<li>This internal timer runs from when the question is shown until you press a button to grade your answer. If you consistently
+spend longer than 60 seconds on a card,
+you may want to consider either raising
+this limit, or even better, making your cards simpler.</li>
+</ul>
+<h3 id="on-screen-timer">On-screen Timer<a class="anchor" href="#on-screen-timer" aria-hidden="true">#</a></h3>
+<ul>
+<li>Show on-screen timer: On the Study screen, show a timer that counts the time
+you're taking to study each card. (This timer will stop when it reaches the Maximum answer seconds set for the internal timer.)</li>
+<li>Stop on-screen timer on answer: Whether the on-screen timer should continue running from when you show
+the answer until you press a button to grade your answer. This option does not impact the time that is recorded for your statistics.</li>
+</ul>
+<h2 id="auto-advance">Auto Advance<a class="anchor" href="#auto-advance" aria-hidden="true">#</a></h2>
+<p>Requires Anki 23.12 or later. Auto Advance allows you to automatically take some actions after a certain amount of time has passed. To use it, you must first set a non-zero
+time in <strong>Seconds to show question for</strong> and/or <strong>Seconds to show answer for</strong>. Then, in the
+study screen, use the Auto Advance action from the <strong>More</strong> button to start advancing.</p>
+<h2 id="easy-days">Easy Days<a class="anchor" href="#easy-days" aria-hidden="true">#</a></h2>
+<p>If you want to spend less time on Anki on some days of the week, such as Sundays, this feature can help you do that.
+After the interval is calculated, it will be adjusted by a small amount to change the due date.
+Note that setting all days to &quot;Reduced&quot; or &quot;Minimum&quot; will result in the same workload as setting all days to &quot;Normal&quot;.
+This feature works with both FSRS and the legacy SM-2 algorithm.
+Changing your Easy Days configuration doesn't retroactively change existing intervals and will only affect future intervals. Simply put, you will not see immediate changes in the number of due cards.</p>
+<h2 id="fsrs">FSRS<a class="anchor" href="#fsrs" aria-hidden="true">#</a></h2>
+<p>The <a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki/ABC-of-FSRS" rel="noopener">Free Spaced Repetition Scheduler (FSRS)</a> is an alternative to Anki's legacy
+SuperMemo 2 (SM-2) algorithm. By more accurately determining how much information you are likely
+to forget, it can help you remember more material in the same amount of time.</p>
+<p>When you turn on FSRS, some new options
+become available, and SM-2 specific options, such as <strong>Graduating interval</strong>,
+<strong>Easy bonus</strong>, etc. are hidden. This option is shared by all presets.</p>
+<p><strong>Before Enabling</strong></p>
+<ul>
+<li>Ensure all of your Anki clients support FSRS. Anki 23.10, AnkiMobile 23.10,
+and AnkiWeb all support it. AnkiDroid supports it in 2.17+. If
+one of your clients doesn't support it, things will not work correctly.</li>
+<li>If you previously used the &quot;custom scheduling&quot; version of FSRS, make
+sure you clear out the custom scheduling section before enabling FSRS.</li>
+</ul>
+<h3 id="a-short-guide">A Short Guide<a class="anchor" href="#a-short-guide" aria-hidden="true">#</a></h3>
+<ul>
+<li>Enable FSRS under the &quot;FSRS&quot; section, at the bottom of the deck options page. FSRS can only be enabled globally; you cannot enable it for some presets and disable it for others.</li>
+<li>Ensure that all your learning and re-learning steps are shorter than 1d and can be completed on the same day. 23h is not recommended even though it's less than one day because you won't be able to finish this step on the same day as your first review. Steps such as 10m or 30m are good.</li>
+<li>Click the &quot;Optimize&quot; button under the &quot;FSRS parameters&quot; field. If you see a message that says &quot;The FSRS parameters currently appear to be optimal&quot;, that's fine.</li>
+<li>Choose a value of desired retention: the proportion of cards recalled successfully when they are due. <strong>This is the most important setting in FSRS. Higher retention leads to shorter intervals and more reviews per day.</strong> The default is 90%, which offers a good balance of retention and workload. Above 90% the workload increases very quickly, and above 97% the workload can be overwhelming. You can use <a href="deck-options.html#compute-minimum-recommended-retention">&quot;Compute minimum recommended retention&quot;</a> to help you choose the value of desired retention.</li>
+</ul>
+<p>Parameters and desired retention are preset-specific, so you can create multiple presets with different settings.</p>
+<p>FSRS can adapt to almost any habit, except for one: pressing &quot;Hard&quot; instead of &quot;Again&quot; when you forget the information. When you press &quot;Hard&quot;, FSRS assumes you have recalled the information correctly (though with hesitation and a lot of mental effort). If you press &quot;Hard&quot; when you have failed to recall the information, all intervals will be unreasonably high. So, if you have this habit, please change it and use &quot;Again&quot; when you forget the information.</p>
+<p>Regarding add-on compatibility, as a general rule of thumb, if an add-on affects intervals and scheduling in some way, it shouldn't be used with FSRS.</p>
+<h3 id="desired-retention">Desired Retention<a class="anchor" href="#desired-retention" aria-hidden="true">#</a></h3>
+<p>Desired retention controls how likely you are to remember cards when they are scheduled for a review.
+The default value of 90% will schedule cards so you have a 90% chance of
+remembering them when they come up for review again. This should normally
+translate to remembering around 90% cards when they are reviewed, and only
+failing around 10%.</p>
+<p>Here is a graph that shows how adjusting desired retention will affect your
+workload:</p>
+<p><img src="../media/FSRS_retention.webp" alt="graph showing an exponential increase in workload as desired retention nears one." loading="lazy"></p>
+<p>The exact shape of the graph is different for everyone. However, the overall
+shape is more or less the same. In general, at lower desired retention you will
+have to do significantly fewer reviews per day, but you will also forget more
+cards. As desired retention approaches 100%, the workload increases drastically.
+For this reason, we suggest you be conservative when adjusting this number,
+and recommend you keep it lower than 97%.</p>
+<p>In the latest version of Anki, you can set different values of desired retention
+for different decks within the same preset.</p>
+<h3 id="help-me-decide">Help Me Decide<a class="anchor" href="#help-me-decide" aria-hidden="true">#</a></h3>
+<p><strong>Help Me Decide (Experimental)</strong> allows you to simulate workload at different
+levels of retention. In other words, you can find out what your own,
+personalized retention-workload graph looks like. This can help you choose what
+value of desired retention is the best for your needs.</p>
+<p>If you are unsure what to do with this information, you can ask yourself &quot;How
+many reviews can I realistically do per day?&quot; or &quot;How many minutes can I
+realistically spend on reviews per day?&quot;, and check the corresponding workload
+graph to see what value of desired retention gives you a tolerable workload.</p>
+<p>Alternatively, you can check the amount of reviews/day (or time/day) at your
+<em>current</em> desired retention, then check how it will change if you change desired
+retention, and ask yourself &quot;Do I want to study this much more to remember this
+much more?&quot; or &quot;Do I want to study this much less if it means remembering this
+much less?&quot;.</p>
+<p>For more information about the simulator, please read
+<a href="deck-options.html#the-simulator">this section</a>.</p>
+<h3 id="fsrs-parameters">FSRS Parameters<a class="anchor" href="#fsrs-parameters" aria-hidden="true">#</a></h3>
+<p>FSRS parameters affect how cards are scheduled. Do not change the parameters manually or copy them from someone else.</p>
+<p><strong>Optimize FSRS Parameters</strong></p>
+<p>The FSRS optimizer uses machine learning to learn your memory patterns and
+find parameters that best fit your review history.
+To do this, the optimizer requires several reviews to fine-tune the parameters.</p>
+<p>When you click the <strong>Optimize</strong> button, FSRS will analyze your review history,
+and generate parameters that are optimal for your memory and the content you're
+studying. If you have decks that vary wildly in subjective difficulty, it
+is recommended to assign them separate presets, as the parameters for easier
+decks will be different from harder decks. There is no need to optimize your
+parameters frequently: once every month is sufficient.</p>
+<p>By default, parameters are calculated from the review history of all
+decks using the current preset. You can optionally <a href="searching.html">adjust the search</a>
+before optimizing the parameters, if you'd like to change which cards
+are used for optimization.</p>
+<p>You can also optimize the parameters for all of your presets at once by clicking on <strong>Optimize All Presets</strong>.</p>
+<p><strong>Health Check</strong></p>
+<p>You can enable <strong>Check health when optimizing (slow)</strong> to check how well FSRS
+can adapt to your review history. Some common reasons why FSRS may not perform
+well:</p>
+<ul>
+<li>Low number of reviews (less than a few hundred). As a machine learning
+algorithm, FSRS needs data to learn from.</li>
+<li><a href="studying.html#answer-buttons">Hard misuse</a>. Hard
+should <strong>not</strong> be used when you forgot the answer; it is a passing grade, not a
+failing grade.</li>
+<li>Not using Again when you forgot the answer. Anki assumes that if you forgo
+the answer, you will press Again, and if you recalled it, you will press
+Hard/Good/Easy.</li>
+</ul>
+<h3 id="reschedule-cards-on-change">Reschedule Cards on Change<a class="anchor" href="#reschedule-cards-on-change" aria-hidden="true">#</a></h3>
+<p>This option controls whether the due dates of cards will be changed when you
+enable FSRS, change desired retention, or change the parameters. The default is
+not to reschedule cards: future reviews will use the new scheduling, but there
+will be no immediate change to your workload. If rescheduling is enabled, the
+due dates of cards will be changed. Depending on your desired retention, it will
+often result in a large number of cards becoming due, so <strong>this option is not
+recommended</strong> when first switching from SM-2.</p>
+<p>Use this option sparingly, as it will add a review entry to each of your cards, and increase the size of your collection.</p>
+<p>If you're first switching from SM-2 and still wish to use this option, we
+recommend you first create a backup, enable FSRS with rescheduling, and then if
+needed, you can undo or restore from the backup.</p>
+<h3 id="compute-minimum-recommended-retention">Compute Minimum Recommended Retention (&lt;25.07)<a class="anchor" href="#compute-minimum-recommended-retention" aria-hidden="true">#</a></h3>
+<div class="callout callout-warning" role="note"><p><em><strong>Removed Feature</strong></em></p>
+<p>This feature has been removed as of anki version 25.07</p>
+</div>
+<p>Compute minimum recommended retention (CMRR) attempts to find the desired retention value that leads to the most material learned, in the least amount of time. The calculated number can serve as a reference when deciding what to set your desired retention to. You may wish to choose a higher desired retention, if you’re willing to trade more study time for a greater retention rate. However, setting your desired retention lower than the minimum is not recommended, as you'll spend more time studying than necessary, due to increased forgetting.</p>
+<h3 id="the-simulator">The Simulator<a class="anchor" href="#the-simulator" aria-hidden="true">#</a></h3>
+<p>You can use the simulator to get an estimate of your workload,
+either in reviews per day or in minutes of studying per day.</p>
+<ul>
+<li><strong>Days to simulate</strong> controls the duration of the simulated study history.</li>
+<li><strong>Additional new cards to simulate</strong> controls whether the simulator should
+simulate more cards than this preset already has. For example, if you currently have 100 cards under this preset,
+and you set <strong>Additional new cards to simulate</strong> to 50, the simulator will simulate a total of 150 cards.
+This can be useful if you plan to create more new cards in the future.</li>
+<li><strong>New cards/day</strong> and <strong>Maximum reviews/day</strong> control how many new cards will be learned each day and
+the maximum number of reviews per day.</li>
+<li><strong>Maximum interval</strong> controls the maximum interval length (in days).</li>
+</ul>
+<p>To make the simulation as realistic as possible, the simulator takes into account the real memory states (difficulty, stability, retrievability) of your cards.
+It also uses your FSRS parameters and the value of desired retention, therefore changing them will affect the simulation.</p>
+<h4 id="learning-and-relearning-steps">Learning and Relearning Steps<a class="anchor" href="#learning-and-relearning-steps" aria-hidden="true">#</a></h4>
+<p>(Re)learning steps of 1 day or greater are not recommended when using FSRS. The main
+reason they were popular with the legacy SM-2 algorithm is because repeatedly
+failing a card after it has graduated from the learning phase could reduce
+its ease a lot, leading to what some people called &quot;ease hell&quot;. This is not
+a problem that FSRS suffers from. By keeping your learning steps under a
+day, you will allow FSRS to schedule cards at times it has calculated are
+optimal for your material and memory. Another reason not to use longer
+learning steps is because FSRS may end up scheduling the first review for a
+shorter time than your last learning step, leading to the <strong>Hard</strong> button
+showing a longer time than <strong>Good</strong>.</p>
+<p>We also recommend you keep the number of learning steps to a minimum. Evidence
+shows that repeating a card multiple times in a single day does not significantly
+contribute to long-term memory, so your time is
+better spent on other cards or a shorter study session.</p>
+<p>In the latest version of Anki you can let FSRS control short-term scheduling by leaving the (re)learning steps field empty. This is an experimental feature.
+Note that just because FSRS-5 <em>can</em> give you intervals shorter than one day doesn't necessarily mean that it <em>will</em>. Your <strong>Again</strong> interval can be one day long, or even longer.</p>
+<h4 id="add-on-compatibility">Add-On Compatibility<a class="anchor" href="#add-on-compatibility" aria-hidden="true">#</a></h4>
+<p>Some add-ons can cause conflicts with FSRS. As a general rule of thumb,
+if an add-on affects a card's intervals, it shouldn't be used with FSRS.
+A list of commonly used add-ons and their FSRS compatibility can be found in <a href="https://github.com/open-spaced-repetition/fsrs4anki#add-on-compatibility" rel="noopener">Add-on Compatibility</a>.</p>
+<h4 id="more">More<a class="anchor" href="#more" aria-hidden="true">#</a></h4>
+<p>Several frequently asked questions about FSRS have been answered in <a href="../faqs/frequently-asked-questions-about-fsrs.html">its FAQ</a>.</p>
+<p>For more info on FSRS, check:</p>
+<ul>
+<li><a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki" rel="noopener">FSRS4Anki Wiki</a></li>
+<li><a href="https://github.com/open-spaced-repetition/fsrs4anki" rel="noopener">FSRS4Anki on Github</a></li>
+</ul>
+<h2 id="advanced">Advanced<a class="anchor" href="#advanced" aria-hidden="true">#</a></h2>
+<h3 id="maximum-interval">Maximum Interval<a class="anchor" href="#maximum-interval" aria-hidden="true">#</a></h3>
+<p>The maximum number of days a review card will wait before it's shown again. When reviews have reached the limit, <strong>Hard</strong>, <strong>Good</strong> and <strong>Easy</strong> will all give the same delay. The shorter you set this, the greater your workload will be. The default is 100 years; you can decrease this to a smaller number if you’re willing to trade extra study time for higher retention.</p>
+<h3 id="historical-retention">Historical Retention<a class="anchor" href="#historical-retention" aria-hidden="true">#</a></h3>
+<p>This setting is hidden unless FSRS is turned on.</p>
+<p>When some of your review history is missing, FSRS needs to fill in the gaps. By default, it will assume that when you did those old reviews, you remembered 90% of the material. If your old retention was appreciably higher or lower than 90%, adjusting this option will allow FSRS to better approximate the missing reviews.</p>
+<p>Your review history may be incomplete for two reasons:</p>
+<ul>
+<li>Because you're using the <strong>Ignore cards reviewed before</strong> option.</li>
+<li>Because you previously deleted review logs to free up space, or imported material from a different SRS program.</li>
+</ul>
+<p>The latter is quite rare, so unless you're using the former option, you probably don't need to adjust this setting.</p>
+<h3 id="ignore-cards-reviewed-before">Ignore Cards Reviewed Before<a class="anchor" href="#ignore-cards-reviewed-before" aria-hidden="true">#</a></h3>
+<p>If set, cards reviewed before the provided date will be ignored when optimizing FSRS parameters. This can be useful if you imported someone else's scheduling data, or have changed the way you use the answer buttons.</p>
+<h3 id="starting-ease">Starting Ease<a class="anchor" href="#starting-ease" aria-hidden="true">#</a></h3>
+<p>Controls the ease that cards start out with. It is
+set when a card graduates from learning for the first time. It defaults
+to 2.50, meaning that once you have finished learning a card, answering
+<strong>Good</strong> on subsequent reviews will increase the delay by approximately
+2.5x (e.g. if the last delay was 10 days, the next delay would be around 25
+days). Based upon how you rate the card in subsequent reviews, the
+ease may increase or decrease from its starting value.</p>
+<h3 id="easy-bonus">Easy Bonus<a class="anchor" href="#easy-bonus" aria-hidden="true">#</a></h3>
+<p>An extra multiplier applied to the interval when a review card is answered
+<strong>Easy</strong>. With the default value of 1.30, <strong>Easy</strong> will give an interval that is
+1.3 times the Good interval (e.g. if the Good interval was 10 days, the Easy
+interval would be around 13 days).</p>
+<h3 id="interval-modifier">Interval Modifier<a class="anchor" href="#interval-modifier" aria-hidden="true">#</a></h3>
+<p>An extra multiplier that is applied to all reviews. At its default of 1.00 it
+does nothing. If you set it to 0.80, intervals will be generated at
+80% of their normal size (so a 10 day interval would become 8 days).
+You can thus use the multiplier to make your reviews less or more frequent.</p>
+<p>For moderately difficult material, the average user should find they
+remember approximately 90% of mature cards when they come up for review. You
+can find out your own performance by opening the graphs/statistics for a
+deck and looking at the Answer Buttons graph - mature retention is the
+correct% on the right side of the graph. If you haven’t been studying for
+long, you may not have any mature cards yet. As performance with new
+cards and younger cards can vary considerably, it’s a good idea to wait
+until you have a reasonable amount of mature reviews before you start
+drawing conclusions about your retention rate.</p>
+<p>On the SuperMemo website, they suggest that you can find an appropriate
+multiplier for a desired retention rate. Their formula boils down to:</p>
+<pre><code class="language-text">    log(desired retention%) / log(current retention%)</code></pre>
+<p>Imagine we have a current retention rate of 85% and we want to increase
+it to 90%. We’d calculate the modifier as:</p>
+<pre><code class="language-text">    log(90%) / log(85%) = 0.65</code></pre>
+<p>You can use any <a href="https://duckduckgo.com/?q=log(0.90)+%2F+log(0.85)" rel="noopener">search engine to calculate this</a>.</p>
+<p>If you enter the resulting 65% into the interval modifier, you should
+find over time that your retention moves closer to your desired
+retention.</p>
+<p>One important thing to note however is that the trade-off between time
+spent studying and retention is not linear: we can see here that to
+increase our retention by 5 percentage points, we would have to study 35%
+more frequently. If the material you are learning is very important then
+it may be worth the extra effort – that is, of course, something you will need to
+decide for yourself. If you are simply worried that you are forgetting too
+much, then you may find investing more time at the initial learning stage, or using mnemonics will give you more gain for less effort.</p>
+<p>One final thing to note is that Anki forces a new interval to be at
+least 1 day longer than it was previously, so that you do not get stuck
+reviewing with the same interval forever. If your goal is to repeat a
+card once a day for multiple days, you can do that by setting more
+learning mode steps, instead of by adjusting this modifier.</p>
+<h3 id="hard-interval">Hard Interval<a class="anchor" href="#hard-interval" aria-hidden="true">#</a></h3>
+<p>The multiplier applied when you use the <strong>Hard</strong> button. The percentage is relative
+to the previous interval, e.g. with a default of 1.20, a card with a 10-day interval
+will be given 12 days.</p>
+<h3 id="new-interval">New Interval<a class="anchor" href="#new-interval" aria-hidden="true">#</a></h3>
+<p>The multiplier applied when you use the <strong>Again</strong> button on a review card. The
+default 0.00 means that a review card's delay is reset to zero when you forget it
+(which then becomes 1 day after the <a href="deck-options.html#minimum-interval">minimum interval</a> is
+applied).</p>
+<p>If changed from the default, it is possible for forgotten cards to preserve part
+of their previous delay. For example, if a card had a 100 day interval, and you set
+the <strong>New Interval</strong> to 0.20, the new interval would be 20 days.</p>
+<p>While preserving part of the interval may seem to make sense, SuperMemo has observed
+that preserving part of the delay can actually <a href="https://supermemo.guru/wiki/Post-lapse_stability" rel="noopener">be counter-productive</a>. For this reason, we recommend you leave it on the default setting.</p>
+<h3 id="custom-scheduling">Custom Scheduling<a class="anchor" href="#custom-scheduling" aria-hidden="true">#</a></h3>
+<p>You can have more control over Anki's scheduling of cards by using your own JavaScript in the custom scheduling field. This is a global option, so code entered here applies to every preset.</p>
+<p>Here is an example custom scheduling script. Note that, for Qt5 versions of Anki, the code needs to be transpiled.</p>
+<pre><code class="language-javascript">// print the existing states
+console.log(JSON.stringify(states, null, 4));
+
+// load the debugger if the web inspector is open
+debugger;
+
+// if the hard button is a learning step, make it
+// a 123 minute delay
+if (states.hard.normal?.learning) {
+    states.hard.normal.learning.scheduledSecs = 123 * 60;
+}
+
+// apply the same change in a rescheduling filtered deck
+if (states.hard.filtered?.rescheduling?.originalState?.learning) {
+    states.hard.filtered.rescheduling.originalState.learning.scheduledSecs = 123 * 60;
+}
+
+// increase ease factor by 0.2 when Easy used on a review
+if (states.good.normal?.review) {
+    states.easy.normal.review.easeFactor = states.good.normal.review.easeFactor + 0.2;
+}</code></pre>
+<p>You can also see <a href="https://github.com/open-spaced-repetition/fsrs4anki/blob/main/fsrs4anki_scheduler.js" rel="noopener">FSRS custom scheduling code</a> as an example.</p>
+<p>The various scheduling states of cards are described in <a href="https://github.com/ankitects/anki/blob/main/proto/anki/scheduler.proto" rel="noopener">SchedulingStates</a>.</p>
+
+</article>
+<div class="pager"><a class="prev" href="preferences.html">← Preferences</a><a class="next" href="syncing.html">Syncing with AnkiWeb →</a></div>
+</main>
+<nav class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="d2"><a href="#presets">Presets</a></li><li class="d2"><a href="#subdecks">Subdecks</a></li><li class="d2"><a href="#daily-limits">Daily Limits</a></li><li class="d3"><a href="#new-cardsday">New Cards/Day</a></li><li class="d3"><a href="#maximum-reviewsday">Maximum Reviews/Day</a></li><li class="d3"><a href="#per-deck-daily-limits">Per-Deck Daily Limits</a></li><li class="d3"><a href="#new-cards-ignore-review-limit">New Cards Ignore Review Limit</a></li><li class="d3"><a href="#limits-start-from-top">Limits Start From Top</a></li><li class="d2"><a href="#new-cards">New Cards</a></li><li class="d3"><a href="#learning-steps">Learning Steps</a></li><li class="d3"><a href="#graduating-interval">Graduating Interval</a></li><li class="d3"><a href="#easy-interval">Easy Interval</a></li><li class="d3"><a href="#insertion-order">Insertion Order</a></li><li class="d2"><a href="#lapses">Lapses</a></li><li class="d3"><a href="#relearning-steps">Relearning Steps</a></li><li class="d3"><a href="#minimum-interval">Minimum Interval</a></li><li class="d3"><a href="#leeches">Leeches</a></li><li class="d2"><a href="#display-order">Display Order</a></li><li class="d3"><a href="#new-card-gather-order">New Card Gather Order</a></li><li class="d3"><a href="#new-card-sort-order">New Card Sort Order</a></li><li class="d3"><a href="#newreview-order">New/Review Order</a></li><li class="d3"><a href="#interday-learningreview-order">Interday Learning/Review Order</a></li><li class="d3"><a href="#review-sort-order">Review Sort Order</a></li><li class="d2"><a href="#burying">Burying</a></li><li class="d2"><a href="#audio">Audio</a></li><li class="d2"><a href="#timers">Timers</a></li><li class="d3"><a href="#internal-timer">Internal Timer</a></li><li class="d3"><a href="#on-screen-timer">On-screen Timer</a></li><li class="d2"><a href="#auto-advance">Auto Advance</a></li><li class="d2"><a href="#easy-days">Easy Days</a></li><li class="d2"><a href="#fsrs">FSRS</a></li><li class="d3"><a href="#a-short-guide">A Short Guide</a></li><li class="d3"><a href="#desired-retention">Desired Retention</a></li><li class="d3"><a href="#help-me-decide">Help Me Decide</a></li><li class="d3"><a href="#fsrs-parameters">FSRS Parameters</a></li><li class="d3"><a href="#reschedule-cards-on-change">Reschedule Cards on Change</a></li><li class="d3"><a href="#compute-minimum-recommended-retention">Compute Minimum Recommended Retention (&lt;25.07)</a></li><li class="d3"><a href="#the-simulator">The Simulator</a></li><li class="d2"><a href="#advanced">Advanced</a></li><li class="d3"><a href="#maximum-interval">Maximum Interval</a></li><li class="d3"><a href="#historical-retention">Historical Retention</a></li><li class="d3"><a href="#ignore-cards-reviewed-before">Ignore Cards Reviewed Before</a></li><li class="d3"><a href="#starting-ease">Starting Ease</a></li><li class="d3"><a href="#easy-bonus">Easy Bonus</a></li><li class="d3"><a href="#interval-modifier">Interval Modifier</a></li><li class="d3"><a href="#hard-interval">Hard Interval</a></li><li class="d3"><a href="#new-interval">New Interval</a></li><li class="d3"><a href="#custom-scheduling">Custom Scheduling</a></li></ul></nav>
+</div>
+</body>
+</html>

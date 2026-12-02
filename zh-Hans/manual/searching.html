@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>搜索 · 非官方 AI 翻译版 Anki 文档</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/searching.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/searching.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/searching.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/searching.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/searching.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="zh-Hans" data-root="../../" data-noresults="没有结果" data-unmark="搜索的词语。点击其中一个或按 Esc 键可清除高亮">
+<header class="top">
+<button class="menu" aria-label="菜单" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="菜单">☰</a></noscript>
+<a class="brand" href="../index.html">非官方 AI 翻译版 Anki 文档</a>
+<div class="search"><input type="search" placeholder="搜索" aria-label="搜索" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="语言" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="searching.html" data-lang="zh-Hans" data-same selected>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/searching.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="语言">简体中文</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="searching.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/searching.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Anki 官方文档（英文）</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="菜单"><details class="tab" open><summary class="tab-title">电脑版手册</summary><ul><li><a href="intro.html">简介</a></li><li><a href="getting-started.html">入门指南</a></li><li><a href="background.html">背景</a></li><li class="group"><details><summary>各平台说明</summary><ul><li><a href="platform/intro.html">各平台说明</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">安装与升级</a></li><li><a href="platform/windows/installation-issues.html">安装问题</a></li><li><a href="platform/windows/startup-issues.html">启动问题</a></li><li><a href="platform/windows/display-issues.html">显示问题</a></li><li><a href="platform/windows/copy-and-paste.html">复制和粘贴问题</a></li><li><a href="platform/windows/text-size.html">文字大小</a></li><li><a href="platform/windows/permission-problems.html">权限问题</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">安装与升级</a></li><li><a href="platform/mac/display-issues.html">显示问题</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">安装与升级</a></li><li><a href="platform/linux/missing-libraries.html">缺少库</a></li><li><a href="platform/linux/display-issues.html">显示问题</a></li><li><a href="platform/linux/blank-window.html">主窗口空白</a></li><li><a href="platform/linux/distro-packages.html">Linux 发行版软件包</a></li><li><a href="platform/linux/gtk-theme.html">GTK 主题不正确</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">输入法</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">获取帮助</a></li><li><a href="studying.html">学习</a></li><li><a href="editing.html">添加/编辑</a></li><li class="group"><details><summary>内容模板</summary><ul><li><a href="templates/intro.html">内容模板</a></li><li><a href="templates/fields.html">字段替换</a></li><li><a href="templates/generation.html">卡片生成</a></li><li><a href="templates/styling.html">样式与 HTML</a></li><li><a href="templates/errors.html">检查与错误</a></li></ul></details></li><li><a href="preferences.html">设置</a></li><li><a href="deck-options.html">牌组选项</a></li><li><a href="syncing.html">与 AnkiWeb 同步</a></li><li><a href="profiles.html">账户</a></li><li><a href="browsing.html">浏览</a></li><li><a href="filtered-decks.html">筛选牌组</a></li><li><a href="searching.html" aria-current="page" class="current">搜索</a></li><li class="group"><details><summary>导入</summary><ul><li><a href="importing/intro.html">导入</a></li><li><a href="importing/text-files.html">文本文件</a></li><li><a href="importing/packaged-decks.html">打包的牌组</a></li></ul></details></li><li><a href="exporting.html">导出</a></li><li><a href="backups.html">备份</a></li><li><a href="files.html">管理文件</a></li><li><a href="stats.html">统计数据</a></li><li><a href="media.html">媒体</a></li><li><a href="math.html">数学与符号</a></li><li><a href="leeches.html">记忆难点</a></li><li><a href="addons.html">插件</a></li><li><a href="troubleshooting.html">故障排除</a></li><li><a href="sync-server.html">同步服务器</a></li><li><a href="misc.html">杂项</a></li><li><a href="contrib.html">参与贡献</a></li><li><a href="resources.html">资源</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">简介</a></li><li><a href="../ankimobile/support.html">支持</a></li><li><a href="../ankimobile/interface-language.html">用户界面语言</a></li><li><a href="../ankimobile/syncing.html">云同步</a></li><li><a href="../ankimobile/shared-decks.html">共享牌组</a></li><li><a href="../ankimobile/deck-list.html">牌组列表</a></li><li><a href="../ankimobile/study-screen.html">学习界面</a></li><li><a href="../ankimobile/study-tools.html">学习工具</a></li><li><a href="../ankimobile/editing.html">添加与编辑</a></li><li><a href="../ankimobile/preferences.html">设置</a></li><li><a href="../ankimobile/collection-transfer.html">集合传输</a></li><li><a href="../ankimobile/tts.html">文字转语音</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">自定义字体</a></li><li><a href="../ankimobile/night-mode.html">夜间模式样式</a></li><li><a href="../ankimobile/url-schemes.html">URL 协议</a></li><li><a href="../ankimobile/reinstalling.html">在多台设备上安装 AnkiMobile</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile 测试版</a></li><li><a href="../ankimobile/more.html">更多功能</a></li></ul></details><details class="tab"><summary class="tab-title">常见问题</summary><ul><li><a href="../faqs/intro.html">简介</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">恢复自动备份（找回丢失的数据）</a></li><li class="group"><details><summary>卡片与笔记</summary><ul><li><a href="../faqs/linking-cards-together.html">可以把卡片关联在一起吗？</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">可以逐步显示卡片的各个部分吗？</a></li><li><a href="../faqs/card-template-has-a-problem.html">内容模板存在问题</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">卡片被翻转 / 出现两次</a></li><li><a href="../faqs/characters-are-cut-off.html">字符显示不全</a></li><li><a href="../faqs/customizing-mathjax.html">自定义 MathJax</a></li><li><a href="../faqs/errors-when-recording.html">录音时出错</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">卡片上出现多余的字符</a></li><li><a href="../faqs/multiple-choice-questions.html">选择题</a></li><li><a href="../faqs/no-cloze-found-on-card.html">未在此卡片上找到填空</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">打印集合中的卡片</a></li><li><a href="../faqs/removing-duplicate-note-types.html">删除重复的笔记模板</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「由于笔记模板在首次导入笔记后已被修改，同时『合并笔记模板』未被启用，因此笔记未能被更新。」</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">声音/图片媒体文件不见了！</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">将一个字段拆分为多个字段</a></li><li><a href="../faqs/text-to-speech-support.html">文字转语音支持</a></li><li><a href="../faqs/sticky-fields.html">添加新卡片时，有些字段没有清空！</a></li></ul></details></li><li class="group"><details><summary>牌组</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">我想要的牌组从 AnkiWeb 上消失了</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共享牌组不显示图片/不播放音频</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">卡片被放进了「系统默认」牌组</a></li><li><a href="../faqs/hiding-decks.html">隐藏牌组</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">如何与他人合作制作牌组？</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">如何在牌组之间移动卡片？</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">合并/整合两个牌组</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">共享牌组中的 Javascript 无法正常工作</a></li><li><a href="../faqs/timestamps-in-the-future.html">导入/导出因时间戳为未来日期而失败</a></li></ul></details></li><li class="group"><details><summary>排程</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki 没有显示我的全部卡片！</a></li><li><a href="../faqs/study-in-a-particular-order.html">可以按特定顺序学习卡片吗？</a></li><li><a href="../faqs/due-times-after-a-break.html">中断学习后的到期时间</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">同一张卡片出现了多余的副本</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">「困难」/「良好」的间隔比「良好」/「简单」更长</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">我要去度假，可以暂停排程吗？</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">初学间隔被跳过或重复</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">重置牌组中的学习进度</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">使用 Anki 备考大型考试的设置</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 排程算法</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki V3 排程算法</a></li><li><a href="../faqs/timezone-handling-changes.html">时区处理方式的变更</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki 使用的是哪种间隔重复算法？</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">关于 FSRS 的常见问题</a></li></ul></details></li><li class="group"><details><summary>同步与 AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb 账号删除</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb 对文件大小有限制吗？</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">可以只同步部分牌组吗？</a></li><li><a href="../faqs/email-verification.html">电子邮件验证</a></li><li><a href="../faqs/emails-not-being-received.html">收不到邮件</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">同步时出现「发生网络错误。」</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">媒体文件的同步可能需要一些时间</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com 会悄无声息地丢弃邮件</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">同步多个账户</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同步时出现「连接超时，请更换网络后重试。」错误</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">声音/图片在 AnkiWeb 或移动端上无法显示</a></li></ul></details></li><li class="group"><details><summary>Anki 电脑版</summary><ul><li><a href="../faqs/shortcut-not-working.html">某个快捷键不起作用</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki 必须能够连接到本地端口</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki 提示我的时钟不正确</a></li><li><a href="../faqs/changing-the-font.html">更改字体</a></li><li><a href="../faqs/changing-the-interface-language.html">更改界面语言</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">我的杀毒软件说 Anki 感染了病毒！</a></li><li><a href="../faqs/running-from-python.html">通过 Python 运行</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">截图在 Retina 显示屏上又大又模糊</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">申请 AnkiMobile 退款</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">获取 AnkiMobile 的崩溃日志</a></li></ul></details></li><li class="group"><details><summary>其他应用</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid 有单独的支持网站</a></li><li><a href="../faqs/anki-knockoffs.html">Anki 仿冒应用</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">此处不提供 AnkiUniversal 支持</a></li><li><a href="../faqs/we-do-not-make-robots.html">我们不生产机器人</a></li></ul></details></li><li class="group"><details><summary>其他</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 的支持已终止</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 插件</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">可以在公司或学校中使用 Anki 吗？</a></li><li><a href="../faqs/how-can-i-donate.html">如何捐赠？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">关于本站翻译</a></div></nav>
+<main>
+<article>
+<h1>搜索</h1>
+
+<div class="callout callout-info" role="note"><p>本页面是由 Claude 根据 Anki 文档的<a href="https://docs.ankiweb.net/manual/searching" rel="noopener">英文原文</a>制作的非官方 AI 翻译（英文版本 db1458ced9）。本翻译与 Ankitects 无关。许可协议：<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../about.html">关于本站翻译及报告错误</a>。</p>
+</div>
+<p>Anki 的「浏览」窗口和筛选牌组功能使用一套通用的方法来搜索特定的卡片/笔记。这种方法也可以用来调整 FSRS 优化的范围。</p>
+<h2 id="simple-searches">简单搜索<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
+<p>在搜索框中输入一些文本后，Anki 会找出匹配的笔记，并显示这些笔记的卡片。Anki 会在笔记的所有字段中搜索，但不会搜索标签（要搜索标签，请参阅<a href="searching.html#tags-decks-cards-and-notes">本节后文</a>）。以下是一些示例：</p>
+<p><code>dog</code><br>
+搜索「dog」——也会匹配「doggy」和「underdog」等单词。</p>
+<p><code>dog cat</code><br>
+查找同时包含「dog」和「cat」的笔记，例如「raining cats and dogs」。</p>
+<p><code>dog or cat</code><br>
+查找包含「dog」或「cat」的笔记。</p>
+<p><code>dog (cat or mouse)</code><br>
+查找同时包含「dog」和「cat」，或者同时包含「dog」和「mouse」的笔记。</p>
+<p><code>-cat</code><br>
+查找不包含「cat」的笔记。</p>
+<p><code>-cat -mouse</code><br>
+查找既不包含「cat」也不包含「mouse」的笔记。</p>
+<p><code>-(cat or mouse)</code><br>
+与上一条相同。</p>
+<p><code>&quot;a dog&quot;</code><br>
+查找包含完全一致的字符序列「a dog」的笔记，例如「atta dog」，但不会匹配「dog a」或「adog」。</p>
+<p><code>-&quot;a dog&quot;</code><br>
+查找不包含完全一致的字符序列「a dog」的笔记。</p>
+<p><code>d_g</code><br>
+查找包含 d、&lt;一个字符&gt;、g 的笔记，例如 dog、dig、dug 等。</p>
+<p><code>d*g</code><br>
+查找包含 d、&lt;零个或多个字符&gt;、g 的笔记，例如 dg、dog、dung 等。</p>
+<p><code>w:dog</code><br>
+搜索单词「dog」，而不是字符序列——会匹配「dog」，但不会匹配「doggy」或「underdog」。需要 Anki 2.1.24+、AnkiMobile 2.1.61+ 或 AnkiDroid 2.17+。请注意，格式变化可能会被视为单词边界，例如搜索 <code>w:exam</code> 会匹配 <strong>exam</strong>ple，因为 example 中的「exam」部分是粗体格式。</p>
+<p><code>w:dog*</code><br>
+会匹配「dog」和「doggy」，但不会匹配「underdog」。</p>
+<p><code>w:*dog</code><br>
+会匹配「dog」和「underdog」，但不会匹配「doggy」。</p>
+<p>关于以上示例，有以下几点需要注意：</p>
+<ul>
+<li>搜索项之间用空格分隔。</li>
+<li>输入多个搜索项时，Anki 会查找与所有搜索项都匹配的笔记——每个搜索项之间都隐含了一个 <code>and</code>。在 Anki 2.1.24+、AnkiMobile 2.0.60+ 和 AnkiDroid 2.17+ 中，您也可以根据需要显式写出（<code>dog and cat</code> 与 <code>dog cat</code> 相同），但较旧的 Anki 版本会把 <code>and</code> 当作另一个要搜索的单词。</li>
+<li>如果只需要匹配其中一个搜索项，可以使用 <code>or</code>。</li>
+<li>您可以在搜索项前加上减号（<code>-</code>），以查找与该搜索项不匹配的笔记。</li>
+<li>您可以将搜索项放在括号中进行分组，如 <code>dog (cat or mouse)</code> 示例所示。同时使用 OR 和 AND 搜索时，分组就变得很重要：在这个示例中，有括号时匹配「dog cat」或「dog mouse」，没有括号时则匹配「dog and cat」或「mouse」。</li>
+<li>只有在您设置的<a href="editing.html#customizing-fields">排序字段</a>中，Anki 才能搜到中间格式有变化的单词。例如，如果您在某个字段中添加了「<strong>exa</strong>mple」，其中「exa」部分为粗体，那么除非该字段是排序字段，否则搜索 <code>example</code> 时不会匹配到它。如果某个单词没有格式，或者格式没有在单词中间发生变化，那么 Anki 可以在任何字段中找到它。</li>
+<li>对于拉丁字母，标准搜索不区分大小写——a-z 会匹配 A-Z，反之亦然。其他字符（如西里尔字母）在标准搜索中区分大小写，但改用按单词边界搜索或正则表达式搜索（<code>w:</code>、<code>re:</code>）时则不区分大小写。</li>
+</ul>
+<h2 id="limiting-to-a-field">限定字段<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
+<p>您也可以只在某个特定字段中搜索文本。与前面的搜索示例不同，在字段中搜索默认要求完全匹配。</p>
+<div class="callout callout-note" role="note"><p>本页的搜索示例使用的是 Anki 内置笔记模板、字段和牌组选项预设配置的英文名称，例如 Basic、Front 和 Default。搜索时必须使用您自己集合中的名称：如果这些笔记模板、字段和预设配置是 Anki 在设为中文时创建的，它们使用的就是中文名称，请用这些名称搜索，例如用「正面:dog」代替 front:dog，用「note:问答题」代替 note:basic，用「preset:系统默认」代替 preset:&quot;Default&quot;。</p>
+</div>
+<p><code>front:dog</code><br>
+查找 Front 字段恰好为「dog」的笔记。不会匹配内容为「a dog」的字段。</p>
+<p><code>&quot;animal front:a dog&quot;</code><br>
+查找「Animal Front」字段恰好为「a dog」的笔记。双引号是必需的：请参阅<a href="searching.html#matching-special-characters">本节后文</a>。</p>
+<p><code>front:*dog*</code><br>
+查找 Front 字段中某处包含 dog 的笔记。</p>
+<p><code>front:</code><br>
+查找 Front 字段为空的笔记。</p>
+<p><code>front:_*</code><br>
+查找 Front 字段非空的笔记。</p>
+<p><code>front:*</code><br>
+查找具有 Front 字段的笔记，无论该字段是否为空。</p>
+<p><code>fr*:text</code><br>
+在名称以「fr」开头的字段中查找笔记。需要 Anki 2.1.24+、AnkiMobile 2.1.60+ 或 AnkiDroid 2.17+。</p>
+<h2 id="tags-decks-cards-and-notes">标签、牌组、卡片和笔记<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><code>tag:animal</code><br>
+查找带有「animal」标签或其子标签（如「animal::mammal」）的笔记。</p>
+<p><code>tag:none</code><br>
+查找没有标签的笔记。</p>
+<p><code>tag:ani*</code><br>
+查找标签以「ani」开头的笔记。</p>
+<p><code>deck:french</code><br>
+查找名为「French」的顶层牌组或其子牌组（如「French::Words」）中的卡片。但不会匹配其他牌组下同名的子牌组，例如「Languages::French」。</p>
+<p><code>deck:french::words</code><br>
+查找「French::Words」子牌组中的卡片。</p>
+<p><code>deck:french -deck:french::*</code><br>
+查找「French」中的卡片，但不包括其子牌组中的卡片。</p>
+<p><code>deck:&quot;french words&quot;</code><br>
+牌组名称中含有空格时的搜索方法。</p>
+<p><code>&quot;deck:french words&quot;</code><br>
+与上一条相同。</p>
+<p><code>deck:filtered</code><br>
+仅限筛选牌组。</p>
+<p><code>-deck:filtered</code><br>
+仅限普通牌组。</p>
+<p><code>preset:&quot;Default&quot;</code><br>
+所有使用牌组选项预设配置「Default」的牌组中的卡片。需要 Anki 23.10+、AnkiMobile 23.10+ 或 AnkiDroid 2.17+。</p>
+<p><code>card:forward</code><br>
+查找由名为「Forward」的卡片模板生成的卡片。</p>
+<p><code>card:1</code><br>
+按卡片模板编号搜索卡片，例如要查找某条笔记的第二个填空，可以使用 <code>card:2</code></p>
+<p><code>note:basic</code><br>
+搜索由名为「Basic」的笔记模板创建的卡片。</p>
+<h2 id="ignoring-accentscombining-characters">忽略重音/组合字符<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
+<p>需要 Anki 2.1.24+、AnkiMobile 2.0.60+ 或 AnkiDroid 2.17+。</p>
+<p>您可以使用 <code>nc:</code>（nc 代表「no combining」，即不组合）让 Anki 忽略组合字符。例如：</p>
+<p><code>nc:uber</code><br>
+匹配包含「uber」、「über」、「Über」等的笔记。</p>
+<p><code>nc:は</code><br>
+匹配「は」、「ば」和「ぱ」。</p>
+<p><code>nc:heisen</code> 或 <code>nc:heißen</code><br>
+匹配包含「heißen」以及包含「heisen」的笔记，因为 ß 会被视为 s（而不是 ss），s 也会被视为 ß。</p>
+<p>忽略组合字符的搜索比常规搜索慢。</p>
+<h2 id="searching-in-cloze-deletions">在填空中搜索<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
+<p>需要 Anki 25.07+。</p>
+<p>您可以使用 <code>sc:</code>（sc 代表「strip clozes」，即去除填空）搜索含填空笔记的完整文本，忽略填空标记。例如：</p>
+<p><code>sc:mnemonic</code><br>
+匹配包含 <code>{{c1::mn}}{{c2::e}}monic</code> 的笔记。</p>
+<p><code>sc:capital of France</code><br>
+匹配包含 <code>The {{c1::capital}} of {{c2::France}}</code> 的笔记。</p>
+<p>去除填空的搜索比常规搜索慢。</p>
+<h2 id="regular-expressions">正则表达式<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
+<p>Anki 2.1.24+、AnkiMobile 2.0.60+ 和 AnkiDroid 2.17+ 支持使用「正则表达式」在笔记中搜索，这是一种标准且强大的文本搜索方式。</p>
+<p>在搜索内容前加上 <code>re:</code>，即可用正则表达式搜索。为方便起见，Anki 会把这个前缀后面的内容当作<a href="searching.html#raw-input">原始输入</a>处理，因此请注意该节列出的规则。</p>
+<p>一些示例：</p>
+<p><code>&quot;re:(some|another).*thing&quot;</code><br>
+查找包含「some」或「another」，后接 0 个或多个字符，再接「thing」的笔记。</p>
+<p><code>re:\d{3}</code><br>
+查找包含连续 3 个数字的笔记。</p>
+<p>正则表达式搜索也可以只限于某个字段。请注意，与普通的字段搜索不同，字段中的正则表达式不要求完全匹配：</p>
+<p><code>front:re:[a-c]1</code><br>
+匹配「Front」字段中任意位置出现的大写或小写的 a1、B1 或 c1。</p>
+<p><code>front:re:^[a-c]1$</code><br>
+与上一个示例相同，但如果 a1/b1/c1 前后还有其他文本，则不会匹配。</p>
+<p>Anki 2.1.50+ 支持对标签使用正则表达式：</p>
+<p><code>tag:re:^parent$</code><br>
+查找标签恰好为「parent」的笔记，不包括「parent::child」之类的子标签。</p>
+<p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
+查找带有「lesson-17」到「lesson-25」标签的笔记。</p>
+<p>有关正则表达式的更多信息，请参阅<a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">这个网站</a>（英文）。</p>
+<p>需要注意的一些事项：</p>
+<ul>
+<li>默认情况下，搜索不区分大小写；在开头使用 <code>(?-i)</code> 可以启用区分大小写。</li>
+<li>空格和换行等某些文本在 HTML 中的表示方式可能不同——您可以在编辑界面中使用 HTML 编辑器查看底层的 HTML 内容。</li>
+<li>有关 Anki 正则表达式支持的具体细节，请参阅 <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">regex crate 文档</a>（英文）。</li>
+</ul>
+<h2 id="card-state">卡片状态<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
+<p><code>is:due</code><br>
+等待学习的复习卡片和学习中的卡片。</p>
+<p><code>is:new</code><br>
+新卡片。</p>
+<p><code>is:learn</code><br>
+学习中的卡片。</p>
+<p><code>is:review</code><br>
+复习卡片（包括已到期和未到期的）以及遗忘的卡片。</p>
+<p><code>is:suspended</code><br>
+被<a href="leeches.html">自动</a>或手动暂停的卡片。</p>
+<p><code>is:buried</code><br>
+被<a href="studying.html#siblings-and-burying">自动</a>或手动搁置的卡片。</p>
+<p><code>is:buried-sibling</code><br>
+被自动搁置的卡片。</p>
+<p><code>is:buried-manually</code><br>
+被手动搁置的卡片。</p>
+<p><a href="deck-options.html#lapses">遗忘</a>的卡片同时属于前面的几个类别，因此不妨组合使用不同的搜索项，更精确地找出所需的卡片：</p>
+<p><code>is:learn is:review</code><br>
+已遗忘、正在等待重新学习的卡片。</p>
+<p><code>-is:learn is:review</code><br>
+复习卡片，不包括遗忘的卡片。</p>
+<p><code>is:learn -is:review</code><br>
+首次处于学习中的卡片。</p>
+<h2 id="flags">旗标<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
+<p><code>flag:0</code><br>
+没有旗标的卡片。</p>
+<p><code>flag:1</code><br>
+带有红色旗标的卡片。</p>
+<p><code>flag:2</code><br>
+带有橙色旗标的卡片。</p>
+<p><code>flag:3</code><br>
+带有绿色旗标的卡片。</p>
+<p><code>flag:4</code><br>
+带有蓝色旗标的卡片。</p>
+<p><code>flag:5</code><br>
+带有粉色旗标的卡片。</p>
+<p><code>flag:6</code><br>
+带有青色旗标的卡片。</p>
+<p><code>flag:7</code><br>
+带有紫色旗标的卡片。</p>
+<h2 id="card-properties">卡片属性<a class="anchor" href="#card-properties" aria-hidden="true">#</a></h2>
+<p><code>prop:ivl&gt;=10</code><br>
+间隔为 10 天或以上的卡片。</p>
+<p><code>prop:due=1</code><br>
+明天到期的卡片。</p>
+<p><code>prop:due=-1</code><br>
+昨天到期但尚未回答的卡片。</p>
+<p><code>prop:due&gt;=1</code><br>
+将来到期的所有卡片，包括明天到期的。</p>
+<p><code>prop:due&lt;=-1</code><br>
+所有逾期卡片。</p>
+<p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
+昨天、今天和明天到期的卡片。</p>
+<p><code>prop:reps&lt;10</code><br>
+回答次数少于 10 次的卡片。</p>
+<p><code>prop:lapses&gt;3</code><br>
+遗忘次数超过 3 次的卡片。</p>
+<p><code>prop:ease!=2.5</code><br>
+比默认简易度更容易或更难的卡片。</p>
+<p><code>prop:pos&lt;=100</code><br>
+在队列中的位置小于或等于 100 的新卡片。</p>
+<p>以下搜索需要 Anki 23.10+ 并启用 FSRS：</p>
+<p><code>prop:s&gt;21</code><br>
+记忆稳定期大于 21 天的卡片。</p>
+<p><code>prop:d&gt;0.3</code><br>
+难度大于 0.3 的卡片。</p>
+<p><code>prop:r&lt;0.9</code><br>
+记忆可提取性小于 0.9 的卡片。</p>
+<h2 id="recent-events">近期事件<a class="anchor" href="#recent-events" aria-hidden="true">#</a></h2>
+<h3 id="added">已添加<a class="anchor" href="#added" aria-hidden="true">#</a></h3>
+<p><code>added:1</code><br>
+今天添加的卡片。</p>
+<p><code>added:7</code><br>
+最近 7 天内添加的卡片。</p>
+<p>这里依据的是卡片的创建时间，而不是笔记的创建时间：只要卡片是在该时间范围内生成的，即使所属笔记很久以前就已添加，也会包括在内。</p>
+<h3 id="edited">已编辑<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
+<p><code>edited:n</code><br>
+笔记文本在最近 n 天内被添加/编辑过的卡片。</p>
+<p>需要 Anki 2.1.28+ 或 AnkiMobile 2.0.64+。</p>
+<h3 id="answered">已回答<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
+<p><code>rated:1</code><br>
+今天回答过的卡片。</p>
+<p><code>rated:1:2</code><br>
+今天按「困难」（2）回答的卡片。</p>
+<p><code>rated:7:1</code><br>
+最近 7 天内按「重来」（1）回答的卡片。</p>
+<p><code>rated:31:4</code><br>
+最近 31 天内按「简单」（4）回答的卡片。</p>
+<p>Anki 2.1.39+ 支持搜索超过 31 天的评分。</p>
+<p>请注意，要搜索在某一天回答过的卡片，<code>rated:n -rated:(n-1)</code> 不一定每次都有效。请改用以下搜索：</p>
+<p><code>prop:rated=0</code><br>
+今天回答过的卡片。</p>
+<p><code>prop:rated=-1</code><br>
+一天前回答过的卡片。</p>
+<p><code>prop:rated=-7</code><br>
+7 天前回答过的卡片。</p>
+<h3 id="first-answered">首次回答<a class="anchor" href="#first-answered" aria-hidden="true">#</a></h3>
+<p>需要 Anki 2.1.45+。</p>
+<p><code>introduced:1</code><br>
+今天首次回答的卡片。</p>
+<p><code>introduced:365</code><br>
+最近 365 天内首次回答的卡片。</p>
+<h2 id="matching-special-characters">匹配特殊字符<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
+<p>如果您使用的是 Anki 2.1.36 之前的版本，以下搜索可能无效。</p>
+<p>如上一节所示，<code>*</code>、<code>_</code> 和 <code>&quot;</code> 等字符在搜索中具有特殊含义。如果要在搜索中查找这些字符，就需要告诉 Anki 不要对它们作特殊处理。这叫作「转义」，主要借助双引号和反斜杠完成。</p>
+<ul>
+<li><em>空格</em><br>
+要匹配包含空格的内容，请用双引号括住整个搜索项，如 <code>&quot;entire term&quot;</code>。如果是冒号搜索，也可以只给冒号后面的部分加引号：<code>part:&quot;after the colon&quot;</code>。</li>
+<li><code>And</code>/<code>Or</code><br>
+要搜索这两个单词，请用双引号将它们括起来。例如，<code>dog &quot;and&quot; cat</code> 会搜索「dog」、「cat」和单词「and」。如果像上一个示例那样用引号括住整个搜索项，则无需对 <code>and</code> 或 <code>or</code> 进行转义。</li>
+<li><code>&quot;</code>、<code>*</code> 和 <code>_</code><br>
+在这些字符前加上反斜杠，即可把它们当作普通字符来搜索。例如，<code>_</code> 会匹配任意单个字符，而 <code>\_</code> 只匹配真正的下划线。</li>
+<li><code>\</code><br>
+由于反斜杠用于去除其他字符的特殊含义，它本身也会被特殊处理。如果需要搜索真正的反斜杠，请使用 <code>\\</code> 而不是 <code>\</code>。</li>
+<li><code>(</code> 和 <code>)</code><br>
+要搜索括号，可以用引号括住整个搜索项，或者使用反斜杠，也可以同时使用两者。例如，<code>&quot;(text)&quot;</code>、<code>\(text\)</code> 和 <code>&quot;\(text\)&quot;</code> 是等效的，都会查找 <code>(text)</code>。</li>
+<li><code>-</code><br>
+以 <code>-</code> 开头的搜索项通常表示取反：例如，<code>-dog</code> 会匹配除 dog 以外的所有内容。如果要搜索连字符本身，可以使用反斜杠，或者将文本放在引号中。例如，<code>\-free</code> 或 <code>&quot;-free&quot;</code> 会匹配「guilt-free」和「cruelty-free」。</li>
+<li><code>:</code><br>
+冒号必须用反斜杠转义，除非它前面已经有另一个未转义的冒号。例如，<code>w:3:30</code> 会按单词边界搜索「3:30」，不需要使用反斜杠。但如果不是上例这类带前缀的冒号搜索，就需要像这样转义冒号：<code>3\:30</code>。</li>
+<li><code>&amp;</code>、<code>&lt;</code> 和 <code>&gt;</code><br>
+在 Anki 中搜索时，<code>&amp;</code>、<code>&lt;</code> 和 <code>&gt;</code> 会被当作 HTML 处理，因此包含它们的搜索无法按预期工作。不过，您可以使用它们对应的 HTML 实体名称来搜索（<code>&amp;amp;</code> 对应 <code>&amp;</code>，<code>&amp;lt;</code> 对应 <code>&lt;</code>，<code>&amp;gt;</code> 对应 <code>&gt;</code>）。例如，搜索 <code>&amp;amp;text</code> 会查找某个字段中包含 <code>&amp;text</code> 的笔记。</li>
+</ul>
+<h3 id="raw-input">原始输入<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
+<p>跟在某些关键词（如 <code>re:</code>）后面的文本会被视为原始输入。也就是说，上面列出的字符基本上会失去其特殊含义。此时只需做最少的转义，以免产生歧义：</p>
+<ul>
+<li>双引号（<code>&quot;</code>）必须转义。</li>
+<li>如果包含空格或未转义的括号，就必须给搜索项加上引号。</li>
+<li>搜索项不能以奇数个反斜杠结尾。</li>
+</ul>
+<h2 id="object-ids">对象编号<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
+<p><code>nid:123</code><br>
+笔记编号为 123 的笔记。</p>
+<p><code>cid:123,456,789</code><br>
+卡片编号为 123、456 或 789 的所有卡片。</p>
+<p>笔记编号和卡片编号可以在「浏览」窗口的<a href="stats.html">卡片信息</a>对话框中找到。开发插件或以其他方式深入操作数据库时，也可能用得上这些搜索。</p>
+<h2 id="custom-data">自定义数据<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
+<p>Anki 允许在卡片上存储少量自定义数据，以支持自定义排程算法等高级用法，FSRS 的早期实现就是一个著名的例子。在 Anki 23.10+ 中，可以通过以下几种方式搜索自定义数据：</p>
+<p><code>has-cd:v</code><br>
+自定义数据中具有属性 <code>v</code> 的卡片。</p>
+<p><code>prop:cdn:d&gt;5</code><br>
+自定义数据中 <code>d</code> 的值（在 FSRS 中通常指难度）大于 5 的卡片。</p>
+<p><code>prop:cds:v=reschedule</code><br>
+自定义数据中字符串 <code>v</code> 等于 <code>reschedule</code> 的卡片。</p>
+<h2 id="other-searches">其他搜索<a class="anchor" href="#other-searches" aria-hidden="true">#</a></h2>
+<p><code>prop:due=1 is:learn</code><br>
+明天到期的跨日学习卡片。</p>
+<p><code>prop:due=0 is:learn -introduced:1</code><br>
+今天到期的跨日学习卡片。</p>
+<p><code>prop:resched=0</code><br>
+今天被重新排程的卡片，无论是使用 <strong>设置到期日</strong> 还是 <strong>更改时将卡片重新排程</strong>。</p>
+
+</article>
+<div class="pager"><a class="prev" href="filtered-decks.html">← 筛选牌组</a><a class="next" href="importing/intro.html">导入 →</a></div>
+</main>
+<nav class="toc" aria-label="本页内容"><div class="toc-title">本页内容</div><ul><li class="d2"><a href="#simple-searches">简单搜索</a></li><li class="d2"><a href="#limiting-to-a-field">限定字段</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">标签、牌组、卡片和笔记</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">忽略重音/组合字符</a></li><li class="d2"><a href="#searching-in-cloze-deletions">在填空中搜索</a></li><li class="d2"><a href="#regular-expressions">正则表达式</a></li><li class="d2"><a href="#card-state">卡片状态</a></li><li class="d2"><a href="#flags">旗标</a></li><li class="d2"><a href="#card-properties">卡片属性</a></li><li class="d2"><a href="#recent-events">近期事件</a></li><li class="d3"><a href="#added">已添加</a></li><li class="d3"><a href="#edited">已编辑</a></li><li class="d3"><a href="#answered">已回答</a></li><li class="d3"><a href="#first-answered">首次回答</a></li><li class="d2"><a href="#matching-special-characters">匹配特殊字符</a></li><li class="d3"><a href="#raw-input">原始输入</a></li><li class="d2"><a href="#object-ids">对象编号</a></li><li class="d2"><a href="#custom-data">自定义数据</a></li><li class="d2"><a href="#other-searches">其他搜索</a></li></ul></nav>
+</div>
+</body>
+</html>

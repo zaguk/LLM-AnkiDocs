@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>追加と編集 · 非公式・AI 翻訳の Anki ドキュメント</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/editing.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/editing">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/editing.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/editing.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/editing.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/editing.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/editing.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/editing.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/editing.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/editing.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/editing.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/editing.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/editing.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/editing.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/editing">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ja" data-root="../../" data-noresults="見つかりませんでした" data-unmark="検索した語句です。クリックするか Esc キーを押すと強調表示が消えます">
+<header class="top">
+<button class="menu" aria-label="メニュー" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="メニュー">☰</a></noscript>
+<a class="brand" href="../index.html">非公式・AI 翻訳の Anki ドキュメント</a>
+<div class="search"><input type="search" placeholder="検索" aria-label="検索" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="言語" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/editing.html" data-lang="en" data-same>English</option><option value="editing.html" data-lang="ja" data-same selected>日本語</option><option value="../../pt-BR/manual/editing.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/editing.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/editing.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/editing.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/editing.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/editing.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/editing.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/editing.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/editing.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/editing.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/editing.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="言語">日本語</summary><ul><li><a href="../../manual/editing.html" hreflang="en" lang="en">English</a></li><li><a href="editing.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="../../pt-BR/manual/editing.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/editing.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/editing.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/editing.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/editing.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/editing.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/editing.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/editing.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/editing.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/editing.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/editing.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">公式 Anki ドキュメント (英語)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="メニュー"><details class="tab" open><summary class="tab-title">パソコン版マニュアル</summary><ul><li><a href="intro.html">はじめに</a></li><li><a href="getting-started.html">入門</a></li><li><a href="background.html">背景</a></li><li class="group"><details><summary>プラットフォーム別の注意事項</summary><ul><li><a href="platform/intro.html">プラットフォーム別の注意事項</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">インストールとアップグレード</a></li><li><a href="platform/windows/installation-issues.html">インストールの問題</a></li><li><a href="platform/windows/startup-issues.html">起動時の問題</a></li><li><a href="platform/windows/display-issues.html">表示の問題</a></li><li><a href="platform/windows/copy-and-paste.html">コピーと貼り付けの問題</a></li><li><a href="platform/windows/text-size.html">文字サイズ</a></li><li><a href="platform/windows/permission-problems.html">権限の問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">インストールとアップグレード</a></li><li><a href="platform/mac/display-issues.html">表示の問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">インストールとアップグレード</a></li><li><a href="platform/linux/missing-libraries.html">不足しているライブラリ</a></li><li><a href="platform/linux/display-issues.html">表示の問題</a></li><li><a href="platform/linux/blank-window.html">空白のメインウィンドウ</a></li><li><a href="platform/linux/distro-packages.html">Linux ディストリビューションのパッケージ</a></li><li><a href="platform/linux/gtk-theme.html">GTK テーマが正しくない</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">インプットメソッド</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">困ったときは</a></li><li><a href="studying.html">学習</a></li><li><a href="editing.html" aria-current="page" class="current">追加と編集</a></li><li class="group"><details><summary>カードテンプレート</summary><ul><li><a href="templates/intro.html">カードテンプレート</a></li><li><a href="templates/fields.html">フィールドの参照</a></li><li><a href="templates/generation.html">カードの生成</a></li><li><a href="templates/styling.html">スタイルと HTML</a></li><li><a href="templates/errors.html">検査とエラー</a></li></ul></details></li><li><a href="preferences.html">環境設定</a></li><li><a href="deck-options.html">デッキオプション</a></li><li><a href="syncing.html">AnkiWeb との同期</a></li><li><a href="profiles.html">プロファイル</a></li><li><a href="browsing.html">カード管理</a></li><li><a href="filtered-decks.html">フィルターデッキ</a></li><li><a href="searching.html">検索</a></li><li class="group"><details><summary>読み込み</summary><ul><li><a href="importing/intro.html">読み込み</a></li><li><a href="importing/text-files.html">テキストファイル</a></li><li><a href="importing/packaged-decks.html">パッケージ化されたデッキ</a></li></ul></details></li><li><a href="exporting.html">書き出し</a></li><li><a href="backups.html">バックアップ</a></li><li><a href="files.html">ファイルの管理</a></li><li><a href="stats.html">統計</a></li><li><a href="media.html">メディア</a></li><li><a href="math.html">数式と記号</a></li><li><a href="leeches.html">定着しにくいカード</a></li><li><a href="addons.html">アドオン</a></li><li><a href="troubleshooting.html">トラブルシューティング</a></li><li><a href="sync-server.html">同期サーバー</a></li><li><a href="misc.html">その他</a></li><li><a href="contrib.html">貢献</a></li><li><a href="resources.html">リソース</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">はじめに</a></li><li><a href="../ankimobile/support.html">サポート</a></li><li><a href="../ankimobile/interface-language.html">表示言語</a></li><li><a href="../ankimobile/syncing.html">クラウド同期</a></li><li><a href="../ankimobile/shared-decks.html">共有デッキ</a></li><li><a href="../ankimobile/deck-list.html">デッキ一覧</a></li><li><a href="../ankimobile/study-screen.html">学習画面</a></li><li><a href="../ankimobile/study-tools.html">学習ツール</a></li><li><a href="../ankimobile/editing.html">追加と編集</a></li><li><a href="../ankimobile/preferences.html">環境設定</a></li><li><a href="../ankimobile/collection-transfer.html">コレクションの転送</a></li><li><a href="../ankimobile/tts.html">音声合成 (TTS)</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">カスタムフォント</a></li><li><a href="../ankimobile/night-mode.html">ダークモードのスタイル設定</a></li><li><a href="../ankimobile/url-schemes.html">URL スキーム</a></li><li><a href="../ankimobile/reinstalling.html">AnkiMobile を複数の端末にインストールする</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile のベータテスト</a></li><li><a href="../ankimobile/more.html">その他の機能</a></li></ul></details><details class="tab"><summary class="tab-title">よくある質問</summary><ul><li><a href="../faqs/intro.html">はじめに</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">自動バックアップの復元 (データ消失からの回復)</a></li><li class="group"><details><summary>カードとノート</summary><ul><li><a href="../faqs/linking-cards-together.html">カード同士を関連付けることはできますか？</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">カードの一部を 1 つずつ表示できますか？</a></li><li><a href="../faqs/card-template-has-a-problem.html">カードテンプレートに問題がある</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">カードが反転している/2 回表示される</a></li><li><a href="../faqs/characters-are-cut-off.html">文字の一部が欠ける</a></li><li><a href="../faqs/customizing-mathjax.html">MathJax のカスタマイズ</a></li><li><a href="../faqs/errors-when-recording.html">録音時のエラー</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">カードに余分な文字が表示される</a></li><li><a href="../faqs/multiple-choice-questions.html">多肢選択問題</a></li><li><a href="../faqs/no-cloze-found-on-card.html">カードに穴埋めがないと表示される</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">コレクションのカードの印刷</a></li><li><a href="../faqs/removing-duplicate-note-types.html">重複したノートタイプの削除</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「最初の読み込み以降にノートタイプが変更され、[ノートタイプを統合する] が無効なため、ノートを更新しませんでした。」</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">音声や画像のメディアファイルがなくなった</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">1 つのフィールドを複数のフィールドに分割する</a></li><li><a href="../faqs/text-to-speech-support.html">音声合成 (TTS) への対応</a></li><li><a href="../faqs/sticky-fields.html">新しいカードを追加すると、一部のフィールドがリセットされない</a></li></ul></details></li><li class="group"><details><summary>デッキ</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">使いたいデッキが AnkiWeb から消えた</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共有デッキの画像が表示されない/音声が再生されない</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">カードが「既定」デッキに入ってしまう</a></li><li><a href="../faqs/hiding-decks.html">デッキを非表示にする</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">ほかの人と共同でデッキを作るにはどうすればよいですか？</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">カードを別のデッキに移動するにはどうすればよいですか？</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">2 つのデッキの統合</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">JavaScript が動かない共有デッキ</a></li><li><a href="../faqs/timestamps-in-the-future.html">未来のタイムスタンプが原因で読み込み/書き出しに失敗する</a></li></ul></details></li><li class="group"><details><summary>スケジュール</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki がすべてのカードを表示してくれない</a></li><li><a href="../faqs/study-in-a-particular-order.html">カードを特定の順番で学習できますか？</a></li><li><a href="../faqs/due-times-after-a-break.html">しばらく学習を休んだあとの復習予定</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">同じカードの余分なコピーが表示される</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">「難しい」/「正解」の間隔が「正解」/「簡単」より長い</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">休暇に出かけます。スケジューラーを一時停止できますか？</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">学習ステップが飛ばされる/繰り返される</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">デッキの学習進捗のリセット</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">大きな試験の準備に Anki を使うための設定</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 のスケジューラー</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki の V3 スケジューラー</a></li><li><a href="../faqs/timezone-handling-changes.html">タイムゾーンの扱いの変更</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki はどの間隔反復アルゴリズムを使っていますか？</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS についてのよくある質問</a></li></ul></details></li><li class="group"><details><summary>同期と AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb アカウントの削除</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb にファイルサイズの上限はありますか？</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">一部のデッキだけを同期できますか？</a></li><li><a href="../faqs/email-verification.html">メールアドレスの確認</a></li><li><a href="../faqs/emails-not-being-received.html">メールが届かない</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">同期時に「ネットワークエラーが発生しました。」と表示される</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">メディアファイルの同期には時間がかかることがある</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com でメールが知らないうちに破棄される</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">複数のプロファイルの同期</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同期時の「接続がタイムアウトしました。」エラー</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">AnkiWeb やモバイル版で音声や画像が再生・表示されない</a></li></ul></details></li><li class="group"><details><summary>パソコン版 Anki</summary><ul><li><a href="../faqs/shortcut-not-working.html">ショートカットキーが効かない</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki はローカルのポートに接続できる必要がある</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki で時計が正しくないと表示される</a></li><li><a href="../faqs/changing-the-font.html">フォントの変更</a></li><li><a href="../faqs/changing-the-interface-language.html">表示言語の変更</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">ウイルス対策ソフトウェアが Anki の感染を警告する</a></li><li><a href="../faqs/running-from-python.html">Python から実行する</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina ディスプレイでスクリーンショットが大きくぼやけて表示される</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">AnkiMobile の返金の申請</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">AnkiMobile のクラッシュログの取得</a></li></ul></details></li><li class="group"><details><summary>他のアプリ</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid には専用のサポートサイトがある</a></li><li><a href="../faqs/anki-knockoffs.html">Anki の模倣アプリ</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal はここではサポート対象外</a></li><li><a href="../faqs/we-do-not-make-robots.html">ロボットは製造していません</a></li></ul></details></li><li class="group"><details><summary>その他</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 のサポート終了</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 用のアドオン</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">会社や学校で Anki を使えますか？</a></li><li><a href="../faqs/how-can-i-donate.html">寄付をするにはどうすればよいですか？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">この翻訳について</a></div></nav>
+<main>
+<article>
+<h1>追加と編集</h1>
+
+<div class="callout callout-info" role="note"><p>このページは、Anki ドキュメントの<a href="https://docs.ankiweb.net/manual/editing" rel="noopener">英語の原文ページ</a>をもとに Claude が作成した非公式の AI 翻訳です (英語版 db1458ced9)。Ankitects とは関係ありません。ライセンス: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../about.html">この翻訳について・誤りの報告</a>。</p>
+</div>
+<h2 id="adding-cards-and-notes">カードとノートの追加<a class="anchor" href="#adding-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><a href="getting-started.html">入門</a>で説明したとおり、Anki ではカードではなくノートを追加し、カードは Anki が作成します。<a href="studying.html#decks">メインウィンドウ</a>で<strong>追加</strong>をクリックすると、「追加」ウィンドウが表示されます。</p>
+<p><img src="../../media/ja/add_screen.webp" alt="追加画面" loading="lazy"></p>
+<p>ウィンドウの左上には、現在の<a href="getting-started.html#note-types">ノートタイプ</a>が表示されています。「基本」と表示されていない場合は、共有デッキをダウンロードしたときにノートタイプが追加されたのかもしれません。以下の説明では、「基本」が選択されているものとします。</p>
+<p>ウィンドウの右上には、カードの追加先の<a href="getting-started.html#decks">デッキ</a>が表示されています。新しいデッキにカードを追加したい場合は、デッキ名のボタンをクリックしてから<strong>追加</strong>をクリックします。</p>
+<p>ノートタイプの下には、いくつかのボタンと、「表面」と「裏面」というラベルの付いた欄があります。表面と裏面は<a href="getting-started.html#notes--fields">フィールド</a>と呼ばれ、上にある「フィールド...」ボタンをクリックすると、追加、削除、名前の変更ができます。</p>
+<p>フィールドの下には、「<strong>タグ</strong>」というラベルの付いた欄もあります。タグはノートに付けられるラベルで、ノートの整理や検索を簡単にします。タグは空欄のままにしても、1 つ以上追加してもかまいません。タグはスペースで区切ります。タグ欄に次のように入力すると</p>
+<pre><code class="language-text">    語彙 先生に確認</code></pre>
+<p>…追加するノートには 2 つのタグが付きます。</p>
+<p>表面と裏面にテキストを入力したら、<strong>追加</strong>ボタンをクリックするか、<kbd>Ctrl</kbd>+<kbd>Enter</kbd> (Mac では <kbd>Command</kbd>+<kbd>Enter</kbd>) を押すと、ノートがコレクションに追加されます。このときカードも作成され、選んだデッキに入ります。追加したカードを編集したい場合は、「履歴」ボタンをクリックすると、最近追加したカードを<a href="browsing.html">カード管理画面</a>で検索できます。</p>
+<p>ノートタイプとフィールドの間にあるボタンについて詳しくは、<a href="editing.html">エディター</a>のセクションをご覧ください。</p>
+<h3 id="duplicate-check">重複チェック<a class="anchor" href="#duplicate-check" aria-hidden="true">#</a></h3>
+<p>Anki は最初のフィールドが重複していないかをチェックするため、たとえば表面フィールドが「りんご」のカードを 2 枚入力すると警告が表示されます。この重複チェックは現在のノートタイプの中に限られます。そのため、複数の言語を学習している場合でも、言語ごとに別のノートタイプを使っていれば、表面が同じ 2 枚のカードが重複として扱われることはありません。</p>
+<p>処理が重くなるため、Anki はほかのフィールドの重複を自動ではチェックしませんが、カード管理画面には「重複を検索」機能があるので、定期的に実行するとよいでしょう。</p>
+<h3 id="effective-learning">効果的な学習<a class="anchor" href="#effective-learning" aria-hidden="true">#</a></h3>
+<p>復習の仕方は人それぞれですが、心に留めておきたい一般的な考え方がいくつかあります。SuperMemo のサイトにある<a href="https://super-memory.com/articles/20rules.htm" rel="noopener">この記事</a> (英語)は、とても良い入門になります。特に次の点が重要です:</p>
+<ul>
+<li><strong>シンプルにする</strong>: カードは短いほど復習しやすくなります。「念のため」にたくさんの情報を入れたくなるかもしれませんが、すぐに復習がつらくなります。</li>
+<li><strong>理解せずに暗記しない</strong>: 語学を学習している場合は、大量の単語リストを避けるようにしましょう。言語を学ぶ最善の方法は文脈の中で学ぶこと、つまり単語が文の中で使われているのを見ることです。同じように、コンピューターの講座を受けているとしましょう。山のような略語を暗記しようとすると、なかなか先に進めないでしょう。しかし、時間をかけて略語が表す概念を理解すれば、略語を覚えるのはずっと簡単になります。</li>
+</ul>
+<h2 id="adding-a-note-type">ノートタイプの追加<a class="anchor" href="#adding-a-note-type" aria-hidden="true">#</a></h2>
+<p>各面に単語やフレーズが 1 つだけの簡単なカードなら基本的なノートタイプで十分ですが、表面や裏面に 2 つ以上の情報を入れたくなったら、すぐにその情報を複数のフィールドに分けたほうがよいでしょう。</p>
+<p>「でもカードは 1 枚でいいのだから、音声、画像、ヒント、訳をすべて表面フィールドに入れればいいのでは？」と思うかもしれません。そうしたいのであれば、それでもかまいません。ただ、そうするとすべての情報がひとかたまりになってしまうのが難点です。ヒントでカードを並べ替えたいと思っても、ほかの内容と混ざっているため、それはできません。また、音声を表面から裏面に移すといったことも、ノートごとに手間をかけてコピー&amp;ペーストしない限りできません。内容を別々のフィールドに分けておけば、将来カードのレイアウトを調整するのがずっと簡単になります。</p>
+<p>新しいノートタイプを作成するには、Anki のメインウィンドウで<strong>ツール &gt; ノートタイプを管理</strong>を選択します。次に<strong>追加</strong>をクリックして、新しいノートタイプを追加します。すると別の画面が表示され、新しいノートタイプの元にするノートタイプを選べます。「追加」を選ぶと Anki に付属のノートタイプを元に、「複製」を選ぶとコレクションにすでにあるノートタイプを元に、新しいノートタイプを作成します。たとえば、フランス語の単語用のノートタイプをすでに作成しているなら、ドイツ語の単語用のノートタイプはそれを複製して作るとよいでしょう。</p>
+<p>OK を選択すると、新しいノートタイプの名前を入力するよう求められます。学習している科目の名前、たとえば「日本語」や「雑学」などがよいでしょう。名前を決めたら「ノートタイプ」ウィンドウを閉じて、「追加」ウィンドウに戻ります。</p>
+<h2 id="customizing-fields">フィールドのカスタマイズ<a class="anchor" href="#customizing-fields" aria-hidden="true">#</a></h2>
+<p>フィールドを編集するには、ノートの追加中や編集中に、または「ノートタイプを管理」ウィンドウでノートタイプを選択した状態で、<strong>フィールド...</strong> ボタンをクリックします。</p>
+<p><img src="../../media/ja/fields.webp" alt="フィールド" loading="lazy"></p>
+<p>フィールドの追加、削除、名前の変更は、それぞれのボタンをクリックして行えます。</p>
+<p>このダイアログと「追加」ウィンドウでのフィールドの並び順を変えるには、このダイアログにある「新規カードの順番を変更」ボタンを使います。クリックすると、そのフィールドに割り当てたい位置の番号を入力するよう求められます。たとえば、あるフィールドを新しく最初のフィールドにしたい場合は、「1」と入力します。</p>
+<p>フィールド名をドラッグ&amp;ドロップして並べ替えることもできます。マウスや指で、フィールドを目的の位置までドラッグします。移動先には目印が表示されます。</p>
+<p>「Tags」「Type」「Deck」「Card」「FrontSide」はフィールド名に使わないでください。これらは<a href="templates/fields.html#special-fields">特殊フィールド</a>の名前なので、使うと正しく動作しません。</p>
+<p>画面下部のオプションでは、カードの追加時や編集時に使うフィールドのさまざまなプロパティを編集できます。ここは、復習時にカードに表示される内容をカスタマイズする場所では<em>ありません</em>。それについては<a href="templates/intro.html">テンプレート</a>をご覧ください。</p>
+<ul>
+<li><strong>編集時のフォント</strong>では、ノートの編集時に使うフォントとサイズをカスタマイズできます。重要でない情報を小さくしたり、読みにくい非ラテン文字を大きくしたりしたい場合に便利です。ここでの変更は、復習時のカードの表示には影響しません。それについては<a href="templates/intro.html">テンプレート</a>のセクションをご覧ください。ただし、「解答を入力」機能を有効にしている場合は、入力するテキストにここで指定したフォントサイズが使われます。(解答を入力するときの実際の書体を変更する方法については、<a href="templates/fields.html#checking-your-answer">解答の確認</a>のセクションをご覧ください。)</li>
+<li><strong>カード管理画面で、このフィールドを並べ替えに使用する</strong>を選ぶと、Anki はカード管理画面の「並べ替えフィールド」列にこのフィールドを表示します。これを使って、そのフィールドでカードを並べ替えられます。並べ替えフィールドにできるのは、一度に 1 つのフィールドだけです。</li>
+<li><strong>文字方向を右から左にする</strong>は、アラビア語やヘブライ語など、右から左 (RTL) に文字を表示する言語を学習している場合に便利です。現在、この設定は編集時にのみ影響します。復習中にテキストが正しく表示されるようにするには、<a href="templates/styling.html#text-direction">テンプレート</a>を調整する必要があります。</li>
+<li><strong>既定で HTML エディターを使用する</strong>は、フィールドを HTML で直接編集したい場合に便利です。</li>
+<li><strong>既定で折りたたむ</strong>をオンにすると、そのフィールドが折りたたまれた状態で表示されます。フィールドは折りたたんだり展開したりでき、そのアニメーションは<a href="preferences.html">環境設定</a>で無効にできます。</li>
+<li><strong>フィールドを指定しない検索から除外する (低速)</strong> は、特定のフィールドの内容が、フィールドを指定しない<a href="searching.html#limiting-to-a-field">(特定のフィールドに限定しない)</a>検索で見つからないようにしたい場合に使えます。</li>
+</ul>
+<p>フィールドを追加したら、次はカードの表面や裏面にも表示させたくなるでしょう。詳しくは、<a href="templates/intro.html">テンプレート</a>のセクションをご覧ください。</p>
+<h2 id="changing-deck--note-type">デッキ / ノートタイプの変更<a class="anchor" href="#changing-deck--note-type" aria-hidden="true">#</a></h2>
+<p>追加中に、左上のボタンをクリックするとノートタイプを、右上のボタンをクリックするとデッキを変更できます。開いたウィンドウでは、デッキやノートタイプを選択できるだけでなく、新しいデッキを追加したり、ノートタイプを管理したりすることもできます。</p>
+<h2 id="organizing-content">内容の整理<a class="anchor" href="#organizing-content" aria-hidden="true">#</a></h2>
+<h3 id="using-decks-appropriately">デッキの適切な使い方<a class="anchor" href="#using-decks-appropriately" aria-hidden="true">#</a></h3>
+<p><a href="getting-started.html#decks">デッキ</a>は、英語、地理など、別々に学習したい大まかなカテゴリーに内容を分けるためのものです。内容を整理するために、「地理の教科書 第 1 章」や「食べ物の動詞」のような小さなデッキをたくさん作りたくなるかもしれませんが、次の理由からおすすめしません:</p>
+<ul>
+<li>小さなデッキがたくさんあると、見覚えのある順番でカードを目にすることになりがちです。古いバージョンのスケジューラーでは、新規カードはデッキの順番でしか出題されません。また、各デッキを順番にクリックしていくつもりなら (時間がかかります)、「第 1 章」や「食べ物の動詞」の復習をまとめて見ることになります。そうすると文脈から推測できるので、カードに答えやすくなり、記憶が弱くなってしまいます。Anki の外で単語やフレーズを思い出す必要があるとき、関連する内容を先に見せてもらえるとは限りません！</li>
+<li>以前の Anki のバージョンほど問題ではなくなりましたが、数百ものデッキを追加すると動作が遅くなることがあります。また、2.1.50 より前の Anki のバージョンでは、数千の項目がある非常に大きなデッキツリーがあると、デッキ一覧が正しく表示されなくなることもあります。</li>
+</ul>
+<h3 id="using-tags">タグの使い方<a class="anchor" href="#using-tags" aria-hidden="true">#</a></h3>
+<p>小さなデッキをたくさん作るより、タグやフィールドで内容を分類するほうがよいでしょう。タグは、検索結果を絞り込んだり、特定の内容を見つけたり、コレクションを整理したりするのに便利です。タグとフラグを効果的に使う方法はたくさんあります。どのように使いたいかを前もって考えておくと、自分に最適な方法を決めやすくなります。</p>
+<p>カードを整理するのにデッキやサブデッキを使うのが好きな人もいますが、その目的にはタグのほうがずっと向いています。1 つのノートには複数のタグを付けられますが、1 枚のカードは 1 つのデッキにしか属せないため、ほとんどの場合、タグはデッキより強力で柔軟な分類方法になります。また、<a href="getting-started.html#decks">デッキと同じように</a>、タグをツリー状に整理することもできます。</p>
+<p>たとえば、「食べ物の動詞」デッキを作る代わりに、それらのカードをメインの語学学習デッキに追加し、「食べ物」と「動詞」のタグを付けることができます。各カードには複数のタグを付けられるので、すべての動詞、すべての食べ物関連の語彙、あるいは食べ物に関連するすべての動詞を<a href="searching.html#tags-decks-cards-and-notes">検索</a>するといったことができます。</p>
+<p>タグは、「編集」ウィンドウや<a href="browsing.html">カード管理画面</a>から追加でき、そこでタグの追加、削除、名前の変更、整理を行うこともできます。なお、タグは<a href="getting-started.html#notes--fields">ノート</a>単位で付きます。つまり、関連カードがあるカードにタグを付けると、すべての関連カードにもタグが付きます。関連カードには付けずに 1 枚のカードだけに印を付けたい場合は、代わりにフラグを使うとよいでしょう。</p>
+<h3 id="using-flags">フラグの使い方<a class="anchor" href="#using-flags" aria-hidden="true">#</a></h3>
+<p>フラグはタグに似ていますが、学習中は画面の右上に色付きのフラグアイコンで表示されます。カード管理画面でフラグ付きのカードを検索したり、フラグの名前を変更したりできます。フラグ付きのカードからフィルターデッキを作成することもできます。ただし、タグとは異なり、1 枚のカードには一度に 1 つのフラグしか付けられません。また、フラグは<a href="getting-started.html#cards">カード</a>単位で付くという点も大きな違いです。そのため、関連カードがあるカードにフラグを付けても、そのカードの関連カードには何の影響もありません。</p>
+<p>フラグは、学習画面で直接 (Windows では</p>
+<p><kbd>Ctrl</kbd>+<kbd>1-7</kbd>、Mac では <kbd>Cmd</kbd>+<kbd>1-7</kbd> を押して)、または<a href="browsing.html">カード管理画面</a>から付けたり外したりできます。</p>
+<h3 id="the-marked-tag">「marked」タグ<a class="anchor" href="#the-marked-tag" aria-hidden="true">#</a></h3>
+<p>Anki は「marked」というタグを特別に扱います。学習画面とカード管理画面には、「marked」タグを付けたり外したりする操作があります。現在のカードのノートにこのタグが付いていると、学習画面に星印が表示されます。また、ノートがマークされているカードは、カード管理画面で別の色で表示されます。</p>
+<p>注意: マーク機能は主に以前の Anki のバージョンとの互換性のために残されています。ほとんどのユーザーにとっては、代わりに<a href="editing.html#using-flags">フラグ</a>を使うほうがよいでしょう。</p>
+<h3 id="using-fields">フィールドの使い方<a class="anchor" href="#using-fields" aria-hidden="true">#</a></h3>
+<p>整理を徹底したい人は、「book」「page」などのフィールドをノートに追加して、内容を分類できます。Anki は特定のフィールド内の検索に対応しているので、<code>&quot;book:my book&quot; page:63</code> のように検索すれば、探しているものをすぐに見つけられます。</p>
+<h3 id="custom-study-and-filtered-decks">カスタム学習とフィルターデッキ<a class="anchor" href="#custom-study-and-filtered-decks" aria-hidden="true">#</a></h3>
+<p><a href="filtered-decks.html">カスタム学習とフィルターデッキ</a>を使うと、検索条件から一時的なデッキを作成できます。そうすれば、普段は内容を 1 つのデッキにまとめて復習しながら (記憶にはこれが最適です)、試験前など特定の内容に集中する必要があるときには一時的なデッキを作成できます。大まかな目安として、ある内容をいつでも別に学習できるようにしたい場合は通常のデッキに入れ、たまにだけ別に学習する必要がある場合 (試験のため、未消化分がたまっているときなど) は、タグ、フラグ、マーク、フィールドから作成したフィルターデッキを使うほうがよいでしょう。</p>
+<h2 id="editing-features">編集機能<a class="anchor" href="#editing-features" aria-hidden="true">#</a></h2>
+<p>エディターは、<a href="editing.html">ノートを追加</a>するとき、復習中に<a href="studying.html#editing-and-more">ノートを編集</a>するとき、<a href="browsing.html">カード管理</a>画面を使うときに表示されます。</p>
+<p><img src="../../media/ja/editor_icons.webp" alt="エディターのアイコン" loading="lazy"></p>
+<p>左上には 2 つのボタンがあり、<a href="editing.html#customizing-fields">フィールド</a>ウィンドウと<a href="templates/intro.html">カード</a>ウィンドウを開きます。</p>
+<p>右側には書式を設定するボタンがあります。太字、斜体、下線は、ワープロソフトと同じように使えます。次の 2 つのボタンでは、テキストを下付き文字や上付き文字にできます。H<sub>2</sub>O のような化合物や、x<sup>2</sup> のような簡単な数式に便利です。その次に、テキストの色を変更するための 2 つのボタンがあります。</p>
+<p>消しゴムのボタンは、現在選択しているテキストの書式 (テキストの色や、選択したテキストが太字かどうかなど) をすべて消去します。次の 3 つのボタンでは、リストの作成、テキストの配置、テキストのインデントができます。</p>
+<p>ペーパークリップのボタンを使うと、コンピューターのハードディスクから音声、画像、動画を選択してノートに添付できます。あるいは、メディアをコンピューターのクリップボードにコピーし (たとえば、ウェブ上の画像を右クリックして「画像をコピー」を選択します)、配置したいフィールドに貼り付けることもできます。メディアについて詳しくは、<a href="media.html">メディア</a>のセクションをご覧ください。</p>
+<p>マイクのアイコンを使うと、コンピューターのマイクで録音し、その録音をノートに添付できます。</p>
+<p>Fx ボタンには、MathJax や <a href="math.html">LaTeX</a> をノートに追加するためのショートカットが表示されます。</p>
+<p>[…​] ボタンは、穴埋め問題のノートタイプが選択されているときに表示されます。<img src="../../media/ja/cloze_icons.webp" alt="穴埋めのアイコン" loading="lazy"></p>
+<p><code>&lt;/&gt;</code> ボタンを使うと、フィールドの元になっている HTML を編集できます。<img src="../../media/ja/html_icon.webp" alt="HTML のアイコン" loading="lazy"></p>
+<p>Anki 2.1.45 以降では、フィールドの入力内容を残すかどうかを、編集画面から直接設定できます。フィールドの右にあるピンのアイコンをクリックすると、ノートを追加した後もそのフィールドの内容は消去されません。複数のノートに同じ内容を入力することが多い場合に便利です。以前の Anki のバージョンでは、入力内容を保持するフィールドは「フィールド」画面で切り替えていました。</p>
+<p><img src="../../media/ja/Pin_icon.webp" alt="ピンのアイコン" loading="lazy"></p>
+<p>ほとんどのボタンにはショートカットキーがあります。ボタンの上にマウスカーソルを置くと、そのショートカットが表示されます。</p>
+<p>テキストを貼り付けると、既定では Anki はほとんどの書式を保持します。貼り付けるときに <kbd>Shift</kbd> キーを押したままにすると、Anki はほとんどの書式を取り除きます。環境設定で「Shift キーを押さずに貼り付けると書式を除去する」を切り替えると、この既定の動作を変更できます。</p>
+<h2 id="cloze-deletion">穴埋め<a class="anchor" href="#cloze-deletion" aria-hidden="true">#</a></h2>
+<p><em>穴埋め</em>とは、文中の 1 つ以上の単語を隠すことです。たとえば、次の文があるとします:</p>
+<pre><code class="language-text">    1913 年にキャンベラが建設された。</code></pre>
+<p>…「1913」を穴埋めにすると、文は次のようになります:</p>
+<pre><code class="language-text">    [...] 年にキャンベラが建設された。</code></pre>
+<p>このようにして取り除かれた部分は、「隠されている」と言われることがあります。</p>
+<p>穴埋めを使うとよい理由について詳しくは、<a href="https://super-memory.com/articles/20rules.htm" rel="noopener">こちら</a> (英語)のルール 5 をご覧ください。</p>
+<p>Anki には、穴埋めを簡単に作成できるよう、穴埋め用の特別なノートタイプが用意されています。穴埋めのノートを作成するには、穴埋め問題のノートタイプを選択し、「テキスト」フィールドにテキストを入力します。次に、隠したいテキストをマウスでドラッグして選択し、[…​] ボタンをクリックします。Anki はテキストを次のように置き換えます:</p>
+<pre><code class="language-text">    {{c1::1913}} 年にキャンベラが建設された。</code></pre>
+<p>「c1」の部分は、文中に穴埋めを 1 つ作成したことを表します。必要なら、穴埋めを複数作成することもできます。たとえば、「キャンベラ」を選択してもう一度 […​] をクリックすると、テキストは次のようになります:</p>
+<pre><code class="language-text">    {{c1::1913}} 年に{{c2::キャンベラ}}が建設された。</code></pre>
+<p>上のノートを追加すると、Anki は 2 枚のカードを作成します。1 枚目のカードでは、問題面に次のように表示され</p>
+<pre><code class="language-text">    [...] 年にキャンベラが建設された。</code></pre>
+<p>…解答面には文全体が表示されます。もう 1 枚のカードの問題面には、次のように表示されます:</p>
+<pre><code class="language-text">    1913 年に[...]が建設された。</code></pre>
+<p>同じカードで複数の部分を隠すこともできます。上の例で c2 を c1 に変えると、カードは 1 枚だけ作成され、キャンベラと 1913 の両方が隠されます。穴埋めを作成するときに <kbd>Alt</kbd> (Mac では <kbd>Option</kbd>) を押したままにすると、Anki は番号を増やさずに自動的に同じ番号を使います。</p>
+<p>穴埋めは単語の区切りに合わせる必要はありません。上の例で「キャンベラ」ではなく「ンベラ」を選択すると、問題は「1913 年にキャ[…​]が建設された」と表示され、ヒントになります。</p>
+<p>本文にない言葉をヒントとして表示させることもできます。元の文を次のように置き換えて</p>
+<pre><code class="language-text">    1913 年にキャンベラ::都市が建設された</code></pre>
+<p>…「キャンベラ::都市」を選択してから […​] を押すと、Anki は 2 つのコロンの後のテキストをヒントとして扱い、テキストを次のように変更します:</p>
+<pre><code class="language-text">    1913 年に{{c1::キャンベラ::都市}}が建設された</code></pre>
+<p>カードの復習時には、次のように表示されます:</p>
+<pre><code class="language-text">    1913 年に[都市]が建設された。</code></pre>
+<p>穴埋めの答えを正しく入力できるかをテストする方法については、<a href="templates/fields.html#checking-your-answer">解答の確認</a>のセクションをご覧ください。</p>
+<p>バージョン 2.1.56 からは、入れ子の穴埋めに対応しています。たとえば、次のように書けます:</p>
+<pre><code class="language-text">    1913 年に{{c1::キャンベラが{{c2::建設された}}}}</code></pre>
+<p>内側の穴埋めは、外側の穴埋めの中に完全に入っています。次のような部分的な重なりには対応していません:</p>
+<pre><code class="language-text">    1913 年に[...]された -&gt; キャンベラが建設
+    1913 年にキャンベラが[...] -&gt; 建設された</code></pre>
+<p>この例では、「建設」という語が両方の穴埋めに含まれています。</p>
+<p>現在の実装では、入れ子にできる深さに限りがあります。Anki 24.11 では 3 階層です。それ以外のバージョンでは上限は約 8 階層ですが、上限に近づくと Anki の動作が遅くなることがあります。上限を引き上げることはできません。この機能を使う場合は、入れ子を数階層までにとどめることをおすすめします。</p>
+<p>バージョン 2.1.56 より前で、重なり合うテキストから穴埋めを作成する必要がある場合は、穴埋めのノートタイプにテキストフィールドをもう 1 つ追加して<a href="templates/intro.html">テンプレート</a>にも入れておき、ノートを作成するときに、次のように 2 つの別々のフィールドにテキストを貼り付けます:</p>
+<pre><code class="language-text">    テキスト1 フィールド: 1913 年に{{c1::キャンベラが建設された}}
+
+    テキスト2 フィールド: 1913 年に{{c2::キャンベラ}}が建設された</code></pre>
+<p>標準の穴埋め問題のノートタイプには「裏面の追加情報」という 2 つ目のフィールドがあり、各カードの解答面に表示されます。使い方のメモや追加情報を入れるのに使えます。 </p>
+<p>穴埋め問題のノートタイプは Anki で特別に扱われており、通常のノートタイプを元に作成することはできません。カスタマイズしたい場合は、ほかの種類のノートではなく、既存の「穴埋め問題」タイプを複製してください。書式などはカスタマイズできますが、穴埋め問題のノートタイプにカードテンプレートを追加することはできません。</p>
+<p>Anki は、1 つの穴埋めを複数のカードに表示できる新しい構文に対応しました:</p>
+<pre><code class="language-text">    {{c1::-té}}、{{c2::-sion}}、または {{c3::-tion}} で終わる語は{{c1,2,3,4::女性名詞}}。</code></pre>
+<p>これにより 4 枚のカードが作成され、それぞれ異なる文脈で「女性名詞」が隠されます。ただし、同じ結果は古い入れ子の構文でも実現できます:</p>
+<pre><code class="language-text">    {{c1::-té}}、{{c2::-sion}}、{{c3::-tion}} で終わる語は{{c4::{{c3::{{c2::{{c1::女性名詞}}}}}}}}</code></pre>
+<p>新しい構文は読み書きしやすく、古い構文はより冗長です。</p>
+<h2 id="image-occlusion">画像穴埋め<a class="anchor" href="#image-occlusion" aria-hidden="true">#</a></h2>
+<p>Anki 23.10 以降では、画像穴埋めのカードに標準で対応しています。画像穴埋め (IO) のノートは、テキストの代わりに画像を使う特殊な穴埋めです。画像の一部を隠したカードを作って、隠れた部分を覚えているか確かめられます。</p>
+<p><img src="../../media/io.webp" alt="画像穴埋め" loading="lazy"></p>
+<h3 id="adding-an-image">画像の追加<a class="anchor" href="#adding-an-image" aria-hidden="true">#</a></h3>
+<p>IO カードをコレクションに追加するには、「追加」画面を開き、「ノートタイプ」をクリックして、組み込みのノートタイプの一覧から「画像穴埋め」を選びます。次に、<strong>画像を選択</strong>をクリックしてコンピューターのハードディスクに保存されている画像ファイルを読み込むか、画像をクリップボードにコピーしてある場合は<strong>クリップボードから画像を貼り付け</strong>をクリックします。</p>
+<h3 id="adding-io-cards">IO カードの追加<a class="anchor" href="#adding-io-cards" aria-hidden="true">#</a></h3>
+<p>画像を読み込むと、IO エディターが開きます。左側のアイコンをクリックして、画像に好きなだけ領域を追加します。基本となる図形は、次の 3 種類から選べます:</p>
+<ul>
+<li>長方形</li>
+<li>楕円</li>
+<li>多角形</li>
+</ul>
+<p>ノートごとに、2 種類の IO モードから選ぶこともできます:</p>
+<ul>
+<li><strong>すべて隠して 1 つずつ解答</strong>: すべての領域が隠され、学習中は一度に 1 つの領域だけが表示されます。</li>
+<li><strong>1 つだけ隠して解答</strong>: 隠されるのは一度に 1 つの領域だけで、その領域は学習中に表示されます。ほかの領域は見えたままです。</li>
+</ul>
+<p><img src="../../media/io_modes.webp" alt="画像穴埋めモード" loading="lazy"></p>
+<p>標準の IO ノートタイプには、通常のフィールドもあります: <strong>ヘッダー</strong> (各カードの表面と裏面で画像の上に表示)、<strong>裏面の追加情報</strong> (各カードの裏面で画像の下に表示)、<strong>コメント</strong> (カードには表示されません)。IO エディターからこれらにアクセスするには、<strong>マスクエディターに切り替え</strong>ボタンをクリックします。そこでは、ノートの<strong>タグ</strong>を表示・編集することもできます。</p>
+<p>完了したら、画面下部の「追加」ボタンをクリックします。Anki は前の手順で追加した図形または図形のグループごとに 1 枚のカードを追加します。あとは通常どおり復習を始められます。</p>
+<h2 id="editing-io-notes">IO ノートの編集<a class="anchor" href="#editing-io-notes" aria-hidden="true">#</a></h2>
+<p>IO ノートは、復習中に「編集」をクリックするか、カード管理画面から直接編集できます。使えるツールがいくつかあります。主なものは次のとおりです:</p>
+<ul>
+<li>選択: 1 つ以上の図形を選択して、移動、サイズ変更、削除、グループ化ができます。</li>
+<li>ズーム: 画像を自由に動かしたり、マウスホイールで拡大・縮小したりできます。</li>
+<li>図形 (長方形、楕円、多角形): 新しい図形 / カードを追加するのに使います。</li>
+<li>テキスト: 画像にテキスト領域を追加します。テキスト領域は移動、サイズ変更、削除ができますが、このツールを使ってもカードは作成されません。</li>
+<li>元に戻す / やり直す。</li>
+<li>拡大 / 縮小 - ズームをリセット。</li>
+<li>半透明表示を切り替え: このツールを使うと、隠された領域を一時的に表示できます。</li>
+<li>削除: 選択した図形とテキスト領域を削除するツールです。なお、図形を削除しても、関連するカードは自動的には削除されません。通常の穴埋めと同じように、後で「ツール &gt; 空のカードを確認」を使う必要があります。</li>
+<li>複製。</li>
+<li>選択項目をグループ化: 図形をまとめるツールで、まとめた図形を同時に移動、サイズ変更、削除できるようになります。なお、2 つ以上の個別の図形をグループ化すると、作成されるカードは 1 枚だけになります。</li>
+<li>選択項目のグループを解除: グループを選択してからこのボタンをクリックすると、各図形が再び独立します。</li>
+<li>配置: 図形 / テキスト領域を好きなように揃えるのに使えます。</li>
+</ul>
+<p>IO カードの復習中は、画像のすぐ下に「マスクの表示を切り替える」ボタンが表示されます。「すべて隠して 1 つずつ解答」モードの場合、このボタンを押すと、ノートのすべての図形が一時的に消えます。</p>
+<h2 id="inputting-non-latin-characters-and-accents">非ラテン文字やアクセント記号の入力<a class="anchor" href="#inputting-non-latin-characters-and-accents" aria-hidden="true">#</a></h2>
+<p>最近のコンピューターにはどれも、アクセント記号や非ラテン文字を入力する機能が組み込まれており、その方法も複数あります。おすすめは、学びたい言語のキーボードレイアウトを使う方法です。</p>
+<p>日本語、中国語、タイ語など、独自の文字を持つ言語には、その言語専用のレイアウトがあります。</p>
+<p>アクセント記号を使うヨーロッパの言語には、独自のレイアウトがある場合もありますが、多くは汎用の「インターナショナルキーボード」レイアウトで入力できます。これは、アクセント記号を入力してから、アクセントを付けたい文字を入力するしくみです。たとえば、アポストロフィ (<kbd>´</kbd>) に続けて文字 a (<kbd>a</kbd>) を入力すると、á になります。</p>
+<h3 id="adding-international-keyboard-layouts">インターナショナルキーボードレイアウトの追加<a class="anchor" href="#adding-international-keyboard-layouts" aria-hidden="true">#</a></h3>
+<p>インターナショナルキーボードの使い方は、使っているオペレーティングシステムやデスクトップ環境によって異なります。まずは以下のリンクをご覧ください。</p>
+<p>Windows:</p>
+<ul>
+<li><a href="https://thegeekpage.com/how-to-add-us-international-keyboard-in-windows-10/" rel="noopener">https://thegeekpage.com/how-to-add-us-international-keyboard-in-windows-10/</a></li>
+</ul>
+<p>Mac:</p>
+<ul>
+<li><a href="http://www.macworld.com/article/1147039/os-x/accentinput.html" rel="noopener">http://www.macworld.com/article/1147039/os-x/accentinput.html</a> (英語)</li>
+</ul>
+<p>Linux:</p>
+<ul>
+<li>Gnome: <a href="https://help.gnome.org/gnome-help/tips-specialchars.html" rel="noopener">https://help.gnome.org/gnome-help/tips-specialchars.html</a></li>
+<li>KDE Plasma: <a href="https://userbase.kde.org/Tutorials/ComposeKey" rel="noopener">https://userbase.kde.org/Tutorials/ComposeKey</a> (英語)</li>
+</ul>
+<h3 id="adding-keyboard-layouts-for-specific-languages">特定の言語のキーボードレイアウトの追加<a class="anchor" href="#adding-keyboard-layouts-for-specific-languages" aria-hidden="true">#</a></h3>
+<p>特定の言語のキーボードも同じような方法で追加できますが、ここですべてを説明することはできません。詳しくは、「Mac で日本語を入力」「Windows 10 で中国語を入力」などのキーワードでインターネットを検索してみてください。</p>
+<p>Linux の場合は、お使いのディストリビューションの wiki ページ (<a href="https://wiki.archlinux.org/title/Input_method" rel="noopener">Arch Linux</a> や <a href="https://wiki.debian.org/Keyboard#Modern_strategy" rel="noopener">Debian Linux</a> など) を見るのがいちばんです。たとえば Debian では、<code>apt install ibus-anthy</code> でひらがなを入力できるようになります。</p>
+<h3 id="right-to-left-languages">右から左に書く言語<a class="anchor" href="#right-to-left-languages" aria-hidden="true">#</a></h3>
+<p>右から左に書く言語を学習している場合は、ほかにも考慮すべきことがたくさんあります。詳しくは<a href="http://dotancohen.com/howto/rtl_right_to_left.html" rel="noopener">こちらのページ</a>をご覧ください。</p>
+<h3 id="limitations">制限事項<a class="anchor" href="#limitations" aria-hidden="true">#</a></h3>
+<p>Anki の土台となっているツールキットは、いくつかの入力方法をうまく扱えません。たとえば、macOS でキーを長押ししてアクセント付きの文字を選ぶ方法や、Windows で <kbd>Alt</kbd> キーを押しながら数値コードを入力して文字を入力する方法です。</p>
+<h2 id="unicode-normalization">Unicode の正規化<a class="anchor" href="#unicode-normalization" aria-hidden="true">#</a></h2>
+<p><code>á</code> のようなテキストは、コンピューター上で複数の方法で表現できます。たとえば、その記号専用のコードを使う方法や、通常の <code>a</code> の後に、その上に付くアクセント記号のコードを続ける方法です。そのため、入力元の違うテキストを混ぜたり、複数のコンピューターを使ったりすると問題が起こります。コンピューターがキーボード入力をある形式で扱い、内容が別の形式で保存されていると、見た目はまったく同じでも検索で一致しません。</p>
+<p>内容を検索で簡単に見つけられるよう、Anki はテキストを標準の形式に正規化します。ほとんどのユーザーはこの処理を意識することはありませんが、古い日本語の記号のような特定の内容を学習している場合、正規化によって、それらの記号が現代の字形に置き換えられてしまうことがあります。</p>
+<p>異体字を保持したい場合は、<a href="misc.html">デバッグコンソール</a>で次のように入力すると正規化がオフになります:</p>
+<pre><code class="language-python">mw.col.conf[&quot;normalize_note_text&quot;] = False</code></pre>
+<p>それ以降に追加した内容は、そのまま残ります。ただしその代わりに、オペレーティングシステムを切り替えて使っている場合や、さまざまな入力元から内容を貼り付けている場合に、内容を検索しにくくなることがあります。</p>
+
+</article>
+<div class="pager"><a class="prev" href="studying.html">← 学習</a><a class="next" href="templates/intro.html">カードテンプレート →</a></div>
+</main>
+<nav class="toc" aria-label="このページの内容"><div class="toc-title">このページの内容</div><ul><li class="d2"><a href="#adding-cards-and-notes">カードとノートの追加</a></li><li class="d3"><a href="#duplicate-check">重複チェック</a></li><li class="d3"><a href="#effective-learning">効果的な学習</a></li><li class="d2"><a href="#adding-a-note-type">ノートタイプの追加</a></li><li class="d2"><a href="#customizing-fields">フィールドのカスタマイズ</a></li><li class="d2"><a href="#changing-deck--note-type">デッキ / ノートタイプの変更</a></li><li class="d2"><a href="#organizing-content">内容の整理</a></li><li class="d3"><a href="#using-decks-appropriately">デッキの適切な使い方</a></li><li class="d3"><a href="#using-tags">タグの使い方</a></li><li class="d3"><a href="#using-flags">フラグの使い方</a></li><li class="d3"><a href="#the-marked-tag">「marked」タグ</a></li><li class="d3"><a href="#using-fields">フィールドの使い方</a></li><li class="d3"><a href="#custom-study-and-filtered-decks">カスタム学習とフィルターデッキ</a></li><li class="d2"><a href="#editing-features">編集機能</a></li><li class="d2"><a href="#cloze-deletion">穴埋め</a></li><li class="d2"><a href="#image-occlusion">画像穴埋め</a></li><li class="d3"><a href="#adding-an-image">画像の追加</a></li><li class="d3"><a href="#adding-io-cards">IO カードの追加</a></li><li class="d2"><a href="#editing-io-notes">IO ノートの編集</a></li><li class="d2"><a href="#inputting-non-latin-characters-and-accents">非ラテン文字やアクセント記号の入力</a></li><li class="d3"><a href="#adding-international-keyboard-layouts">インターナショナルキーボードレイアウトの追加</a></li><li class="d3"><a href="#adding-keyboard-layouts-for-specific-languages">特定の言語のキーボードレイアウトの追加</a></li><li class="d3"><a href="#right-to-left-languages">右から左に書く言語</a></li><li class="d3"><a href="#limitations">制限事項</a></li><li class="d2"><a href="#unicode-normalization">Unicode の正規化</a></li></ul></nav>
+</div>
+</body>
+</html>

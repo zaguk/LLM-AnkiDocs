@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Syncing with AnkiWeb · Unofficial AI-translated Anki Docs</title>
+
+<link rel="canonical" href="https://docs.ankiweb.net/manual/syncing">
+<link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="en" data-root="../" data-noresults="No results" data-unmark="Search words. Click one, or press Esc, to clear the highlighting">
+<header class="top">
+<button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menu">☰</a></noscript>
+<a class="brand" href="../index.html">Unofficial AI-translated Anki Docs</a>
+<div class="search"><input type="search" placeholder="Search" aria-label="Search" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Language" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="syncing.html" data-lang="en" data-same selected>English</option><option value="../ja/manual/syncing.html" data-lang="ja" data-same>日本語</option><option value="../pt-BR/manual/syncing.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../ru/manual/syncing.html" data-lang="ru" data-same>Русский</option><option value="../zh-Hans/manual/syncing.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../id/manual/syncing.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../de/manual/syncing.html" data-lang="de" data-same>Deutsch</option><option value="../es/manual/syncing.html" data-lang="es" data-same>Español</option><option value="../fr/manual/syncing.html" data-lang="fr" data-same>Français</option><option value="../uk/manual/syncing.html" data-lang="uk" data-same>Українська</option><option value="../it/manual/syncing.html" data-lang="it" data-same>Italiano</option><option value="../pl/manual/syncing.html" data-lang="pl" data-same>Polski</option><option value="../zh-Hant/manual/syncing.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Language">English</summary><ul><li><a href="syncing.html" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="../ja/manual/syncing.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../pt-BR/manual/syncing.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../ru/manual/syncing.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../zh-Hans/manual/syncing.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../id/manual/syncing.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../de/manual/syncing.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../es/manual/syncing.html" hreflang="es" lang="es">Español</a></li><li><a href="../fr/manual/syncing.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../uk/manual/syncing.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../it/manual/syncing.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../pl/manual/syncing.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../zh-Hant/manual/syncing.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Official Anki docs (English)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menu"><details class="tab" open><summary class="tab-title">Desktop Manual</summary><ul><li><a href="intro.html">Introduction</a></li><li><a href="getting-started.html">Getting Started</a></li><li><a href="background.html">Background</a></li><li class="group"><details><summary>Platform Notes</summary><ul><li><a href="platform/intro.html">Platform Notes</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Install &amp; Upgrade</a></li><li><a href="platform/windows/installation-issues.html">Installation Issues</a></li><li><a href="platform/windows/startup-issues.html">Startup Issues</a></li><li><a href="platform/windows/display-issues.html">Display Issues</a></li><li><a href="platform/windows/copy-and-paste.html">Copy and paste issues</a></li><li><a href="platform/windows/text-size.html">Text Size</a></li><li><a href="platform/windows/permission-problems.html">Permission Problems</a></li></ul></details></li><li class="group"><details><summary>MacOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Install &amp; Upgrade</a></li><li><a href="platform/mac/display-issues.html">Display Issues</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Install &amp; Upgrade</a></li><li><a href="platform/linux/missing-libraries.html">Missing Libraries</a></li><li><a href="platform/linux/display-issues.html">Display Issues</a></li><li><a href="platform/linux/blank-window.html">Blank Main Window</a></li><li><a href="platform/linux/distro-packages.html">Linux Distro Packages</a></li><li><a href="platform/linux/gtk-theme.html">Incorrect GTK Theme</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Input Methods</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Getting help</a></li><li><a href="studying.html">Studying</a></li><li><a href="editing.html">Adding/Editing</a></li><li class="group"><details><summary>Card Templates</summary><ul><li><a href="templates/intro.html">Card Templates</a></li><li><a href="templates/fields.html">Field Replacements</a></li><li><a href="templates/generation.html">Card Generation</a></li><li><a href="templates/styling.html">Styling &amp; HTML</a></li><li><a href="templates/errors.html">Checks and Errors</a></li></ul></details></li><li><a href="preferences.html">Preferences</a></li><li><a href="deck-options.html">Deck Options</a></li><li><a href="syncing.html" aria-current="page" class="current">Syncing with AnkiWeb</a></li><li><a href="profiles.html">Profiles</a></li><li><a href="browsing.html">Browsing</a></li><li><a href="filtered-decks.html">Filtered Decks</a></li><li><a href="searching.html">Searching</a></li><li class="group"><details><summary>Importing</summary><ul><li><a href="importing/intro.html">Importing</a></li><li><a href="importing/text-files.html">Text Files</a></li><li><a href="importing/packaged-decks.html">Packaged Decks</a></li></ul></details></li><li><a href="exporting.html">Exporting</a></li><li><a href="backups.html">Backups</a></li><li><a href="files.html">Managing Files</a></li><li><a href="stats.html">Statistics</a></li><li><a href="media.html">Media</a></li><li><a href="math.html">Math &amp; Symbols</a></li><li><a href="leeches.html">Leeches</a></li><li><a href="addons.html">Add-ons</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li><li><a href="sync-server.html">Sync Server</a></li><li><a href="misc.html">Miscellaneous</a></li><li><a href="contrib.html">Contributing</a></li><li><a href="resources.html">Resources</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Introduction</a></li><li><a href="../ankimobile/support.html">Support</a></li><li><a href="../ankimobile/interface-language.html">User Interface Language</a></li><li><a href="../ankimobile/syncing.html">Cloud Sync</a></li><li><a href="../ankimobile/shared-decks.html">Shared Decks</a></li><li><a href="../ankimobile/deck-list.html">The Deck List</a></li><li><a href="../ankimobile/study-screen.html">The Study Screen</a></li><li><a href="../ankimobile/study-tools.html">Study Tools</a></li><li><a href="../ankimobile/editing.html">Adding &amp; Editing</a></li><li><a href="../ankimobile/preferences.html">Preferences</a></li><li><a href="../ankimobile/collection-transfer.html">Collection Transfer</a></li><li><a href="../ankimobile/tts.html">Text to Speech</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Custom Fonts</a></li><li><a href="../ankimobile/night-mode.html">Night Mode Styling</a></li><li><a href="../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../ankimobile/reinstalling.html">Installing AnkiMobile on multiple devices</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile beta testing</a></li><li><a href="../ankimobile/more.html">More Features</a></li></ul></details><details class="tab"><summary class="tab-title">FAQs</summary><ul><li><a href="../faqs/intro.html">Introduction</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Restoring an Automatic Backup (Recovering from Data Loss)</a></li><li class="group"><details><summary>Cards and Notes</summary><ul><li><a href="../faqs/linking-cards-together.html">Can I link cards together?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Can I reveal parts of a card one at a time?</a></li><li><a href="../faqs/card-template-has-a-problem.html">Card template has a problem</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Cards are reversed / appearing twice</a></li><li><a href="../faqs/characters-are-cut-off.html">Characters are cut off</a></li><li><a href="../faqs/customizing-mathjax.html">Customizing MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Errors when recording</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Extra characters appearing on cards</a></li><li><a href="../faqs/multiple-choice-questions.html">Multiple choice questions</a></li><li><a href="../faqs/no-cloze-found-on-card.html">No cloze found on card</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Printing cards in your collection</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Removing duplicate note types</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">&quot;Some updates were ignored because note type has changed&quot;</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Sound/image media files have gone missing!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Splitting a field into multiple fields</a></li><li><a href="../faqs/text-to-speech-support.html">Text to speech support</a></li><li><a href="../faqs/sticky-fields.html">When adding a new card, some fields do not reset!</a></li></ul></details></li><li class="group"><details><summary>Decks</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">A deck I want has disappeared from AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">A shared deck is not showing images/playing audio</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Cards are being placed in the &quot;Default&quot; deck</a></li><li><a href="../faqs/hiding-decks.html">Hiding Decks</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">How can I work with someone else to create a deck?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">How do I move cards between decks?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Merging/combining two decks</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Shared decks with broken Javascript</a></li><li><a href="../faqs/timestamps-in-the-future.html">Importing/exporting fails due to timestamps in the future</a></li></ul></details></li><li class="group"><details><summary>Scheduling</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki's not showing me all my cards!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Can I study my cards in a particular order?</a></li><li><a href="../faqs/due-times-after-a-break.html">Due times after a break</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Extra copies of a card are coming up</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">Hard/good interval is longer than good/easy</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">I'm going on vacation. Can I pause the scheduler?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Learning steps are skipped or repeated</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Resetting progress in a deck</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Settings for using Anki to prepare for a large exam</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">The Anki 2.1 scheduler</a></li><li><a href="../faqs/the-2021-scheduler.html">The Anki v3 Scheduler</a></li><li><a href="../faqs/timezone-handling-changes.html">Timezone handling changes</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">What spaced repetition algorithm does Anki use?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Frequently asked questions about FSRS</a></li></ul></details></li><li class="group"><details><summary>Synchronising and Ankiweb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb account removal</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Are there limits on file sizes on AnkiWeb?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Can I sync only some of my decks?</a></li><li><a href="../faqs/email-verification.html">Email verification</a></li><li><a href="../faqs/emails-not-being-received.html">Emails not being received</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">&quot;Error establishing a secure connection.&quot; when syncing</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Media files may take time to sync</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com silently discards email</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Synchronizing multiple profiles</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">'Syncing failed: Connection timed out' errors when syncing</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Sounds/images are not appearing on AnkiWeb or the mobile clients</a></li></ul></details></li><li class="group"><details><summary>Anki Desktop</summary><ul><li><a href="../faqs/shortcut-not-working.html">A shortcut key is not working</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki must be able to connect to a local port</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki says my clock is wrong</a></li><li><a href="../faqs/changing-the-font.html">Changing the font</a></li><li><a href="../faqs/changing-the-interface-language.html">Changing the interface language</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">My antivirus program says Anki is infected!</a></li><li><a href="../faqs/running-from-python.html">Running from Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Screenshots large and blurry on retina displays</a></li></ul></details></li><li class="group"><details><summary>Anki Mobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Requesting a refund for AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Retrieving AnkiMobile crash logs</a></li></ul></details></li><li class="group"><details><summary>Other Apps</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid has a separate support site</a></li><li><a href="../faqs/anki-knockoffs.html">Anki knockoffs</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal is not supported here</a></li><li><a href="../faqs/we-do-not-make-robots.html">We do not make robots</a></li></ul></details></li><li class="group"><details><summary>Misc</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 support has ended</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 add-ons</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Can I use Anki in a company or school?</a></li><li><a href="../faqs/how-can-i-donate.html">How can I donate?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">About these translations</a></div></nav>
+<main>
+<article>
+<h1>Syncing with AnkiWeb</h1>
+
+<div class="callout callout-note" role="note"><p>This is a copy of the official Anki documentation page, kept here so you can switch languages. The official page is <a href="https://docs.ankiweb.net/manual/syncing" rel="noopener">https://docs.ankiweb.net/manual/syncing</a>.</p>
+</div>
+<p>AnkiWeb is a service that allows you to keep your collection
+synchronized across multiple devices, and to study online. Sign
+up for a <a href="https://ankiweb.net/" rel="noopener">free account</a> before following the steps
+below.</p>
+<h2 id="intro-videos">Intro Videos<a class="anchor" href="#intro-videos" aria-hidden="true">#</a></h2>
+<p>For a quick introduction to syncing, check out the
+<a href="https://www.youtube.com/watch?v=YkiM4DPzSVc&amp;list=PLGgmaKOIHykFoomqkBJAyGiDQ2kyiuTao&amp;yt:cc=on" rel="noopener">syncing intro videos</a>.</p>
+<h2 id="setup">Setup<a class="anchor" href="#setup" aria-hidden="true">#</a></h2>
+<p>To start syncing your collection across devices, click the sync button
+(the top right one on the <a href="studying.html#decks">main screen</a>, or press <kbd>Y</kbd> on your keyboard.
+You’ll be prompted for your AnkiWeb ID and password, which you created
+in the signup process.</p>
+<p>When you synchronize your collection for the first time, Anki will ask
+you if you want to upload or download. If you have cards on your
+computer and your AnkiWeb account is empty, choose <strong>Upload</strong> to send your
+data to AnkiWeb. If you have cards on AnkiWeb from another device, and
+no cards on your computer, choose <strong>Download</strong> to replace the empty local
+collection with the cards that are on AnkiWeb. If you have different
+cards on both devices, <a href="syncing.html#merging-conflicts">more work is required</a> to
+avoid losing data.</p>
+<p>Once the initial one-way sync is completed, Anki will be able to merge
+changes from multiple locations with a few exceptions.</p>
+<p>If you have multiple people using Anki on one machine and have created a
+profile for each user, each user will need to create their own AnkiWeb
+account to sync with. If you attempt to synchronize multiple profiles
+with a single AnkiWeb account, you will lose data.</p>
+<h2 id="automatic-syncing">Automatic Syncing<a class="anchor" href="#automatic-syncing" aria-hidden="true">#</a></h2>
+<p>Once syncing is enabled, Anki will automatically sync each time your
+collection is closed or opened. If you would prefer to synchronize
+manually, you can disable automatic syncing in Anki’s <a href="preferences.html#syncing">preferences.</a></p>
+<h2 id="button-color">Button Color<a class="anchor" href="#button-color" aria-hidden="true">#</a></h2>
+<p>The sync button will change to blue when a normal sync is required,
+and red when a full sync is required.</p>
+<h2 id="media">Media<a class="anchor" href="#media" aria-hidden="true">#</a></h2>
+<p>You can watch a <a href="https://www.youtube.com/watch?v=phP9GGG-PxY" rel="noopener">related video</a> on this topic.</p>
+<p>Anki will synchronize any sounds and images used by your notes. It will
+notice when media has been added, removed or replaced in your <a href="files.html#user-data">media folder</a>, but
+will not notice if you have made edits to existing files. To get your edits synced, you
+need to add, remove or replace a file as well.</p>
+<p>One-way syncs (where you're prompted to upload or download) have no influence over how media
+syncs - media changes are always merged.</p>
+<p>To prevent accidental data loss, deletions will only sync to other devices if they are made after
+media is fully in sync. If you delete files before your device is fully in sync, and the deleted
+files are already on AnkiWeb, they will be downloaded the next time you sync.</p>
+<p>If you have accidentally deleted media files, and want to restore them, open the preferences
+and log out. The next time you sync, Anki will restore any deleted files, if they are available
+on AnkiWeb still.</p>
+<p>If you’re running Anki off a <a href="files.html#running-from-a-flash-drive">USB flash drive</a>, you should use an NTFS
+file system, as Anki may not be able to detect media changes on a FAT32
+filesystem.</p>
+<h2 id="conflicts">Conflicts<a class="anchor" href="#conflicts" aria-hidden="true">#</a></h2>
+<p>You can watch a <a href="https://www.youtube.com/watch?v=UEAcpfMQnjo" rel="noopener">related video</a> on this topic.</p>
+<p>Under normal circumstances, reviews and note edits can be merged, so if
+you review or edit on two different devices before syncing, Anki will
+preserve your changes from both locations. If the same card has been
+reviewed in two different locations, both reviews will be marked in the
+revision history, and the card will be kept in the state it was when it
+was most recently answered.</p>
+<p>There are certain changes that Anki is unable to merge. These mainly
+relate to the format of notes: things like adding a new field, or
+removing a card template. When you perform an operation that can’t be
+merged, Anki will warn you, and give you the option of aborting the
+operation. If you choose to continue, you’ll be asked to choose whether
+to keep the local copy or the copy on AnkiWeb when your collection is
+next synchronized.</p>
+<p>If certain problems are detected while syncing, Anki forces a</p>
+<p>one-way sync. If you find this consistently happening, post on our
+<a href="https://forums.ankiweb.net" rel="noopener">support site</a>.</p>
+<p>When a one-way sync is required, you need to choose whether you wish to
+keep the collection on your local device, or the collection on AnkiWeb.
+If changes have been made on both ends, only changes on one end can be
+preserved.</p>
+<p>If you choose <strong>Upload</strong>, the content on your local device will be sent to
+AnkiWeb. You then need to sync your other devices, and choose <strong>Download</strong>
+to have them grab a copy of that content.</p>
+<p>If you choose <strong>Download</strong>, it will replace any local changes you’ve made
+with the data that is on AnkiWeb.</p>
+<p>Once all devices are in sync, future syncs will return to the normal
+behaviour of merging changes from both ends.</p>
+<p>If you wish to force a full upload or download (for example, because you
+accidentally deleted a deck on one side and want to restore the deck
+rather than having its deletion synchronized), you can check the &quot;On
+next sync, force changes in one direction&quot; box in
+<strong>Tools &gt; Preferences &gt; Network</strong>, then sync as usual. (You’ll be given
+the option to choose which side you want to use.)</p>
+<p>Forcing a one way sync only affects card syncing - media is synced as
+normal. If you have files that you want to remove from AnkiWeb,
+ensure your client is fully in sync first. After syncing is up to date,
+any files you remove (e.g. via the <strong>Check Media</strong> function) will be removed
+from AnkiWeb on the following sync.</p>
+<h2 id="merging-conflicts">Merging Conflicts<a class="anchor" href="#merging-conflicts" aria-hidden="true">#</a></h2>
+<p>Because the <a href="syncing.html#setup">first sync</a> can only sync changes in one
+direction, if you have added different content to different devices or
+profiles before setting syncing up, content on one device will be lost
+if you overwrite it with the content from the other device. With some
+work, it is possible to manually merge data into a single collection.</p>
+<p>Start by taking a backup on each device/profile, in case something goes
+wrong. With the computer version you can use <strong>File &gt; Export</strong> to export
+&quot;all decks&quot; with scheduling information and media files included, and
+save the file somewhere safe. In AnkiMobile, the Add/Export button on
+the decks list screen will let you export all decks with media.</p>
+<p>Next, if one of your devices is a mobile device, synchronize it first.
+If there’s a conflict, choose <strong>Upload</strong> to overwrite any existing data on
+AnkiWeb with the data from your mobile device. If both devices/profiles
+are on your computer, synchronize the device/profile with the most
+number of decks first.</p>
+<p>Now return to the other device/profile. If automatic syncing is enabled,
+a message may pop up asking if you want to upload or download. Click the
+cancel button - we don’t want to sync yet.</p>
+<p>Once you’re looking at the deck list, click the cog icon next to the
+first deck, and choose <strong>Export</strong>. Export the content with scheduling
+information and media included, and save the <code>.apkg</code> file somewhere. Now
+you’ll need to repeat this for each top-level deck.</p>
+<p>Once all top-level decks have been exported, click the sync button at
+the top right, and choose <strong>Download</strong>, which will overwrite the local
+content with the content you synced from your other device.</p>
+<p>You can now use <strong>File &gt; Import</strong> to import the <code>.apkg</code> files you exported
+earlier, which will merge the exported content with the existing
+content, so everything will be in one place.</p>
+<h2 id="ankiweb-data-deletion">AnkiWeb Data Deletion<a class="anchor" href="#ankiweb-data-deletion" aria-hidden="true">#</a></h2>
+<p>As AnkiWeb is a free service, we need to periodically delete unused account data
+to keep costs down. If you haven't accessed your account or synced in the last 6 months,
+the data on your account might get deleted.</p>
+<h3 id="what-gets-deleted">What Gets Deleted<a class="anchor" href="#what-gets-deleted" aria-hidden="true">#</a></h3>
+<p>Only your data stored on AnkiWeb is deleted. Your account itself will remain and can be used again.</p>
+<p>Any cards you have stored on your computer, phone or tablet will remain on those devices. Items shared from your account, including decks and add-ons will also remain on AnkiWeb.</p>
+<h3 id="returning-to-ankiweb">Returning to AnkiWeb<a class="anchor" href="#returning-to-ankiweb" aria-hidden="true">#</a></h3>
+<p>Once your deck data has expired, it is not possible for us to recover your data from AnkiWeb,
+but you may be able to recover it if you have a local copy or a <a href="backups.html">backup</a>.</p>
+<h3 id="avoiding-data-deletion">Avoiding Data Deletion<a class="anchor" href="#avoiding-data-deletion" aria-hidden="true">#</a></h3>
+<p>Each time you visit ankiweb.net, or use the synchronization feature in Anki, AnkiMobile or AnkiDroid,
+your account will automatically be marked as active.</p>
+<p>If your account has been inactive for 6 months or more, and you used the service for a week or longer,
+we will send you an email notifying you that deletion is pending.
+If you'd like to keep your account active, log in to ankiweb.net
+and study a card, or sync one of your devices within 30 days.</p>
+<h2 id="firewalls">Firewalls<a class="anchor" href="#firewalls" aria-hidden="true">#</a></h2>
+<p>Anki needs to be able to make outbound HTTPS connections to sync. It must be
+able to connect to ankiweb.net, sync.ankiweb.net, sync2.ankiweb.net, and so on.
+These domains may change over time, and the IP addresses they point to may also
+change, so we recommend you allow wildcard access to *.ankiweb.net to reduce
+the chance of the firewall rules needing to be updated in the future.</p>
+<p>If you have a firewall on your machine, you should add an exception for
+Anki. If you are on a work or school network, contact your
+network administrator for assistance - it is not something we can help
+you with.</p>
+<h2 id="proxies">Proxies<a class="anchor" href="#proxies" aria-hidden="true">#</a></h2>
+<p>If you need a proxy to access the internet, Anki should automatically
+pick up your system proxy settings if you’re on Windows or macOS, and
+will honour the HTTP_PROXY environment variable if you’re on another
+platform.</p>
+<p>Anki will only be able to pick up your system settings if a proxy is
+manually configured, and does not require a password. If your system
+uses automatic proxy setup, or uses a proxy that requires a username and
+password, you will need to manually tell Anki the proxy configuration.</p>
+<p>To tell Anki your proxy settings, define a HTTPS_PROXY environment
+variable that points to the proxy server. It will look like:</p>
+<pre><code class="language-text">    http://user:pass@proxy.company.com:8080</code></pre>
+<p>If your username or password contains an @ (e.g <code>user@workdomain.com</code>),
+you need to change it to %40, like so:</p>
+<pre><code class="language-text">    http://user%40workdomain.com:pass@proxy.company.com:8080</code></pre>
+<p>Anki 2.0 expects to find HTTP_PROXY instead of HTTPS_PROXY.</p>
+<p>To set environment variables on Windows, see
+<a href="https://duckduckgo.com/?q=windows+set+environment+variable" rel="noopener">https://duckduckgo.com/?q=windows+set+environment+variable</a></p>
+<p>If you’re on a Mac, see
+<a href="http://stackoverflow.com/questions/135688/setting-environment-variables-in-os-x" rel="noopener">http://stackoverflow.com/questions/135688/setting-environment-variables-in-os-x</a></p>
+<p>Heavily locked down networks that intercept secure connections and
+present their own certificates may cause Anki to throw up SSL
+errors. In such environments, you may be able to work around the errors using <a href="https://ankiweb.net/shared/info/1332261690" rel="noopener">this add-on</a>.</p>
+<p>An alternative solution is to install a local proxy server, and point
+that proxy server at your normal proxy server. You can then tell Anki to
+use the local proxy, which will redirect requests to the proxy you
+normally use.</p>
+
+</article>
+<div class="pager"><a class="prev" href="deck-options.html">← Deck Options</a><a class="next" href="profiles.html">Profiles →</a></div>
+</main>
+<nav class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="d2"><a href="#intro-videos">Intro Videos</a></li><li class="d2"><a href="#setup">Setup</a></li><li class="d2"><a href="#automatic-syncing">Automatic Syncing</a></li><li class="d2"><a href="#button-color">Button Color</a></li><li class="d2"><a href="#media">Media</a></li><li class="d2"><a href="#conflicts">Conflicts</a></li><li class="d2"><a href="#merging-conflicts">Merging Conflicts</a></li><li class="d2"><a href="#ankiweb-data-deletion">AnkiWeb Data Deletion</a></li><li class="d3"><a href="#what-gets-deleted">What Gets Deleted</a></li><li class="d3"><a href="#returning-to-ankiweb">Returning to AnkiWeb</a></li><li class="d3"><a href="#avoiding-data-deletion">Avoiding Data Deletion</a></li><li class="d2"><a href="#firewalls">Firewalls</a></li><li class="d2"><a href="#proxies">Proxies</a></li></ul></nav>
+</div>
+</body>
+</html>

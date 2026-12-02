@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Styling &amp; HTML · Unofficial AI-translated Anki Docs</title>
+
+<link rel="canonical" href="https://docs.ankiweb.net/manual/templates/styling">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="en" data-root="../../" data-noresults="No results" data-unmark="Search words. Click one, or press Esc, to clear the highlighting">
+<header class="top">
+<button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menu">☰</a></noscript>
+<a class="brand" href="../../index.html">Unofficial AI-translated Anki Docs</a>
+<div class="search"><input type="search" placeholder="Search" aria-label="Search" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Language" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="styling.html" data-lang="en" data-same selected>English</option><option value="../../ja/manual/templates/styling.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/templates/styling.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/templates/styling.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/templates/styling.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/templates/styling.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/templates/styling.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/templates/styling.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/templates/styling.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/templates/styling.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/templates/styling.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/templates/styling.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/templates/styling.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Language">English</summary><ul><li><a href="styling.html" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="../../ja/manual/templates/styling.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/templates/styling.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/templates/styling.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/templates/styling.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/templates/styling.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/templates/styling.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/templates/styling.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/templates/styling.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/templates/styling.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/templates/styling.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/templates/styling.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/templates/styling.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Official Anki docs (English)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menu"><details class="tab" open><summary class="tab-title">Desktop Manual</summary><ul><li><a href="../intro.html">Introduction</a></li><li><a href="../getting-started.html">Getting Started</a></li><li><a href="../background.html">Background</a></li><li class="group"><details><summary>Platform Notes</summary><ul><li><a href="../platform/intro.html">Platform Notes</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html">Windows</a></li><li><a href="../platform/windows/installing.html">Install &amp; Upgrade</a></li><li><a href="../platform/windows/installation-issues.html">Installation Issues</a></li><li><a href="../platform/windows/startup-issues.html">Startup Issues</a></li><li><a href="../platform/windows/display-issues.html">Display Issues</a></li><li><a href="../platform/windows/copy-and-paste.html">Copy and paste issues</a></li><li><a href="../platform/windows/text-size.html">Text Size</a></li><li><a href="../platform/windows/permission-problems.html">Permission Problems</a></li></ul></details></li><li class="group"><details><summary>MacOS</summary><ul><li><a href="../platform/mac/intro.html">macOS</a></li><li><a href="../platform/mac/installing.html">Install &amp; Upgrade</a></li><li><a href="../platform/mac/display-issues.html">Display Issues</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html">Linux</a></li><li><a href="../platform/linux/installing.html">Install &amp; Upgrade</a></li><li><a href="../platform/linux/missing-libraries.html">Missing Libraries</a></li><li><a href="../platform/linux/display-issues.html">Display Issues</a></li><li><a href="../platform/linux/blank-window.html">Blank Main Window</a></li><li><a href="../platform/linux/distro-packages.html">Linux Distro Packages</a></li><li><a href="../platform/linux/gtk-theme.html">Incorrect GTK Theme</a></li><li><a href="../platform/linux/wayland.html">Wayland</a></li><li><a href="../platform/linux/input-methods.html">Input Methods</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">Getting help</a></li><li><a href="../studying.html">Studying</a></li><li><a href="../editing.html">Adding/Editing</a></li><li class="group"><details open><summary>Card Templates</summary><ul><li><a href="intro.html">Card Templates</a></li><li><a href="fields.html">Field Replacements</a></li><li><a href="generation.html">Card Generation</a></li><li><a href="styling.html" aria-current="page" class="current">Styling &amp; HTML</a></li><li><a href="errors.html">Checks and Errors</a></li></ul></details></li><li><a href="../preferences.html">Preferences</a></li><li><a href="../deck-options.html">Deck Options</a></li><li><a href="../syncing.html">Syncing with AnkiWeb</a></li><li><a href="../profiles.html">Profiles</a></li><li><a href="../browsing.html">Browsing</a></li><li><a href="../filtered-decks.html">Filtered Decks</a></li><li><a href="../searching.html">Searching</a></li><li class="group"><details><summary>Importing</summary><ul><li><a href="../importing/intro.html">Importing</a></li><li><a href="../importing/text-files.html">Text Files</a></li><li><a href="../importing/packaged-decks.html">Packaged Decks</a></li></ul></details></li><li><a href="../exporting.html">Exporting</a></li><li><a href="../backups.html">Backups</a></li><li><a href="../files.html">Managing Files</a></li><li><a href="../stats.html">Statistics</a></li><li><a href="../media.html">Media</a></li><li><a href="../math.html">Math &amp; Symbols</a></li><li><a href="../leeches.html">Leeches</a></li><li><a href="../addons.html">Add-ons</a></li><li><a href="../troubleshooting.html">Troubleshooting</a></li><li><a href="../sync-server.html">Sync Server</a></li><li><a href="../misc.html">Miscellaneous</a></li><li><a href="../contrib.html">Contributing</a></li><li><a href="../resources.html">Resources</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">Introduction</a></li><li><a href="../../ankimobile/support.html">Support</a></li><li><a href="../../ankimobile/interface-language.html">User Interface Language</a></li><li><a href="../../ankimobile/syncing.html">Cloud Sync</a></li><li><a href="../../ankimobile/shared-decks.html">Shared Decks</a></li><li><a href="../../ankimobile/deck-list.html">The Deck List</a></li><li><a href="../../ankimobile/study-screen.html">The Study Screen</a></li><li><a href="../../ankimobile/study-tools.html">Study Tools</a></li><li><a href="../../ankimobile/editing.html">Adding &amp; Editing</a></li><li><a href="../../ankimobile/preferences.html">Preferences</a></li><li><a href="../../ankimobile/collection-transfer.html">Collection Transfer</a></li><li><a href="../../ankimobile/tts.html">Text to Speech</a></li><li><a href="../../ankimobile/mathjax.html">MathJax</a></li><li><a href="../../ankimobile/custom-fonts.html">Custom Fonts</a></li><li><a href="../../ankimobile/night-mode.html">Night Mode Styling</a></li><li><a href="../../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../../ankimobile/reinstalling.html">Installing AnkiMobile on multiple devices</a></li><li><a href="../../ankimobile/beta-testing.html">AnkiMobile beta testing</a></li><li><a href="../../ankimobile/more.html">More Features</a></li></ul></details><details class="tab"><summary class="tab-title">FAQs</summary><ul><li><a href="../../faqs/intro.html">Introduction</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Restoring an Automatic Backup (Recovering from Data Loss)</a></li><li class="group"><details><summary>Cards and Notes</summary><ul><li><a href="../../faqs/linking-cards-together.html">Can I link cards together?</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Can I reveal parts of a card one at a time?</a></li><li><a href="../../faqs/card-template-has-a-problem.html">Card template has a problem</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">Cards are reversed / appearing twice</a></li><li><a href="../../faqs/characters-are-cut-off.html">Characters are cut off</a></li><li><a href="../../faqs/customizing-mathjax.html">Customizing MathJax</a></li><li><a href="../../faqs/errors-when-recording.html">Errors when recording</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">Extra characters appearing on cards</a></li><li><a href="../../faqs/multiple-choice-questions.html">Multiple choice questions</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">No cloze found on card</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">Printing cards in your collection</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">Removing duplicate note types</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">&quot;Some updates were ignored because note type has changed&quot;</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">Sound/image media files have gone missing!</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">Splitting a field into multiple fields</a></li><li><a href="../../faqs/text-to-speech-support.html">Text to speech support</a></li><li><a href="../../faqs/sticky-fields.html">When adding a new card, some fields do not reset!</a></li></ul></details></li><li class="group"><details><summary>Decks</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">A deck I want has disappeared from AnkiWeb</a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">A shared deck is not showing images/playing audio</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">Cards are being placed in the &quot;Default&quot; deck</a></li><li><a href="../../faqs/hiding-decks.html">Hiding Decks</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">How can I work with someone else to create a deck?</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">How do I move cards between decks?</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">Merging/combining two decks</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">Shared decks with broken Javascript</a></li><li><a href="../../faqs/timestamps-in-the-future.html">Importing/exporting fails due to timestamps in the future</a></li></ul></details></li><li class="group"><details><summary>Scheduling</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html">Anki's not showing me all my cards!</a></li><li><a href="../../faqs/study-in-a-particular-order.html">Can I study my cards in a particular order?</a></li><li><a href="../../faqs/due-times-after-a-break.html">Due times after a break</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">Extra copies of a card are coming up</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">Hard/good interval is longer than good/easy</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">I'm going on vacation. Can I pause the scheduler?</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">Learning steps are skipped or repeated</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">Resetting progress in a deck</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Settings for using Anki to prepare for a large exam</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">The Anki 2.1 scheduler</a></li><li><a href="../../faqs/the-2021-scheduler.html">The Anki v3 Scheduler</a></li><li><a href="../../faqs/timezone-handling-changes.html">Timezone handling changes</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">What spaced repetition algorithm does Anki use?</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">Frequently asked questions about FSRS</a></li></ul></details></li><li class="group"><details><summary>Synchronising and Ankiweb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">AnkiWeb account removal</a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Are there limits on file sizes on AnkiWeb?</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">Can I sync only some of my decks?</a></li><li><a href="../../faqs/email-verification.html">Email verification</a></li><li><a href="../../faqs/emails-not-being-received.html">Emails not being received</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">&quot;Error establishing a secure connection.&quot; when syncing</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">Media files may take time to sync</a></li><li><a href="../../faqs/outlook-silently-discards-email.html">Outlook.com silently discards email</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">Synchronizing multiple profiles</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">'Syncing failed: Connection timed out' errors when syncing</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Sounds/images are not appearing on AnkiWeb or the mobile clients</a></li></ul></details></li><li class="group"><details><summary>Anki Desktop</summary><ul><li><a href="../../faqs/shortcut-not-working.html">A shortcut key is not working</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki must be able to connect to a local port</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">Anki says my clock is wrong</a></li><li><a href="../../faqs/changing-the-font.html">Changing the font</a></li><li><a href="../../faqs/changing-the-interface-language.html">Changing the interface language</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">My antivirus program says Anki is infected!</a></li><li><a href="../../faqs/running-from-python.html">Running from Python</a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">Screenshots large and blurry on retina displays</a></li></ul></details></li><li class="group"><details><summary>Anki Mobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">Requesting a refund for AnkiMobile</a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">Retrieving AnkiMobile crash logs</a></li></ul></details></li><li class="group"><details><summary>Other Apps</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid has a separate support site</a></li><li><a href="../../faqs/anki-knockoffs.html">Anki knockoffs</a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal is not supported here</a></li><li><a href="../../faqs/we-do-not-make-robots.html">We do not make robots</a></li></ul></details></li><li class="group"><details><summary>Misc</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">Anki 2.0 support has ended</a></li><li><a href="../../faqs/anki-2.0-add-ons.html">Anki 2.0 add-ons</a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">Can I use Anki in a company or school?</a></li><li><a href="../../faqs/how-can-i-donate.html">How can I donate?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">About these translations</a></div></nav>
+<main>
+<article>
+<h1>Styling &amp; HTML</h1>
+
+<div class="callout callout-note" role="note"><p>This is a copy of the official Anki documentation page, kept here so you can switch languages. The official page is <a href="https://docs.ankiweb.net/manual/templates/styling" rel="noopener">https://docs.ankiweb.net/manual/templates/styling</a>.</p>
+</div>
+<h2 id="card-styling">Card Styling<a class="anchor" href="#card-styling" aria-hidden="true">#</a></h2>
+<p>You can watch <a href="http://www.youtube.com/watch?v=F1j1Zx0mXME&amp;yt:cc=on" rel="noopener">a video about styling cards</a> on YouTube.
+The video shows Anki 2.0’s interface, but the concepts are largely the
+same.</p>
+<p>The styling section of the Cards screen can be accessed by clicking the
+&quot;Styling&quot; button next to the &quot;Back Template&quot; button. In that section,
+you can change the background color of the card, the default font, the
+text alignment, and so on.</p>
+<p>The standard options available to you are:</p>
+<p><strong>font-family</strong><br>
+The name of the font to use on the card. If your font has spaces in it
+like &quot;MS Unicode&quot;, then you need to surround the font name in double
+quotes, like <code>font-family: &quot;MS Unicode&quot;;</code>. It is also possible to use multiple fonts on
+one card; for information on that, see below.</p>
+<p><strong>font-size</strong><br>
+The size of the font in pixels. When changing it, make sure you leave px
+at the end.</p>
+<p><strong>text-align</strong><br>
+Whether the text should be aligned in the center, left, or right.</p>
+<p><strong>color</strong><br>
+The color of the text. Simple color names like &quot;blue&quot;, &quot;lightyellow&quot;,
+and so on will work, or you can use HTML color codes to select arbitrary
+colors. See <a href="https://htmlcolorcodes.com/" rel="noopener">this webpage</a> for more
+information.</p>
+<p><strong>background-color</strong><br>
+The color of the card background.</p>
+<p>Any CSS can be placed in the styling section – advanced users may wish
+to do things like add a background image or gradient, for example. If
+you’re wondering how to get some particular formatting, search
+the web for information about how to do it in CSS, as there is a great
+deal of documentation available.</p>
+<p>The styling is shared between all cards, which means that when you make
+an adjustment it will affect all cards for that note type. It is also
+possible to specify card-specific styling, however. The following
+example will use a yellow background on all cards except the first one:</p>
+<pre><code class="language-css">.card {
+    background-color: yellow;
+}
+.card1 {
+    background-color: blue;
+}</code></pre>
+<h2 id="image-resizing">Image Resizing<a class="anchor" href="#image-resizing" aria-hidden="true">#</a></h2>
+<p>Anki shrinks images to fit the screen by default. You can change this by adding
+the following to the bottom of your styling section (outside of the default
+<code>.card { ... }</code>):</p>
+<pre><code class="language-css">img {
+    max-width: none;
+    max-height: none;
+}</code></pre>
+<p>AnkiDroid sometimes has <a href="https://github.com/ankidroid/Anki-Android/issues/3612" rel="noopener">trouble scaling images to fit the
+screen</a>. Setting maximum
+image dimensions using css should fix this, but seems to be ignored as of
+AnkiDroid 2.9. A fix is to append <code>!important</code> to each style directive, for
+example:</p>
+<pre><code class="language-css">img {
+    max-width: 300px !important;
+    max-height: 300px !important;
+}</code></pre>
+<p>If you try to change the style for images and find that the star that
+appears on marked cards is affected (for instance, it becomes way too
+large), you can target it with the following:</p>
+<pre><code class="language-css">img#star {
+  ...;
+}</code></pre>
+<p>You can explore the styling of cards interactively by using Chrome:</p>
+<p><a href="https://docs.ankiweb.net/addons/porting2.0#webview-changes" rel="noopener">webview changes</a></p>
+<p>Anki 2.1.50+ supports image resizing within the editor natively.</p>
+<h2 id="field-styling">Field Styling<a class="anchor" href="#field-styling" aria-hidden="true">#</a></h2>
+<p>The default styling applies to the whole card. You can also make certain
+fields or part of the card use a different font, color, and so on. This
+is particularly important when studying foreign languages, as Anki will
+sometimes be unable to correctly display characters unless an
+appropriate font has been chosen.</p>
+<p>Say you have an “Expression” field, and you want to give it the macOS Thai
+font “Ayuthaya”. Imagine your template already reads:</p>
+<pre><code class="language-text">    What is {{Expression}}?
+
+    {{Notes}}</code></pre>
+<p>What we need to do is wrap the text we want to style in some HTML. We
+will put the following in front of the text:</p>
+<pre><code class="language-text">    &lt;div class=mystyle1&gt;</code></pre>
+<p>And the following behind it:</p>
+<pre><code class="language-text">    &lt;/div&gt;</code></pre>
+<p>By wrapping the text like the above, we tell Anki to style the wrapped
+text with a custom style called “mystyle1”, which we will create later.</p>
+<p>Thus if we wanted the entire “What is …​?” expression to use the Thai
+font, we would use:</p>
+<pre><code class="language-text">    &lt;div class=mystyle1&gt;What is {{Expression}}?&lt;/div&gt;
+
+    {{Notes}}</code></pre>
+<p>And if we wanted only the expression field itself to use the Thai font,
+we’d use:</p>
+<pre><code class="language-text">    What is &lt;div class=mystyle1&gt;{{Expression}}&lt;/div&gt;?
+
+    {{Notes}}</code></pre>
+<p>After we’ve edited the template, we now need to move to the Styling
+section between the templates. Before editing it, it should look
+something like:</p>
+<pre><code class="language-css">.card {
+    font-family: arial;
+    font-size: 20px;
+    text-align: center;
+    color: black;
+    background-color: white;
+}</code></pre>
+<p>Add your new style to the bottom, so it looks like:</p>
+<pre><code class="language-css">.card {
+    font-family: arial;
+    font-size: 20px;
+    text-align: center;
+    color: black;
+    background-color: white;
+}
+
+.mystyle1 {
+    font-family: ayuthaya;
+}</code></pre>
+<p>You can include any styling you want in the style. If you wanted to
+increase the font size too, you’d change the mystyle1 section to look
+like:</p>
+<pre><code class="language-css">.mystyle1 {
+    font-family: ayuthaya;
+    font-size: 30px;
+}</code></pre>
+<p>It’s also possible to bundle custom fonts with your deck, so you don’t
+need to install them on your computer or mobile device. See the
+<a href="styling.html#installing-fonts">installing fonts</a> section for more info.</p>
+<h2 id="audio-replay-buttons">Audio Replay Buttons<a class="anchor" href="#audio-replay-buttons" aria-hidden="true">#</a></h2>
+<p>When audio or text to speech is included on your cards, Anki will show
+buttons you can click on to replay the audio.</p>
+<p>If you prefer not to see the buttons, you can hide them in the
+preferences screen.</p>
+<p>You can customize their appearance in your card styling, for example, to
+make them smaller and colored, you could use the following:</p>
+<pre><code class="language-css">.replay-button svg {
+    width: 20px;
+    height: 20px;
+}
+.replay-button svg circle {
+    fill: blue;
+}
+.replay-button svg path {
+    stroke: white;
+    fill: green;
+}</code></pre>
+<h2 id="text-direction">Text Direction<a class="anchor" href="#text-direction" aria-hidden="true">#</a></h2>
+<p>If you use a language that is written right-to-left, such as Arabic or Hebrew,
+you can add the CSS <code>direction</code> property to the .card section for correct display during review:</p>
+<pre><code class="language-css">.card {
+    direction: rtl;
+}</code></pre>
+<p>This will change the direction of the entire card. You can change the direction
+of only certain fields by wrapping their references in some HTML:</p>
+<pre><code class="language-text">    &lt;div dir=&quot;rtl&quot;&gt;{{Front}}&lt;/div&gt;</code></pre>
+<p>To change the direction of fields in the editor, see
+the <a href="../editing.html#customizing-fields">editing</a> section.</p>
+<h2 id="displaying-code-snippets">Displaying Code Snippets<a class="anchor" href="#displaying-code-snippets" aria-hidden="true">#</a></h2>
+<p>If you want to include code in your Anki cards, you can use HTML tags to format
+text as code. For that, you need to open the
+<a href="../editing.html#editing-features">HTML view</a>.</p>
+<h3 id="inline-code">Inline code<a class="anchor" href="#inline-code" aria-hidden="true">#</a></h3>
+<p>Wrap your text with the <code>&lt;code&gt;</code> tag:</p>
+<pre><code class="language-html">&lt;code&gt;console.log(&quot;Hello World!&quot;);&lt;/code&gt;</code></pre>
+<h3 id="code-blocks">Code blocks<a class="anchor" href="#code-blocks" aria-hidden="true">#</a></h3>
+<p>Use <code>&lt;pre&gt;&lt;code&gt;</code> for multi-line code:</p>
+<pre><code class="language-html">&lt;pre&gt;&lt;code&gt;
+function square(number) {
+  return number * number;
+};
+&lt;/code&gt;&lt;/pre&gt;</code></pre>
+<h2 id="other-html">Other HTML<a class="anchor" href="#other-html" aria-hidden="true">#</a></h2>
+<p>Your templates can contain arbitrary HTML, which means that all the
+layout possibilities used on internet web pages can also be used on your
+cards. Things like tables, lists, images, links to external pages and so
+on are all supported. With tables for example, you could change the
+layout so that the front and back of a card appear on the left and right
+instead of the top and bottom.</p>
+<p>Covering all of HTML’s features is outside the scope of this manual, but
+there are plenty of good introductory guides to HTML available on the
+web if you’d like to learn more.</p>
+<h2 id="browser-appearance">Browser Appearance<a class="anchor" href="#browser-appearance" aria-hidden="true">#</a></h2>
+<p>If your card templates are complex, it may be difficult to read the
+question and answer columns (called &quot;Front&quot; and &quot;Back&quot;) in the <a href="../browsing.html#cardnote-table">card list</a>. The &quot;browser appearance&quot; option allows you to define a
+custom template to be used only in the browser, so you can include only
+the important fields and change the order if you desire. The syntax is
+the same as in standard card templates.</p>
+<p>When using this option, if the text in the question column is repeated at the beginning of the answer column, Anki will display the text only in the question column. For example, if the question column text is &quot;People in Ladakh speak&quot;, and the answer is &quot;People in Ladakh speak Ladakhi&quot;, the answer column will only display &quot;Ladakhi&quot;, omitting the rest.</p>
+<h2 id="platform-specific-css">Platform-Specific CSS<a class="anchor" href="#platform-specific-css" aria-hidden="true">#</a></h2>
+<p>Anki defines some special CSS classes that allow you to define different
+styling for different platforms. The example below shows how to vary the
+font depending on where you’re reviewing:</p>
+<pre><code class="language-css">/* Windows */
+.win .example {
+    font-family: &quot;Example1&quot;;
+}
+/* macOS */
+.mac .example {
+    font-family: &quot;Example2&quot;;
+}
+/* Linux desktops */
+.linux:not(.android) .example {
+    font-family: &quot;Example3&quot;;
+}
+/* both Linux desktops, and Android devices */
+.linux .example {
+    font-family: &quot;Example4&quot;;
+}
+/* both Android and iOS */
+.mobile .example {
+    font-family: &quot;Example5&quot;;
+}
+/* iOS */
+.iphone .example,
+.ipad .example {
+    font-family: &quot;Example6&quot;;
+}
+/* Android */
+.android .example {
+    font-family: &quot;Example7&quot;;
+}</code></pre>
+<p>And in the template:</p>
+<pre><code class="language-html">&lt;div class=&quot;example&quot;&gt;{{Field}}&lt;/div&gt;</code></pre>
+<p>You can also use properties like .gecko, .opera, and .ie to select
+particular browsers when using AnkiWeb. See
+<a href="http://rafael.adm.br/css_browser_selector/" rel="noopener">http://rafael.adm.br/css_browser_selector/</a> for a full list of options.</p>
+<h2 id="installing-fonts">Installing Fonts<a class="anchor" href="#installing-fonts" aria-hidden="true">#</a></h2>
+<p>You can install fonts directly to Anki. This is useful if you’re using Anki on
+a work or school computer where you don’t have permission to install new fonts,
+or if you’re using Anki on a mobile device.</p>
+<p>Anki supports the most widely used font formats, such as TrueType (.ttf),
+OpenType (.otf), Web Open Font Format (.woff) and others.</p>
+<h3 id="add-font-to-media-folder">Add Font to Media Folder<a class="anchor" href="#add-font-to-media-folder" aria-hidden="true">#</a></h3>
+<p>Once you have downloaded a supported font, such as &quot;Arial.ttf&quot;, you have to add
+it to the media folder.</p>
+<ol>
+<li>Rename the file, adding an underscore at the start, so it becomes
+like &quot;_arial.ttf&quot;. Adding an underscore will tell Anki that this
+file will be used on a template, and should not be deleted when
+checking for unused media.</li>
+<li>In your computer’s file browser, go to your Anki application data folder (see <a href="../files.html#file-locations">File Locations</a> for details), and then into your profile folder (e.g., &quot;User 1&quot;).</li>
+<li>Inside the folder, you should see a folder called collection.media.
+Drag the renamed file to that folder.</li>
+</ol>
+<h3 id="update-template-to-use-that-font">Update Template to Use That Font<a class="anchor" href="#update-template-to-use-that-font" aria-hidden="true">#</a></h3>
+<p>After the font has been added to the media folder, you need to update the
+template.</p>
+<ol>
+<li>Click <strong>Add</strong> at the top of the main screen, and then select the
+note type you want to change with the top left button.</li>
+<li>Click <strong>Cards</strong>.</li>
+<li>In the styling section, add the following text to the bottom (after
+the last &quot;}&quot; character), replacing &quot;_arial.ttf&quot; with the name of
+the file you copied into your media folder:</li>
+</ol>
+<pre><code class="language-css">@font-face {
+    font-family: myfont;
+    src: url(&quot;_arial.ttf&quot;);
+}</code></pre>
+<p>Only change the &quot;arial&quot; part, not the &quot;myfont&quot; part.</p>
+<p>After that, you can either change the font for the entire card, or for
+individual fields. To change the font for the entire card, simply locate
+the font-family: line in the .card section and change the font to
+&quot;myfont&quot;. To change the font for only certain fields, see the
+<a href="styling.html#field-styling">Field Styling</a> instructions above.</p>
+<p>Make sure the filenames match exactly. If the file is called
+arial.TTF and you write arial.ttf in your card templates, it will not
+work.</p>
+<h2 id="night-mode">Night Mode<a class="anchor" href="#night-mode" aria-hidden="true">#</a></h2>
+<p>You can customize the way templates appear when night mode is enabled in
+the preferences screen.</p>
+<p>If you wanted a lighter grey background, you could use
+something like:</p>
+<pre><code class="language-css">.card.nightMode {
+    background-color: #555;
+}</code></pre>
+<p>If you have a &quot;myclass&quot; style, the following would show the text in
+yellow when night mode is enabled:</p>
+<pre><code class="language-css">.nightMode .myclass {
+    color: yellow;
+}</code></pre>
+<h2 id="fading-and-scrolling">Fading and Scrolling<a class="anchor" href="#fading-and-scrolling" aria-hidden="true">#</a></h2>
+<p>Anki will automatically scroll to the answer by default. It looks for an
+HTML element with id=answer, and scrolls to that. You can place the id
+on a different element to adjust the scrolling position, or remove the
+id=answer to turn off scrolling.</p>
+<p>The question side of a card fades in by default. If you wish to adjust
+this delay, you can place the following at the top of your front card
+template:</p>
+<pre><code class="language-html">&lt;script&gt;
+    qFade = 100;
+    if (typeof anki !== &quot;undefined&quot;) anki.qFade = qFade;
+&lt;/script&gt;</code></pre>
+<p>100 (milliseconds) is the default; set to 0 to disable fading.</p>
+<h2 id="javascript">Javascript<a class="anchor" href="#javascript" aria-hidden="true">#</a></h2>
+<p>As Anki cards are treated like web pages, it is possible to embed some
+Javascript on your cards via the card template. For a good reference
+read <a href="https://forums.ankiweb.net/t/card-templates-user-input-101-buttons-keyboard-shortcuts-etc-guide/13756" rel="noopener">this post</a>
+in the forums.</p>
+<p>Because Javascript is an advanced feature and so many things can go
+wrong, <strong>Javascript functionality is provided without any support or
+warranty</strong>. We can not provide any assistance with writing Javascript,
+and can not guarantee any code you have written will continue to work
+without modification in future Anki updates. If you are not comfortable
+addressing any issues you encounter on your own, then please avoid using
+Javascript.</p>
+<p>Each Anki client may implement card display differently, so you will
+need to test the behaviour across platforms. A number of clients are
+implemented by keeping a long running webpage and dynamically updating
+parts of it as cards are reviewed, so your Javascript will need to
+update sections of the document using things like
+document.getElementById() rather than doing things like
+document.write().</p>
+<p>Functions like window.alert may not be available. Anki will write
+javascript errors to the terminal, so you'll need to <a href="https://docs.ankiweb.net/addons/console-output#console-output" rel="noopener">view the console</a> to
+see them. To debug issues with JavaScript, you can use Chrome's
+<a href="https://docs.ankiweb.net/addons/debugging#webviews" rel="noopener">inspector</a>.</p>
+
+</article>
+<div class="pager"><a class="prev" href="generation.html">← Card Generation</a><a class="next" href="errors.html">Checks and Errors →</a></div>
+</main>
+<nav class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="d2"><a href="#card-styling">Card Styling</a></li><li class="d2"><a href="#image-resizing">Image Resizing</a></li><li class="d2"><a href="#field-styling">Field Styling</a></li><li class="d2"><a href="#audio-replay-buttons">Audio Replay Buttons</a></li><li class="d2"><a href="#text-direction">Text Direction</a></li><li class="d2"><a href="#displaying-code-snippets">Displaying Code Snippets</a></li><li class="d3"><a href="#inline-code">Inline code</a></li><li class="d3"><a href="#code-blocks">Code blocks</a></li><li class="d2"><a href="#other-html">Other HTML</a></li><li class="d2"><a href="#browser-appearance">Browser Appearance</a></li><li class="d2"><a href="#platform-specific-css">Platform-Specific CSS</a></li><li class="d2"><a href="#installing-fonts">Installing Fonts</a></li><li class="d3"><a href="#add-font-to-media-folder">Add Font to Media Folder</a></li><li class="d3"><a href="#update-template-to-use-that-font">Update Template to Use That Font</a></li><li class="d2"><a href="#night-mode">Night Mode</a></li><li class="d2"><a href="#fading-and-scrolling">Fading and Scrolling</a></li><li class="d2"><a href="#javascript">Javascript</a></li></ul></nav>
+</div>
+</body>
+</html>

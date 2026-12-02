@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>検索 · 非公式・AI 翻訳の Anki ドキュメント</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/searching.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/searching.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/searching.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/searching.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/searching.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/searching.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ja" data-root="../../" data-noresults="見つかりませんでした" data-unmark="検索した語句です。クリックするか Esc キーを押すと強調表示が消えます">
+<header class="top">
+<button class="menu" aria-label="メニュー" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="メニュー">☰</a></noscript>
+<a class="brand" href="../index.html">非公式・AI 翻訳の Anki ドキュメント</a>
+<div class="search"><input type="search" placeholder="検索" aria-label="検索" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="言語" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="searching.html" data-lang="ja" data-same selected>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/searching.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="言語">日本語</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="searching.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/searching.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">公式 Anki ドキュメント (英語)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="メニュー"><details class="tab" open><summary class="tab-title">パソコン版マニュアル</summary><ul><li><a href="intro.html">はじめに</a></li><li><a href="getting-started.html">入門</a></li><li><a href="background.html">背景</a></li><li class="group"><details><summary>プラットフォーム別の注意事項</summary><ul><li><a href="platform/intro.html">プラットフォーム別の注意事項</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">インストールとアップグレード</a></li><li><a href="platform/windows/installation-issues.html">インストールの問題</a></li><li><a href="platform/windows/startup-issues.html">起動時の問題</a></li><li><a href="platform/windows/display-issues.html">表示の問題</a></li><li><a href="platform/windows/copy-and-paste.html">コピーと貼り付けの問題</a></li><li><a href="platform/windows/text-size.html">文字サイズ</a></li><li><a href="platform/windows/permission-problems.html">権限の問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">インストールとアップグレード</a></li><li><a href="platform/mac/display-issues.html">表示の問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">インストールとアップグレード</a></li><li><a href="platform/linux/missing-libraries.html">不足しているライブラリ</a></li><li><a href="platform/linux/display-issues.html">表示の問題</a></li><li><a href="platform/linux/blank-window.html">空白のメインウィンドウ</a></li><li><a href="platform/linux/distro-packages.html">Linux ディストリビューションのパッケージ</a></li><li><a href="platform/linux/gtk-theme.html">GTK テーマが正しくない</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">インプットメソッド</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">困ったときは</a></li><li><a href="studying.html">学習</a></li><li><a href="editing.html">追加と編集</a></li><li class="group"><details><summary>カードテンプレート</summary><ul><li><a href="templates/intro.html">カードテンプレート</a></li><li><a href="templates/fields.html">フィールドの参照</a></li><li><a href="templates/generation.html">カードの生成</a></li><li><a href="templates/styling.html">スタイルと HTML</a></li><li><a href="templates/errors.html">検査とエラー</a></li></ul></details></li><li><a href="preferences.html">環境設定</a></li><li><a href="deck-options.html">デッキオプション</a></li><li><a href="syncing.html">AnkiWeb との同期</a></li><li><a href="profiles.html">プロファイル</a></li><li><a href="browsing.html">カード管理</a></li><li><a href="filtered-decks.html">フィルターデッキ</a></li><li><a href="searching.html" aria-current="page" class="current">検索</a></li><li class="group"><details><summary>読み込み</summary><ul><li><a href="importing/intro.html">読み込み</a></li><li><a href="importing/text-files.html">テキストファイル</a></li><li><a href="importing/packaged-decks.html">パッケージ化されたデッキ</a></li></ul></details></li><li><a href="exporting.html">書き出し</a></li><li><a href="backups.html">バックアップ</a></li><li><a href="files.html">ファイルの管理</a></li><li><a href="stats.html">統計</a></li><li><a href="media.html">メディア</a></li><li><a href="math.html">数式と記号</a></li><li><a href="leeches.html">定着しにくいカード</a></li><li><a href="addons.html">アドオン</a></li><li><a href="troubleshooting.html">トラブルシューティング</a></li><li><a href="sync-server.html">同期サーバー</a></li><li><a href="misc.html">その他</a></li><li><a href="contrib.html">貢献</a></li><li><a href="resources.html">リソース</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">はじめに</a></li><li><a href="../ankimobile/support.html">サポート</a></li><li><a href="../ankimobile/interface-language.html">表示言語</a></li><li><a href="../ankimobile/syncing.html">クラウド同期</a></li><li><a href="../ankimobile/shared-decks.html">共有デッキ</a></li><li><a href="../ankimobile/deck-list.html">デッキ一覧</a></li><li><a href="../ankimobile/study-screen.html">学習画面</a></li><li><a href="../ankimobile/study-tools.html">学習ツール</a></li><li><a href="../ankimobile/editing.html">追加と編集</a></li><li><a href="../ankimobile/preferences.html">環境設定</a></li><li><a href="../ankimobile/collection-transfer.html">コレクションの転送</a></li><li><a href="../ankimobile/tts.html">音声合成 (TTS)</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">カスタムフォント</a></li><li><a href="../ankimobile/night-mode.html">ダークモードのスタイル設定</a></li><li><a href="../ankimobile/url-schemes.html">URL スキーム</a></li><li><a href="../ankimobile/reinstalling.html">AnkiMobile を複数の端末にインストールする</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile のベータテスト</a></li><li><a href="../ankimobile/more.html">その他の機能</a></li></ul></details><details class="tab"><summary class="tab-title">よくある質問</summary><ul><li><a href="../faqs/intro.html">はじめに</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">自動バックアップの復元 (データ消失からの回復)</a></li><li class="group"><details><summary>カードとノート</summary><ul><li><a href="../faqs/linking-cards-together.html">カード同士を関連付けることはできますか？</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">カードの一部を 1 つずつ表示できますか？</a></li><li><a href="../faqs/card-template-has-a-problem.html">カードテンプレートに問題がある</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">カードが反転している/2 回表示される</a></li><li><a href="../faqs/characters-are-cut-off.html">文字の一部が欠ける</a></li><li><a href="../faqs/customizing-mathjax.html">MathJax のカスタマイズ</a></li><li><a href="../faqs/errors-when-recording.html">録音時のエラー</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">カードに余分な文字が表示される</a></li><li><a href="../faqs/multiple-choice-questions.html">多肢選択問題</a></li><li><a href="../faqs/no-cloze-found-on-card.html">カードに穴埋めがないと表示される</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">コレクションのカードの印刷</a></li><li><a href="../faqs/removing-duplicate-note-types.html">重複したノートタイプの削除</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「最初の読み込み以降にノートタイプが変更され、[ノートタイプを統合する] が無効なため、ノートを更新しませんでした。」</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">音声や画像のメディアファイルがなくなった</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">1 つのフィールドを複数のフィールドに分割する</a></li><li><a href="../faqs/text-to-speech-support.html">音声合成 (TTS) への対応</a></li><li><a href="../faqs/sticky-fields.html">新しいカードを追加すると、一部のフィールドがリセットされない</a></li></ul></details></li><li class="group"><details><summary>デッキ</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">使いたいデッキが AnkiWeb から消えた</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共有デッキの画像が表示されない/音声が再生されない</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">カードが「既定」デッキに入ってしまう</a></li><li><a href="../faqs/hiding-decks.html">デッキを非表示にする</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">ほかの人と共同でデッキを作るにはどうすればよいですか？</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">カードを別のデッキに移動するにはどうすればよいですか？</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">2 つのデッキの統合</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">JavaScript が動かない共有デッキ</a></li><li><a href="../faqs/timestamps-in-the-future.html">未来のタイムスタンプが原因で読み込み/書き出しに失敗する</a></li></ul></details></li><li class="group"><details><summary>スケジュール</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki がすべてのカードを表示してくれない</a></li><li><a href="../faqs/study-in-a-particular-order.html">カードを特定の順番で学習できますか？</a></li><li><a href="../faqs/due-times-after-a-break.html">しばらく学習を休んだあとの復習予定</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">同じカードの余分なコピーが表示される</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">「難しい」/「正解」の間隔が「正解」/「簡単」より長い</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">休暇に出かけます。スケジューラーを一時停止できますか？</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">学習ステップが飛ばされる/繰り返される</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">デッキの学習進捗のリセット</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">大きな試験の準備に Anki を使うための設定</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 のスケジューラー</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki の V3 スケジューラー</a></li><li><a href="../faqs/timezone-handling-changes.html">タイムゾーンの扱いの変更</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki はどの間隔反復アルゴリズムを使っていますか？</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS についてのよくある質問</a></li></ul></details></li><li class="group"><details><summary>同期と AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb アカウントの削除</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb にファイルサイズの上限はありますか？</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">一部のデッキだけを同期できますか？</a></li><li><a href="../faqs/email-verification.html">メールアドレスの確認</a></li><li><a href="../faqs/emails-not-being-received.html">メールが届かない</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">同期時に「ネットワークエラーが発生しました。」と表示される</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">メディアファイルの同期には時間がかかることがある</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com でメールが知らないうちに破棄される</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">複数のプロファイルの同期</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同期時の「接続がタイムアウトしました。」エラー</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">AnkiWeb やモバイル版で音声や画像が再生・表示されない</a></li></ul></details></li><li class="group"><details><summary>パソコン版 Anki</summary><ul><li><a href="../faqs/shortcut-not-working.html">ショートカットキーが効かない</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki はローカルのポートに接続できる必要がある</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki で時計が正しくないと表示される</a></li><li><a href="../faqs/changing-the-font.html">フォントの変更</a></li><li><a href="../faqs/changing-the-interface-language.html">表示言語の変更</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">ウイルス対策ソフトウェアが Anki の感染を警告する</a></li><li><a href="../faqs/running-from-python.html">Python から実行する</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina ディスプレイでスクリーンショットが大きくぼやけて表示される</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">AnkiMobile の返金の申請</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">AnkiMobile のクラッシュログの取得</a></li></ul></details></li><li class="group"><details><summary>他のアプリ</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid には専用のサポートサイトがある</a></li><li><a href="../faqs/anki-knockoffs.html">Anki の模倣アプリ</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal はここではサポート対象外</a></li><li><a href="../faqs/we-do-not-make-robots.html">ロボットは製造していません</a></li></ul></details></li><li class="group"><details><summary>その他</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 のサポート終了</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 用のアドオン</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">会社や学校で Anki を使えますか？</a></li><li><a href="../faqs/how-can-i-donate.html">寄付をするにはどうすればよいですか？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">この翻訳について</a></div></nav>
+<main>
+<article>
+<h1>検索</h1>
+
+<div class="callout callout-info" role="note"><p>このページは、Anki ドキュメントの<a href="https://docs.ankiweb.net/manual/searching" rel="noopener">英語の原文ページ</a>をもとに Claude が作成した非公式の AI 翻訳です (英語版 db1458ced9)。Ankitects とは関係ありません。ライセンス: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../about.html">この翻訳について・誤りの報告</a>。</p>
+</div>
+<p>Anki のカード管理画面とフィルターデッキ機能では、同じ書き方で特定のカードやノートを検索できます。この書き方は、FSRS の最適化の対象範囲を調整するのにも使えます。</p>
+<h2 id="simple-searches">単純な検索<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
+<p>検索ボックスにテキストを入力すると、一致するノートのカードが表示されます。検索の対象はノートのすべてのフィールドで、タグは含まれません (タグを検索する方法は<a href="searching.html#tags-decks-cards-and-notes">このセクションの後半</a>を参照してください)。いくつか例を示します。</p>
+<p><code>dog</code><br>
+「dog」を検索します。「doggy」や「underdog」などの単語にも一致します。</p>
+<p><code>dog cat</code><br>
+「raining cats and dogs」のように、「dog」と「cat」の両方を含むノートを検索します。</p>
+<p><code>dog or cat</code><br>
+「dog」または「cat」のどちらかを含むノートを検索します。</p>
+<p><code>dog (cat or mouse)</code><br>
+「dog」と「cat」、または「dog」と「mouse」を含むノートを検索します。</p>
+<p><code>-cat</code><br>
+「cat」を含まないノートを検索します。</p>
+<p><code>-cat -mouse</code><br>
+「cat」も「mouse」も含まないノートを検索します。</p>
+<p><code>-(cat or mouse)</code><br>
+上と同じです。</p>
+<p><code>&quot;a dog&quot;</code><br>
+「a dog」という文字の並びをそのまま含むノートを検索します。「atta dog」には一致しますが、「dog a」や「adog」には一致しません。</p>
+<p><code>-&quot;a dog&quot;</code><br>
+「a dog」という文字の並びをそのまま含まないノートを検索します。</p>
+<p><code>d_g</code><br>
+d、&lt;任意の 1 文字&gt;、g の並びを含むノートを検索します。dog、dig、dug などに一致します。</p>
+<p><code>d*g</code><br>
+d、&lt;0 文字以上の任意の文字&gt;、g の並びを含むノートを検索します。dg、dog、dung などに一致します。</p>
+<p><code>w:dog</code><br>
+文字の並びではなく、単語としての「dog」を検索します。「dog」には一致しますが、「doggy」や「underdog」には一致しません。Anki 2.1.24 以降、AnkiMobile 2.1.61 以降、または AnkiDroid 2.17 以降が必要です。なお、書式が変わる位置は単語の区切りとみなされることがあります。たとえば、<code>w:exam</code> で検索すると <strong>exam</strong>ple に一致します。example の「exam」の部分が太字になっているためです。</p>
+<p><code>w:dog*</code><br>
+「dog」と「doggy」には一致しますが、「underdog」には一致しません。</p>
+<p><code>w:*dog</code><br>
+「dog」と「underdog」には一致しますが、「doggy」には一致しません。</p>
+<p>上の例について、次の点に注意してください。</p>
+<ul>
+<li>検索条件はスペースで区切ります。</li>
+<li>複数の検索条件を指定すると、Anki はすべての条件に一致するノートを探します。つまり、各条件の間に <code>and</code> が暗黙的に挿入されます。Anki 2.1.24 以降、AnkiMobile 2.0.60 以降、AnkiDroid 2.17 以降では、必要なら明示的に書くこともできます (<code>dog and cat</code> は <code>dog cat</code> と同じです)。それより古いバージョンでは、<code>and</code> は検索する単語の 1 つとして扱われます。</li>
+<li>どれか 1 つの条件に一致すればよい場合は、<code>or</code> を使います。</li>
+<li>条件の前にマイナス記号 (<code>-</code>) を付けると、その条件に一致しないノートを検索できます。</li>
+<li><code>dog (cat or mouse)</code> の例のように、検索条件をかっこで囲むとグループにできます。これは OR 検索と AND 検索を組み合わせるときに重要になります。この例では、かっこがある場合は「dog cat」または「dog mouse」に一致しますが、かっこがない場合は「dog and cat」または「mouse」に一致します。</li>
+<li>Anki が書式を含めて検索できるのは、設定した<a href="editing.html#customizing-fields">並べ替えフィールド</a>の中だけです。たとえば、フィールドの 1 つに「<strong>exa</strong>mple」と入力し、「exa」の部分を太字にした場合、そのフィールドが並べ替えフィールドでない限り、<code>example</code> で検索しても一致しません。単語に書式が設定されていない場合や、単語の途中で書式が変わっていない場合は、どのフィールドでも見つけることができます。</li>
+<li>通常の検索では、ラテン文字の大文字と小文字は区別されません。a-z は A-Z に一致し、その逆も同様です。キリル文字などのその他の文字は、通常の検索では大文字と小文字が区別されますが、単語単位の検索や正規表現による検索 (<code>w:</code>、<code>re:</code>) では、区別しないようにできます。</li>
+</ul>
+<h2 id="limiting-to-a-field">特定のフィールドに限定した検索<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
+<p>特定のフィールドにテキストが含まれている場合にだけ一致させることもできます。これまでの検索例とは異なり、フィールドを指定した検索では、既定で完全一致が必要です。</p>
+<div class="callout callout-note" role="note"><p>このページの検索例では、Basic、Front、Default など、Anki に組み込まれているノートタイプ・フィールド・デッキオプションのプリセットの英語の名前を使っています。検索には、自分のコレクションにある名前を使う必要があります。Anki を日本語で使っているときに作られたノートタイプ・フィールド・プリセットなら、名前は日本語になっています。その場合は、front:dog ではなく「表面:dog」、note:basic ではなく「note:基本」、preset:&quot;Default&quot; ではなく「preset:既定」のように、その名前で検索してください。</p>
+</div>
+<p><code>front:dog</code><br>
+Front フィールドが「dog」と完全に一致するノートを検索します。「a dog」と書かれたフィールドには一致しません。</p>
+<p><code>&quot;animal front:a dog&quot;</code><br>
+「Animal Front」フィールドが「a dog」と完全に一致するノートを検索します。二重引用符は必須です。<a href="searching.html#matching-special-characters">このセクションの後半</a>を参照してください。</p>
+<p><code>front:*dog*</code><br>
+Front フィールドのどこかに dog を含むノートを検索します。</p>
+<p><code>front:</code><br>
+Front フィールドが空のノートを検索します。</p>
+<p><code>front:_*</code><br>
+Front フィールドが空でないノートを検索します。</p>
+<p><code>front:*</code><br>
+空かどうかにかかわらず、Front フィールドを持つノートを検索します。</p>
+<p><code>fr*:text</code><br>
+名前が「fr」で始まるフィールドを対象に、ノートを検索します。Anki 2.1.24 以降、AnkiMobile 2.1.60 以降、または AnkiDroid 2.17 以降が必要です。</p>
+<h2 id="tags-decks-cards-and-notes">タグ、デッキ、カード、ノート<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><code>tag:animal</code><br>
+「animal」タグ、または「animal::mammal」のようなそのサブタグが付いたノートを検索します。</p>
+<p><code>tag:none</code><br>
+タグが付いていないノートを検索します。</p>
+<p><code>tag:ani*</code><br>
+「ani」で始まるタグが付いたノートを検索します。</p>
+<p><code>deck:french</code><br>
+「French」という名前の最上位のデッキ、または「French::Words」のようなそのサブデッキにあるカードを検索します。「Languages::French」のような、同じ名前のサブデッキには一致しません。</p>
+<p><code>deck:french::words</code><br>
+「French::Words」サブデッキにあるカードを検索します。</p>
+<p><code>deck:french -deck:french::*</code><br>
+「French」にあるカードのうち、そのサブデッキにないものを検索します。</p>
+<p><code>deck:&quot;french words&quot;</code><br>
+デッキ名にスペースが含まれている場合の検索方法です。</p>
+<p><code>&quot;deck:french words&quot;</code><br>
+上と同じです。</p>
+<p><code>deck:filtered</code><br>
+フィルターデッキのみ。</p>
+<p><code>-deck:filtered</code><br>
+通常のデッキのみ。</p>
+<p><code>preset:&quot;Default&quot;</code><br>
+「Default」という名前のデッキオプションのプリセットを使っている、すべてのデッキのカード。Anki 23.10 以降、AnkiMobile 23.10 以降、または AnkiDroid 2.17 以降が必要です。</p>
+<p><code>card:forward</code><br>
+「Forward」という名前のカードタイプで作成されたカードを検索します。</p>
+<p><code>card:1</code><br>
+カードタイプ番号でカードを検索します。たとえば、ノートの 2 番目の穴埋めを検索するには <code>card:2</code> を使います。</p>
+<p><code>note:basic</code><br>
+「Basic」という名前のノートタイプで作成されたカードを検索します。</p>
+<h2 id="ignoring-accentscombining-characters">アクセント記号/結合文字の無視<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
+<p>Anki 2.1.24 以降、AnkiMobile 2.0.60 以降、または AnkiDroid 2.17 以降が必要です。</p>
+<p><code>nc:</code> (nc は「no combining」(結合なし) の略) を付けると、結合文字を無視して検索できます。たとえば、次のようになります。</p>
+<p><code>nc:uber</code><br>
+「uber」、「über」、「Über」などを含むノートに一致します。</p>
+<p><code>nc:は</code><br>
+「は」、「ば」、「ぱ」に一致します。</p>
+<p><code>nc:heisen</code> または <code>nc:heißen</code><br>
+ß は s (ss ではなく) として扱われ、s は ß として扱われるため、「heißen」を含むノートにも「heisen」を含むノートにも一致します。</p>
+<p>結合文字を無視する検索は、通常の検索より時間がかかります。</p>
+<h2 id="searching-in-cloze-deletions">穴埋め内の検索<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
+<p>Anki 25.07 以降が必要です。</p>
+<p><code>sc:</code> (sc は「strip clozes」(穴埋めを除去) の略) を使うと、穴埋めのマークアップを無視して、穴埋めを含むノートの全文を検索できます。たとえば、次のようになります。</p>
+<p><code>sc:mnemonic</code><br>
+<code>{{c1::mn}}{{c2::e}}monic</code> を含むノートに一致します。</p>
+<p><code>sc:capital of France</code><br>
+<code>The {{c1::capital}} of {{c2::France}}</code> を含むノートに一致します。</p>
+<p>穴埋めを除去する検索は、通常の検索より時間がかかります。</p>
+<h2 id="regular-expressions">正規表現<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
+<p>Anki 2.1.24 以降、AnkiMobile 2.0.60 以降、AnkiDroid 2.17 以降では、「正規表現」でノートを検索できます。正規表現は、テキスト検索の標準的で強力な方法です。</p>
+<p>正規表現を使って検索するには、検索を <code>re:</code> で始めます。その後に続く部分は、使いやすいように<a href="searching.html#raw-input">生の入力</a>として扱われるので、リンク先に書かれている規則に注意してください。</p>
+<p>いくつか例を示します。</p>
+<p><code>&quot;re:(some|another).*thing&quot;</code><br>
+「some」または「another」の後に 0 文字以上の文字が続き、その後に「thing」が続くテキストを含むノートを検索します。</p>
+<p><code>re:\d{3}</code><br>
+数字が 3 桁連続しているノートを検索します。</p>
+<p>正規表現は、特定のフィールドに限定することもできます。なお、特定のフィールドでの通常の検索とは異なり、フィールドを指定した正規表現では完全一致でなくても一致します。</p>
+<p><code>front:re:[a-c]1</code><br>
+「Front」フィールドのどこかにある、大文字または小文字の a1、B1、c1 に一致します。</p>
+<p><code>front:re:^[a-c]1$</code><br>
+前の例と同じですが、a1/b1/c1 の前後にほかのテキストがある場合は一致しません。</p>
+<p>Anki 2.1.50 以降では、タグにも正規表現を使えます。</p>
+<p><code>tag:re:^parent$</code><br>
+「parent::child」のような子タグは無視して、「parent」というタグそのものが付いたノートを検索します。</p>
+<p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
+「lesson-17」から「lesson-25」までのタグが付いたノートを検索します。</p>
+<p>正規表現について詳しくは、<a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">こちらのウェブサイト</a> (英語) を参照してください。</p>
+<p>注意すべき点がいくつかあります。</p>
+<ul>
+<li>既定では、大文字と小文字を区別せずに検索します。区別するには、先頭に <code>(?-i)</code> を付けます。</li>
+<li>スペースや改行などの一部のテキストは、HTML では異なる形で表現されている場合があります。編集画面の HTML エディターを使うと、元になっている HTML の内容を確認できます。</li>
+<li>Anki の正規表現サポートの詳細については、<a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">regex クレートのドキュメント</a> (英語) を参照してください。</li>
+</ul>
+<h2 id="card-state">カードの状態<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
+<p><code>is:due</code><br>
+期限が来ている復習カードと学習カード。</p>
+<p><code>is:new</code><br>
+新規カード。</p>
+<p><code>is:learn</code><br>
+学習中のカード。</p>
+<p><code>is:review</code><br>
+復習カード (期限が来ているものと来ていないものの両方) と、忘却したカード。</p>
+<p><code>is:suspended</code><br>
+<a href="leeches.html">自動的に</a>、または手動で休止されたカード。</p>
+<p><code>is:buried</code><br>
+<a href="studying.html#siblings-and-burying">自動的に</a>、または手動で今日の学習から除外されたカード。</p>
+<p><code>is:buried-sibling</code><br>
+自動的に今日の学習から除外されたカード。</p>
+<p><code>is:buried-manually</code><br>
+手動で今日の学習から除外されたカード。</p>
+<p><a href="deck-options.html#lapses">忘却した</a>カードは、上のいくつかの分類に当てはまるため、複数の検索条件を組み合わせると、より正確な結果を得られます。</p>
+<p><code>is:learn is:review</code><br>
+忘却後、再学習を待っているカード。</p>
+<p><code>-is:learn is:review</code><br>
+忘却したカードを除いた復習カード。</p>
+<p><code>is:learn -is:review</code><br>
+初めて学習している最中のカード。</p>
+<h2 id="flags">フラグ<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
+<p><code>flag:0</code><br>
+フラグが付いていないカード。</p>
+<p><code>flag:1</code><br>
+赤のフラグが付いたカード。</p>
+<p><code>flag:2</code><br>
+オレンジのフラグが付いたカード。</p>
+<p><code>flag:3</code><br>
+緑のフラグが付いたカード。</p>
+<p><code>flag:4</code><br>
+青のフラグが付いたカード。</p>
+<p><code>flag:5</code><br>
+ピンクのフラグが付いたカード。</p>
+<p><code>flag:6</code><br>
+ターコイズのフラグが付いたカード。</p>
+<p><code>flag:7</code><br>
+紫のフラグが付いたカード。</p>
+<h2 id="card-properties">カードのプロパティ<a class="anchor" href="#card-properties" aria-hidden="true">#</a></h2>
+<p><code>prop:ivl&gt;=10</code><br>
+間隔が 10 日以上のカード。</p>
+<p><code>prop:due=1</code><br>
+明日が復習期限のカード。</p>
+<p><code>prop:due=-1</code><br>
+昨日が復習期限で、まだ解答していないカード。</p>
+<p><code>prop:due&gt;=1</code><br>
+明日を含め、今後復習期限が来るすべてのカード。</p>
+<p><code>prop:due&lt;=-1</code><br>
+期限を過ぎたカードすべて。</p>
+<p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
+昨日、今日、明日が復習期限のカード。</p>
+<p><code>prop:reps&lt;10</code><br>
+解答した回数が 10 回未満のカード。</p>
+<p><code>prop:lapses&gt;3</code><br>
+忘却した回数が 3 回を超えるカード。</p>
+<p><code>prop:ease!=2.5</code><br>
+間隔係数が既定値 (2.5) と異なる、つまり既定値より易しい、または難しいカード。</p>
+<p><code>prop:pos&lt;=100</code><br>
+キュー内の位置が 100 以下の新規カード。</p>
+<p>次の検索を使うには、Anki 23.10 以降で FSRS を有効にしている必要があります。</p>
+<p><code>prop:s&gt;21</code><br>
+安定性が 21 日より大きいカード。</p>
+<p><code>prop:d&gt;0.3</code><br>
+難しさが 0.3 より大きいカード。</p>
+<p><code>prop:r&lt;0.9</code><br>
+思い出せる確率が 0.9 未満のカード。</p>
+<h2 id="recent-events">最近の操作<a class="anchor" href="#recent-events" aria-hidden="true">#</a></h2>
+<h3 id="added">追加済み<a class="anchor" href="#added" aria-hidden="true">#</a></h3>
+<p><code>added:1</code><br>
+今日追加したカード。</p>
+<p><code>added:7</code><br>
+過去 7 日間に追加したカード。</p>
+<p>判定にはノートの作成日時ではなくカードの作成日時が使われるため、ノート自体はずっと前に追加されていても、その期間内に生成されたカードは含まれます。</p>
+<h3 id="edited">編集済み<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
+<p><code>edited:n</code><br>
+過去 n 日間にノートのテキストが追加または編集されたカード。</p>
+<p>Anki 2.1.28 以降、または AnkiMobile 2.0.64 以降が必要です。</p>
+<h3 id="answered">解答済み<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
+<p><code>rated:1</code><br>
+今日解答したカード。</p>
+<p><code>rated:1:2</code><br>
+今日「難しい」(2) と解答したカード。</p>
+<p><code>rated:7:1</code><br>
+過去 7 日間に「もう一度」(1) と解答したカード。</p>
+<p><code>rated:31:4</code><br>
+過去 31 日間に「簡単」(4) と解答したカード。</p>
+<p>Anki 2.1.39 以降では、31 日を超える期間の評価を検索できます。</p>
+<p>特定の日に解答したカードを検索するときは、<code>rated:n -rated:(n-1)</code> ではうまくいかないことがあります。代わりに次を使います。</p>
+<p><code>prop:rated=0</code><br>
+今日解答したカード。</p>
+<p><code>prop:rated=-1</code><br>
+1 日前に解答したカード。</p>
+<p><code>prop:rated=-7</code><br>
+7 日前に解答したカード。</p>
+<h3 id="first-answered">初回の解答<a class="anchor" href="#first-answered" aria-hidden="true">#</a></h3>
+<p>Anki 2.1.45 以降が必要です。</p>
+<p><code>introduced:1</code><br>
+今日初めて解答したカード。</p>
+<p><code>introduced:365</code><br>
+過去 365 日以内に初めて解答したカード。</p>
+<h2 id="matching-special-characters">特殊文字の検索<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
+<p>Anki 2.1.36 より前のバージョンを使っている場合、次の検索は機能しないことがあります。</p>
+<p>前のセクションで示したように、<code>*</code>、<code>_</code>、<code>&quot;</code> などの一部の文字は、検索で特別な意味を持ちます。これらの文字そのものを探すには、特別な意味を打ち消す必要があります。これを「文字のエスケープ」と呼び、主に二重引用符とバックスラッシュを使って行います。</p>
+<ul>
+<li><em>スペース</em><br>
+スペースを含む語句を検索するには、<code>&quot;entire term&quot;</code> のように条件全体を二重引用符で囲みます。「〇〇:」形式の検索では、<code>part:&quot;after the colon&quot;</code> のように、コロンの後の部分だけを引用符で囲むこともできます。</li>
+<li><code>And</code>/<code>Or</code><br>
+これらの単語を検索するには、二重引用符で囲みます。たとえば、<code>dog &quot;and&quot; cat</code> は「dog」「cat」「and」の 3 語を検索します。前の例のように検索条件全体を引用符で囲む場合は、<code>and</code> や <code>or</code> をエスケープする必要はありません。</li>
+<li><code>&quot;</code>、<code>*</code>、<code>_</code><br>
+これらの記号をふつうの文字として検索するには、前にバックスラッシュを付けます。たとえば、<code>_</code> は任意の 1 文字に一致しますが、<code>\_</code> はアンダースコアそのものにだけ一致します。</li>
+<li><code>\</code><br>
+バックスラッシュはほかの文字の特別な意味を取り除くために使われるため、バックスラッシュ自体も特別に扱われます。バックスラッシュそのものを検索するには、<code>\</code> ではなく <code>\\</code> を使います。</li>
+<li><code>(</code> と <code>)</code><br>
+かっこを検索するには、条件全体を引用符で囲むか、バックスラッシュを使うか、その両方を同時に行います。たとえば、<code>&quot;(text)&quot;</code>、<code>\(text\)</code>、<code>&quot;\(text\)&quot;</code> はすべて同等の検索で、どれも <code>(text)</code> を検索します。</li>
+<li><code>-</code><br>
+検索条件を <code>-</code> で始めると、通常はその条件に一致しないものが検索されます。たとえば、<code>-dog</code> は dog 以外のすべてに一致します。ハイフンそのものを検索したい場合は、バックスラッシュを使うか、テキストを引用符で囲みます。たとえば、<code>\-free</code> や <code>&quot;-free&quot;</code> は「guilt-free」や「cruelty-free」に一致します。</li>
+<li><code>:</code><br>
+コロンはバックスラッシュでエスケープする必要があります。ただし、その前にエスケープしていない別のコロンがある場合は不要です。たとえば、<code>w:3:30</code> は「3:30」を単語として検索するので、バックスラッシュを使う必要はありません。一方、上の例のような「〇〇:」形式の検索を使わない場合は、<code>3\:30</code> のようにコロンをエスケープする必要があります。</li>
+<li><code>&amp;</code>、<code>&lt;</code>、<code>&gt;</code><br>
+Anki で検索するとき、<code>&amp;</code>、<code>&lt;</code>、<code>&gt;</code> は HTML として扱われるため、これらを含む検索は期待どおりに機能しません。ただし、対応する HTML エンティティ名 (<code>&amp;</code> には <code>&amp;amp;</code>、<code>&lt;</code> には <code>&amp;lt;</code>、<code>&gt;</code> には <code>&amp;gt;</code>) を使えば検索できます。たとえば、<code>&amp;amp;text</code> で検索すると、フィールドに <code>&amp;text</code> を含むノートが見つかります。</li>
+</ul>
+<h3 id="raw-input">生の入力<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
+<p>特定のキーワード (<code>re:</code> など) の後に続くテキストは、生の入力として扱われます。つまり、上に挙げた文字の多くは特別な意味を失います。このような場合、エスケープはあいまいさを避けるのに必要な最小限で済みます。</p>
+<ul>
+<li>二重引用符 (<code>&quot;</code>) はエスケープする必要があります。</li>
+<li>スペースやエスケープされていないかっこを含む場合は、検索条件を引用符で囲む必要があります。</li>
+<li>検索条件は、奇数個のバックスラッシュで終わってはいけません。</li>
+</ul>
+<h2 id="object-ids">オブジェクト ID<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
+<p><code>nid:123</code><br>
+ノート ID が 123 のノート。</p>
+<p><code>cid:123,456,789</code><br>
+カード ID が 123、456、789 のすべてのカード。</p>
+<p>ノート ID とカード ID は、カード管理画面の<a href="stats.html">カード情報</a>ダイアログで確認できます。これらの検索は、アドオンを開発するときや、データベースを直接扱うときにも役立ちます。</p>
+<h2 id="custom-data">カスタムデータ<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
+<p>Anki ではカードに少量のカスタムデータを保存でき、カスタムスケジューラーなどの高度な用途に使えます。初期の FSRS の実装は、この機能を利用した代表的な例です。Anki 23.10 以降では、次の方法でこのデータを検索できます。</p>
+<p><code>has-cd:v</code><br>
+カスタムデータにプロパティ <code>v</code> を持つカード。</p>
+<p><code>prop:cdn:d&gt;5</code><br>
+カスタムデータの <code>d</code> の値 (FSRS では通常、難しさを表します) が 5 より大きいカード。</p>
+<p><code>prop:cds:v=reschedule</code><br>
+カスタムデータの文字列 <code>v</code> が <code>reschedule</code> と等しいカード。</p>
+<h2 id="other-searches">その他の検索<a class="anchor" href="#other-searches" aria-hidden="true">#</a></h2>
+<p><code>prop:due=1 is:learn</code><br>
+明日が復習期限の、日をまたぐ学習カード。</p>
+<p><code>prop:due=0 is:learn -introduced:1</code><br>
+今日が復習期限の、日をまたぐ学習カード。</p>
+<p><code>prop:resched=0</code><br>
+<strong>復習日を設定</strong> または <strong>変更時に復習予定を再計算する</strong> によって、今日スケジュールが変更されたカード。</p>
+
+</article>
+<div class="pager"><a class="prev" href="filtered-decks.html">← フィルターデッキ</a><a class="next" href="importing/intro.html">読み込み →</a></div>
+</main>
+<nav class="toc" aria-label="このページの内容"><div class="toc-title">このページの内容</div><ul><li class="d2"><a href="#simple-searches">単純な検索</a></li><li class="d2"><a href="#limiting-to-a-field">特定のフィールドに限定した検索</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">タグ、デッキ、カード、ノート</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">アクセント記号/結合文字の無視</a></li><li class="d2"><a href="#searching-in-cloze-deletions">穴埋め内の検索</a></li><li class="d2"><a href="#regular-expressions">正規表現</a></li><li class="d2"><a href="#card-state">カードの状態</a></li><li class="d2"><a href="#flags">フラグ</a></li><li class="d2"><a href="#card-properties">カードのプロパティ</a></li><li class="d2"><a href="#recent-events">最近の操作</a></li><li class="d3"><a href="#added">追加済み</a></li><li class="d3"><a href="#edited">編集済み</a></li><li class="d3"><a href="#answered">解答済み</a></li><li class="d3"><a href="#first-answered">初回の解答</a></li><li class="d2"><a href="#matching-special-characters">特殊文字の検索</a></li><li class="d3"><a href="#raw-input">生の入力</a></li><li class="d2"><a href="#object-ids">オブジェクト ID</a></li><li class="d2"><a href="#custom-data">カスタムデータ</a></li><li class="d2"><a href="#other-searches">その他の検索</a></li></ul></nav>
+</div>
+</body>
+</html>

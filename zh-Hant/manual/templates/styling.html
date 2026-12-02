@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>樣式與 HTML · 非官方 AI 翻譯版 Anki 說明文件</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/templates/styling.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/templates/styling">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/templates/styling.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/templates/styling.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/templates/styling.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/templates/styling.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/templates/styling.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/templates/styling.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/templates/styling.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/templates/styling.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/templates/styling.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/templates/styling.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/templates/styling.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/templates/styling.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/templates/styling">
+<link rel="icon" href="../../../favicon.svg">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="zh-Hant" data-root="../../../" data-noresults="沒有結果" data-unmark="搜尋的字詞。點選其中一個或按 Esc 鍵可清除醒目提示">
+<header class="top">
+<button class="menu" aria-label="選單" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="選單">☰</a></noscript>
+<a class="brand" href="../../index.html">非官方 AI 翻譯版 Anki 說明文件</a>
+<div class="search"><input type="search" placeholder="搜尋" aria-label="搜尋" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="語言" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../../manual/templates/styling.html" data-lang="en" data-same>English</option><option value="../../../ja/manual/templates/styling.html" data-lang="ja" data-same>日本語</option><option value="../../../pt-BR/manual/templates/styling.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../../ru/manual/templates/styling.html" data-lang="ru" data-same>Русский</option><option value="../../../zh-Hans/manual/templates/styling.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../../id/manual/templates/styling.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../../de/manual/templates/styling.html" data-lang="de" data-same>Deutsch</option><option value="../../../es/manual/templates/styling.html" data-lang="es" data-same>Español</option><option value="../../../fr/manual/templates/styling.html" data-lang="fr" data-same>Français</option><option value="../../../uk/manual/templates/styling.html" data-lang="uk" data-same>Українська</option><option value="../../../it/manual/templates/styling.html" data-lang="it" data-same>Italiano</option><option value="../../../pl/manual/templates/styling.html" data-lang="pl" data-same>Polski</option><option value="styling.html" data-lang="zh-Hant" data-same selected>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="語言">繁體中文</summary><ul><li><a href="../../../manual/templates/styling.html" hreflang="en" lang="en">English</a></li><li><a href="../../../ja/manual/templates/styling.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../../pt-BR/manual/templates/styling.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../../ru/manual/templates/styling.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../../zh-Hans/manual/templates/styling.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../id/manual/templates/styling.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../de/manual/templates/styling.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../es/manual/templates/styling.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/manual/templates/styling.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../uk/manual/templates/styling.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../../it/manual/templates/styling.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../../pl/manual/templates/styling.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="styling.html" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Anki 官方文件（英文）</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="選單"><details class="tab" open><summary class="tab-title">電腦版使用手冊</summary><ul><li><a href="../intro.html">簡介</a></li><li><a href="../getting-started.html">入門指南</a></li><li><a href="../background.html">背景知識</a></li><li class="group"><details><summary>各平台說明</summary><ul><li><a href="../platform/intro.html">各平台說明</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html">Windows</a></li><li><a href="../platform/windows/installing.html">安裝與升級</a></li><li><a href="../platform/windows/installation-issues.html">安裝問題</a></li><li><a href="../platform/windows/startup-issues.html">啟動問題</a></li><li><a href="../platform/windows/display-issues.html">顯示問題</a></li><li><a href="../platform/windows/copy-and-paste.html">複製與貼上問題</a></li><li><a href="../platform/windows/text-size.html">文字大小</a></li><li><a href="../platform/windows/permission-problems.html">權限問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="../platform/mac/intro.html">macOS</a></li><li><a href="../platform/mac/installing.html">安裝與升級</a></li><li><a href="../platform/mac/display-issues.html">顯示問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html">Linux</a></li><li><a href="../platform/linux/installing.html">安裝與升級</a></li><li><a href="../platform/linux/missing-libraries.html">缺少程式庫</a></li><li><a href="../platform/linux/display-issues.html">顯示問題</a></li><li><a href="../platform/linux/blank-window.html">主視窗空白</a></li><li><a href="../platform/linux/distro-packages.html">Linux 發行版套件</a></li><li><a href="../platform/linux/gtk-theme.html">GTK 佈景主題不正確</a></li><li><a href="../platform/linux/wayland.html">Wayland</a></li><li><a href="../platform/linux/input-methods.html">輸入法</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">取得協助</a></li><li><a href="../studying.html">學習</a></li><li><a href="../editing.html">新增/編輯</a></li><li class="group"><details open><summary>卡片模板</summary><ul><li><a href="intro.html">卡片模板</a></li><li><a href="fields.html">欄位取代</a></li><li><a href="generation.html">產生卡片</a></li><li><a href="styling.html" aria-current="page" class="current">樣式與 HTML</a></li><li><a href="errors.html">檢查與錯誤</a></li></ul></details></li><li><a href="../preferences.html">偏好設定</a></li><li><a href="../deck-options.html">牌組選項</a></li><li><a href="../syncing.html">與 AnkiWeb 同步</a></li><li><a href="../profiles.html">設定檔</a></li><li><a href="../browsing.html">瀏覽</a></li><li><a href="../filtered-decks.html">篩選牌組</a></li><li><a href="../searching.html">搜尋</a></li><li class="group"><details><summary>匯入</summary><ul><li><a href="../importing/intro.html">匯入</a></li><li><a href="../importing/text-files.html">文字檔</a></li><li><a href="../importing/packaged-decks.html">封裝牌組</a></li></ul></details></li><li><a href="../exporting.html">匯出</a></li><li><a href="../backups.html">備份</a></li><li><a href="../files.html">管理檔案</a></li><li><a href="../stats.html">統計資料</a></li><li><a href="../media.html">媒體</a></li><li><a href="../math.html">數學與符號</a></li><li><a href="../leeches.html">低效卡</a></li><li><a href="../addons.html">附加元件</a></li><li><a href="../troubleshooting.html">疑難排解</a></li><li><a href="../sync-server.html">同步伺服器</a></li><li><a href="../misc.html">其他</a></li><li><a href="../contrib.html">參與貢獻</a></li><li><a href="../resources.html">資源</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">簡介</a></li><li><a href="../../ankimobile/support.html">技術支援</a></li><li><a href="../../ankimobile/interface-language.html">使用者介面語言</a></li><li><a href="../../ankimobile/syncing.html">雲端同步</a></li><li><a href="../../ankimobile/shared-decks.html">共享牌組</a></li><li><a href="../../ankimobile/deck-list.html">牌組清單</a></li><li><a href="../../ankimobile/study-screen.html">學習畫面</a></li><li><a href="../../ankimobile/study-tools.html">學習工具</a></li><li><a href="../../ankimobile/editing.html">新增與編輯</a></li><li><a href="../../ankimobile/preferences.html">偏好設定</a></li><li><a href="../../ankimobile/collection-transfer.html">集合傳輸</a></li><li><a href="../../ankimobile/tts.html">文字轉語音</a></li><li><a href="../../ankimobile/mathjax.html">MathJax</a></li><li><a href="../../ankimobile/custom-fonts.html">自訂字型</a></li><li><a href="../../ankimobile/night-mode.html">夜間模式樣式</a></li><li><a href="../../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../../ankimobile/reinstalling.html">在多部裝置上安裝 AnkiMobile</a></li><li><a href="../../ankimobile/beta-testing.html">AnkiMobile Beta 測試</a></li><li><a href="../../ankimobile/more.html">更多功能</a></li></ul></details><details class="tab"><summary class="tab-title">常見問題</summary><ul><li><a href="../../faqs/intro.html">簡介</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">回復自動備份（救回遺失的資料）</a></li><li class="group"><details><summary>卡片與筆記</summary><ul><li><a href="../../faqs/linking-cards-together.html">可以把卡片連結在一起嗎？</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">可以逐一顯示卡片的各個部分嗎？</a></li><li><a href="../../faqs/card-template-has-a-problem.html">卡片模板有問題</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">卡片正反顛倒／出現兩次</a></li><li><a href="../../faqs/characters-are-cut-off.html">字元顯示不完整</a></li><li><a href="../../faqs/customizing-mathjax.html">自訂 MathJax</a></li><li><a href="../../faqs/errors-when-recording.html">錄音時發生錯誤</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">卡片上出現多餘的字元</a></li><li><a href="../../faqs/multiple-choice-questions.html">選擇題</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">卡片上找不到克漏字</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">列印集合中的卡片</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">移除重複的筆記類型</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「由於首次匯入筆記後修改過筆記類型，且未啟用『合併筆記類型』，因此筆記未被更新」</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">音訊/影像媒體檔不見了！</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">將一個欄位拆分成多個欄位</a></li><li><a href="../../faqs/text-to-speech-support.html">文字轉語音支援</a></li><li><a href="../../faqs/sticky-fields.html">新增卡片時，有些欄位沒有清空！</a></li></ul></details></li><li class="group"><details><summary>牌組</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">我想要的牌組從 AnkiWeb 上消失了</a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共享牌組沒有顯示影像或播放音訊</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">卡片被放進「預設」牌組</a></li><li><a href="../../faqs/hiding-decks.html">隱藏牌組</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">如何與他人合作製作牌組？</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">如何在牌組之間移動卡片？</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">合併/整合兩個牌組</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">Javascript 無法正常運作的共享牌組</a></li><li><a href="../../faqs/timestamps-in-the-future.html">匯入/匯出因未來的時間戳記而失敗</a></li></ul></details></li><li class="group"><details><summary>排程</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html">Anki 沒有顯示我所有的卡片！</a></li><li><a href="../../faqs/study-in-a-particular-order.html">可以依照特定順序學習卡片嗎？</a></li><li><a href="../../faqs/due-times-after-a-break.html">中斷學習後的到期時間</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">同一張卡片出現了多餘的副本</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">「困難」/「良好」的間隔比「良好」/「簡單」更長</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">我要去度假了，可以暫停排程器嗎？</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">學習階段被略過或重複</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">重置牌組的學習進度</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">使用 Anki 準備大型考試的設定</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">Anki 2.1 排程器</a></li><li><a href="../../faqs/the-2021-scheduler.html">Anki V3 排程器</a></li><li><a href="../../faqs/timezone-handling-changes.html">時區處理方式的變更</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">Anki 使用哪種間隔重複演算法？</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">FSRS 常見問題</a></li></ul></details></li><li class="group"><details><summary>同步與 AnkiWeb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">AnkiWeb 帳號刪除</a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb 對檔案大小有上限嗎？</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">可以只同步部分牌組嗎？</a></li><li><a href="../../faqs/email-verification.html">電子郵件驗證</a></li><li><a href="../../faqs/emails-not-being-received.html">收不到電子郵件</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">同步時出現「發生網路錯誤。」</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">媒體檔可能需要一段時間才能同步完成</a></li><li><a href="../../faqs/outlook-silently-discards-email.html">Outlook.com 會悄悄丟棄電子郵件</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">同步多個設定檔</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同步時出現「連線逾時。」錯誤</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">音訊/影像無法在 AnkiWeb 或行動版應用程式上顯示</a></li></ul></details></li><li class="group"><details><summary>Anki 電腦版</summary><ul><li><a href="../../faqs/shortcut-not-working.html">快速鍵沒有作用</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki 必須能連線到本機連接埠</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">Anki 顯示我的時鐘有誤</a></li><li><a href="../../faqs/changing-the-font.html">更改字型</a></li><li><a href="../../faqs/changing-the-interface-language.html">更改介面語言</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">防毒軟體說 Anki 感染了病毒！</a></li><li><a href="../../faqs/running-from-python.html">從 Python 執行 Anki</a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina 顯示器上的螢幕截圖又大又模糊</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">申請 AnkiMobile 退款</a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">取得 AnkiMobile 的當機記錄</a></li></ul></details></li><li class="group"><details><summary>其他應用程式</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid 有獨立的支援網站</a></li><li><a href="../../faqs/anki-knockoffs.html">Anki 仿冒應用程式</a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">這裡不提供 AnkiUniversal 的支援</a></li><li><a href="../../faqs/we-do-not-make-robots.html">我們不製造機器人</a></li></ul></details></li><li class="group"><details><summary>其他問題</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">Anki 2.0 已停止支援</a></li><li><a href="../../faqs/anki-2.0-add-ons.html">Anki 2.0 附加元件</a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">可以在公司或學校中使用 Anki 嗎？</a></li><li><a href="../../faqs/how-can-i-donate.html">如何捐款？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">關於本站翻譯</a></div></nav>
+<main>
+<article>
+<h1>樣式與 HTML</h1>
+
+<div class="callout callout-info" role="note"><p>本頁是非官方的 AI 翻譯，由 Claude 根據 Anki 說明文件的<a href="https://docs.ankiweb.net/manual/templates/styling" rel="noopener">英文原始頁面</a>（英文版本 db1458ced9）製作而成，與 Ankitects 沒有隸屬關係。授權條款：<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../../about.html">關於本站翻譯及錯誤回報</a>。</p>
+</div>
+<h2 id="card-styling">卡片樣式<a class="anchor" href="#card-styling" aria-hidden="true">#</a></h2>
+<p>你可以在 YouTube 上觀看<a href="http://www.youtube.com/watch?v=F1j1Zx0mXME&amp;yt:cc=on" rel="noopener">介紹卡片樣式的影片</a>（英文）。影片中顯示的是 Anki 2.0 的介面，但概念大致相同。</p>
+<p>按一下模板視窗中「背面模板」按鈕旁的「樣式」按鈕，就能打開「樣式」區域。在這個區域中，可以更改卡片的背景顏色、預設字型、文字對齊方式等。</p>
+<p>可以使用的標準選項如下：</p>
+<p><strong>font-family</strong><br>
+卡片上使用的字型名稱。如果字型名稱像「MS Unicode」一樣含有空格，就需要用雙引號括住，寫成 <code>font-family: &quot;MS Unicode&quot;;</code>。一張卡片上也可以使用多種字型，詳情請參閱下文。</p>
+<p><strong>font-size</strong><br>
+字型大小，單位為像素。更改時，請務必保留結尾的 px。</p>
+<p><strong>text-align</strong><br>
+文字要置中、靠左還是靠右對齊。</p>
+<p><strong>color</strong><br>
+文字的顏色。可以使用「blue」、「lightyellow」等簡單的顏色名稱，也可以使用 HTML 色碼選擇任意顏色。詳情請參閱<a href="https://htmlcolorcodes.com/" rel="noopener">這個網頁</a>（英文）。</p>
+<p><strong>background-color</strong><br>
+卡片背景的顏色。</p>
+<p>任何 CSS 都可以放在「樣式」區域中，例如進階使用者可能會想加入背景影像或漸層。如果想做出某種格式，可以上網搜尋 CSS 的做法，網路上有大量的相關說明文件。</p>
+<p>樣式由所有卡片共用，也就是說，調整樣式時，會影響該筆記類型的所有卡片。不過，也可以為個別卡片指定樣式。以下範例會讓第一張卡片以外的所有卡片使用黃色背景：</p>
+<pre><code class="language-css">.card {
+    background-color: yellow;
+}
+.card1 {
+    background-color: blue;
+}</code></pre>
+<h2 id="image-resizing">調整影像大小<a class="anchor" href="#image-resizing" aria-hidden="true">#</a></h2>
+<p>Anki 預設會把影像縮小到符合螢幕大小。如果不想這樣，可以在「樣式」區域的最下方（預設的 <code>.card { ... }</code> 之外）加入以下內容：</p>
+<pre><code class="language-css">img {
+    max-width: none;
+    max-height: none;
+}</code></pre>
+<p>AnkiDroid 有時會<a href="https://github.com/ankidroid/Anki-Android/issues/3612" rel="noopener">無法將影像縮放到符合螢幕大小</a>（英文）。用 CSS 設定影像的最大尺寸應該可以解決這個問題，但從 AnkiDroid 2.9 開始，這項設定似乎會被忽略。解決方法是在每個樣式指令後面加上 <code>!important</code>，例如：</p>
+<pre><code class="language-css">img {
+    max-width: 300px !important;
+    max-height: 300px !important;
+}</code></pre>
+<p>如果更改影像的樣式後，發現已標記卡片上的星號也受到影響，例如變得過大，可以用以下寫法單獨指定星號的樣式：</p>
+<pre><code class="language-css">img#star {
+  ...;
+}</code></pre>
+<p>也可以在 Chrome 中實際操作，查看卡片的樣式：</p>
+<p><a href="https://docs.ankiweb.net/addons/porting2.0#webview-changes" rel="noopener">webview 的變更</a>（英文）</p>
+<p>Anki 2.1.50 以上版本在編輯器中內建調整影像大小的功能。</p>
+<h2 id="field-styling">欄位樣式<a class="anchor" href="#field-styling" aria-hidden="true">#</a></h2>
+<p>預設的樣式會套用到整張卡片。你也可以讓某些欄位或卡片的某個部分使用不同的字型、顏色等。學習外語時，這一點特別重要，因為如果沒有選擇適當的字型，Anki 有時會無法正確顯示字元。</p>
+<p>假設你有一個「詞語」欄位，想讓這個欄位使用 macOS 的泰文字型「Ayuthaya」，而模板目前的內容如下：</p>
+<pre><code class="language-text">    {{詞語}}是什麼？
+
+    {{備註}}</code></pre>
+<p>做法是用一些 HTML 包住要設定樣式的文字。在文字前面加上以下內容：</p>
+<pre><code class="language-text">    &lt;div class=mystyle1&gt;</code></pre>
+<p>然後在文字後面加上以下內容：</p>
+<pre><code class="language-text">    &lt;/div&gt;</code></pre>
+<p>像這樣包住文字，Anki 就會用名為「mystyle1」的自訂樣式顯示這段文字。這個樣式稍後再建立。</p>
+<p>例如，如果想讓整句「…​是什麼？」都使用泰文字型，可以這樣寫：</p>
+<pre><code class="language-text">    &lt;div class=mystyle1&gt;{{詞語}}是什麼？&lt;/div&gt;
+
+    {{備註}}</code></pre>
+<p>如果只想讓「詞語」欄位本身使用泰文字型，則可以這樣寫：</p>
+<pre><code class="language-text">    &lt;div class=mystyle1&gt;{{詞語}}&lt;/div&gt;是什麼？
+
+    {{備註}}</code></pre>
+<p>編輯完模板後，接著按一下「背面模板」按鈕旁的「樣式」按鈕，切換到「樣式」區域。編輯前，內容大致如下： </p>
+<pre><code class="language-css">.card {
+    font-family: arial;
+    font-size: 20px;
+    text-align: center;
+    color: black;
+    background-color: white;
+}</code></pre>
+<p>在最下方加入新的樣式，讓內容變成這樣：</p>
+<pre><code class="language-css">.card {
+    font-family: arial;
+    font-size: 20px;
+    text-align: center;
+    color: black;
+    background-color: white;
+}
+
+.mystyle1 {
+    font-family: ayuthaya;
+}</code></pre>
+<p>樣式中可以隨意加入各種設定。如果還想加大字型，可以將 mystyle1 的部分改成這樣：</p>
+<pre><code class="language-css">.mystyle1 {
+    font-family: ayuthaya;
+    font-size: 30px;
+}</code></pre>
+<p>也可以將自訂字型與牌組綁在一起，這樣就不需要在電腦或行動裝置上安裝這些字型。詳情請參閱<a href="styling.html#installing-fonts">安裝字型</a>一節。</p>
+<h2 id="audio-replay-buttons">重播音訊按鈕<a class="anchor" href="#audio-replay-buttons" aria-hidden="true">#</a></h2>
+<p>如果卡片中含有音訊或文字轉語音，Anki 會顯示按鈕，讓你按一下就能重播音訊。</p>
+<p>如果不想看到這些按鈕，可以在偏好設定視窗中將按鈕隱藏。</p>
+<p>可以在卡片樣式中自訂按鈕的外觀。例如，如要讓按鈕變小並加上顏色，可以使用以下寫法：</p>
+<pre><code class="language-css">.replay-button svg {
+    width: 20px;
+    height: 20px;
+}
+.replay-button svg circle {
+    fill: blue;
+}
+.replay-button svg path {
+    stroke: white;
+    fill: green;
+}</code></pre>
+<h2 id="text-direction">文字方向<a class="anchor" href="#text-direction" aria-hidden="true">#</a></h2>
+<p>如果使用阿拉伯語或希伯來語等由右至左書寫的語言，可以在 .card 部分加入 CSS 的 <code>direction</code> 屬性，讓複習時能正確顯示：</p>
+<pre><code class="language-css">.card {
+    direction: rtl;
+}</code></pre>
+<p>這會改變整張卡片的文字方向。如果只想改變某些欄位的方向，可以用一些 HTML 包住這些欄位的引用：</p>
+<pre><code class="language-text">    &lt;div dir=&quot;rtl&quot;&gt;{{正面}}&lt;/div&gt;</code></pre>
+<div class="callout callout-note" role="note"><p>這些範例中的欄位名稱，例如「正面」、「背面」和「文字」，來自 Anki 在介面設為繁體中文時所建立的內建筆記類型。如果筆記類型是在 Anki 設為其他語言時建立的（例如在較舊的集合或共享牌組中），欄位名稱就可能不同，像是英文的 Front 和 Back。請使用你的筆記類型中顯示的欄位名稱。</p>
+</div>
+<p>如要更改編輯器中欄位的文字方向，請參閱<a href="../editing.html#customizing-fields">自訂欄位</a>一節。</p>
+<h2 id="displaying-code-snippets">顯示程式碼片段<a class="anchor" href="#displaying-code-snippets" aria-hidden="true">#</a></h2>
+<p>如果想在 Anki 卡片中加入程式碼，可以使用 HTML 標籤將文字設為程式碼格式。這需要打開 <a href="../editing.html#editing-features">HTML 編輯器</a>。</p>
+<h3 id="inline-code">行內程式碼<a class="anchor" href="#inline-code" aria-hidden="true">#</a></h3>
+<p>用 <code>&lt;code&gt;</code> 標籤包住文字：</p>
+<pre><code class="language-html">&lt;code&gt;console.log(&quot;Hello World!&quot;);&lt;/code&gt;</code></pre>
+<h3 id="code-blocks">程式碼區塊<a class="anchor" href="#code-blocks" aria-hidden="true">#</a></h3>
+<p>多行程式碼請使用 <code>&lt;pre&gt;&lt;code&gt;</code>：</p>
+<pre><code class="language-html">&lt;pre&gt;&lt;code&gt;
+function square(number) {
+  return number * number;
+};
+&lt;/code&gt;&lt;/pre&gt;</code></pre>
+<h2 id="other-html">其他 HTML<a class="anchor" href="#other-html" aria-hidden="true">#</a></h2>
+<p>模板中可以包含任意 HTML，因此網頁上使用的各種版面配置，也都可以用在卡片上。表格、清單、影像、外部網頁的連結等都支援。例如，使用表格就可以改變版面配置，讓卡片的正面和背面左右並排，而不是上下排列。</p>
+<p>完整介紹 HTML 的所有功能超出了本手冊的範圍，但如果想進一步了解，網路上有許多不錯的 HTML 入門指南。</p>
+<h2 id="browser-appearance">瀏覽器預覽樣式<a class="anchor" href="#browser-appearance" aria-hidden="true">#</a></h2>
+<p>如果卡片模板很複雜，<a href="../browsing.html#cardnote-table">卡片/筆記表格</a>中的「問題」欄和「答案」欄可能會難以閱讀。透過「瀏覽器預覽樣式」選項，可以定義只在「瀏覽」視窗中使用的自訂模板，只放入重要的欄位，也可以視需要更改欄位的順序。語法與一般卡片模板相同。 </p>
+<p>使用這個選項時，如果「問題」欄的文字在「答案」欄的開頭重複出現，Anki 只會在「問題」欄中顯示這段文字。例如，如果「問題」欄的文字是「拉達克人說」，答案是「拉達克人說拉達克語」，「答案」欄就只會顯示「拉達克語」，省略其餘的部分。</p>
+<h2 id="platform-specific-css">平台專用 CSS<a class="anchor" href="#platform-specific-css" aria-hidden="true">#</a></h2>
+<p>Anki 定義了一些特殊的 CSS 類別，透過這些類別，可以為不同的平台設定不同的樣式。以下範例說明如何依複習時使用的平台改變字型：</p>
+<pre><code class="language-css">/* Windows */
+.win .example {
+    font-family: &quot;Example1&quot;;
+}
+/* macOS */
+.mac .example {
+    font-family: &quot;Example2&quot;;
+}
+/* Linux 桌面環境 */
+.linux:not(.android) .example {
+    font-family: &quot;Example3&quot;;
+}
+/* Linux 桌面環境與 Android 裝置 */
+.linux .example {
+    font-family: &quot;Example4&quot;;
+}
+/* Android 與 iOS */
+.mobile .example {
+    font-family: &quot;Example5&quot;;
+}
+/* iOS */
+.iphone .example,
+.ipad .example {
+    font-family: &quot;Example6&quot;;
+}
+/* Android */
+.android .example {
+    font-family: &quot;Example7&quot;;
+}</code></pre>
+<p>模板中則這樣寫：</p>
+<pre><code class="language-html">&lt;div class=&quot;example&quot;&gt;{{Field}}&lt;/div&gt;</code></pre>
+<p>使用 AnkiWeb 時，也可以用 .gecko、.opera 和 .ie 等屬性選擇特定的網頁瀏覽器。完整的選項清單請參閱 <a href="http://rafael.adm.br/css_browser_selector/" rel="noopener">http://rafael.adm.br/css_browser_selector/</a>（英文）。</p>
+<h2 id="installing-fonts">安裝字型<a class="anchor" href="#installing-fonts" aria-hidden="true">#</a></h2>
+<p>可以直接將字型安裝到 Anki 中。在公司或學校的電腦上沒有安裝新字型的權限時，或是在行動裝置上使用 Anki 時，這個方法就很實用。</p>
+<p>Anki 支援最常用的字型格式，例如 TrueType（.ttf）、OpenType（.otf）、Web Open Font Format（.woff）等。</p>
+<h3 id="add-font-to-media-folder">將字型加入媒體資料夾<a class="anchor" href="#add-font-to-media-folder" aria-hidden="true">#</a></h3>
+<p>下載「Arial.ttf」等支援的字型後，需要將字型檔加入媒體資料夾。</p>
+<ol>
+<li>重新命名檔案，在開頭加上底線，變成類似「_arial.ttf」的名稱。加上底線，就能讓 Anki 知道這個檔案是模板要用的，檢查未使用的媒體檔時不該刪除。</li>
+<li>在電腦的檔案管理程式中，前往 Anki 資料夾（詳情請參閱<a href="../files.html#file-locations">使用者資料</a>），再進入設定檔的資料夾，例如「使用者 1」。</li>
+<li>在這個資料夾中，應該會看到名為 collection.media 的資料夾，請將重新命名後的檔案拖曳進去。</li>
+</ol>
+<h3 id="update-template-to-use-that-font">在模板中改用這個字型<a class="anchor" href="#update-template-to-use-that-font" aria-hidden="true">#</a></h3>
+<p>將字型加入媒體資料夾後，需要更新模板。</p>
+<ol>
+<li>按一下主視窗頂部的<strong>新增</strong>，然後用左上方的按鈕選取要更改的筆記類型。</li>
+<li>按一下<strong>卡片</strong>。</li>
+<li>在「樣式」區域的最下方（最後一個「}」字元之後）加入以下文字，並將「_arial.ttf」換成你複製到媒體資料夾中的檔案名稱：</li>
+</ol>
+<pre><code class="language-css">@font-face {
+    font-family: myfont;
+    src: url(&quot;_arial.ttf&quot;);
+}</code></pre>
+<p>只更改「arial」的部分，不要更改「myfont」的部分。</p>
+<p>接著，可以更改整張卡片的字型，也可以只更改個別欄位的字型。如要更改整張卡片的字型，只要在 .card 部分找到 font-family: 這一行，將字型改為「myfont」即可。如要只更改某些欄位的字型，請參閱上方<a href="styling.html#field-styling">欄位樣式</a>一節的說明。</p>
+<p>請確保檔名完全一致。如果檔案名稱是 arial.TTF，而你在卡片模板中寫的是 arial.ttf，就無法運作。</p>
+<h2 id="night-mode">夜間模式<a class="anchor" href="#night-mode" aria-hidden="true">#</a></h2>
+<p>可以自訂夜間模式下模板的顯示方式。夜間模式可在偏好設定視窗中啟用。</p>
+<p>如果想要較淺的灰色背景，可以使用類似以下的寫法：</p>
+<pre><code class="language-css">.card.nightMode {
+    background-color: #555;
+}</code></pre>
+<p>如果有名為「myclass」的樣式，以下寫法會在啟用夜間模式時將文字顯示為黃色：</p>
+<pre><code class="language-css">.nightMode .myclass {
+    color: yellow;
+}</code></pre>
+<h2 id="fading-and-scrolling">淡入與捲動<a class="anchor" href="#fading-and-scrolling" aria-hidden="true">#</a></h2>
+<p>Anki 預設會自動捲動到答案：先找到帶有 id=answer 的 HTML 元素，再捲動到那裡。可以將這個 id 放在其他元素上來調整捲動位置，或移除 id=answer 來關閉捲動。</p>
+<p>卡片的問題面預設會以淡入方式出現。如果想調整淡入的時間，可以在正面模板的最上方加入以下內容：</p>
+<pre><code class="language-html">&lt;script&gt;
+    qFade = 100;
+    if (typeof anki !== &quot;undefined&quot;) anki.qFade = qFade;
+&lt;/script&gt;</code></pre>
+<p>預設值為 100（毫秒）；設為 0 即可停用淡入效果。</p>
+<h2 id="javascript">Javascript<a class="anchor" href="#javascript" aria-hidden="true">#</a></h2>
+<p>由於 Anki 卡片的處理方式與網頁相同，因此可以透過卡片模板在卡片中嵌入一些 Javascript。論壇上的<a href="https://forums.ankiweb.net/t/card-templates-user-input-101-buttons-keyboard-shortcuts-etc-guide/13756" rel="noopener">這篇文章</a>（英文）是很好的參考資料。</p>
+<p>Javascript 是進階功能，可能出錯的地方很多，因此 <strong>Javascript 功能不提供任何支援或保證</strong>。我們無法協助撰寫 Javascript，也無法保證你寫的程式碼在日後的 Anki 更新中不需修改就能繼續運作。如果你沒有把握自行解決遇到的問題，請避免使用 Javascript。</p>
+<p>各個 Anki 應用程式顯示卡片的方式可能不同，因此需要在每個平台上實際測試。有些應用程式會持續開著同一個網頁，並在複習卡片時動態更新其中的部分內容，因此 Javascript 需要使用 document.getElementById() 等方法更新文件中的特定區塊，而不是使用 document.write() 等做法。</p>
+<p>window.alert 等函式可能無法使用。Anki 會將 Javascript 錯誤寫入終端機，因此需要<a href="https://docs.ankiweb.net/addons/console-output#console-output" rel="noopener">查看主控台</a>（英文）才能看到這些錯誤。如要診斷 JavaScript 的問題，可以使用 Chrome 的<a href="https://docs.ankiweb.net/addons/debugging#webviews" rel="noopener">檢查工具</a>（英文）。</p>
+
+</article>
+<div class="pager"><a class="prev" href="generation.html">← 產生卡片</a><a class="next" href="errors.html">檢查與錯誤 →</a></div>
+</main>
+<nav class="toc" aria-label="本頁內容"><div class="toc-title">本頁內容</div><ul><li class="d2"><a href="#card-styling">卡片樣式</a></li><li class="d2"><a href="#image-resizing">調整影像大小</a></li><li class="d2"><a href="#field-styling">欄位樣式</a></li><li class="d2"><a href="#audio-replay-buttons">重播音訊按鈕</a></li><li class="d2"><a href="#text-direction">文字方向</a></li><li class="d2"><a href="#displaying-code-snippets">顯示程式碼片段</a></li><li class="d3"><a href="#inline-code">行內程式碼</a></li><li class="d3"><a href="#code-blocks">程式碼區塊</a></li><li class="d2"><a href="#other-html">其他 HTML</a></li><li class="d2"><a href="#browser-appearance">瀏覽器預覽樣式</a></li><li class="d2"><a href="#platform-specific-css">平台專用 CSS</a></li><li class="d2"><a href="#installing-fonts">安裝字型</a></li><li class="d3"><a href="#add-font-to-media-folder">將字型加入媒體資料夾</a></li><li class="d3"><a href="#update-template-to-use-that-font">在模板中改用這個字型</a></li><li class="d2"><a href="#night-mode">夜間模式</a></li><li class="d2"><a href="#fading-and-scrolling">淡入與捲動</a></li><li class="d2"><a href="#javascript">Javascript</a></li></ul></nav>
+</div>
+</body>
+</html>

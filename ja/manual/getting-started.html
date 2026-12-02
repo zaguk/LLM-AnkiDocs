@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>入門 · 非公式・AI 翻訳の Anki ドキュメント</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/getting-started.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/getting-started">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/getting-started.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/getting-started.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/getting-started.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/getting-started.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/getting-started.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/getting-started.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/getting-started.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/getting-started.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/getting-started.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/getting-started.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/getting-started.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/getting-started.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/getting-started">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ja" data-root="../../" data-noresults="見つかりませんでした" data-unmark="検索した語句です。クリックするか Esc キーを押すと強調表示が消えます">
+<header class="top">
+<button class="menu" aria-label="メニュー" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="メニュー">☰</a></noscript>
+<a class="brand" href="../index.html">非公式・AI 翻訳の Anki ドキュメント</a>
+<div class="search"><input type="search" placeholder="検索" aria-label="検索" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="言語" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/getting-started.html" data-lang="en" data-same>English</option><option value="getting-started.html" data-lang="ja" data-same selected>日本語</option><option value="../../pt-BR/manual/getting-started.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/getting-started.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/getting-started.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/getting-started.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/getting-started.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/getting-started.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/getting-started.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/getting-started.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/getting-started.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/getting-started.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/getting-started.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="言語">日本語</summary><ul><li><a href="../../manual/getting-started.html" hreflang="en" lang="en">English</a></li><li><a href="getting-started.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="../../pt-BR/manual/getting-started.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/getting-started.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/getting-started.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/getting-started.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/getting-started.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/getting-started.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/getting-started.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/getting-started.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/getting-started.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/getting-started.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/getting-started.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">公式 Anki ドキュメント (英語)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="メニュー"><details class="tab" open><summary class="tab-title">パソコン版マニュアル</summary><ul><li><a href="intro.html">はじめに</a></li><li><a href="getting-started.html" aria-current="page" class="current">入門</a></li><li><a href="background.html">背景</a></li><li class="group"><details><summary>プラットフォーム別の注意事項</summary><ul><li><a href="platform/intro.html">プラットフォーム別の注意事項</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">インストールとアップグレード</a></li><li><a href="platform/windows/installation-issues.html">インストールの問題</a></li><li><a href="platform/windows/startup-issues.html">起動時の問題</a></li><li><a href="platform/windows/display-issues.html">表示の問題</a></li><li><a href="platform/windows/copy-and-paste.html">コピーと貼り付けの問題</a></li><li><a href="platform/windows/text-size.html">文字サイズ</a></li><li><a href="platform/windows/permission-problems.html">権限の問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">インストールとアップグレード</a></li><li><a href="platform/mac/display-issues.html">表示の問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">インストールとアップグレード</a></li><li><a href="platform/linux/missing-libraries.html">不足しているライブラリ</a></li><li><a href="platform/linux/display-issues.html">表示の問題</a></li><li><a href="platform/linux/blank-window.html">空白のメインウィンドウ</a></li><li><a href="platform/linux/distro-packages.html">Linux ディストリビューションのパッケージ</a></li><li><a href="platform/linux/gtk-theme.html">GTK テーマが正しくない</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">インプットメソッド</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">困ったときは</a></li><li><a href="studying.html">学習</a></li><li><a href="editing.html">追加と編集</a></li><li class="group"><details><summary>カードテンプレート</summary><ul><li><a href="templates/intro.html">カードテンプレート</a></li><li><a href="templates/fields.html">フィールドの参照</a></li><li><a href="templates/generation.html">カードの生成</a></li><li><a href="templates/styling.html">スタイルと HTML</a></li><li><a href="templates/errors.html">検査とエラー</a></li></ul></details></li><li><a href="preferences.html">環境設定</a></li><li><a href="deck-options.html">デッキオプション</a></li><li><a href="syncing.html">AnkiWeb との同期</a></li><li><a href="profiles.html">プロファイル</a></li><li><a href="browsing.html">カード管理</a></li><li><a href="filtered-decks.html">フィルターデッキ</a></li><li><a href="searching.html">検索</a></li><li class="group"><details><summary>読み込み</summary><ul><li><a href="importing/intro.html">読み込み</a></li><li><a href="importing/text-files.html">テキストファイル</a></li><li><a href="importing/packaged-decks.html">パッケージ化されたデッキ</a></li></ul></details></li><li><a href="exporting.html">書き出し</a></li><li><a href="backups.html">バックアップ</a></li><li><a href="files.html">ファイルの管理</a></li><li><a href="stats.html">統計</a></li><li><a href="media.html">メディア</a></li><li><a href="math.html">数式と記号</a></li><li><a href="leeches.html">定着しにくいカード</a></li><li><a href="addons.html">アドオン</a></li><li><a href="troubleshooting.html">トラブルシューティング</a></li><li><a href="sync-server.html">同期サーバー</a></li><li><a href="misc.html">その他</a></li><li><a href="contrib.html">貢献</a></li><li><a href="resources.html">リソース</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">はじめに</a></li><li><a href="../ankimobile/support.html">サポート</a></li><li><a href="../ankimobile/interface-language.html">表示言語</a></li><li><a href="../ankimobile/syncing.html">クラウド同期</a></li><li><a href="../ankimobile/shared-decks.html">共有デッキ</a></li><li><a href="../ankimobile/deck-list.html">デッキ一覧</a></li><li><a href="../ankimobile/study-screen.html">学習画面</a></li><li><a href="../ankimobile/study-tools.html">学習ツール</a></li><li><a href="../ankimobile/editing.html">追加と編集</a></li><li><a href="../ankimobile/preferences.html">環境設定</a></li><li><a href="../ankimobile/collection-transfer.html">コレクションの転送</a></li><li><a href="../ankimobile/tts.html">音声合成 (TTS)</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">カスタムフォント</a></li><li><a href="../ankimobile/night-mode.html">ダークモードのスタイル設定</a></li><li><a href="../ankimobile/url-schemes.html">URL スキーム</a></li><li><a href="../ankimobile/reinstalling.html">AnkiMobile を複数の端末にインストールする</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile のベータテスト</a></li><li><a href="../ankimobile/more.html">その他の機能</a></li></ul></details><details class="tab"><summary class="tab-title">よくある質問</summary><ul><li><a href="../faqs/intro.html">はじめに</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">自動バックアップの復元 (データ消失からの回復)</a></li><li class="group"><details><summary>カードとノート</summary><ul><li><a href="../faqs/linking-cards-together.html">カード同士を関連付けることはできますか？</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">カードの一部を 1 つずつ表示できますか？</a></li><li><a href="../faqs/card-template-has-a-problem.html">カードテンプレートに問題がある</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">カードが反転している/2 回表示される</a></li><li><a href="../faqs/characters-are-cut-off.html">文字の一部が欠ける</a></li><li><a href="../faqs/customizing-mathjax.html">MathJax のカスタマイズ</a></li><li><a href="../faqs/errors-when-recording.html">録音時のエラー</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">カードに余分な文字が表示される</a></li><li><a href="../faqs/multiple-choice-questions.html">多肢選択問題</a></li><li><a href="../faqs/no-cloze-found-on-card.html">カードに穴埋めがないと表示される</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">コレクションのカードの印刷</a></li><li><a href="../faqs/removing-duplicate-note-types.html">重複したノートタイプの削除</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「最初の読み込み以降にノートタイプが変更され、[ノートタイプを統合する] が無効なため、ノートを更新しませんでした。」</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">音声や画像のメディアファイルがなくなった</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">1 つのフィールドを複数のフィールドに分割する</a></li><li><a href="../faqs/text-to-speech-support.html">音声合成 (TTS) への対応</a></li><li><a href="../faqs/sticky-fields.html">新しいカードを追加すると、一部のフィールドがリセットされない</a></li></ul></details></li><li class="group"><details><summary>デッキ</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">使いたいデッキが AnkiWeb から消えた</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共有デッキの画像が表示されない/音声が再生されない</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">カードが「既定」デッキに入ってしまう</a></li><li><a href="../faqs/hiding-decks.html">デッキを非表示にする</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">ほかの人と共同でデッキを作るにはどうすればよいですか？</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">カードを別のデッキに移動するにはどうすればよいですか？</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">2 つのデッキの統合</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">JavaScript が動かない共有デッキ</a></li><li><a href="../faqs/timestamps-in-the-future.html">未来のタイムスタンプが原因で読み込み/書き出しに失敗する</a></li></ul></details></li><li class="group"><details><summary>スケジュール</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki がすべてのカードを表示してくれない</a></li><li><a href="../faqs/study-in-a-particular-order.html">カードを特定の順番で学習できますか？</a></li><li><a href="../faqs/due-times-after-a-break.html">しばらく学習を休んだあとの復習予定</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">同じカードの余分なコピーが表示される</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">「難しい」/「正解」の間隔が「正解」/「簡単」より長い</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">休暇に出かけます。スケジューラーを一時停止できますか？</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">学習ステップが飛ばされる/繰り返される</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">デッキの学習進捗のリセット</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">大きな試験の準備に Anki を使うための設定</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 のスケジューラー</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki の V3 スケジューラー</a></li><li><a href="../faqs/timezone-handling-changes.html">タイムゾーンの扱いの変更</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki はどの間隔反復アルゴリズムを使っていますか？</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS についてのよくある質問</a></li></ul></details></li><li class="group"><details><summary>同期と AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb アカウントの削除</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb にファイルサイズの上限はありますか？</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">一部のデッキだけを同期できますか？</a></li><li><a href="../faqs/email-verification.html">メールアドレスの確認</a></li><li><a href="../faqs/emails-not-being-received.html">メールが届かない</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">同期時に「ネットワークエラーが発生しました。」と表示される</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">メディアファイルの同期には時間がかかることがある</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com でメールが知らないうちに破棄される</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">複数のプロファイルの同期</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同期時の「接続がタイムアウトしました。」エラー</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">AnkiWeb やモバイル版で音声や画像が再生・表示されない</a></li></ul></details></li><li class="group"><details><summary>パソコン版 Anki</summary><ul><li><a href="../faqs/shortcut-not-working.html">ショートカットキーが効かない</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki はローカルのポートに接続できる必要がある</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki で時計が正しくないと表示される</a></li><li><a href="../faqs/changing-the-font.html">フォントの変更</a></li><li><a href="../faqs/changing-the-interface-language.html">表示言語の変更</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">ウイルス対策ソフトウェアが Anki の感染を警告する</a></li><li><a href="../faqs/running-from-python.html">Python から実行する</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina ディスプレイでスクリーンショットが大きくぼやけて表示される</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">AnkiMobile の返金の申請</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">AnkiMobile のクラッシュログの取得</a></li></ul></details></li><li class="group"><details><summary>他のアプリ</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid には専用のサポートサイトがある</a></li><li><a href="../faqs/anki-knockoffs.html">Anki の模倣アプリ</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal はここではサポート対象外</a></li><li><a href="../faqs/we-do-not-make-robots.html">ロボットは製造していません</a></li></ul></details></li><li class="group"><details><summary>その他</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 のサポート終了</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 用のアドオン</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">会社や学校で Anki を使えますか？</a></li><li><a href="../faqs/how-can-i-donate.html">寄付をするにはどうすればよいですか？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">この翻訳について</a></div></nav>
+<main>
+<article>
+<h1>入門</h1>
+
+<div class="callout callout-info" role="note"><p>このページは、Anki ドキュメントの<a href="https://docs.ankiweb.net/manual/getting-started" rel="noopener">英語の原文ページ</a>をもとに Claude が作成した非公式の AI 翻訳です (英語版 db1458ced9)。Ankitects とは関係ありません。ライセンス: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../about.html">この翻訳について・誤りの報告</a>。</p>
+</div>
+<div class="callout callout-note" role="note"><p><abbr class="en-tag" title="英語のまま記載している表示名">EN</abbr> が付いているボタンやメニューなどの名前は、英語版の表記のまま記載しています。日本語の公式の訳が確認できなかったもの (たとえば AnkiMobile の画面の文言は公開されていません) や、アプリ自体が英語で表示しているものが該当します。必要に応じて、そのあとの括弧内に訳を添えています。お使いのアプリでは、異なる言葉で表示されている場合があります。</p>
+</div>
+<h2 id="installing--upgrading">インストールとアップグレード<a class="anchor" href="#installing--upgrading" aria-hidden="true">#</a></h2>
+<p>Anki のエコシステムは、Anki、AnkiMobile、AnkiDroid、AnkiWeb で構成されており、いずれも<a href="https://apps.ankiweb.net" rel="noopener">公式ウェブサイト</a> (英語)にリンクがあります。</p>
+<p>コンピューター用の Anki のインストールとアップグレードの手順については、以下のリンクを参照してください。</p>
+<ul>
+<li><a href="platform/windows/installing.html">Windows</a></li>
+<li><a href="platform/mac/installing.html">Mac</a></li>
+<li><a href="platform/linux/installing.html">Linux</a></li>
+</ul>
+<h2 id="videos">動画<a class="anchor" href="#videos" aria-hidden="true">#</a></h2>
+<p>手早く Anki を使い始めるには、これらの入門動画をご覧ください。一部は以前の Anki のバージョンで作られたものですが、考え方は同じです。</p>
+<ul>
+<li><a href="http://www.youtube.com/watch?v=QS2G-k2hQyg&amp;yt:cc=on" rel="noopener">共有デッキと復習の基本</a> (英語)</li>
+<li><a href="https://www.youtube.com/watch?v=YkiM4DPzSVc&amp;list=PLGgmaKOIHykFoomqkBJAyGiDQ2kyiuTao&amp;yt:cc=on" rel="noopener">同期</a> (英語)</li>
+<li><a href="http://www.youtube.com/watch?v=DnbKwHEQ1mA&amp;yt:cc=on" rel="noopener">カードの順序の切り替え</a> (英語)</li>
+<li><a href="http://www.youtube.com/watch?v=F1j1Zx0mXME&amp;yt:cc=on" rel="noopener">カードのスタイル設定</a> (英語)</li>
+<li><a href="http://www.youtube.com/watch?v=5tYObQ3ocrw&amp;yt:cc=on" rel="noopener">解答の入力</a> (英語)</li>
+</ul>
+<h2 id="key-concepts">基本概念<a class="anchor" href="#key-concepts" aria-hidden="true">#</a></h2>
+<h3 id="cards">カード<a class="anchor" href="#cards" aria-hidden="true">#</a></h3>
+<p>問題と解答の組を<em>カード</em>と呼びます。表面に問題、裏面に解答が書かれた紙のフラッシュカードに似ています。ただし、Anki のカードは実物のカードのような見た目ではなく、既定では、解答を表示しても問題は表示されたままです。たとえば、基礎化学を学習している場合は、次のような問題が表示されるかもしれません。</p>
+<pre><code class="language-text">    問題: 酸素の元素記号は？</code></pre>
+<p>答えが O だと考えたら、<strong>解答を表示</strong> ボタンをクリックします。すると Anki は次のように表示します。</p>
+<pre><code class="language-text">    問題: 酸素の元素記号は？
+    解答: O</code></pre>
+<p>答えが合っていることを確認したら、解答をどれだけよく覚えていたかを Anki に伝えます。すると Anki は、次にそのカードをいつ表示するかを決めます。たとえば、3 日後にもう一度表示する、といった具合です。この場合、そのカードの間隔は 3 日になった、と言います。</p>
+<h4 id="card-states">カードの状態<a class="anchor" href="#card-states" aria-hidden="true">#</a></h4>
+<div id="types-of-cards"></div><ul>
+<li><strong>新規:</strong> ダウンロードした、または自分で作成したものの、まだ一度も学習していないカードです。</li>
+<li><strong>学習中:</strong> 最近初めて表示され、まだ学習の途中にあるカードです。</li>
+<li><strong>復習:</strong> 学習を終えたカードです。待ち時間 (間隔) が過ぎると、再び表示されます。復習カードには 2 種類あります。<ul>
+<li><strong>定着前:</strong> 定着前のカードとは、間隔が 21 日未満のカードです。</li>
+<li><strong>定着:</strong> 定着カードとは、間隔が 21 日以上のカードです。</li>
+</ul>
+</li>
+<li><strong>再学習:</strong> 復習の段階で忘れたカードです。再学習の状態に戻り、もう一度学習することになります。</li>
+</ul>
+<h3 id="decks">デッキ<a class="anchor" href="#decks" aria-hidden="true">#</a></h3>
+<p><em>デッキ</em>とは、カードのまとまりです。カードを別々のデッキに入れておけば、すべてを一度に学習するのではなく、カードコレクションの一部だけを学習できます。デッキごとに、1 日に表示する新規カードの数や、カードを再び表示するまでの待ち時間などを、異なる設定にできます。</p>
+<p>デッキの中に別のデッキを入れることができるので、デッキをツリー状に整理できます。Anki では、デッキツリー内の階層を 2 つのコロン (「::」) で表します。たとえば、「中国語::漢字」という名前のデッキは、「中国語」デッキの一部である「漢字」デッキを指します。「漢字」を選択すると漢字のカードだけが表示され、「中国語」を選択すると、漢字のカードを含むすべての中国語のカードが表示されます。</p>
+<p>デッキをツリーに配置するには、各階層の間に 2 つのコロンを入れた名前を付けるか、デッキ一覧の中でドラッグ&amp;ドロップします。別のデッキの中に配置されたデッキは「サブデッキ」、最上位のデッキは「上位デッキ」と呼ばれることがよくあります。</p>
+<p>Anki には最初から「既定」という名前のデッキがあります。何らかの理由で他のデッキから離れてしまったカードは、このデッキに入ります。既定のデッキにカードがなく、他のデッキを追加している場合、Anki は既定のデッキを非表示にします。また、このデッキの名前を変更して、他のカードに使うこともできます。</p>
+<p>デッキ一覧のデッキは、名前の文字順に並びます。そのため、デッキ名に数字が含まれていると、意外な順序になることがあります。たとえば、1 は 9 より前に来るので、「デッキ 10」は「デッキ 9」より前に表示されます。「デッキ 9」を先に表示したい場合は、名前を「デッキ 09」に変更すると、「デッキ 10」より前に表示されます。</p>
+<p>デッキは、「食べ物の動詞」や「第 1 課」のような細かいトピックではなく、カードの大まかなカテゴリーをまとめるのに使うのが最適です。詳しくは、<a href="editing.html#using-decks-appropriately">デッキの適切な使い方</a>の節を参照してください。</p>
+<p>デッキの順序がカードを学習する順序にどう影響するかについては、<a href="studying.html#display-order">表示順</a>の節を参照してください。</p>
+<h3 id="notes--fields">ノートとフィールド<a class="anchor" href="#notes--fields" aria-hidden="true">#</a></h3>
+<p>フラッシュカードを作るときは、同じ情報に関連するカードを複数作りたいことがよくあります。たとえば、フランス語を学習していて、<em>bonjour</em> という単語が「こんにちは」という意味だと覚えた場合、「bonjour」を見せて「こんにちは」を思い出させるカードと、「こんにちは」を見せて「bonjour」を思い出させるカードを作りたいと思うかもしれません。一方のカードはフランス語の単語を見て理解できるか (認識) を、もう一方のカードはその単語を自分で言えるか (産出) をテストします。</p>
+<p>紙のフラッシュカードの場合、カードごとに 1 回ずつ、同じ情報を 2 回書き出すしかありません。フラッシュカードのプログラムの中には、表面と裏面を入れ替える機能を用意して、手間を省けるようにしているものもあります。紙に比べれば改善されていますが、大きな欠点が 2 つあります。</p>
+<ul>
+<li>そのようなプログラムでは認識と産出の成績を別々に記録しないため、カードが最適なタイミングで表示されにくくなります。その結果、思った以上に忘れてしまったり、必要以上に学習したりすることになります。</li>
+<li>問題と解答を入れ替える方法は、両面にまったく同じ内容を載せたい場合にしか使えません。つまり、たとえばそれぞれのカードの裏面に追加の情報を表示することはできません。</li>
+</ul>
+<p>Anki では、カードの内容を個々の情報に分けて扱えるので、こうした問題を解決できます。どの情報をどのカードに載せたいかを Anki に伝えれば、Anki がカードを作成し、後で編集した場合にはカードを更新してくれます。</p>
+<p>フランス語の語彙を学習していて、各カードの裏面に教科書のページ番号も載せたい場合を考えます。カードを次のような見た目にしたいとします。</p>
+<pre><code class="language-text">    問題: Bonjour
+    解答: こんにちは
+       12 ページ</code></pre>
+<p>また、次のようなカードもほしいとします。</p>
+<pre><code class="language-text">    問題: こんにちは
+    解答: Bonjour
+       12 ページ</code></pre>
+<p>どちらのカードにも、同じ 3 つの情報が載っています。フランス語の単語、日本語の意味、ページ番号です。これらをまとめると、次のようになります。</p>
+<pre><code class="language-text">    フランス語: Bonjour
+    日本語: こんにちは
+    ページ: 12</code></pre>
+<p>Anki では、このような関連する情報のまとまりを<em>ノート</em>と呼び、個々の情報は<em>フィールド</em>に入れます。この例では、ノートに「フランス語」「日本語」「ページ」の 3 つのフィールドがあります。</p>
+<p>フィールドを追加・編集するには、ノートの追加中や編集中に <strong>フィールド...</strong> ボタンをクリックします。フィールドについて詳しくは、<a href="editing.html#customizing-fields">フィールドのカスタマイズ</a>の節を参照してください。</p>
+<h3 id="card-types">カードタイプ<a class="anchor" href="#card-types" aria-hidden="true">#</a></h3>
+<p>Anki がノートからカードを作るには、各カードの表面と裏面にどのフィールドを表示するかを決めた設計図が必要です。この設計図を<em>カードタイプ</em>と呼びます。ノートの種類ごとに 1 つ以上のカードタイプを持たせることができ、ノートを追加すると、Anki はカードタイプごとに 1 枚ずつカードを作成します。</p>
+<p>どのカードタイプにも、問題用と解答用の 2 つの<em>テンプレート</em>があります。先ほどのフランス語の例では、認識用のカードの裏面を次のような見た目にしたいのでした。</p>
+<pre><code class="language-text">    問題: Bonjour
+    解答: こんにちは
+       12 ページ</code></pre>
+<p>そのためには、解答のテンプレートを次のように設定します。</p>
+<pre><code class="language-text">    問題: {{フランス語}}
+    解答: {{日本語}}&lt;br&gt;
+       {{ページ}} ページ</code></pre>
+<p>カードテンプレートでは、<code>{{フランス語}}</code> や <code>{{日本語}}</code> のように、フィールド名を二重の波かっこで囲みます。Anki はこれを、フィールドに入っている実際のテキストに置き換えます。これを<a href="templates/fields.html">「フィールドの参照」</a>と呼びます。二重の波かっこで囲まれていないテキストは、どのカードにも同じように表示されます。たとえば、「ページ」という文字はテンプレートがすべてのカードに自動的に追加するので、ノートごとに入力する必要はありません。<code>&lt;br /&gt;</code> タグは、次の行に移るよう Anki に指示する特別なコードです。詳しくは、<a href="templates/intro.html">テンプレート</a>の節を参照してください。</p>
+<p>産出用のカードテンプレートも、同じように機能します。</p>
+<pre><code class="language-text">    問題: {{日本語}}
+    解答: {{フランス語}}&lt;br&gt;
+       {{ページ}} ページ</code></pre>
+<p>カードタイプを作成すると、新しいノートを追加するたびに、そのカードタイプに基づいてカードが作成されます。カードタイプを使えば、カードの書式を簡単に統一でき、情報を追加する手間を大幅に減らせます。また、関連するカードが近すぎるタイミングで表示されないよう Anki が調整できるほか、入力ミスや事実の誤りを 1 回直すだけで、関連するすべてのカードをまとめて更新できます。</p>
+<p>カードタイプを追加・編集するには、ノートの追加中や編集中に <strong>カード...</strong> ボタンをクリックします。カードタイプについて詳しくは、<a href="templates/intro.html">カードテンプレート</a>の節を参照してください。</p>
+<h3 id="note-types">ノートタイプ<a class="anchor" href="#note-types" aria-hidden="true">#</a></h3>
+<p>Anki では、学習する内容に応じて異なる種類のノートを作成できます。ノートの種類ごとに、独自のフィールドとカードタイプがあります。学習している大まかなトピックごとに、別々のノートタイプを作成するとよいでしょう。先ほどのフランス語の例であれば、「フランス語」というノートタイプを作成できます。首都を覚えたい場合は、「国」や「首都」などのフィールドを持つノートタイプも作成できます。</p>
+<p>Anki には、標準のノートタイプがいくつか付属しています。初めてのユーザーが Anki を使いやすいように用意されたものですが、長い目で見れば、学習する内容に合わせて独自のノートタイプを作成することをお勧めします。標準のノートタイプは次のとおりです。</p>
+<ul>
+<li><strong>基本</strong><br>
+「表面」と「裏面」のフィールドがあり、カードを 1 枚作成します。「表面」に入力したテキストはカードの表面に、「裏面」に入力したテキストはカードの裏面に表示されます。</li>
+<li><strong>基本 (表面と裏面を反転したカードも作成)</strong><br>
+「基本」と同様ですが、入力したテキストから、表面→裏面と裏面→表面の 2 枚のカードを作成します。</li>
+<li><strong>基本 (任意で反転カードを作成)</strong><br>
+「基本」と同様ですが、「反転カードを追加」という 3 つ目のフィールドがあります。このフィールドに何かテキストを入力すると、反転したカード (裏面→表面) も作成されます。詳しくは、<a href="templates/intro.html">カードテンプレート</a>の節を参照してください。</li>
+<li><strong>基本 (解答を入力)</strong><br>
+「基本」とほぼ同じですが、表面に解答を入力するためのテキストボックスが追加されています。裏面を表示すると、Anki は入力した内容と実際の解答との違いを表示します。詳しくは、<a href="templates/fields.html#checking-your-answer">解答の確認</a>の節を参照してください。</li>
+<li><strong>穴埋め問題</strong><br>
+テキストを選択して穴埋めに変えられるノートタイプです (例: 「人類が月面に着陸したのは […​] 年」→「人類が月面に着陸したのは 1969 年」)。詳しくは、<a href="editing.html#cloze-deletion">穴埋め</a>の節を参照してください。</li>
+<li><strong>画像穴埋め</strong><br>
+穴埋め問題のノートタイプに似ていますが、テキストの代わりに画像を使います。解剖学や地理など、画像が中心となる内容を学習するときに特に便利です。詳しくは、マニュアルの<a href="editing.html#image-occlusion">画像穴埋め</a>の節を参照してください。</li>
+</ul>
+<p>独自のノートタイプを追加したり、既存のノートタイプを変更したりするには、Anki のメインウィンドウで <strong>ツール &gt; ノートタイプを管理</strong> を使います。</p>
+<p>ノートとノートタイプは、個々のデッキに限定されるものではなく、コレクション全体で共通です。つまり、1 つのデッキで異なるノートタイプを使ったり、同じノートから作成されたカードを別々のデッキに入れたりできます。「追加」ウィンドウでノートを追加するときは、使うノートタイプとデッキを、互いに関係なく自由に選べます。作成した後で<a href="browsing.html#notes">ノートのノートタイプを変更する</a>こともできます。</p>
+<h3 id="collection">コレクション<a class="anchor" href="#collection" aria-hidden="true">#</a></h3>
+<p><em>コレクション</em>とは、Anki に保存されているすべての内容のことです。カード、ノート、デッキ、ノートタイプ、デッキオプションなどが含まれます。</p>
+<h2 id="shared-decks">共有デッキ<a class="anchor" href="#shared-decks" aria-hidden="true">#</a></h2>
+<p><a href="http://www.youtube.com/watch?v=QS2G-k2hQyg&amp;yt:cc=on" rel="noopener">共有デッキと復習の基本</a> (英語)についての動画を YouTube で見られます。</p>
+<p>Anki を始める最も簡単な方法は、他の人が共有しているカードのデッキをダウンロードすることです。</p>
+<ol>
+<li>デッキ一覧の下部にある <strong>共有デッキを入手</strong> ボタンをクリックします。</li>
+<li>興味のあるデッキが見つかったら、<strong>Download</strong> <abbr class="en-tag" title="英語のまま記載している表示名">EN</abbr> (ダウンロード) ボタンをクリックして、デッキパッケージをダウンロードします。</li>
+<li>ダウンロードしたパッケージをダブルクリックして Anki に読み込むか、<strong>ファイル &gt; 読み込む</strong> を使います。</li>
+</ol>
+<p>注意: 現在、共有デッキを AnkiWeb アカウントに直接追加することはできません。まずパソコン版、AnkiMobile、AnkiDroid のいずれかに読み込んでから、<a href="syncing.html">同期</a>して AnkiWeb にアップロードする必要があります。</p>
+<p>複雑な科目を学ぶには、自分でデッキを作成するのが最も効果的です。語学や科学のような科目は、事実を暗記するだけでは理解できません。効果的に学ぶには、説明や文脈が必要です。さらに、自分で情報を入力すると、何が要点なのかを自分で判断することになるので、理解が深まります。</p>
+<p>語学を学習している場合、単語とその訳の長いリストをダウンロードしたくなるかもしれません。しかし、科学の数式を暗記しても天体物理学が身につかないのと同じように、それだけでは言語は身につきません。きちんと学ぶには、教科書や先生、あるいは実際に使われている文章に触れることが必要になるでしょう。</p>
+<pre><code class="language-text">    理解していないことを学習してはいけない。
+    --SuperMemo</code></pre>
+<p>ほとんどの共有デッキは、教科書、授業、テレビなど、Anki 以外で内容を学んでいる人によって作られています。そうした人たちは、学んだことの中から興味深い点を選んで Anki に入力します。すでに内容を理解しているので、カードに背景情報や説明をわざわざ加えないこともあります。そのため、他の人がダウンロードして使うと、背景情報や説明がないので、とても難しく感じることがあります。</p>
+<p>とはいえ、共有デッキが役に立たないわけではありません。教科書 ABC で学習していて、誰かが ABC の内容をまとめたデッキを共有していれば、時間を大いに節約できます。また、首都の名前や国旗のように、基本的に事実の一覧である単純な科目なら、外部の教材はおそらく必要ありません。しかし、複雑な科目では、共有デッキは外部の教材の<em>代わり</em>としてではなく、<em>補助</em>として使うべきです。</p>
+
+</article>
+<div class="pager"><a class="prev" href="intro.html">← はじめに</a><a class="next" href="background.html">背景 →</a></div>
+</main>
+<nav class="toc" aria-label="このページの内容"><div class="toc-title">このページの内容</div><ul><li class="d2"><a href="#installing--upgrading">インストールとアップグレード</a></li><li class="d2"><a href="#videos">動画</a></li><li class="d2"><a href="#key-concepts">基本概念</a></li><li class="d3"><a href="#cards">カード</a></li><li class="d3"><a href="#decks">デッキ</a></li><li class="d3"><a href="#notes--fields">ノートとフィールド</a></li><li class="d3"><a href="#card-types">カードタイプ</a></li><li class="d3"><a href="#note-types">ノートタイプ</a></li><li class="d3"><a href="#collection">コレクション</a></li><li class="d2"><a href="#shared-decks">共有デッキ</a></li></ul></nav>
+</div>
+</body>
+</html>

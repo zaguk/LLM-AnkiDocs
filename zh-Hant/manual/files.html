@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>管理檔案與集合 · 非官方 AI 翻譯版 Anki 說明文件</title>
+<meta name="description" content="管理檔案">
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/files.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/files">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/files.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/files.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/files.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/files.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/files.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/files.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/files.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/files.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/files.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/files.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/files.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/files.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/files">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="zh-Hant" data-root="../../" data-noresults="沒有結果" data-unmark="搜尋的字詞。點選其中一個或按 Esc 鍵可清除醒目提示">
+<header class="top">
+<button class="menu" aria-label="選單" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="選單">☰</a></noscript>
+<a class="brand" href="../index.html">非官方 AI 翻譯版 Anki 說明文件</a>
+<div class="search"><input type="search" placeholder="搜尋" aria-label="搜尋" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="語言" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/files.html" data-lang="en" data-same>English</option><option value="../../ja/manual/files.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/files.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/files.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/files.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/files.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/files.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/files.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/files.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/files.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/files.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/files.html" data-lang="pl" data-same>Polski</option><option value="files.html" data-lang="zh-Hant" data-same selected>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="語言">繁體中文</summary><ul><li><a href="../../manual/files.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/files.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/files.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/files.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/files.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/files.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/files.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/files.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/files.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/files.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/files.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/files.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="files.html" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Anki 官方文件（英文）</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="選單"><details class="tab" open><summary class="tab-title">電腦版使用手冊</summary><ul><li><a href="intro.html">簡介</a></li><li><a href="getting-started.html">入門指南</a></li><li><a href="background.html">背景知識</a></li><li class="group"><details><summary>各平台說明</summary><ul><li><a href="platform/intro.html">各平台說明</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">安裝與升級</a></li><li><a href="platform/windows/installation-issues.html">安裝問題</a></li><li><a href="platform/windows/startup-issues.html">啟動問題</a></li><li><a href="platform/windows/display-issues.html">顯示問題</a></li><li><a href="platform/windows/copy-and-paste.html">複製與貼上問題</a></li><li><a href="platform/windows/text-size.html">文字大小</a></li><li><a href="platform/windows/permission-problems.html">權限問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">安裝與升級</a></li><li><a href="platform/mac/display-issues.html">顯示問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">安裝與升級</a></li><li><a href="platform/linux/missing-libraries.html">缺少程式庫</a></li><li><a href="platform/linux/display-issues.html">顯示問題</a></li><li><a href="platform/linux/blank-window.html">主視窗空白</a></li><li><a href="platform/linux/distro-packages.html">Linux 發行版套件</a></li><li><a href="platform/linux/gtk-theme.html">GTK 佈景主題不正確</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">輸入法</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">取得協助</a></li><li><a href="studying.html">學習</a></li><li><a href="editing.html">新增/編輯</a></li><li class="group"><details><summary>卡片模板</summary><ul><li><a href="templates/intro.html">卡片模板</a></li><li><a href="templates/fields.html">欄位取代</a></li><li><a href="templates/generation.html">產生卡片</a></li><li><a href="templates/styling.html">樣式與 HTML</a></li><li><a href="templates/errors.html">檢查與錯誤</a></li></ul></details></li><li><a href="preferences.html">偏好設定</a></li><li><a href="deck-options.html">牌組選項</a></li><li><a href="syncing.html">與 AnkiWeb 同步</a></li><li><a href="profiles.html">設定檔</a></li><li><a href="browsing.html">瀏覽</a></li><li><a href="filtered-decks.html">篩選牌組</a></li><li><a href="searching.html">搜尋</a></li><li class="group"><details><summary>匯入</summary><ul><li><a href="importing/intro.html">匯入</a></li><li><a href="importing/text-files.html">文字檔</a></li><li><a href="importing/packaged-decks.html">封裝牌組</a></li></ul></details></li><li><a href="exporting.html">匯出</a></li><li><a href="backups.html">備份</a></li><li><a href="files.html" aria-current="page" class="current">管理檔案</a></li><li><a href="stats.html">統計資料</a></li><li><a href="media.html">媒體</a></li><li><a href="math.html">數學與符號</a></li><li><a href="leeches.html">低效卡</a></li><li><a href="addons.html">附加元件</a></li><li><a href="troubleshooting.html">疑難排解</a></li><li><a href="sync-server.html">同步伺服器</a></li><li><a href="misc.html">其他</a></li><li><a href="contrib.html">參與貢獻</a></li><li><a href="resources.html">資源</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">簡介</a></li><li><a href="../ankimobile/support.html">技術支援</a></li><li><a href="../ankimobile/interface-language.html">使用者介面語言</a></li><li><a href="../ankimobile/syncing.html">雲端同步</a></li><li><a href="../ankimobile/shared-decks.html">共享牌組</a></li><li><a href="../ankimobile/deck-list.html">牌組清單</a></li><li><a href="../ankimobile/study-screen.html">學習畫面</a></li><li><a href="../ankimobile/study-tools.html">學習工具</a></li><li><a href="../ankimobile/editing.html">新增與編輯</a></li><li><a href="../ankimobile/preferences.html">偏好設定</a></li><li><a href="../ankimobile/collection-transfer.html">集合傳輸</a></li><li><a href="../ankimobile/tts.html">文字轉語音</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">自訂字型</a></li><li><a href="../ankimobile/night-mode.html">夜間模式樣式</a></li><li><a href="../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../ankimobile/reinstalling.html">在多部裝置上安裝 AnkiMobile</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile Beta 測試</a></li><li><a href="../ankimobile/more.html">更多功能</a></li></ul></details><details class="tab"><summary class="tab-title">常見問題</summary><ul><li><a href="../faqs/intro.html">簡介</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">回復自動備份（救回遺失的資料）</a></li><li class="group"><details><summary>卡片與筆記</summary><ul><li><a href="../faqs/linking-cards-together.html">可以把卡片連結在一起嗎？</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">可以逐一顯示卡片的各個部分嗎？</a></li><li><a href="../faqs/card-template-has-a-problem.html">卡片模板有問題</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">卡片正反顛倒／出現兩次</a></li><li><a href="../faqs/characters-are-cut-off.html">字元顯示不完整</a></li><li><a href="../faqs/customizing-mathjax.html">自訂 MathJax</a></li><li><a href="../faqs/errors-when-recording.html">錄音時發生錯誤</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">卡片上出現多餘的字元</a></li><li><a href="../faqs/multiple-choice-questions.html">選擇題</a></li><li><a href="../faqs/no-cloze-found-on-card.html">卡片上找不到克漏字</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">列印集合中的卡片</a></li><li><a href="../faqs/removing-duplicate-note-types.html">移除重複的筆記類型</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「由於首次匯入筆記後修改過筆記類型，且未啟用『合併筆記類型』，因此筆記未被更新」</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">音訊/影像媒體檔不見了！</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">將一個欄位拆分成多個欄位</a></li><li><a href="../faqs/text-to-speech-support.html">文字轉語音支援</a></li><li><a href="../faqs/sticky-fields.html">新增卡片時，有些欄位沒有清空！</a></li></ul></details></li><li class="group"><details><summary>牌組</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">我想要的牌組從 AnkiWeb 上消失了</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共享牌組沒有顯示影像或播放音訊</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">卡片被放進「預設」牌組</a></li><li><a href="../faqs/hiding-decks.html">隱藏牌組</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">如何與他人合作製作牌組？</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">如何在牌組之間移動卡片？</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">合併/整合兩個牌組</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Javascript 無法正常運作的共享牌組</a></li><li><a href="../faqs/timestamps-in-the-future.html">匯入/匯出因未來的時間戳記而失敗</a></li></ul></details></li><li class="group"><details><summary>排程</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki 沒有顯示我所有的卡片！</a></li><li><a href="../faqs/study-in-a-particular-order.html">可以依照特定順序學習卡片嗎？</a></li><li><a href="../faqs/due-times-after-a-break.html">中斷學習後的到期時間</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">同一張卡片出現了多餘的副本</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">「困難」/「良好」的間隔比「良好」/「簡單」更長</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">我要去度假了，可以暫停排程器嗎？</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">學習階段被略過或重複</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">重置牌組的學習進度</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">使用 Anki 準備大型考試的設定</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 排程器</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki V3 排程器</a></li><li><a href="../faqs/timezone-handling-changes.html">時區處理方式的變更</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki 使用哪種間隔重複演算法？</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS 常見問題</a></li></ul></details></li><li class="group"><details><summary>同步與 AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb 帳號刪除</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb 對檔案大小有上限嗎？</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">可以只同步部分牌組嗎？</a></li><li><a href="../faqs/email-verification.html">電子郵件驗證</a></li><li><a href="../faqs/emails-not-being-received.html">收不到電子郵件</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">同步時出現「發生網路錯誤。」</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">媒體檔可能需要一段時間才能同步完成</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com 會悄悄丟棄電子郵件</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">同步多個設定檔</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同步時出現「連線逾時。」錯誤</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">音訊/影像無法在 AnkiWeb 或行動版應用程式上顯示</a></li></ul></details></li><li class="group"><details><summary>Anki 電腦版</summary><ul><li><a href="../faqs/shortcut-not-working.html">快速鍵沒有作用</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki 必須能連線到本機連接埠</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki 顯示我的時鐘有誤</a></li><li><a href="../faqs/changing-the-font.html">更改字型</a></li><li><a href="../faqs/changing-the-interface-language.html">更改介面語言</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">防毒軟體說 Anki 感染了病毒！</a></li><li><a href="../faqs/running-from-python.html">從 Python 執行 Anki</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina 顯示器上的螢幕截圖又大又模糊</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">申請 AnkiMobile 退款</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">取得 AnkiMobile 的當機記錄</a></li></ul></details></li><li class="group"><details><summary>其他應用程式</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid 有獨立的支援網站</a></li><li><a href="../faqs/anki-knockoffs.html">Anki 仿冒應用程式</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">這裡不提供 AnkiUniversal 的支援</a></li><li><a href="../faqs/we-do-not-make-robots.html">我們不製造機器人</a></li></ul></details></li><li class="group"><details><summary>其他問題</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 已停止支援</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 附加元件</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">可以在公司或學校中使用 Anki 嗎？</a></li><li><a href="../faqs/how-can-i-donate.html">如何捐款？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">關於本站翻譯</a></div></nav>
+<main>
+<article>
+<h1>管理檔案與集合</h1>
+<p class="lead">管理檔案</p>
+<div class="callout callout-info" role="note"><p>本頁是非官方的 AI 翻譯，由 Claude 根據 Anki 說明文件的<a href="https://docs.ankiweb.net/manual/files" rel="noopener">英文原始頁面</a>（英文版本 db1458ced9）製作而成，與 Ankitects 沒有隸屬關係。授權條款：<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../about.html">關於本站翻譯及錯誤回報</a>。</p>
+</div>
+<div class="callout callout-note" role="note"><p>標有 <abbr class="en-tag" title="保留英文的介面名稱">EN</abbr> 的介面文字沿用英文版顯示的原文，因為無法確認這些文字的官方繁體中文翻譯（例如 AnkiMobile 本身的介面文字並未公開），或是應用程式本身就以英文顯示這些文字。有助於理解時，後面的括號內會附上翻譯。實際應用程式中的用詞可能有所不同。</p>
+</div>
+<h2 id="checking-your-collection">檢查集合<a class="anchor" href="#checking-your-collection" aria-hidden="true">#</a></h2>
+<p>建議偶爾檢查一下集合檔案有沒有問題，方法是使用選單項目「工具 &gt; 檢查資料庫」。檢查資料庫會確認檔案沒有損毀、重建部分內部結構，並將檔案最佳化。</p>
+<p>檢查資料庫時，標籤清單也會一併重建。刪除個別牌組或卡片時，Anki 不會隨之更新已使用標籤的清單，因為這樣做效率不佳。如果想從清單中清除不再使用的舊標籤，檢查資料庫是其中一種方法。</p>
+<div class="callout callout-note" role="note"><p>清除未使用的標籤後，這項變更不會隨著集合的其他內容同步到其他裝置，因此每部裝置都需要分別執行<em>檢查資料庫</em>。</p>
+</div>
+<p>請注意，Anki 每 2 週會自動將集合最佳化一次。最佳化能確保集合維持良好的效能，但自動進行時不會檢查錯誤，也不會重建標籤清單。</p>
+<span id="file-locations"></span><h2 id="user-data">使用者資料<a class="anchor" href="#user-data" aria-hidden="true">#</a></h2>
+<p>在 <strong>Windows</strong> 上，最新版本的 Anki 會將集合檔案存放在 AppData 資料夾中。只要打開檔案總管，在網址列中輸入 <code>%APPDATA%\Anki2</code>，就能進入這個資料夾。舊版 Anki 則將檔案存放在 <code>Documents</code>（文件）資料夾裡的 <code>Anki</code> 資料夾中。</p>
+<p>在 <strong>Mac</strong> 電腦上，近期版本的 Anki 會將所有使用者資料存放在 <code>~/Library/Application Support/Anki2</code> 資料夾中。<code>~</code> 代表你的個人專屬資料夾。如要打開 Anki 資料夾：</p>
+<ol>
+<li>打開 Finder，從選單列選擇 <strong>前往 → 前往檔案夾</strong>，或按下 <kbd>Shift</kbd>+<kbd>Command</kbd>+<kbd>G</kbd>。</li>
+<li>貼上 <code>~/Library/Application Support/Anki2</code>，然後按下 <kbd>Return</kbd>。</li>
+<li>打開以 Anki 設定檔命名的資料夾。例如，設定檔 <code>使用者 1</code> 的媒體檔位於 <code>Anki2/使用者 1/collection.media</code>。</li>
+</ol>
+<p>雖然「資源庫」資料夾預設為隱藏，這個方法仍然可行。你也可以在 Finder 的<strong>前往</strong>選單中按住 <kbd>Option</kbd>，選擇<strong>資源庫</strong>，然後打開 <strong>Application Support → Anki2</strong>。如果你使用的是舊版 Anki，Anki 檔案會在 <code>Documents/Anki</code> 資料夾中。</p>
+<p>在 <strong>Linux</strong> 上，近期版本的 Anki 會將使用者資料存放在 <code>~/.local/share/Anki2</code>；如果你設定了自訂的資料路徑，則會存放在 <code>$XDG_DATA_HOME/Anki2</code>。如果你使用的是第三方建置的 <strong>Flatpak</strong> 版本，檔案會在 <code>~/.var/app/net.ankiweb.Anki/data/Anki2/</code>。舊版 Anki 則將檔案存放在 <code>~/Documents/Anki</code> 或 <code>~/Anki</code>。</p>
+<p>程式本身和各設定檔的偏好設定，都存放在 Anki 資料夾中名為 <code>prefs.db</code> 的檔案裡。</p>
+<p>此外，每個設定檔都有各自的資料夾，其中包含：</p>
+<ul>
+<li>筆記、牌組、卡片等內容，存放在名為 <code>collection.anki2</code> 的檔案中</li>
+<li>音訊與影像，存放在 <code>collection.media</code> 資料夾中</li>
+<li>備份資料夾</li>
+<li>一些系統檔案</li>
+</ul>
+<p>絕對不要在 Anki 尚未關閉時複製或移動集合，否則可能導致集合損毀。也請不要移動或修改資料夾中的其他檔案。</p>
+<h2 id="program-files">程式檔案<a class="anchor" href="#program-files" aria-hidden="true">#</a></h2>
+<p>Anki 預設安裝在以下位置：</p>
+<ul>
+<li>Windows：<code>%LOCALAPPDATA%\Programs\Anki</code></li>
+<li>macOS：<code>/Applications/Anki.app</code></li>
+<li>Linux：<code>/usr/local/share/anki</code></li>
+</ul>
+<p>安裝或更新 25.07 至 25.09.4 版的 Anki 時，程式會下載支援檔案，並放在以下位置：</p>
+<ul>
+<li>Windows：<code>%LOCALAPPDATA%\AnkiProgramFiles</code></li>
+<li>macOS：<code>~/Library/Application Support/AnkiProgramFiles</code></li>
+<li>Linux：<code>~/.local/share/AnkiProgramFiles</code></li>
+</ul>
+<p>刪除這個資料夾後，啟動器會像全新安裝時一樣運作。</p>
+<p>除了啟動器以外，執行 Anki 所需的所有檔案都在 <code>AnkiProgramFiles</code> 中。你可以將這個資料夾複製到其他資料夾或其他系統，然後打開 <code>AnkiProgramFiles/.venv/bin/anki</code>（在 Windows 上則是 <code>AnkiProgramFiles\.venv\scripts\anki</code>），從新位置啟動 Anki。如果放在新電腦的標準位置，只要複製時保留了檔案的修改時間，啟動器也能重複使用這些現有的檔案。</p>
+<p>詳情請參閱下方「從隨身碟執行」一節。</p>
+<h2 id="startup-options">啟動選項<a class="anchor" href="#startup-options" aria-hidden="true">#</a></h2>
+<p>如果你在一部電腦上把資料改壞了，而另一部電腦上還有完好的副本，可能會想在不同步的情況下啟動 Anki，以便直接使用單向同步，而不必先下載改壞的資料。同樣地，如果 Anki 出現問題，你可能需要暫時停用附加元件，看看是不是某個附加元件造成了問題；協助你的人也可能會請你這麼做。如要同時做到這兩件事，可以在啟動時按住 <kbd>Shift</kbd> 鍵，以安全模式打開 Anki。請一直按住 <kbd>Shift</kbd>，直到螢幕上出現 Anki 已在安全模式下啟動的訊息為止。如果你使用的是 Linux，而這個方法無效，請執行「anki --safemode」。</p>
+<p>啟動時可以指定自訂的資料夾位置。這是進階功能，主要用於可攜式安裝；在大多數情況下，建議使用預設位置。</p>
+<p>指定其他資料夾的語法如下：</p>
+<pre><code class="language-text">    anki -b /path/to/anki/folder</code></pre>
+<ul>
+<li>如果你有多個設定檔，可以加上 -p &lt;name&gt; 來載入指定的設定檔。</li>
+<li>如果加上 -p some-fake-name，Anki 啟動時會顯示設定檔畫面。如果沒有指定設定檔，則會載入上次使用的設定檔。</li>
+<li>如要變更介面語言，請使用 -l &lt;iso 639-1 language code&gt;（ISO 639-1 語言代碼），例如日語為「-l ja」。</li>
+</ul>
+<p>如果你希望一律使用自訂的資料夾位置，可以修改 Anki 的捷徑。Windows 使用者請在捷徑上按一下右鍵，選擇「內容」，切換到「捷徑」索引標籤，然後在程式路徑後面加上「-b \path\to\data\folder」，修改後的內容應該類似這樣：</p>
+<pre><code class="language-text">    &quot;C:\Program Files\Anki\anki.exe&quot; -b &quot;C:\AnkiDataFolder&quot;</code></pre>
+<p>你也可以用同樣的方法搭配 -l 選項，輕鬆以不同語言使用 Anki。</p>
+<p>在 Windows 上，請使用反斜線（\），而不是斜線（/）。</p>
+<p>在 Mac 上，沒有簡單的方法可以改變按一下 Anki 圖示時的行為，但可以從終端機以自訂的基礎資料夾啟動 Anki：</p>
+<pre><code class="language-text">    open /Applications/Anki.app --args -b ~/myankifolder</code></pre>
+<p>你也可以改為設定環境變數「ANKI_BASE」。在 Windows 上，可以用以下指令設定：</p>
+<pre><code class="language-text">    set &quot;ANKI_BASE=C:/path/to/AnkiDataFolder&quot;</code></pre>
+<p>在 Linux 和 macOS 上，可以使用：</p>
+<pre><code class="language-text">    export ANKI_BASE=&quot;/path/to/AnkiDataFolder&quot;</code></pre>
+<h2 id="dropbox-and-file-syncing">DropBox 與檔案同步<a class="anchor" href="#dropbox-and-file-syncing" aria-hidden="true">#</a></h2>
+<p>不建議讓第三方同步服務直接同步 Anki 資料夾，因為在檔案使用期間同步，可能會導致資料庫損毀。</p>
+<p>如果只想同步媒體檔，可以將外部資料夾連結到 DropBox 等服務中。詳情請參閱 DropboxWiki：同步 Dropbox 以外的資料夾（archive.org）。</p>
+<p>如果也想讓集合保持同步，強烈建議撰寫一個指令碼：先將檔案從同步資料夾複製到本機資料夾，再啟動 Anki，並在 Anki 關閉後將檔案複製回去。這樣就能確保檔案絕不會在開啟期間被同步。</p>
+<h2 id="network-filesystems">網路檔案系統<a class="anchor" href="#network-filesystems" aria-hidden="true">#</a></h2>
+<p>強烈建議讓 Anki 將檔案存放在本機硬碟上，因為網路檔案系統可能導致資料庫損毀。如果只能使用網路檔案系統，建議定期使用「工具 &gt; 檢查資料庫」來偵測損毀。</p>
+<h2 id="running-from-a-flash-drive">從隨身碟執行<a class="anchor" href="#running-from-a-flash-drive" aria-hidden="true">#</a></h2>
+<p>在 Windows 上，可以將 Anki 安裝在 USB 隨身碟上，當作可攜式應用程式執行。以下範例假設隨身碟是 E 磁碟機，請視需要調整。</p>
+<ul>
+<li>將 %LOCALAPPDATA%\Programs\Anki 資料夾複製到隨身碟，讓隨身碟上有 E:\Anki 這樣的資料夾。</li>
+<li><p>建立名為 E:\anki.bat 的文字檔，內容如下：</p>
+<p>E:\anki\anki.exe -b E:\ankidata</p>
+</li>
+</ul>
+<p>如果不想讓黑色的「命令提示字元」視窗一直開著，可以改用：</p>
+<pre><code class="language-text">    start /b E:\anki\anki.exe -b E:\ankidata</code></pre>
+<ul>
+<li>按兩下 anki.bat，應該就會啟動 Anki，並使用存放在 E:\ankidata 中的使用者資料。</li>
+</ul>
+<p>必須使用包含磁碟機代號的完整路徑；如果改用 <code>\anki\anki.exe</code>，同步就會無法運作。</p>
+<p>警告：所有裝置上的磁碟機代號都必須相同。例如，如果是以 E 磁碟機設定，當隨身碟被指派為 D 磁碟機時就無法運作。</p>
+<p>警告：如果隨身碟格式化為 FAT32，與 AnkiWeb 同步媒體檔時可能會無法正常運作。請將隨身碟格式化為 NTFS，以確保媒體檔能正確同步。</p>
+<h3 id="anki-launcher">Anki 啟動器<a class="anchor" href="#anki-launcher" aria-hidden="true">#</a></h3>
+<p>以下說明適用於 Anki 25.07 至 25.09.4 版：</p>
+<ol>
+<li>下載最新的 Anki 啟動器，並安裝在自訂位置 <code>E:\Anki\Launcher</code>，而不是 <code>E:\Anki\Launcher\Anki</code>。</li>
+<li>啟動器出現後，先不要安裝，直接將啟動器關閉。</li>
+<li>將以下內容寫入檔案 <code>E:\Anki\Anki.bat</code>：</li>
+</ol>
+<pre><code class="language-bat">@echo off
+echo Starting Anki...
+set USB_ROOT=%~dp0
+set ANKI_LAUNCHER_VENV_ROOT=%USB_ROOT%\AnkiProgramFiles
+set ANKI_LAUNCHER=%USB_ROOT%\Launcher\anki
+set ANKI_BASE=%USB_ROOT%\AnkiData
+start /b %ANKI_LAUNCHER%</code></pre>
+<ol start="4">
+<li>按兩下剛才建立的 .bat 檔，然後照常安裝 Anki。</li>
+<li>現在，在其他電腦上也可以按兩下這個 .bat 檔來執行 Anki。</li>
+</ol>
+<p>「工具 &gt; Upgrade/Downgrade」<abbr class="en-tag" title="保留英文的介面名稱">EN</abbr>（升級/降級）仍可繼續使用，但前提是電腦能連上網際網路。</p>
+<h2 id="backups">備份<a class="anchor" href="#backups" aria-hidden="true">#</a></h2>
+<p>請參閱<a href="backups.html">備份</a>一節。</p>
+<h2 id="inaccessible-harddisk">無法存取硬碟<a class="anchor" href="#inaccessible-harddisk" aria-hidden="true">#</a></h2>
+<p>如果 Anki 無法寫入 <a href="files.html#user-data">Anki 資料夾</a>中的檔案，啟動時就會顯示訊息，說明無法寫入硬碟，然後自行關閉。如果你不確定如何修正權限，請向身邊熟悉電腦、能夠幫忙的人求助。</p>
+<h2 id="permissions-of-temp-folder">暫存資料夾的權限<a class="anchor" href="#permissions-of-temp-folder" aria-hidden="true">#</a></h2>
+<p>Anki 會使用系統的暫存資料夾來存放暫存資料。如果惡意程式或有缺陷的防毒軟體把這個資料夾的權限從預設設定改掉了，Anki 就無法正常運作。</p>
+<p>如果你使用的是 Windows 7 電腦，以下列出修正這個問題的大致步驟。由於步驟有點複雜，如果不確定該怎麼做，請向熟悉 Windows 的人求助。</p>
+<ol>
+<li>按一下「開始」功能表，輸入 %temp%（包括兩個百分比符號），然後按下 <kbd>Enter</kbd>。</li>
+<li>回到上一層資料夾，找到 temp 資料夾。在這個資料夾上按一下右鍵，然後選擇「內容」。</li>
+<li>在「安全性」索引標籤中，按一下「進階」。</li>
+<li>按一下「擁有者」索引標籤。如果擁有者不是你，請按一下按鈕取得擁有權。</li>
+<li>在「權限」索引標籤中，確定你擁有「完全控制」權限。在預設安裝的 Windows 7 中，這項權限其實是繼承自 c:\users\your-username。</li>
+</ol>
+<h2 id="corrupt-collections">損毀的集合<a class="anchor" href="#corrupt-collections" aria-hidden="true">#</a></h2>
+<p>Anki 使用的檔案格式不易因程式或電腦當機而受損，但如果檔案在 Anki 尚未關閉時遭到修改、存放在網路磁碟機上，或受到程式錯誤破壞，集合仍有可能損毀。</p>
+<p>執行「工具 &gt; 檢查資料庫」時，如果 Anki 偵測到檔案已損毀，你就會收到訊息。<strong>遇到這種情況，最好的辦法是回復最近一次的<a href="files.html#backups">自動備份</a></strong>；不過，如果備份太舊，也可以改為嘗試修復損毀的檔案。</p>
+<p>在 Linux 上，請確定已安裝 sqlite3。Mac 上應該已經預先安裝。在 Windows 上，請下載 <a href="http://www.sqlite.org/sqlite-3_6_23.zip" rel="noopener">http://www.sqlite.org/sqlite-3_6_23.zip</a>。</p>
+<p>接著，先備份 collection.anki2 檔案，以防以下步驟出錯。</p>
+<h3 id="linuxmacos">Linux/macOS<a class="anchor" href="#linuxmacos" aria-hidden="true">#</a></h3>
+<p>打開終端機，切換到集合所在的資料夾，然後輸入：</p>
+<pre><code class="language-text">    sqlite3 collection.anki2 .dump &gt; dump.txt</code></pre>
+<p>用文字編輯器打開產生的 dump.txt 檔案，查看最後一行。如果最後一行是「rollback;」，請改成「commit;」。</p>
+<p>然後在終端機中執行以下指令：</p>
+<pre><code class="language-text">    cat dump.txt | sqlite3 temp.file</code></pre>
+<p>請務必使用 temp.file，不要在指令右邊寫 collection.anki2，否則會清空集合檔案。完成後，請接著執行最後一步。</p>
+<h3 id="windows">Windows<a class="anchor" href="#windows" aria-hidden="true">#</a></h3>
+<p>將 <code>sqlite3.exe</code> 程式和集合檔案（collection.anki2）複製到桌面。接著前往 <strong>開始 &gt; 執行</strong>，輸入 <code>cmd.exe</code>。 </p>
+<p>在較新版本的 Windows 中，「命令提示字元」的起始位置可能不是桌面。如果顯示的不是桌面，請輸入類似以下的指令，並將「administrator」換成你的登入名稱。</p>
+<pre><code class="language-text">    cd C:\Users\Administrator\Desktop</code></pre>
+<p>然後輸入：</p>
+<pre><code class="language-text">    sqlite3 collection.anki2 .dump &gt; dump.txt</code></pre>
+<p>用文字編輯器打開產生的 dump.txt 檔案，查看最後一行。如果最後一行是「rollback;」，請改成「commit;」。</p>
+<p>然後在終端機中執行以下指令：</p>
+<pre><code class="language-text">    type dump.txt | sqlite3 temp.file</code></pre>
+<p>請務必使用 temp.file，不要在指令右邊寫 collection.anki2，否則會清空集合檔案。完成後，請接著執行最後一步。</p>
+<h3 id="final-step">最後一步<a class="anchor" href="#final-step" aria-hidden="true">#</a></h3>
+<p>確認沒有出現錯誤訊息，而且 temp.file 不是空的。這些步驟同時會將集合最佳化，因此新檔案比舊檔案稍小是正常的。</p>
+<p>確認檔案不是空的之後：</p>
+<ul>
+<li>將原本的 collection.anki2 檔案重新命名為其他名稱</li>
+<li>將 temp.file 重新命名為 collection.anki2</li>
+<li>將 collection.anki2 移回集合所在的資料夾，覆寫舊的檔案</li>
+<li>啟動 Anki，然後前往「工具 &gt; 檢查資料庫」，確認集合已順利回復。</li>
+</ul>
+
+</article>
+<div class="pager"><a class="prev" href="backups.html">← 備份</a><a class="next" href="stats.html">統計資料 →</a></div>
+</main>
+<nav class="toc" aria-label="本頁內容"><div class="toc-title">本頁內容</div><ul><li class="d2"><a href="#checking-your-collection">檢查集合</a></li><li class="d2"><a href="#user-data">使用者資料</a></li><li class="d2"><a href="#program-files">程式檔案</a></li><li class="d2"><a href="#startup-options">啟動選項</a></li><li class="d2"><a href="#dropbox-and-file-syncing">DropBox 與檔案同步</a></li><li class="d2"><a href="#network-filesystems">網路檔案系統</a></li><li class="d2"><a href="#running-from-a-flash-drive">從隨身碟執行</a></li><li class="d3"><a href="#anki-launcher">Anki 啟動器</a></li><li class="d2"><a href="#backups">備份</a></li><li class="d2"><a href="#inaccessible-harddisk">無法存取硬碟</a></li><li class="d2"><a href="#permissions-of-temp-folder">暫存資料夾的權限</a></li><li class="d2"><a href="#corrupt-collections">損毀的集合</a></li><li class="d3"><a href="#linuxmacos">Linux/macOS</a></li><li class="d3"><a href="#windows">Windows</a></li><li class="d3"><a href="#final-step">最後一步</a></li></ul></nav>
+</div>
+</body>
+</html>

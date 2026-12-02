@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>スタイルと HTML · 非公式・AI 翻訳の Anki ドキュメント</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/templates/styling.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/templates/styling">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/templates/styling.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/templates/styling.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/templates/styling.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/templates/styling.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/templates/styling.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/templates/styling.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/templates/styling.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/templates/styling.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/templates/styling.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/templates/styling.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/templates/styling.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/templates/styling.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/templates/styling">
+<link rel="icon" href="../../../favicon.svg">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ja" data-root="../../../" data-noresults="見つかりませんでした" data-unmark="検索した語句です。クリックするか Esc キーを押すと強調表示が消えます">
+<header class="top">
+<button class="menu" aria-label="メニュー" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="メニュー">☰</a></noscript>
+<a class="brand" href="../../index.html">非公式・AI 翻訳の Anki ドキュメント</a>
+<div class="search"><input type="search" placeholder="検索" aria-label="検索" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="言語" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../../manual/templates/styling.html" data-lang="en" data-same>English</option><option value="styling.html" data-lang="ja" data-same selected>日本語</option><option value="../../../pt-BR/manual/templates/styling.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../../ru/manual/templates/styling.html" data-lang="ru" data-same>Русский</option><option value="../../../zh-Hans/manual/templates/styling.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../../id/manual/templates/styling.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../../de/manual/templates/styling.html" data-lang="de" data-same>Deutsch</option><option value="../../../es/manual/templates/styling.html" data-lang="es" data-same>Español</option><option value="../../../fr/manual/templates/styling.html" data-lang="fr" data-same>Français</option><option value="../../../uk/manual/templates/styling.html" data-lang="uk" data-same>Українська</option><option value="../../../it/manual/templates/styling.html" data-lang="it" data-same>Italiano</option><option value="../../../pl/manual/templates/styling.html" data-lang="pl" data-same>Polski</option><option value="../../../zh-Hant/manual/templates/styling.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="言語">日本語</summary><ul><li><a href="../../../manual/templates/styling.html" hreflang="en" lang="en">English</a></li><li><a href="styling.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="../../../pt-BR/manual/templates/styling.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../../ru/manual/templates/styling.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../../zh-Hans/manual/templates/styling.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../id/manual/templates/styling.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../de/manual/templates/styling.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../es/manual/templates/styling.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/manual/templates/styling.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../uk/manual/templates/styling.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../../it/manual/templates/styling.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../../pl/manual/templates/styling.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../../zh-Hant/manual/templates/styling.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">公式 Anki ドキュメント (英語)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="メニュー"><details class="tab" open><summary class="tab-title">パソコン版マニュアル</summary><ul><li><a href="../intro.html">はじめに</a></li><li><a href="../getting-started.html">入門</a></li><li><a href="../background.html">背景</a></li><li class="group"><details><summary>プラットフォーム別の注意事項</summary><ul><li><a href="../platform/intro.html">プラットフォーム別の注意事項</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html">Windows</a></li><li><a href="../platform/windows/installing.html">インストールとアップグレード</a></li><li><a href="../platform/windows/installation-issues.html">インストールの問題</a></li><li><a href="../platform/windows/startup-issues.html">起動時の問題</a></li><li><a href="../platform/windows/display-issues.html">表示の問題</a></li><li><a href="../platform/windows/copy-and-paste.html">コピーと貼り付けの問題</a></li><li><a href="../platform/windows/text-size.html">文字サイズ</a></li><li><a href="../platform/windows/permission-problems.html">権限の問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="../platform/mac/intro.html">macOS</a></li><li><a href="../platform/mac/installing.html">インストールとアップグレード</a></li><li><a href="../platform/mac/display-issues.html">表示の問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html">Linux</a></li><li><a href="../platform/linux/installing.html">インストールとアップグレード</a></li><li><a href="../platform/linux/missing-libraries.html">不足しているライブラリ</a></li><li><a href="../platform/linux/display-issues.html">表示の問題</a></li><li><a href="../platform/linux/blank-window.html">空白のメインウィンドウ</a></li><li><a href="../platform/linux/distro-packages.html">Linux ディストリビューションのパッケージ</a></li><li><a href="../platform/linux/gtk-theme.html">GTK テーマが正しくない</a></li><li><a href="../platform/linux/wayland.html">Wayland</a></li><li><a href="../platform/linux/input-methods.html">インプットメソッド</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">困ったときは</a></li><li><a href="../studying.html">学習</a></li><li><a href="../editing.html">追加と編集</a></li><li class="group"><details open><summary>カードテンプレート</summary><ul><li><a href="intro.html">カードテンプレート</a></li><li><a href="fields.html">フィールドの参照</a></li><li><a href="generation.html">カードの生成</a></li><li><a href="styling.html" aria-current="page" class="current">スタイルと HTML</a></li><li><a href="errors.html">検査とエラー</a></li></ul></details></li><li><a href="../preferences.html">環境設定</a></li><li><a href="../deck-options.html">デッキオプション</a></li><li><a href="../syncing.html">AnkiWeb との同期</a></li><li><a href="../profiles.html">プロファイル</a></li><li><a href="../browsing.html">カード管理</a></li><li><a href="../filtered-decks.html">フィルターデッキ</a></li><li><a href="../searching.html">検索</a></li><li class="group"><details><summary>読み込み</summary><ul><li><a href="../importing/intro.html">読み込み</a></li><li><a href="../importing/text-files.html">テキストファイル</a></li><li><a href="../importing/packaged-decks.html">パッケージ化されたデッキ</a></li></ul></details></li><li><a href="../exporting.html">書き出し</a></li><li><a href="../backups.html">バックアップ</a></li><li><a href="../files.html">ファイルの管理</a></li><li><a href="../stats.html">統計</a></li><li><a href="../media.html">メディア</a></li><li><a href="../math.html">数式と記号</a></li><li><a href="../leeches.html">定着しにくいカード</a></li><li><a href="../addons.html">アドオン</a></li><li><a href="../troubleshooting.html">トラブルシューティング</a></li><li><a href="../sync-server.html">同期サーバー</a></li><li><a href="../misc.html">その他</a></li><li><a href="../contrib.html">貢献</a></li><li><a href="../resources.html">リソース</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">はじめに</a></li><li><a href="../../ankimobile/support.html">サポート</a></li><li><a href="../../ankimobile/interface-language.html">表示言語</a></li><li><a href="../../ankimobile/syncing.html">クラウド同期</a></li><li><a href="../../ankimobile/shared-decks.html">共有デッキ</a></li><li><a href="../../ankimobile/deck-list.html">デッキ一覧</a></li><li><a href="../../ankimobile/study-screen.html">学習画面</a></li><li><a href="../../ankimobile/study-tools.html">学習ツール</a></li><li><a href="../../ankimobile/editing.html">追加と編集</a></li><li><a href="../../ankimobile/preferences.html">環境設定</a></li><li><a href="../../ankimobile/collection-transfer.html">コレクションの転送</a></li><li><a href="../../ankimobile/tts.html">音声合成 (TTS)</a></li><li><a href="../../ankimobile/mathjax.html">MathJax</a></li><li><a href="../../ankimobile/custom-fonts.html">カスタムフォント</a></li><li><a href="../../ankimobile/night-mode.html">ダークモードのスタイル設定</a></li><li><a href="../../ankimobile/url-schemes.html">URL スキーム</a></li><li><a href="../../ankimobile/reinstalling.html">AnkiMobile を複数の端末にインストールする</a></li><li><a href="../../ankimobile/beta-testing.html">AnkiMobile のベータテスト</a></li><li><a href="../../ankimobile/more.html">その他の機能</a></li></ul></details><details class="tab"><summary class="tab-title">よくある質問</summary><ul><li><a href="../../faqs/intro.html">はじめに</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">自動バックアップの復元 (データ消失からの回復)</a></li><li class="group"><details><summary>カードとノート</summary><ul><li><a href="../../faqs/linking-cards-together.html">カード同士を関連付けることはできますか？</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">カードの一部を 1 つずつ表示できますか？</a></li><li><a href="../../faqs/card-template-has-a-problem.html">カードテンプレートに問題がある</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">カードが反転している/2 回表示される</a></li><li><a href="../../faqs/characters-are-cut-off.html">文字の一部が欠ける</a></li><li><a href="../../faqs/customizing-mathjax.html">MathJax のカスタマイズ</a></li><li><a href="../../faqs/errors-when-recording.html">録音時のエラー</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">カードに余分な文字が表示される</a></li><li><a href="../../faqs/multiple-choice-questions.html">多肢選択問題</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">カードに穴埋めがないと表示される</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">コレクションのカードの印刷</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">重複したノートタイプの削除</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「最初の読み込み以降にノートタイプが変更され、[ノートタイプを統合する] が無効なため、ノートを更新しませんでした。」</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">音声や画像のメディアファイルがなくなった</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">1 つのフィールドを複数のフィールドに分割する</a></li><li><a href="../../faqs/text-to-speech-support.html">音声合成 (TTS) への対応</a></li><li><a href="../../faqs/sticky-fields.html">新しいカードを追加すると、一部のフィールドがリセットされない</a></li></ul></details></li><li class="group"><details><summary>デッキ</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">使いたいデッキが AnkiWeb から消えた</a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共有デッキの画像が表示されない/音声が再生されない</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">カードが「既定」デッキに入ってしまう</a></li><li><a href="../../faqs/hiding-decks.html">デッキを非表示にする</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">ほかの人と共同でデッキを作るにはどうすればよいですか？</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">カードを別のデッキに移動するにはどうすればよいですか？</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">2 つのデッキの統合</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">JavaScript が動かない共有デッキ</a></li><li><a href="../../faqs/timestamps-in-the-future.html">未来のタイムスタンプが原因で読み込み/書き出しに失敗する</a></li></ul></details></li><li class="group"><details><summary>スケジュール</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html">Anki がすべてのカードを表示してくれない</a></li><li><a href="../../faqs/study-in-a-particular-order.html">カードを特定の順番で学習できますか？</a></li><li><a href="../../faqs/due-times-after-a-break.html">しばらく学習を休んだあとの復習予定</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">同じカードの余分なコピーが表示される</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">「難しい」/「正解」の間隔が「正解」/「簡単」より長い</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">休暇に出かけます。スケジューラーを一時停止できますか？</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">学習ステップが飛ばされる/繰り返される</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">デッキの学習進捗のリセット</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">大きな試験の準備に Anki を使うための設定</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">Anki 2.1 のスケジューラー</a></li><li><a href="../../faqs/the-2021-scheduler.html">Anki の V3 スケジューラー</a></li><li><a href="../../faqs/timezone-handling-changes.html">タイムゾーンの扱いの変更</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">Anki はどの間隔反復アルゴリズムを使っていますか？</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">FSRS についてのよくある質問</a></li></ul></details></li><li class="group"><details><summary>同期と AnkiWeb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">AnkiWeb アカウントの削除</a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb にファイルサイズの上限はありますか？</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">一部のデッキだけを同期できますか？</a></li><li><a href="../../faqs/email-verification.html">メールアドレスの確認</a></li><li><a href="../../faqs/emails-not-being-received.html">メールが届かない</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">同期時に「ネットワークエラーが発生しました。」と表示される</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">メディアファイルの同期には時間がかかることがある</a></li><li><a href="../../faqs/outlook-silently-discards-email.html">Outlook.com でメールが知らないうちに破棄される</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">複数のプロファイルの同期</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同期時の「接続がタイムアウトしました。」エラー</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">AnkiWeb やモバイル版で音声や画像が再生・表示されない</a></li></ul></details></li><li class="group"><details><summary>パソコン版 Anki</summary><ul><li><a href="../../faqs/shortcut-not-working.html">ショートカットキーが効かない</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki はローカルのポートに接続できる必要がある</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">Anki で時計が正しくないと表示される</a></li><li><a href="../../faqs/changing-the-font.html">フォントの変更</a></li><li><a href="../../faqs/changing-the-interface-language.html">表示言語の変更</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">ウイルス対策ソフトウェアが Anki の感染を警告する</a></li><li><a href="../../faqs/running-from-python.html">Python から実行する</a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina ディスプレイでスクリーンショットが大きくぼやけて表示される</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">AnkiMobile の返金の申請</a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">AnkiMobile のクラッシュログの取得</a></li></ul></details></li><li class="group"><details><summary>他のアプリ</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid には専用のサポートサイトがある</a></li><li><a href="../../faqs/anki-knockoffs.html">Anki の模倣アプリ</a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal はここではサポート対象外</a></li><li><a href="../../faqs/we-do-not-make-robots.html">ロボットは製造していません</a></li></ul></details></li><li class="group"><details><summary>その他</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">Anki 2.0 のサポート終了</a></li><li><a href="../../faqs/anki-2.0-add-ons.html">Anki 2.0 用のアドオン</a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">会社や学校で Anki を使えますか？</a></li><li><a href="../../faqs/how-can-i-donate.html">寄付をするにはどうすればよいですか？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">この翻訳について</a></div></nav>
+<main>
+<article>
+<h1>スタイルと HTML</h1>
+
+<div class="callout callout-info" role="note"><p>このページは、Anki ドキュメントの<a href="https://docs.ankiweb.net/manual/templates/styling" rel="noopener">英語の原文ページ</a>をもとに Claude が作成した非公式の AI 翻訳です (英語版 db1458ced9)。Ankitects とは関係ありません。ライセンス: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../../about.html">この翻訳について・誤りの報告</a>。</p>
+</div>
+<h2 id="card-styling">カードのスタイル設定<a class="anchor" href="#card-styling" aria-hidden="true">#</a></h2>
+<p>YouTube で<a href="http://www.youtube.com/watch?v=F1j1Zx0mXME&amp;yt:cc=on" rel="noopener">カードのスタイル設定についての動画</a> (英語)を見られます。動画では Anki 2.0 の画面が使われていますが、考え方はほぼ同じです。</p>
+<p>テンプレート画面の「スタイル」欄は、「裏面テンプレート」ボタンの隣にある「スタイル」ボタンをクリックすると表示できます。ここでは、カードの背景色、既定のフォント、テキストの配置などを変更できます。</p>
+<p>標準で使えるオプションは次のとおりです:</p>
+<p><strong>font-family</strong><br>
+カードで使うフォントの名前です。「MS Unicode」のようにフォント名にスペースが含まれている場合は、<code>font-family: &quot;MS Unicode&quot;;</code> のように、フォント名を二重引用符で囲む必要があります。1 枚のカードで複数のフォントを使うこともできます。その方法については後述します。</p>
+<p><strong>font-size</strong><br>
+フォントのサイズ (ピクセル単位) です。変更するときは、末尾の px を残しておいてください。</p>
+<p><strong>text-align</strong><br>
+テキストを中央揃え、左揃え、右揃えのどれにするかを指定します。</p>
+<p><strong>color</strong><br>
+テキストの色です。「blue」「lightyellow」などの簡単な色の名前が使えるほか、HTML のカラーコードを使って任意の色を指定することもできます。詳しくは、<a href="https://htmlcolorcodes.com/" rel="noopener">こちらのウェブページ</a> (英語)を参照してください。</p>
+<p><strong>background-color</strong><br>
+カードの背景色です。</p>
+<p>「スタイル」欄には任意の CSS を書くことができます。たとえば、上級ユーザーなら背景画像やグラデーションを追加するといったこともできます。特定の書式を設定する方法がわからない場合は、CSS でその書式を設定する方法をウェブで検索してください。資料はたくさんあります。</p>
+<p>スタイルはすべてのカードで共有されるため、調整するとそのノートタイプのすべてのカードに影響します。ただし、カードごとのスタイルを指定することもできます。次の例では、最初のカード以外のすべてのカードで黄色の背景を使います:</p>
+<pre><code class="language-css">.card {
+    background-color: yellow;
+}
+.card1 {
+    background-color: blue;
+}</code></pre>
+<h2 id="image-resizing">画像のサイズ変更<a class="anchor" href="#image-resizing" aria-hidden="true">#</a></h2>
+<p>既定では、Anki は画像を画面に合わせて縮小します。これを変更するには、「スタイル」欄の末尾 (既定の <code>.card { ... }</code> の外側) に次の内容を追加します:</p>
+<pre><code class="language-css">img {
+    max-width: none;
+    max-height: none;
+}</code></pre>
+<p>AnkiDroid では、<a href="https://github.com/ankidroid/Anki-Android/issues/3612" rel="noopener">画像を画面に合わせて縮小する際に問題が起きる</a> (英語)ことがあります。CSS で画像の最大サイズを設定すれば解決するはずですが、AnkiDroid 2.9 の時点では無視されるようです。解決策として、次のように各スタイル指定の末尾に <code>!important</code> を付けます:</p>
+<pre><code class="language-css">img {
+    max-width: 300px !important;
+    max-height: 300px !important;
+}</code></pre>
+<p>画像のスタイルを変更したときに、マークされたカードに表示される星にも影響が出る (たとえば、星が大きくなりすぎる) 場合は、次のようにして星だけを対象にできます:</p>
+<pre><code class="language-css">img#star {
+  ...;
+}</code></pre>
+<p>Chrome を使うと、カードのスタイルを対話的に調べられます:</p>
+<p><a href="https://docs.ankiweb.net/addons/porting2.0#webview-changes" rel="noopener">WebView の変更点</a> (英語)</p>
+<p>Anki 2.1.50 以降では、エディター内で画像のサイズを標準で変更できます。</p>
+<h2 id="field-styling">フィールドのスタイル設定<a class="anchor" href="#field-styling" aria-hidden="true">#</a></h2>
+<p>既定のスタイルはカード全体に適用されます。特定のフィールドやカードの一部に、別のフォントや色などを使うこともできます。外国語を学習する場合は特に大切です。適切なフォントを選ばないと、文字が正しく表示されないことがあります。</p>
+<p>「表現」フィールドがあり、そのフィールドに macOS のタイ語フォント「Ayuthaya」を使いたいとします。テンプレートは、今は次のようになっています:</p>
+<pre><code class="language-text">    {{表現}}とは何ですか？
+
+    {{メモ}}</code></pre>
+<p>スタイルを適用したいテキストを HTML で囲みます。テキストの前に次の内容を置きます:</p>
+<pre><code class="language-text">    &lt;div class=mystyle1&gt;</code></pre>
+<p>テキストの後には次の内容を置きます:</p>
+<pre><code class="language-text">    &lt;/div&gt;</code></pre>
+<p>こうして囲んだテキストには、「mystyle1」というカスタムスタイルが適用されます。このスタイルは後で作成します。</p>
+<p>たとえば、「…とは何ですか？」という文全体にタイ語フォントを使いたい場合は、次のようにします:</p>
+<pre><code class="language-text">    &lt;div class=mystyle1&gt;{{表現}}とは何ですか？&lt;/div&gt;
+
+    {{メモ}}</code></pre>
+<p>「表現」フィールドそのものだけにタイ語フォントを使いたい場合は、次のようにします:</p>
+<pre><code class="language-text">    &lt;div class=mystyle1&gt;{{表現}}&lt;/div&gt;とは何ですか？
+
+    {{メモ}}</code></pre>
+<p>テンプレートを編集したら、次は「裏面テンプレート」ボタンの隣にある「スタイル」ボタンをクリックして、「スタイル」欄に移ります。編集前は、次のようになっているはずです: </p>
+<pre><code class="language-css">.card {
+    font-family: arial;
+    font-size: 20px;
+    text-align: center;
+    color: black;
+    background-color: white;
+}</code></pre>
+<p>新しいスタイルを末尾に追加して、次のようにします:</p>
+<pre><code class="language-css">.card {
+    font-family: arial;
+    font-size: 20px;
+    text-align: center;
+    color: black;
+    background-color: white;
+}
+
+.mystyle1 {
+    font-family: ayuthaya;
+}</code></pre>
+<p>スタイルには、好きな書式を指定できます。フォントサイズも大きくしたい場合は、mystyle1 の部分を次のように変更します:</p>
+<pre><code class="language-css">.mystyle1 {
+    font-family: ayuthaya;
+    font-size: 30px;
+}</code></pre>
+<p>カスタムフォントはデッキに同梱することもできます。そうすれば、コンピューターやモバイル端末にフォントをインストールする必要はありません。詳しくは、<a href="styling.html#installing-fonts">フォントのインストール</a>の節を参照してください。</p>
+<h2 id="audio-replay-buttons">音声の再生ボタン<a class="anchor" href="#audio-replay-buttons" aria-hidden="true">#</a></h2>
+<p>カードに音声や音声合成 (TTS) が含まれている場合、Anki は音声を再生するためのボタンを表示します。</p>
+<p>ボタンを表示したくない場合は、環境設定画面で非表示にできます。</p>
+<p>ボタンの外観は、カードのスタイル設定でカスタマイズできます。たとえば、ボタンを小さくして色を付けるには、次のようにします:</p>
+<pre><code class="language-css">.replay-button svg {
+    width: 20px;
+    height: 20px;
+}
+.replay-button svg circle {
+    fill: blue;
+}
+.replay-button svg path {
+    stroke: white;
+    fill: green;
+}</code></pre>
+<h2 id="text-direction">テキストの方向<a class="anchor" href="#text-direction" aria-hidden="true">#</a></h2>
+<p>アラビア語やヘブライ語など、右から左に書く言語を使う場合は、.card セクションに CSS の <code>direction</code> プロパティを追加すると、復習時に正しく表示されます:</p>
+<pre><code class="language-css">.card {
+    direction: rtl;
+}</code></pre>
+<p>これにより、カード全体の方向が変わります。特定のフィールドの方向だけを変えるには、そのフィールドの参照を HTML で囲みます:</p>
+<pre><code class="language-text">    &lt;div dir=&quot;rtl&quot;&gt;{{表面}}&lt;/div&gt;</code></pre>
+<div class="callout callout-note" role="note"><p>これらの例のフィールド名 (表面、裏面、テキストなど) は、日本語に設定された Anki が組み込みのノートタイプを作成するときに、そのフィールドに付ける名前です。Anki が別の言語に設定されていたときに作成されたノートタイプ (古いコレクションや共有デッキなど) では、英語の Front や Back のように、フィールド名が異なることがあります。お使いのノートタイプに表示されるフィールド名を使ってください。</p>
+</div>
+<p>エディターでのフィールドの方向を変更するには、<a href="../editing.html#customizing-fields">編集</a>の節を参照してください。</p>
+<h2 id="displaying-code-snippets">コードの表示<a class="anchor" href="#displaying-code-snippets" aria-hidden="true">#</a></h2>
+<p>Anki のカードにコードを含めたい場合は、HTML タグを使ってテキストをコードとして書式設定できます。そのためには、<a href="../editing.html#editing-features">HTML エディター</a>を開く必要があります。</p>
+<h3 id="inline-code">インラインコード<a class="anchor" href="#inline-code" aria-hidden="true">#</a></h3>
+<p>テキストを <code>&lt;code&gt;</code> タグで囲みます:</p>
+<pre><code class="language-html">&lt;code&gt;console.log(&quot;Hello World!&quot;);&lt;/code&gt;</code></pre>
+<h3 id="code-blocks">コードブロック<a class="anchor" href="#code-blocks" aria-hidden="true">#</a></h3>
+<p>複数行のコードには <code>&lt;pre&gt;&lt;code&gt;</code> を使います:</p>
+<pre><code class="language-html">&lt;pre&gt;&lt;code&gt;
+function square(number) {
+  return number * number;
+};
+&lt;/code&gt;&lt;/pre&gt;</code></pre>
+<h2 id="other-html">その他の HTML<a class="anchor" href="#other-html" aria-hidden="true">#</a></h2>
+<p>テンプレートには任意の HTML を含めることができるため、インターネット上のウェブページで使われているレイアウトの手法は、すべてカードでも使えます。表、リスト、画像、外部ページへのリンクなどにすべて対応しています。たとえば表を使えば、カードの表面と裏面を上下ではなく左右に並べるようにレイアウトを変更できます。</p>
+<p>HTML のすべての機能を説明することはこのマニュアルの範囲外ですが、詳しく学びたい場合は、ウェブ上に HTML のよい入門ガイドがたくさんあります。</p>
+<h2 id="browser-appearance">カード管理画面での表示<a class="anchor" href="#browser-appearance" aria-hidden="true">#</a></h2>
+<p>カードテンプレートが複雑な場合、<a href="../browsing.html#cardnote-table">カード一覧</a>の「問題」列と「解答」列が読みにくくなることがあります。「カード管理画面での表示」オプションを使うと、カード管理画面でだけ使うカスタムテンプレートを定義できるので、重要なフィールドだけを含めたり、必要に応じて順序を変えたりできます。構文は通常のカードテンプレートと同じです。 </p>
+<p>このオプションを使っているときに、問題列のテキストが解答列の先頭で繰り返されている場合、Anki はそのテキストを問題列にだけ表示します。たとえば、問題列のテキストが「ラダックの人々が話す言語は」で、解答が「ラダックの人々が話す言語はラダック語」の場合、解答列には、問題と重なる部分を除いた「ラダック語」だけが表示されます。</p>
+<h2 id="platform-specific-css">プラットフォーム別の CSS<a class="anchor" href="#platform-specific-css" aria-hidden="true">#</a></h2>
+<p>Anki には、プラットフォームごとに異なるスタイルを定義できる特別な CSS クラスがいくつか用意されています。次の例は、復習する場所に応じてフォントを変える方法を示しています:</p>
+<pre><code class="language-css">/* Windows */
+.win .example {
+    font-family: &quot;Example1&quot;;
+}
+/* macOS */
+.mac .example {
+    font-family: &quot;Example2&quot;;
+}
+/* Linux デスクトップ */
+.linux:not(.android) .example {
+    font-family: &quot;Example3&quot;;
+}
+/* Linux デスクトップと Android 端末の両方 */
+.linux .example {
+    font-family: &quot;Example4&quot;;
+}
+/* Android と iOS の両方 */
+.mobile .example {
+    font-family: &quot;Example5&quot;;
+}
+/* iOS */
+.iphone .example,
+.ipad .example {
+    font-family: &quot;Example6&quot;;
+}
+/* Android */
+.android .example {
+    font-family: &quot;Example7&quot;;
+}</code></pre>
+<p>そして、テンプレートでは次のようにします:</p>
+<pre><code class="language-html">&lt;div class=&quot;example&quot;&gt;{{Field}}&lt;/div&gt;</code></pre>
+<p>AnkiWeb を使うときは、.gecko、.opera、.ie などのプロパティを使って特定のブラウザーを指定することもできます。指定できるものの一覧は、<a href="http://rafael.adm.br/css_browser_selector/" rel="noopener">http://rafael.adm.br/css_browser_selector/</a> (英語) を参照してください。</p>
+<h2 id="installing-fonts">フォントのインストール<a class="anchor" href="#installing-fonts" aria-hidden="true">#</a></h2>
+<p>Anki にフォントを直接インストールできます。これは、新しいフォントをインストールする権限のない職場や学校のコンピューターで Anki を使っている場合や、モバイル端末で Anki を使っている場合に便利です。</p>
+<p>Anki は、TrueType (.ttf)、OpenType (.otf)、Web Open Font Format (.woff) など、広く使われているフォント形式に対応しています。</p>
+<h3 id="add-font-to-media-folder">メディアフォルダーへのフォントの追加<a class="anchor" href="#add-font-to-media-folder" aria-hidden="true">#</a></h3>
+<p>「Arial.ttf」などの対応しているフォントをダウンロードしたら、それをメディアフォルダーに追加する必要があります。</p>
+<ol>
+<li>ファイル名の先頭にアンダースコアを付けて、「_arial.ttf」のように名前を変更します。名前がアンダースコアで始まるファイルは、Anki ではテンプレートで使われるファイルとして扱われ、未使用のメディアを確認しても削除されません。</li>
+<li>コンピューターのファイルマネージャーで、Anki のアプリケーションデータフォルダー (詳しくは<a href="../files.html#file-locations">ユーザーデータ</a>を参照) を開き、さらにプロファイルフォルダー (例: 「ユーザー 1」) に移動します。</li>
+<li>そのフォルダーの中に collection.media というフォルダーがあるはずです。名前を変更したファイルを、そのフォルダーにドラッグします。</li>
+</ol>
+<h3 id="update-template-to-use-that-font">フォントを使うためのテンプレートの更新<a class="anchor" href="#update-template-to-use-that-font" aria-hidden="true">#</a></h3>
+<p>フォントをメディアフォルダーに追加したら、テンプレートを更新する必要があります。</p>
+<ol>
+<li>メイン画面の上部にある<strong>追加</strong>をクリックし、左上のボタンで変更したいノートタイプを選択します。</li>
+<li><strong>カード</strong>をクリックします。</li>
+<li>「スタイル」欄で、末尾 (最後の「}」の後) に次のテキストを追加し、「_arial.ttf」をメディアフォルダーにコピーしたファイルの名前に置き換えます:</li>
+</ol>
+<pre><code class="language-css">@font-face {
+    font-family: myfont;
+    src: url(&quot;_arial.ttf&quot;);
+}</code></pre>
+<p>変更するのは「arial」の部分だけで、「myfont」の部分は変更しないでください。</p>
+<p>その後、カード全体のフォントを変更することも、個々のフィールドのフォントを変更することもできます。カード全体のフォントを変更するには、.card セクションの font-family: の行を探して、フォントを「myfont」に変更するだけです。特定のフィールドのフォントだけを変更するには、上の<a href="styling.html#field-styling">フィールドのスタイル設定</a>の説明を参照してください。</p>
+<p>ファイル名が完全に一致していることを確認してください。ファイル名が arial.TTF なのに、カードテンプレートに arial.ttf と書くと機能しません。</p>
+<h2 id="night-mode">ダークモード<a class="anchor" href="#night-mode" aria-hidden="true">#</a></h2>
+<p>環境設定画面でダークモードを有効にしたときの、テンプレートの表示方法をカスタマイズできます。</p>
+<p>背景をもっと明るい灰色にしたい場合は、次のようにします:</p>
+<pre><code class="language-css">.card.nightMode {
+    background-color: #555;
+}</code></pre>
+<p>「myclass」というスタイルがある場合、次のようにすると、ダークモードが有効なときにテキストが黄色で表示されます:</p>
+<pre><code class="language-css">.nightMode .myclass {
+    color: yellow;
+}</code></pre>
+<h2 id="fading-and-scrolling">フェードとスクロール<a class="anchor" href="#fading-and-scrolling" aria-hidden="true">#</a></h2>
+<p>既定では、Anki は自動的に解答までスクロールします。id=answer の付いた HTML 要素を探し、そこまでスクロールします。この id を別の要素に付ければスクロール位置を調整でき、id=answer を削除すればスクロールをオフにできます。</p>
+<p>カードの問題面は、既定ではフェードインで表示されます。フェードインの時間を調整したい場合は、表面のカードテンプレートの先頭に次の内容を置きます:</p>
+<pre><code class="language-html">&lt;script&gt;
+    qFade = 100;
+    if (typeof anki !== &quot;undefined&quot;) anki.qFade = qFade;
+&lt;/script&gt;</code></pre>
+<p>既定値は 100 (ミリ秒) です。0 に設定するとフェードしなくなります。</p>
+<h2 id="javascript">JavaScript<a class="anchor" href="#javascript" aria-hidden="true">#</a></h2>
+<p>Anki のカードはウェブページと同じように扱われるため、カードテンプレートを通じてカードに JavaScript を埋め込むことができます。参考資料としては、フォーラムの<a href="https://forums.ankiweb.net/t/card-templates-user-input-101-buttons-keyboard-shortcuts-etc-guide/13756" rel="noopener">こちらの投稿</a> (英語)がおすすめです。</p>
+<p>JavaScript は高度な機能であり、うまくいかないことも多いため、<strong>JavaScript の機能は一切のサポートや保証なしで提供されています</strong>。JavaScript を書くお手伝いはできません。また、書いたコードが今後の Anki の更新後も修正なしで動作し続けることも保証できません。発生した問題を自分で解決する自信がない場合は、JavaScript を使わないでください。</p>
+<p>Anki クライアントによってカードの表示方法が異なる場合があるため、各プラットフォームで動作をテストする必要があります。多くのクライアントは、1 つのウェブページを長時間開いたまま、カードを復習するたびにその一部を動的に更新する仕組みになっています。そのため、JavaScript では document.write() などを使うのではなく、document.getElementById() などを使ってドキュメントの一部を更新する必要があります。</p>
+<p>window.alert などの関数は使えない場合があります。Anki は JavaScript のエラーをターミナルに出力するので、エラーを確認するには<a href="https://docs.ankiweb.net/addons/console-output#console-output" rel="noopener">コンソールを表示</a> (英語)する必要があります。JavaScript の問題をデバッグするには、Chrome の<a href="https://docs.ankiweb.net/addons/debugging#webviews" rel="noopener">インスペクター</a> (英語)を使えます。</p>
+
+</article>
+<div class="pager"><a class="prev" href="generation.html">← カードの生成</a><a class="next" href="errors.html">検査とエラー →</a></div>
+</main>
+<nav class="toc" aria-label="このページの内容"><div class="toc-title">このページの内容</div><ul><li class="d2"><a href="#card-styling">カードのスタイル設定</a></li><li class="d2"><a href="#image-resizing">画像のサイズ変更</a></li><li class="d2"><a href="#field-styling">フィールドのスタイル設定</a></li><li class="d2"><a href="#audio-replay-buttons">音声の再生ボタン</a></li><li class="d2"><a href="#text-direction">テキストの方向</a></li><li class="d2"><a href="#displaying-code-snippets">コードの表示</a></li><li class="d3"><a href="#inline-code">インラインコード</a></li><li class="d3"><a href="#code-blocks">コードブロック</a></li><li class="d2"><a href="#other-html">その他の HTML</a></li><li class="d2"><a href="#browser-appearance">カード管理画面での表示</a></li><li class="d2"><a href="#platform-specific-css">プラットフォーム別の CSS</a></li><li class="d2"><a href="#installing-fonts">フォントのインストール</a></li><li class="d3"><a href="#add-font-to-media-folder">メディアフォルダーへのフォントの追加</a></li><li class="d3"><a href="#update-template-to-use-that-font">フォントを使うためのテンプレートの更新</a></li><li class="d2"><a href="#night-mode">ダークモード</a></li><li class="d2"><a href="#fading-and-scrolling">フェードとスクロール</a></li><li class="d2"><a href="#javascript">JavaScript</a></li></ul></nav>
+</div>
+</body>
+</html>

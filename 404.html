@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found · Unofficial AI-translated Anki Docs</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3QgeD0iNCIgeT0iNSIgd2lkdGg9IjI0IiBoZWlnaHQ9IjIyIiByeD0iMyIgZmlsbD0iIzNFN0M2QiIvPjxwYXRoIGQ9Ik05IDExaDE0TTkgMTZoMTRNOSAyMWg5IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4K">
+<style>
+:root {
+  --bg: #ffffff; --fg: #1f2328; --muted: #5d646d; --line: #e3e6ea; --soft: #f5f7f8; --accent: #2f6f5f; --accent-soft: #e6f2ee;
+  --code-bg: #f3f4f6; --info: #2563eb; --info-bg: #eef4ff; --note: #4b5563; --note-bg: #f4f5f7; --tip: #15803d; --tip-bg: #eefaf1;
+  --warn: #b45309; --warn-bg: #fff7e8; --danger: #b91c1c; --danger-bg: #fdf0f0;
+  --side: 290px; --toc: 220px; --top: 56px; --hl: #ffe98a;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15171a; --fg: #e6e8eb; --muted: #a0a7b0; --line: #2c3036; --soft: #1c1f23; --accent: #7cc3ad; --accent-soft: #1f2e2a;
+    --code-bg: #20242a; --info: #8ab4ff; --info-bg: #1a2233; --note: #b8bec6; --note-bg: #1f2227; --tip: #7ad99a; --tip-bg: #17261c;
+    --warn: #f0b35c; --warn-bg: #2b2215; --danger: #f28b8b; --danger-bg: #2d1919; --hl: #6b5a12;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: calc(var(--top) + 12px); }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", "Noto Sans", "Hiragino Sans", "PingFang SC", "Microsoft YaHei", sans-serif; }
+/* Han characters need the right regional glyphs: Japanese fonts for ja, Simplified Chinese fonts for zh-Hans */
+:lang(ja) body, body:lang(ja) { font-family: system-ui, -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", Meiryo, "Noto Sans JP", "Noto Sans CJK JP", sans-serif; }
+:lang(zh-Hans) body, body:lang(zh-Hans) { font-family: system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif; }
+:lang(zh-Hant) body, body:lang(zh-Hant) { font-family: system-ui, -apple-system, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", "Source Han Sans TC", sans-serif; }
+:lang(ko) body, body:lang(ko) { font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+header.top { position: sticky; top: 0; z-index: 20; height: var(--top); display: flex; align-items: center; gap: 12px; padding: 0 16px;
+  background: var(--bg); border-bottom: 1px solid var(--line); }
+.brand { font-weight: 650; color: var(--fg); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.menu { display: none; background: none; border: 1px solid var(--line); color: var(--fg); border-radius: 6px; font-size: 18px; padding: 2px 9px; cursor: pointer; }
+.search { position: relative; margin-inline-start: auto; width: min(340px, 40vw); }
+.search input { width: 100%; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); color: var(--fg); font: inherit; font-size: 14px; }
+.results { position: absolute; top: 40px; inset-inline-end: 0; width: min(520px, 92vw); max-height: 70vh; overflow: auto; background: var(--bg);
+  border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 28px rgba(0,0,0,.18); padding: 6px; }
+.results a { display: block; padding: 8px 10px; border-radius: 6px; color: var(--fg); }
+.results a:hover, .results a.active { background: var(--accent-soft); text-decoration: none; }
+.results .r-title { font-weight: 600; }
+.results .r-sub { color: var(--accent); font-size: 13px; }
+.results .r-snip { color: var(--muted); font-size: 13px; }
+/* search words marked on the page a search result opened (search.js); click or Esc clears them */
+mark.hl { background: var(--hl); color: inherit; border-radius: 2px; padding: 0 1px; cursor: pointer; }
+.results mark { background: var(--accent-soft); color: inherit; font-weight: 600; }
+.results .empty { padding: 10px; color: var(--muted); }
+select.lang { padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); color: var(--fg); font: inherit; font-size: 14px; }
+/* the language links shown without JavaScript (D55) */
+.lang-list { position: relative; margin-inline-start: auto; font-size: 14px; }
+.lang-list summary { padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); cursor: pointer; white-space: nowrap; }
+.lang-list ul { position: absolute; top: 38px; inset-inline-end: 0; z-index: 30; list-style: none; margin: 0; padding: 6px; min-width: 180px; max-height: 70vh;
+  overflow: auto; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 28px rgba(0,0,0,.18); }
+.lang-list a { display: block; padding: 6px 10px; border-radius: 6px; color: var(--fg); }
+.lang-list a:hover { background: var(--soft); text-decoration: none; }
+.lang-list a[aria-current] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.official { font-size: 13px; color: var(--muted); white-space: nowrap; }
+
+.layout { display: grid; grid-template-columns: var(--side) minmax(0, 1fr) var(--toc); gap: 32px; max-width: 1440px; margin: 0 auto; padding: 0 16px; }
+nav.side { position: sticky; top: var(--top); height: calc(100vh - var(--top)); overflow: auto; padding-block: 20px 40px; padding-inline: 0 8px; font-size: 14px; }
+nav.side ul { list-style: none; margin: 0; padding: 0; }
+nav.side li ul { padding-inline-start: 12px; }
+nav.side .tab { margin-bottom: 2px; }
+/* top-level sections (D59): Desktop Manual, AnkiMobile and FAQs open and close; About is a plain link */
+nav.side .tab-title { display: block; font-weight: 650; font-size: 15px; color: var(--fg); padding: 6px 8px; border-radius: 6px; cursor: pointer; }
+nav.side summary.tab-title { list-style: none; }
+nav.side summary.tab-title::-webkit-details-marker { display: none; }
+nav.side summary.tab-title::before { content: "\25B8"; display: inline-block; width: 1.2em; color: var(--muted); }
+[dir="rtl"] nav.side summary.tab-title::before { content: "\25C2"; }
+nav.side details.tab[open] > summary.tab-title::before { content: "\25BE"; }
+nav.side summary.tab-title:hover { background: var(--soft); }
+nav.side details.tab > ul { margin: 2px 0 12px; padding-inline-start: 10px; }
+nav.side .section-title { font-weight: 600; margin: 10px 0 4px; }
+nav.side a { display: block; padding: 3px 8px; border-radius: 6px; color: var(--fg); }
+nav.side a:hover { background: var(--soft); text-decoration: none; }
+nav.side a.current { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+/* a tab that is a single page (About these translations): the tab's label is the link */
+nav.side a.tab-link { color: var(--fg); padding: 6px 8px; }
+nav.side a.tab-link::before { content: ""; display: inline-block; width: 1.2em; }
+nav.side a.tab-link.current { background: var(--accent-soft); }
+nav.side summary { cursor: pointer; padding: 3px 8px; border-radius: 6px; }
+nav.side summary:hover { background: var(--soft); }
+
+main { min-width: 0; padding: 28px 0 60px; }
+article { max-width: 800px; }
+article h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 .4em; }
+.lead { color: var(--muted); font-size: 1.1rem; margin-top: 0; }
+article h2 { font-size: 1.45rem; margin: 2em 0 .6em; padding-top: .2em; border-top: 1px solid var(--line); }
+article h3 { font-size: 1.18rem; margin: 1.6em 0 .5em; }
+article h4 { font-size: 1.02rem; margin: 1.4em 0 .4em; }
+.anchor { margin-inline-start: .4em; color: var(--muted); opacity: 0; font-weight: 400; }
+h2:hover .anchor, h3:hover .anchor, h4:hover .anchor { opacity: 1; }
+article img { max-width: 100%; height: auto; border-radius: 6px; }
+code { background: var(--code-bg); border-radius: 4px; padding: .1em .35em; font-size: .9em; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+pre { background: var(--code-bg); border-radius: 8px; padding: 12px 14px; overflow: auto; line-height: 1.5; }
+pre code { background: none; padding: 0; font-size: .86em; }
+/* right-to-left pages (D49): code, keys and the [EN] tag stay left-to-right and do not reorder the text around them */
+pre { direction: ltr; text-align: left; }
+code, kbd, abbr.en-tag { unicode-bidi: isolate; }
+code, kbd { direction: ltr; }
+abbr.en-tag { display: inline-block; font-size: .68em; font-weight: 600; letter-spacing: .03em; line-height: 1.3; padding: 0 .35em;
+  margin: 0 .1em; border: 1px solid var(--line); border-radius: 4px; color: var(--muted); text-decoration: none; vertical-align: .15em; cursor: help; }
+kbd { display: inline-block; padding: 0 .4em; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; background: var(--soft); font-size: .85em; font-family: inherit; }
+blockquote { margin: 1em 0; padding: .2em 1em; border-inline-start: 3px solid var(--line); color: var(--muted); }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; margin: 1em 0; font-size: .95em; }
+th, td { border: 1px solid var(--line); padding: 6px 10px; vertical-align: top; }
+th { background: var(--soft); }
+hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
+
+.callout { margin: 1.2em 0; padding: 10px 14px; border-radius: 8px; border-inline-start: 4px solid; }
+.callout > :first-child { margin-top: 0; } .callout > :last-child { margin-bottom: 0; }
+.callout-info { border-color: var(--info); background: var(--info-bg); }
+.callout-note { border-color: var(--note); background: var(--note-bg); }
+.callout-tip, .callout-check { border-color: var(--tip); background: var(--tip-bg); }
+.callout-warning { border-color: var(--warn); background: var(--warn-bg); }
+.callout-danger { border-color: var(--danger); background: var(--danger-bg); }
+.card-group { display: grid; gap: 14px; margin: 1.2em 0; }
+.card-group.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.card-group.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.card-group.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.card { display: block; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; color: var(--fg); }
+a.card:hover { border-color: var(--accent); text-decoration: none; }
+.card-title { font-weight: 650; margin-bottom: 4px; }
+.card-body { color: var(--muted); font-size: .95em; }
+.card-body > :first-child { margin-top: 0; } .card-body > :last-child { margin-bottom: 0; }
+figure.frame { margin: 1em 0; }
+
+.pager { display: flex; justify-content: space-between; gap: 16px; max-width: 800px; margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); }
+nav.toc { position: sticky; top: var(--top); align-self: start; padding: 28px 0; font-size: 13px; max-height: calc(100vh - var(--top)); overflow: auto; }
+nav.toc ul { list-style: none; margin: 0; padding: 0; }
+nav.toc .toc-title { font-weight: 600; margin-bottom: 6px; }
+nav.toc li { padding: 2px 0; } nav.toc li.d3 { padding-inline-start: 12px; }
+nav.toc a { color: var(--muted); }
+
+@media (max-width: 1200px) { .layout { grid-template-columns: var(--side) minmax(0, 1fr); } nav.toc { display: none; } }
+@media (max-width: 900px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .menu { display: inline-block; }
+  .official { display: none; }
+  nav.side { position: fixed; inset-inline-start: 0; top: var(--top); width: min(320px, 86vw); background: var(--bg); border-inline-end: 1px solid var(--line);
+    padding: 16px; transform: translateX(-105%); transition: transform .2s; z-index: 15; }
+  [dir="rtl"] nav.side { transform: translateX(105%); }
+  body.nav-open nav.side { transform: none; }
+  .card-group.cols-2, .card-group.cols-3, .card-group.cols-4 { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) { .brand { display: none; } .search { width: 100%; } }
+
+/* the page-not-found page (404.html, D56); it carries this stylesheet inline */
+.notfound-page .brand { display: block; }
+main.notfound { max-width: 640px; margin: 72px auto; padding: 0 16px; }
+main.notfound h1 { font-size: 30px; margin: 0 0 12px; }
+main.notfound h2 { font-size: 14px; font-weight: 600; color: var(--muted); margin: 44px 0 10px; }
+.nf-home { font-weight: 600; }
+.nf-langs { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.nf-langs a { display: inline-block; padding: 5px 11px; border: 1px solid var(--line); border-radius: 8px; color: var(--fg); }
+.nf-langs a:hover { background: var(--soft); text-decoration: none; }
+.nf-langs a[aria-current] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+
+/* links that leave the site carry a small arrow (D59); the 404 page's own links (data-page) stay on the site even
+   when written absolute */
+a[href^="http://"]:not([data-page])::after, a[href^="https://"]:not([data-page])::after {
+  content: "\2197"; content: "\2197" / ""; display: inline-block; margin-inline-start: .15em; font-size: .78em; line-height: 1; text-decoration: none; }
+[dir="rtl"] a[href^="http://"]:not([data-page])::after, [dir="rtl"] a[href^="https://"]:not([data-page])::after {
+  content: "\2196"; content: "\2196" / ""; }
+</style>
+</head>
+<body class="notfound-page">
+<header class="top"><a class="brand" id="nf-brand" href="https://zaguk.github.io/LLM-AnkiDocs/index.html" data-page="index.html">Unofficial AI-translated Anki Docs</a></header>
+<main class="notfound">
+<h1 id="nf-title">Page not found</h1>
+<p id="nf-text">There is no page at this address.</p>
+<p><a class="nf-home" id="nf-home" href="https://zaguk.github.io/LLM-AnkiDocs/index.html" data-page="index.html">Go to the home page</a></p>
+<h2 id="nf-lang">Language</h2>
+<ul class="nf-langs"><li><a href="https://zaguk.github.io/LLM-AnkiDocs/index.html" data-page="index.html" data-lang="en" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="https://zaguk.github.io/LLM-AnkiDocs/ja/index.html" data-page="ja/index.html" data-lang="ja" hreflang="ja" lang="ja">日本語</a></li><li><a href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/index.html" data-page="pt-BR/index.html" data-lang="pt-BR" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="https://zaguk.github.io/LLM-AnkiDocs/ru/index.html" data-page="ru/index.html" data-lang="ru" hreflang="ru" lang="ru">Русский</a></li><li><a href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/index.html" data-page="zh-Hans/index.html" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="https://zaguk.github.io/LLM-AnkiDocs/id/index.html" data-page="id/index.html" data-lang="id" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="https://zaguk.github.io/LLM-AnkiDocs/de/index.html" data-page="de/index.html" data-lang="de" hreflang="de" lang="de">Deutsch</a></li><li><a href="https://zaguk.github.io/LLM-AnkiDocs/es/index.html" data-page="es/index.html" data-lang="es" hreflang="es" lang="es">Español</a></li><li><a href="https://zaguk.github.io/LLM-AnkiDocs/fr/index.html" data-page="fr/index.html" data-lang="fr" hreflang="fr" lang="fr">Français</a></li><li><a href="https://zaguk.github.io/LLM-AnkiDocs/uk/index.html" data-page="uk/index.html" data-lang="uk" hreflang="uk" lang="uk">Українська</a></li><li><a href="https://zaguk.github.io/LLM-AnkiDocs/it/index.html" data-page="it/index.html" data-lang="it" hreflang="it" lang="it">Italiano</a></li><li><a href="https://zaguk.github.io/LLM-AnkiDocs/pl/index.html" data-page="pl/index.html" data-lang="pl" hreflang="pl" lang="pl">Polski</a></li><li><a href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/index.html" data-page="zh-Hant/index.html" data-lang="zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul>
+</main>
+<script>
+(function () {
+  var S = {"en":{"t":"Page not found","x":"There is no page at this address.","h":"Go to the home page","l":"Language","n":"Unofficial AI-translated Anki Docs"},"ja":{"t":"ページが見つかりません","x":"このアドレスにはページがありません。","h":"トップページへ","l":"言語","n":"非公式・AI 翻訳の Anki ドキュメント"},"pt-BR":{"t":"Página não encontrada","x":"Não há nenhuma página neste endereço.","h":"Ir para a página inicial","l":"Idioma","n":"Documentação não oficial do Anki traduzida por IA"},"ru":{"t":"Страница не найдена","x":"По этому адресу нет страницы.","h":"Перейти на главную страницу","l":"Язык","n":"Неофициальная документация Anki в переводе ИИ"},"zh-Hans":{"t":"找不到页面","x":"此网址没有页面。","h":"前往首页","l":"语言","n":"非官方 AI 翻译版 Anki 文档"},"id":{"t":"Halaman tidak ditemukan","x":"Tidak ada halaman di alamat ini.","h":"Buka beranda","l":"Bahasa","n":"Dokumentasi Anki tidak resmi hasil terjemahan AI"},"de":{"t":"Seite nicht gefunden","x":"Unter dieser Adresse gibt es keine Seite.","h":"Zur Startseite","l":"Sprache","n":"Inoffizielle, KI-übersetzte Anki-Dokumentation"},"es":{"t":"Página no encontrada","x":"No hay ninguna página en esta dirección.","h":"Ir a la página de inicio","l":"Idioma","n":"Documentación no oficial de Anki traducida por IA"},"fr":{"t":"Page introuvable","x":"Il n’y a aucune page à cette adresse.","h":"Aller à la page d’accueil","l":"Langue","n":"Documentation non officielle d’Anki traduite par IA"},"uk":{"t":"Сторінку не знайдено","x":"За цією адресою немає сторінки.","h":"Перейти на головну сторінку","l":"Мова","n":"Неофіційна документація Anki в перекладі ШІ"},"it":{"t":"Pagina non trovata","x":"Non c'è nessuna pagina a questo indirizzo.","h":"Vai alla pagina iniziale","l":"Lingua","n":"Documentazione non ufficiale di Anki tradotta dall'IA"},"pl":{"t":"Nie znaleziono strony","x":"Pod tym adresem nie ma strony.","h":"Przejdź do strony głównej","l":"Język","n":"Nieoficjalna dokumentacja Anki w tłumaczeniu AI"},"zh-Hant":{"t":"找不到頁面","x":"此網址沒有頁面。","h":"前往首頁","l":"語言","n":"非官方 AI 翻譯版 Anki 說明文件"}}, HOME = {"en":"index.html","ja":"ja/index.html","pt-BR":"pt-BR/index.html","ru":"ru/index.html","zh-Hans":"zh-Hans/index.html","id":"id/index.html","de":"de/index.html","es":"es/index.html","fr":"fr/index.html","uk":"uk/index.html","it":"it/index.html","pl":"pl/index.html","zh-Hant":"zh-Hant/index.html"};
+  var SITE_URL = "https://zaguk.github.io/LLM-AnkiDocs/", RTL = [];
+  var codes = Object.keys(HOME);
+  function match(prefs, codes) {
+    for (var i = 0; i < prefs.length; i++) {
+      var tag = String(prefs[i] || "").toLowerCase(), main = tag.split("-")[0], hit = null;
+      for (var j = 0; j < codes.length; j++) if (codes[j].toLowerCase() === tag) hit = codes[j];
+      if (!hit && main === "zh") hit = /^zh-(hant|tw|hk|mo)(-|$)/.test(tag) ? "zh-Hant" : "zh-Hans";
+      if (hit && codes.indexOf(hit) < 0) hit = null;
+      if (!hit) {
+        var same = codes.filter(function (c) { return c.toLowerCase().split("-")[0] === main; });
+        if (same.length === 1) hit = same[0];
+      }
+      if (hit) return hit;
+    }
+    return null;
+  }
+  function preferred(codes) {
+    var pick = null;
+    try { pick = localStorage.getItem("ankidocs-lang"); } catch (e) {}
+    if (codes.indexOf(pick) >= 0) return pick;
+    return match(navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language], codes);
+  }
+  function text(id, t) { var e = document.getElementById(id); if (e) e.textContent = t; }
+  function show(lang, root) {
+    var s = S[lang] || S.en;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = RTL.indexOf(lang) >= 0 ? "rtl" : "ltr";
+    document.title = s.t + " · " + s.n;
+    text("nf-title", s.t); text("nf-text", s.x); text("nf-home", s.h); text("nf-lang", s.l); text("nf-brand", s.n);
+    ["nf-home", "nf-brand"].forEach(function (id) { document.getElementById(id).setAttribute("data-page", HOME[lang]); });
+    var links = document.querySelectorAll("[data-page]");
+    for (var i = 0; i < links.length; i++) {
+      var a = links[i], page = a.getAttribute("data-page");
+      if (root !== null) a.setAttribute("href", root + page);
+      else a.setAttribute("href", SITE_URL ? SITE_URL + page : page);
+      if (a.hasAttribute("data-lang")) {
+        if (a.getAttribute("data-lang") === lang) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+      }
+    }
+  }
+  function pathLang(rest) { var f = rest.split("/")[0]; return f !== "en" && codes.indexOf(f) >= 0 ? f : null; }
+  function findRoot() {
+    if (location.protocol !== "http:" && location.protocol !== "https:") return Promise.resolve(null);
+    var parts = location.pathname.split("/");
+    parts.pop();
+    var dirs = [];
+    for (var n = parts.length; n >= 1; n--) dirs.push(parts.slice(0, n).join("/") + "/");
+    return dirs.reduce(function (found, dir) {
+      return found.then(function (root) {
+        if (root !== null) return root;
+        return fetch(dir + "assets/style.css", { method: "HEAD" }).then(function (r) { return r.ok ? dir : null; }, function () { return null; });
+      });
+    }, Promise.resolve(null));
+  }
+  var segs = location.pathname.split("/"), guess = null;
+  for (var i = 0; i < segs.length && !guess; i++) guess = pathLang(segs[i]);
+  show(guess || preferred(codes) || "en", null);
+  findRoot().then(function (root) {
+    if (root === null) return;
+    show(pathLang(location.pathname.slice(root.length)) || preferred(codes) || "en", root);
+  });
+})();
+</script>
+</body>
+</html>

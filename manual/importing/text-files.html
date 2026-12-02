@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Text Files · Unofficial AI-translated Anki Docs</title>
+
+<link rel="canonical" href="https://docs.ankiweb.net/manual/importing/text-files">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="en" data-root="../../" data-noresults="No results" data-unmark="Search words. Click one, or press Esc, to clear the highlighting">
+<header class="top">
+<button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menu">☰</a></noscript>
+<a class="brand" href="../../index.html">Unofficial AI-translated Anki Docs</a>
+<div class="search"><input type="search" placeholder="Search" aria-label="Search" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Language" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="text-files.html" data-lang="en" data-same selected>English</option><option value="../../ja/manual/importing/text-files.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/importing/text-files.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/importing/text-files.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/importing/text-files.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/importing/text-files.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/importing/text-files.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/importing/text-files.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/importing/text-files.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/importing/text-files.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/importing/text-files.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/importing/text-files.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/importing/text-files.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Language">English</summary><ul><li><a href="text-files.html" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="../../ja/manual/importing/text-files.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/importing/text-files.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/importing/text-files.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/importing/text-files.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/importing/text-files.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/importing/text-files.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/importing/text-files.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/importing/text-files.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/importing/text-files.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/importing/text-files.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/importing/text-files.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/importing/text-files.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Official Anki docs (English)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menu"><details class="tab" open><summary class="tab-title">Desktop Manual</summary><ul><li><a href="../intro.html">Introduction</a></li><li><a href="../getting-started.html">Getting Started</a></li><li><a href="../background.html">Background</a></li><li class="group"><details><summary>Platform Notes</summary><ul><li><a href="../platform/intro.html">Platform Notes</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html">Windows</a></li><li><a href="../platform/windows/installing.html">Install &amp; Upgrade</a></li><li><a href="../platform/windows/installation-issues.html">Installation Issues</a></li><li><a href="../platform/windows/startup-issues.html">Startup Issues</a></li><li><a href="../platform/windows/display-issues.html">Display Issues</a></li><li><a href="../platform/windows/copy-and-paste.html">Copy and paste issues</a></li><li><a href="../platform/windows/text-size.html">Text Size</a></li><li><a href="../platform/windows/permission-problems.html">Permission Problems</a></li></ul></details></li><li class="group"><details><summary>MacOS</summary><ul><li><a href="../platform/mac/intro.html">macOS</a></li><li><a href="../platform/mac/installing.html">Install &amp; Upgrade</a></li><li><a href="../platform/mac/display-issues.html">Display Issues</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html">Linux</a></li><li><a href="../platform/linux/installing.html">Install &amp; Upgrade</a></li><li><a href="../platform/linux/missing-libraries.html">Missing Libraries</a></li><li><a href="../platform/linux/display-issues.html">Display Issues</a></li><li><a href="../platform/linux/blank-window.html">Blank Main Window</a></li><li><a href="../platform/linux/distro-packages.html">Linux Distro Packages</a></li><li><a href="../platform/linux/gtk-theme.html">Incorrect GTK Theme</a></li><li><a href="../platform/linux/wayland.html">Wayland</a></li><li><a href="../platform/linux/input-methods.html">Input Methods</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">Getting help</a></li><li><a href="../studying.html">Studying</a></li><li><a href="../editing.html">Adding/Editing</a></li><li class="group"><details><summary>Card Templates</summary><ul><li><a href="../templates/intro.html">Card Templates</a></li><li><a href="../templates/fields.html">Field Replacements</a></li><li><a href="../templates/generation.html">Card Generation</a></li><li><a href="../templates/styling.html">Styling &amp; HTML</a></li><li><a href="../templates/errors.html">Checks and Errors</a></li></ul></details></li><li><a href="../preferences.html">Preferences</a></li><li><a href="../deck-options.html">Deck Options</a></li><li><a href="../syncing.html">Syncing with AnkiWeb</a></li><li><a href="../profiles.html">Profiles</a></li><li><a href="../browsing.html">Browsing</a></li><li><a href="../filtered-decks.html">Filtered Decks</a></li><li><a href="../searching.html">Searching</a></li><li class="group"><details open><summary>Importing</summary><ul><li><a href="intro.html">Importing</a></li><li><a href="text-files.html" aria-current="page" class="current">Text Files</a></li><li><a href="packaged-decks.html">Packaged Decks</a></li></ul></details></li><li><a href="../exporting.html">Exporting</a></li><li><a href="../backups.html">Backups</a></li><li><a href="../files.html">Managing Files</a></li><li><a href="../stats.html">Statistics</a></li><li><a href="../media.html">Media</a></li><li><a href="../math.html">Math &amp; Symbols</a></li><li><a href="../leeches.html">Leeches</a></li><li><a href="../addons.html">Add-ons</a></li><li><a href="../troubleshooting.html">Troubleshooting</a></li><li><a href="../sync-server.html">Sync Server</a></li><li><a href="../misc.html">Miscellaneous</a></li><li><a href="../contrib.html">Contributing</a></li><li><a href="../resources.html">Resources</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">Introduction</a></li><li><a href="../../ankimobile/support.html">Support</a></li><li><a href="../../ankimobile/interface-language.html">User Interface Language</a></li><li><a href="../../ankimobile/syncing.html">Cloud Sync</a></li><li><a href="../../ankimobile/shared-decks.html">Shared Decks</a></li><li><a href="../../ankimobile/deck-list.html">The Deck List</a></li><li><a href="../../ankimobile/study-screen.html">The Study Screen</a></li><li><a href="../../ankimobile/study-tools.html">Study Tools</a></li><li><a href="../../ankimobile/editing.html">Adding &amp; Editing</a></li><li><a href="../../ankimobile/preferences.html">Preferences</a></li><li><a href="../../ankimobile/collection-transfer.html">Collection Transfer</a></li><li><a href="../../ankimobile/tts.html">Text to Speech</a></li><li><a href="../../ankimobile/mathjax.html">MathJax</a></li><li><a href="../../ankimobile/custom-fonts.html">Custom Fonts</a></li><li><a href="../../ankimobile/night-mode.html">Night Mode Styling</a></li><li><a href="../../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../../ankimobile/reinstalling.html">Installing AnkiMobile on multiple devices</a></li><li><a href="../../ankimobile/beta-testing.html">AnkiMobile beta testing</a></li><li><a href="../../ankimobile/more.html">More Features</a></li></ul></details><details class="tab"><summary class="tab-title">FAQs</summary><ul><li><a href="../../faqs/intro.html">Introduction</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Restoring an Automatic Backup (Recovering from Data Loss)</a></li><li class="group"><details><summary>Cards and Notes</summary><ul><li><a href="../../faqs/linking-cards-together.html">Can I link cards together?</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Can I reveal parts of a card one at a time?</a></li><li><a href="../../faqs/card-template-has-a-problem.html">Card template has a problem</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">Cards are reversed / appearing twice</a></li><li><a href="../../faqs/characters-are-cut-off.html">Characters are cut off</a></li><li><a href="../../faqs/customizing-mathjax.html">Customizing MathJax</a></li><li><a href="../../faqs/errors-when-recording.html">Errors when recording</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">Extra characters appearing on cards</a></li><li><a href="../../faqs/multiple-choice-questions.html">Multiple choice questions</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">No cloze found on card</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">Printing cards in your collection</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">Removing duplicate note types</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">&quot;Some updates were ignored because note type has changed&quot;</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">Sound/image media files have gone missing!</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">Splitting a field into multiple fields</a></li><li><a href="../../faqs/text-to-speech-support.html">Text to speech support</a></li><li><a href="../../faqs/sticky-fields.html">When adding a new card, some fields do not reset!</a></li></ul></details></li><li class="group"><details><summary>Decks</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">A deck I want has disappeared from AnkiWeb</a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">A shared deck is not showing images/playing audio</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">Cards are being placed in the &quot;Default&quot; deck</a></li><li><a href="../../faqs/hiding-decks.html">Hiding Decks</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">How can I work with someone else to create a deck?</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">How do I move cards between decks?</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">Merging/combining two decks</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">Shared decks with broken Javascript</a></li><li><a href="../../faqs/timestamps-in-the-future.html">Importing/exporting fails due to timestamps in the future</a></li></ul></details></li><li class="group"><details><summary>Scheduling</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html">Anki's not showing me all my cards!</a></li><li><a href="../../faqs/study-in-a-particular-order.html">Can I study my cards in a particular order?</a></li><li><a href="../../faqs/due-times-after-a-break.html">Due times after a break</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">Extra copies of a card are coming up</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">Hard/good interval is longer than good/easy</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">I'm going on vacation. Can I pause the scheduler?</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">Learning steps are skipped or repeated</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">Resetting progress in a deck</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Settings for using Anki to prepare for a large exam</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">The Anki 2.1 scheduler</a></li><li><a href="../../faqs/the-2021-scheduler.html">The Anki v3 Scheduler</a></li><li><a href="../../faqs/timezone-handling-changes.html">Timezone handling changes</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">What spaced repetition algorithm does Anki use?</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">Frequently asked questions about FSRS</a></li></ul></details></li><li class="group"><details><summary>Synchronising and Ankiweb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">AnkiWeb account removal</a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Are there limits on file sizes on AnkiWeb?</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">Can I sync only some of my decks?</a></li><li><a href="../../faqs/email-verification.html">Email verification</a></li><li><a href="../../faqs/emails-not-being-received.html">Emails not being received</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">&quot;Error establishing a secure connection.&quot; when syncing</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">Media files may take time to sync</a></li><li><a href="../../faqs/outlook-silently-discards-email.html">Outlook.com silently discards email</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">Synchronizing multiple profiles</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">'Syncing failed: Connection timed out' errors when syncing</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Sounds/images are not appearing on AnkiWeb or the mobile clients</a></li></ul></details></li><li class="group"><details><summary>Anki Desktop</summary><ul><li><a href="../../faqs/shortcut-not-working.html">A shortcut key is not working</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki must be able to connect to a local port</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">Anki says my clock is wrong</a></li><li><a href="../../faqs/changing-the-font.html">Changing the font</a></li><li><a href="../../faqs/changing-the-interface-language.html">Changing the interface language</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">My antivirus program says Anki is infected!</a></li><li><a href="../../faqs/running-from-python.html">Running from Python</a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">Screenshots large and blurry on retina displays</a></li></ul></details></li><li class="group"><details><summary>Anki Mobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">Requesting a refund for AnkiMobile</a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">Retrieving AnkiMobile crash logs</a></li></ul></details></li><li class="group"><details><summary>Other Apps</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid has a separate support site</a></li><li><a href="../../faqs/anki-knockoffs.html">Anki knockoffs</a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal is not supported here</a></li><li><a href="../../faqs/we-do-not-make-robots.html">We do not make robots</a></li></ul></details></li><li class="group"><details><summary>Misc</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">Anki 2.0 support has ended</a></li><li><a href="../../faqs/anki-2.0-add-ons.html">Anki 2.0 add-ons</a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">Can I use Anki in a company or school?</a></li><li><a href="../../faqs/how-can-i-donate.html">How can I donate?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">About these translations</a></div></nav>
+<main>
+<article>
+<h1>Text Files</h1>
+
+<div class="callout callout-note" role="note"><p>This is a copy of the official Anki documentation page, kept here so you can switch languages. The official page is <a href="https://docs.ankiweb.net/manual/importing/text-files" rel="noopener">https://docs.ankiweb.net/manual/importing/text-files</a>.</p>
+</div>
+<p>Any <strong>plain text</strong> file that contains fields separated by commas,
+semicolons or tabs can be imported into Anki, provided some conditions
+are met.</p>
+<ul>
+<li>The files must be plain text (myfile.txt). Other formats like
+myfile.xls, myfile.rtf, myfile.doc must be saved as a plain text
+file first.</li>
+<li>The files must be in UTF-8 format (see below).</li>
+<li>Anki determines the number of fields in the file by looking at the first
+(non-commented) line. If some of the later records in the file contain fewer
+fields, Anki will treat the missing fields as if they were blank. If some of your
+records contain extra fields, the extra content will not be imported.</li>
+<li>Anki tries to guess which field separator (commas, tabs, etc.) your file uses.
+If it guesses wrongly, you can change it in the import options window and preview
+the results. Or you can add <a href="text-files.html#file-headers">file headers</a> to force a specific field separator.</li>
+</ul>
+<p>Fields in your text file can be mapped to any field in your notes,
+including the tags field. You can choose which field in the text file
+corresponds to which field in the note when you import.</p>
+<p>When you import a text file, you can choose what deck to put the cards
+in. Keep in mind that if you have the deck override option set for one
+or more of your templates, the cards will go to that deck rather than
+the one you’ve selected.</p>
+<p>This is an example of a valid file with three fields:</p>
+<pre><code class="language-text">    apple;banana;grape
+    first field;second field;third field</code></pre>
+<p>There are two ways to include newlines or the field separator in fields.</p>
+<p><strong>Escape the characters by placing the contents of the field in
+quotation marks</strong>:</p>
+<pre><code class="language-text">    hello;&quot;this is
+    a two line answer&quot;
+    two;this is a one line field
+    &quot;this includes a ; (semicolon)&quot;;another field</code></pre>
+<p>Because quotes are used to mark where a field begins and ends, if you
+wish to include them inside your field, you need to replace a single
+doublequote with two doublequotes to &quot;escape&quot; them from the regular
+handling, like so:</p>
+<pre><code class="language-text">    field one;&quot;field two with &quot;&quot;escaped quotes&quot;&quot; inside it&quot;</code></pre>
+<p>When you use a spreadsheet program like Libreoffice to create the CSV
+file for you, it will automatically take care of escaping double quotes.</p>
+<p><strong>Use HTML new lines</strong>:</p>
+<pre><code class="language-text">    hello; this is&lt;br&gt;a two line answer
+    two; this is a one line one</code></pre>
+<p>You need to turn on the <strong>Allow HTML in fields</strong> in the import
+dialog for HTML newlines to work.</p>
+<p>Escaped multi-lines will not work correctly if you are using cloze
+deletions that span multiple lines. In this case, use HTML
+newlines instead.</p>
+<p>You can also include tags in another field and select it as a tags field
+in the import dialog:</p>
+<pre><code class="language-text">    first field;second field;tags</code></pre>
+<p>This is an example of a valid file where the first line is ignored (#):</p>
+<pre><code class="language-text">    # this is a comment and is ignored
+    foo bar;bar baz;baz quux
+    field1;field2;field3</code></pre>
+<h2 id="spreadsheets-and-utf-8">Spreadsheets and UTF-8<a class="anchor" href="#spreadsheets-and-utf-8" aria-hidden="true">#</a></h2>
+<p>If you have non-Latin characters in your file (such as accents, Japanese
+and so on), Anki expects files to be saved in a &quot;UTF-8 encoding&quot;. The
+easiest way to do this is to use the free LibreOffice spreadsheet
+program instead of Excel to edit your file, as it supports UTF-8 easily,
+and also exports multi-line content properly, unlike Excel. If you wish
+to keep using Excel, see <a href="https://docs.google.com/document/d/12YE_FS6A9ANLTESJNtPP116ti4nNmCBghyoJBRtno_k/edit?usp=sharing" rel="noopener">this doc</a>
+for more information.</p>
+<p>To save your spreadsheet to a file Anki can read with LibreOffice, go to
+<strong>File &gt; Save As</strong>, and then select CSV for the type of file. After
+accepting the default options, LibreOffice will save the file and you
+can then import the saved file into Anki.</p>
+<h2 id="html">HTML<a class="anchor" href="#html" aria-hidden="true">#</a></h2>
+<p>Anki can treat text imported from text files as HTML (the language used
+for web pages). This means that text with bold, italics and other
+formatting can be exported to a text file and imported again. If you
+want to include HTML formatting, you can check the &quot;allow HTML in
+fields&quot; checkbox when importing. You may wish to turn this off if you’re
+trying to import cards whose content contains angle brackets or other
+HTML syntax.</p>
+<p>If you wish to use HTML for formatting your file but also wish to
+include angle brackets or ampersands, you may use the following replacements:</p>
+<div class="table-wrap"><table><thead><tr><th>Character</th><th>Replacement</th></tr></thead><tbody><tr><td>&lt;</td><td><code>&amp;lt;</code></td></tr>
+<tr><td>&gt;</td><td><code>&amp;gt;</code></td></tr>
+<tr><td>&amp;</td><td><code>&amp;amp;</code></td></tr></tbody></table></div>
+<h2 id="importing-media">Importing Media<a class="anchor" href="#importing-media" aria-hidden="true">#</a></h2>
+<p>If you want to include audio and pictures from a text file import, copy
+the files into the <a href="../files.html">collection.media folder</a>. <strong>Do not put
+subdirectories in the media folder, or some features will not work.</strong></p>
+<p>After you’ve copied the files, change one of the fields in your text
+file as follows.</p>
+<pre><code class="language-text">    &lt;img src=&quot;myimage.jpg&quot;&gt;</code></pre>
+<p>or</p>
+<pre><code class="language-text">    [sound:myaudio.mp3]</code></pre>
+<p>Alternatively, you can use the <a href="../browsing.html">find and replace</a> feature
+in the browse screen to update all the fields at once. If each field
+contains text like &quot;myaudio&quot;, and you wish to make it play a sound,
+you’d search for (.*) and replace it with &quot;[sound:\1.mp3]&quot;, with the
+<strong>regular expressions</strong> option enabled.</p>
+<p>When importing a text file with these references, you must make sure to
+enable the &quot;Allow HTML&quot; option.</p>
+<p>You might be tempted to do this in a template, like:</p>
+<pre><code class="language-text">    &lt;img src=&quot;{{field name}}&quot;&gt;</code></pre>
+<p>Anki doesn’t support this for two reasons: searching for used media is
+expensive, as each card has to be rendered, and such functionality isn’t
+obvious to shared deck users. Please use the find &amp; replace technique
+instead.</p>
+<h2 id="bulk-media">Bulk Media<a class="anchor" href="#bulk-media" aria-hidden="true">#</a></h2>
+<p>Another option for importing large amounts of media at once is to use
+the <a href="https://ankiweb.net/shared/info/129299120" rel="noopener">media import add-on</a>.
+This add-on will automatically create notes for all files in a folder
+you select, with the filenames on the front (minus the file extension,
+so if you have a file named apple.jpg, the front would say &quot;apple&quot;) and
+the images or audio on the back. If you would like a different
+arrangement of media and filenames, you can <a href="../browsing.html">change the note type</a> of the created cards afterwards.</p>
+<h2 id="duplicates-and-updating">Duplicates and Updating<a class="anchor" href="#duplicates-and-updating" aria-hidden="true">#</a></h2>
+<p>When importing text files, Anki uses the first field to determine if a
+note is unique. By default, if the file you are importing has a first
+field that matches one of the existing notes in your collection and that
+existing note is the same type as the type you’re importing, the
+existing note’s other fields will be updated based on content of the
+imported file. A drop-down box in the import screen allows you to change
+this behaviour, to either ignore duplicates completely, or import them
+as new notes instead of updating existing ones.</p>
+<p>The <strong>match scope</strong> setting controls how duplicates are identified. When
+<strong>note type</strong> is selected, Anki will identify a duplicate if another note
+with the same note type has the same first field. When set to <strong>note type and deck</strong>,
+a duplicate will only be flagged if the existing note also happens to be
+in the deck you are importing into.</p>
+<p>If you have updating turned on and older versions of the notes you’re
+importing are already in your collection, they will be updated in place
+(in their current decks) rather than being moved to the deck you have
+set in the import dialog. If notes are updated in place, the existing
+scheduling information on all their cards will be preserved.</p>
+<p>For info on how duplicates are handled in .apkg files, see the
+<a href="../exporting.html#packaged-decks">Deck Packages</a> section.</p>
+<h2 id="file-headers">File Headers<a class="anchor" href="#file-headers" aria-hidden="true">#</a></h2>
+<p>Anki 2.1.54+ supports certain headers that can be included in the text file to
+make importing more powerful or convenient. They consist of <code>#key:value</code> pairs
+and must be listed in separate lines at the top of the file.</p>
+<div class="table-wrap"><table><thead><tr><th>Key</th><th>Allowed Values</th><th>Behaviour</th></tr></thead><tbody><tr><td><code>separator</code></td><td><code>Comma</code>, <code>Semicolon</code>, <code>Tab</code>, <code>Space</code>, <code>Pipe</code>, <code>Colon</code>, or the corresponding literal characters</td><td>Determines the field separator.</td></tr>
+<tr><td><code>html</code></td><td><code>true</code>, <code>false</code></td><td>Determines whether the file is treated as HTML.</td></tr>
+<tr><td><code>tags</code></td><td>List of tags, separated by spaces</td><td>Adds the listed tags to every imported note.</td></tr>
+<tr><td><code>columns</code></td><td>List of names, separated by the previously set separator</td><td>Determines the number of columns and shows their given names when importing.</td></tr>
+<tr><td><code>notetype</code></td><td>Note type name or id</td><td>Presets the note type, if it exists.</td></tr>
+<tr><td><code>deck</code></td><td>Deck name or id</td><td>Presets the deck, if it exists.</td></tr>
+<tr><td><code>notetype column</code></td><td><code>1</code>, <code>2</code>, <code>3</code>, ...</td><td>Determines which column contains the note type name or id of each note, see <a href="text-files.html#notetype-column">Notetype Column</a>.</td></tr>
+<tr><td><code>deck column</code></td><td><code>1</code>, <code>2</code>, <code>3</code>, ...</td><td>Determines which column contains the deck name or id of each note, see <a href="text-files.html#deck-column">Deck Column</a>.</td></tr>
+<tr><td><code>tags column</code></td><td><code>1</code>, <code>2</code>, <code>3</code>, ...</td><td>Determines which column contains the tags of each note.</td></tr>
+<tr><td><code>guid column</code></td><td><code>1</code>, <code>2</code>, <code>3</code>, ...</td><td>Determines which column contains the GUID of each note, see <a href="text-files.html#guid-column">GUID Column</a>.</td></tr></tbody></table></div>
+<p>Some headers have further implications.</p>
+<h3 id="notetype-column">Notetype Column<a class="anchor" href="#notetype-column" aria-hidden="true">#</a></h3>
+<p>Usually, all notes from a file will be mapped to a single note type. That changes, if there is a column with note type names or ids.</p>
+<p>This allows you to
+import notes with different note types, and their fields will be mapped implicitly:
+The first regular column is used for the first field of any note regardless of
+its note type, the second regular column for the second field, and so on.
+A <em>regular column</em> here being a column that does not contain special information
+like decks, tags, note types or GUIDs.</p>
+<h3 id="deck-column">Deck Column<a class="anchor" href="#deck-column" aria-hidden="true">#</a></h3>
+<p>Usually, any new cards created as a result of importing a text file will be placed
+in a single deck of your choice. If the file contains a deck column, however, new
+cards of a note will be placed in its specified deck instead. If the deck does not
+exist, a deck with the given name will be created.</p>
+<h3 id="guid-column">GUID Column<a class="anchor" href="#guid-column" aria-hidden="true">#</a></h3>
+<p>GUID stands for <em>Globally Unique Identifier</em>. When you create notes in Anki, Anki
+assigns each note a unique ID, which can be used for duplicate checking. If you
+export your notes with the GUID included, you can make changes to the notes, and
+as long as you do not modify the GUID field, you'll be able to import the notes back
+in to update the existing notes.</p>
+<p>Note that the GUID is intended to be created by Anki. If you are creating
+your own IDs, such as <code>MYNOTE0001</code>, then it's recommended that you place the IDs
+in the first field, instead of assigning them to Anki's internal GUID. When importing,
+Anki is able to use either the first field or the GUID for duplicate checking, so you do not
+need to make IDs a GUID in order to be able to update your notes.</p>
+<p>One other thing to note is that the duplicate option will not work for rows that have a
+non-empty GUID. If a GUID is provided, and already exists in the collection, a duplicate will
+not be created.</p>
+
+</article>
+<div class="pager"><a class="prev" href="intro.html">← Importing</a><a class="next" href="packaged-decks.html">Packaged Decks →</a></div>
+</main>
+<nav class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="d2"><a href="#spreadsheets-and-utf-8">Spreadsheets and UTF-8</a></li><li class="d2"><a href="#html">HTML</a></li><li class="d2"><a href="#importing-media">Importing Media</a></li><li class="d2"><a href="#bulk-media">Bulk Media</a></li><li class="d2"><a href="#duplicates-and-updating">Duplicates and Updating</a></li><li class="d2"><a href="#file-headers">File Headers</a></li><li class="d3"><a href="#notetype-column">Notetype Column</a></li><li class="d3"><a href="#deck-column">Deck Column</a></li><li class="d3"><a href="#guid-column">GUID Column</a></li></ul></nav>
+</div>
+</body>
+</html>

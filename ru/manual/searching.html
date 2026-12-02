@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Поиск · Неофициальная документация Anki в переводе ИИ</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/searching.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/searching.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/searching.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/searching.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/searching.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ru" data-stem="1" data-root="../../" data-noresults="Ничего не найдено" data-unmark="Искомые слова. Щёлкните по любому из них или нажмите Esc, чтобы убрать выделение">
+<header class="top">
+<button class="menu" aria-label="Меню" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Меню">☰</a></noscript>
+<a class="brand" href="../index.html">Неофициальная документация Anki в переводе ИИ</a>
+<div class="search"><input type="search" placeholder="Поиск" aria-label="Поиск" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Язык" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="searching.html" data-lang="ru" data-same selected>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/searching.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Язык">Русский</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="searching.html" hreflang="ru" lang="ru" aria-current="true">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/searching.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Официальная документация Anki (англ.)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Меню"><details class="tab" open><summary class="tab-title">Руководство по Anki для компьютера</summary><ul><li><a href="intro.html">Введение</a></li><li><a href="getting-started.html">Начало работы</a></li><li><a href="background.html">Теоретические основы</a></li><li class="group"><details><summary>Особенности платформ</summary><ul><li><a href="platform/intro.html">Особенности платформ</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Установка и обновление</a></li><li><a href="platform/windows/installation-issues.html">Проблемы при установке</a></li><li><a href="platform/windows/startup-issues.html">Проблемы при запуске</a></li><li><a href="platform/windows/display-issues.html">Проблемы с отображением</a></li><li><a href="platform/windows/copy-and-paste.html">Проблемы с копированием и вставкой</a></li><li><a href="platform/windows/text-size.html">Размер текста</a></li><li><a href="platform/windows/permission-problems.html">Проблемы с правами доступа</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Установка и обновление</a></li><li><a href="platform/mac/display-issues.html">Проблемы с отображением</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Установка и обновление</a></li><li><a href="platform/linux/missing-libraries.html">Отсутствующие библиотеки</a></li><li><a href="platform/linux/display-issues.html">Проблемы с отображением</a></li><li><a href="platform/linux/blank-window.html">Пустое главное окно</a></li><li><a href="platform/linux/distro-packages.html">Пакеты дистрибутивов Linux</a></li><li><a href="platform/linux/gtk-theme.html">Неправильная тема GTK</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Способы ввода</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Получение помощи</a></li><li><a href="studying.html">Изучение</a></li><li><a href="editing.html">Добавление и редактирование</a></li><li class="group"><details><summary>Шаблоны карточек</summary><ul><li><a href="templates/intro.html">Шаблоны карточек</a></li><li><a href="templates/fields.html">Замена полей</a></li><li><a href="templates/generation.html">Создание карточек</a></li><li><a href="templates/styling.html">Стили и HTML</a></li><li><a href="templates/errors.html">Проверки и ошибки</a></li></ul></details></li><li><a href="preferences.html">Настройки</a></li><li><a href="deck-options.html">Параметры колоды</a></li><li><a href="syncing.html">Синхронизация с AnkiWeb</a></li><li><a href="profiles.html">Профили</a></li><li><a href="browsing.html">Просмотр</a></li><li><a href="filtered-decks.html">Фильтрованные колоды</a></li><li><a href="searching.html" aria-current="page" class="current">Поиск</a></li><li class="group"><details><summary>Импорт</summary><ul><li><a href="importing/intro.html">Импорт</a></li><li><a href="importing/text-files.html">Текстовые файлы</a></li><li><a href="importing/packaged-decks.html">Упакованные колоды</a></li></ul></details></li><li><a href="exporting.html">Экспорт</a></li><li><a href="backups.html">Резервные копии</a></li><li><a href="files.html">Управление файлами</a></li><li><a href="stats.html">Статистика</a></li><li><a href="media.html">Медиафайлы</a></li><li><a href="math.html">Математика и символы</a></li><li><a href="leeches.html">Приставучие карточки</a></li><li><a href="addons.html">Дополнения</a></li><li><a href="troubleshooting.html">Устранение неполадок</a></li><li><a href="sync-server.html">Сервер синхронизации</a></li><li><a href="misc.html">Разное</a></li><li><a href="contrib.html">Участие в проекте</a></li><li><a href="resources.html">Ресурсы</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Введение</a></li><li><a href="../ankimobile/support.html">Поддержка</a></li><li><a href="../ankimobile/interface-language.html">Язык интерфейса</a></li><li><a href="../ankimobile/syncing.html">Облачная синхронизация</a></li><li><a href="../ankimobile/shared-decks.html">Общие колоды</a></li><li><a href="../ankimobile/deck-list.html">Список колод</a></li><li><a href="../ankimobile/study-screen.html">Экран изучения</a></li><li><a href="../ankimobile/study-tools.html">Инструменты для изучения</a></li><li><a href="../ankimobile/editing.html">Добавление и редактирование</a></li><li><a href="../ankimobile/preferences.html">Настройки</a></li><li><a href="../ankimobile/collection-transfer.html">Перенос коллекции</a></li><li><a href="../ankimobile/tts.html">Озвучивание текста</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Свои шрифты</a></li><li><a href="../ankimobile/night-mode.html">Стили для тёмного режима</a></li><li><a href="../ankimobile/url-schemes.html">URL-схемы</a></li><li><a href="../ankimobile/reinstalling.html">Установка AnkiMobile на несколько устройств</a></li><li><a href="../ankimobile/beta-testing.html">Бета-тестирование AnkiMobile</a></li><li><a href="../ankimobile/more.html">Другие возможности</a></li></ul></details><details class="tab"><summary class="tab-title">Частые вопросы</summary><ul><li><a href="../faqs/intro.html">Введение</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Восстановление из автоматической резервной копии (после потери данных)</a></li><li class="group"><details><summary>Карточки и записи</summary><ul><li><a href="../faqs/linking-cards-together.html">Можно ли связывать карточки между собой?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Можно ли открывать части карточки по одной?</a></li><li><a href="../faqs/card-template-has-a-problem.html">Проблема с шаблоном карточки</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Карточки показываются в обратном направлении или появляются дважды</a></li><li><a href="../faqs/characters-are-cut-off.html">Символы обрезаются</a></li><li><a href="../faqs/customizing-mathjax.html">Настройка MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Ошибки при записи звука</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">На карточках появляются лишние символы</a></li><li><a href="../faqs/multiple-choice-questions.html">Вопросы с выбором ответа</a></li><li><a href="../faqs/no-cloze-found-on-card.html">Задание с пропусками не найдено в карточке</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Печать карточек из коллекции</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Удаление дубликатов типов записей</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">«Запись не обновлена, так как тип записи был изменен с момента первого импорта этой записи, а „Объединить типы записей“ не был включен»</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Пропали медиафайлы: звуки или изображения!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Разделение поля на несколько полей</a></li><li><a href="../faqs/text-to-speech-support.html">Поддержка озвучивания текста</a></li><li><a href="../faqs/sticky-fields.html">При добавлении новой карточки некоторые поля не очищаются!</a></li></ul></details></li><li class="group"><details><summary>Колоды</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Нужная мне колода исчезла с AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">В общей колоде не показываются изображения или не воспроизводится звук</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Карточки попадают в колоду «По умолчанию»</a></li><li><a href="../faqs/hiding-decks.html">Скрытие колод</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Как создавать колоду вместе с кем-то ещё?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">Как перемещать карточки между колодами?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Слияние/объединение двух колод</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Общие колоды с неработающим Javascript</a></li><li><a href="../faqs/timestamps-in-the-future.html">Импорт или экспорт не удаётся из-за отметок времени в будущем</a></li></ul></details></li><li class="group"><details><summary>Расписание</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki показывает мне не все карточки!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Можно ли изучать карточки в определённом порядке?</a></li><li><a href="../faqs/due-times-after-a-break.html">Сроки повторения после перерыва</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Появляются лишние копии карточки</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">Интервал «Трудно»/«Хорошо» длиннее, чем «Хорошо»/«Легко»</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Я уезжаю в отпуск. Можно ли приостановить планировщик?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Шаги изучаемых пропускаются или повторяются</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Сброс прогресса в колоде</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Настройки Anki для подготовки к большому экзамену</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Планировщик Anki 2.1</a></li><li><a href="../faqs/the-2021-scheduler.html">Планировщик V3 в Anki</a></li><li><a href="../faqs/timezone-handling-changes.html">Изменения в обработке часовых поясов</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Какой алгоритм интервального повторения использует Anki?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Частые вопросы о FSRS</a></li></ul></details></li><li class="group"><details><summary>Синхронизация и AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">Удаление учётной записи AnkiWeb</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Есть ли на AnkiWeb ограничения на размер файлов?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Можно ли синхронизировать только некоторые колоды?</a></li><li><a href="../faqs/email-verification.html">Подтверждение адреса электронной почты</a></li><li><a href="../faqs/emails-not-being-received.html">Письма не приходят</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">«Произошла сетевая ошибка.» при синхронизации</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Синхронизация медиафайлов может занять время</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com молча удаляет письма</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Синхронизация нескольких профилей</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Ошибки «Время ожидания подключения истекло.» при синхронизации</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Звуки и изображения не отображаются на AnkiWeb или в мобильных приложениях</a></li></ul></details></li><li class="group"><details><summary>Anki для компьютера</summary><ul><li><a href="../faqs/shortcut-not-working.html">Не работает сочетание клавиш</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki нужен доступ к локальному порту</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki пишет, что часы установлены неправильно</a></li><li><a href="../faqs/changing-the-font.html">Изменение шрифта</a></li><li><a href="../faqs/changing-the-interface-language.html">Изменение языка интерфейса</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">Антивирус сообщает, что Anki заражена!</a></li><li><a href="../faqs/running-from-python.html">Запуск из Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Скриншоты на дисплеях Retina слишком большие и размытые</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Запрос возврата денег за AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Получение журналов сбоев AnkiMobile</a></li></ul></details></li><li class="group"><details><summary>Другие приложения</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">У AnkiDroid есть отдельный сайт поддержки</a></li><li><a href="../faqs/anki-knockoffs.html">Подделки под Anki</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal здесь не поддерживается</a></li><li><a href="../faqs/we-do-not-make-robots.html">Мы не делаем роботов</a></li></ul></details></li><li class="group"><details><summary>Разное</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Поддержка Anki 2.0 прекращена</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Дополнения для Anki 2.0</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Можно ли использовать Anki в компании или учебном заведении?</a></li><li><a href="../faqs/how-can-i-donate.html">Как сделать пожертвование?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">О переводах</a></div></nav>
+<main>
+<article>
+<h1>Поиск</h1>
+
+<div class="callout callout-info" role="note"><p>Эта страница — неофициальный перевод <a href="https://docs.ankiweb.net/manual/searching" rel="noopener">английской страницы</a> документации Anki (версия db1458ced9), выполненный ИИ Claude. Перевод не связан с Ankitects. Лицензия: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Об этих переводах и о том, как сообщить об ошибке</a>.</p>
+</div>
+<div class="callout callout-note" role="note"><p>Названия с пометкой <abbr class="en-tag" title="Название на английском">EN</abbr> даны так, как их показывает английская версия приложения. Причина в том, что либо их официальный русский перевод подтвердить не удалось (например, тексты интерфейса самого AnkiMobile не опубликованы), либо само приложение показывает их по-английски. Иногда для удобства после названия в скобках дан перевод. В вашем приложении они могут называться иначе.</p>
+</div>
+<p>В окне «Список» и в фильтрованных колодах карточки и записи ищутся одинаково. Тем же поиском можно указать, какие карточки учитывать при оптимизации FSRS.</p>
+<h2 id="simple-searches">Простой поиск<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
+<p>Когда вы вводите текст в поле поиска, Anki находит подходящие записи и показывает их карточки. Поиск идёт по всем полям записей, но не по меткам (о поиске по меткам см. <a href="searching.html#tags-decks-cards-and-notes">ниже в этом разделе</a>). Несколько примеров:</p>
+<p><code>dog</code><br>
+ищет «dog» — найдутся также слова вроде «doggy» и «underdog».</p>
+<p><code>dog cat</code><br>
+находит записи, в которых есть и «dog», и «cat», например «raining cats and dogs».</p>
+<p><code>dog or cat</code><br>
+находит записи, в которых есть «dog» или «cat».</p>
+<p><code>dog (cat or mouse)</code><br>
+находит записи, в которых есть «dog» и «cat» или «dog» и «mouse».</p>
+<p><code>-cat</code><br>
+находит записи без «cat».</p>
+<p><code>-cat -mouse</code><br>
+находит записи, в которых нет ни «cat», ни «mouse».</p>
+<p><code>-(cat or mouse)</code><br>
+то же, что и выше.</p>
+<p><code>&quot;a dog&quot;</code><br>
+находит записи, в которых есть точная последовательность символов «a dog», например «atta dog», но не «dog a» или «adog».</p>
+<p><code>-&quot;a dog&quot;</code><br>
+находит записи, в которых нет точной последовательности символов «a dog».</p>
+<p><code>d_g</code><br>
+находит записи с d, &lt;один символ&gt;, g, например dog, dig, dug и т. д.</p>
+<p><code>d*g</code><br>
+находит записи с d, &lt;ноль или больше символов&gt;, g, например dg, dog, dung и т. д.</p>
+<p><code>w:dog</code><br>
+ищет слово «dog», а не последовательность символов: найдётся «dog», но не «doggy» или «underdog». Требуется Anki 2.1.24+, AnkiMobile 2.1.61+ или AnkiDroid 2.17+. Учтите, что изменения форматирования могут восприниматься как границы слов: например, поиск <code>w:exam</code> найдёт <strong>exam</strong>ple, поскольку часть «exam» в слове example выделена жирным.</p>
+<p><code>w:dog*</code><br>
+найдёт «dog» и «doggy», но не «underdog».</p>
+<p><code>w:*dog</code><br>
+найдёт «dog» и «underdog», но не «doggy».</p>
+<p>На что стоит обратить внимание в этих примерах:</p>
+<ul>
+<li>Условия поиска разделяются пробелами.</li>
+<li>Если задано несколько условий поиска, Anki ищет записи, которые соответствуют им всем: между условиями подразумевается <code>and</code>. В Anki 2.1.24+, AnkiMobile 2.0.60+ и AnkiDroid 2.17+ его можно указать явно (<code>dog and cat</code> — то же самое, что <code>dog cat</code>), но более старые версии Anki воспримут <code>and</code> как ещё одно слово для поиска.</li>
+<li>Используйте <code>or</code>, если достаточно совпадения с одним из условий.</li>
+<li>Чтобы найти записи, которые не соответствуют условию, поставьте перед ним знак минуса (<code>-</code>).</li>
+<li>Условия поиска можно группировать, заключая их в скобки, как в примере <code>dog (cat or mouse)</code>. Это важно, когда в поиске сочетаются OR и AND: в этом примере со скобками найдётся либо «dog cat», либо «dog mouse», а без скобок — либо «dog and cat», либо «mouse».</li>
+<li>Слово, внутри которого меняется форматирование, Anki находит только в выбранном вами <a href="editing.html#customizing-fields">поле сортировки</a>. Например, если добавить в одно из полей «<strong>exa</strong>mple», выделив часть «exa» жирным, то при поиске <code>example</code> это слово не найдётся, если только это поле не выбрано как поле сортировки. Если слово не отформатировано или форматирование не меняется посреди слова, Anki найдёт его в любом поле.</li>
+<li>Обычный поиск не учитывает регистр латинских букв: a-z совпадает с A-Z, и наоборот. Для других символов, например кириллицы, обычный поиск регистр различает, а поиск целых слов и поиск по регулярному выражению (<code>w:</code>, <code>re:</code>) — нет.</li>
+</ul>
+<h2 id="limiting-to-a-field">Поиск в определённом поле<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
+<p>Можно также искать только в определённом поле. В отличие от предыдущих примеров, здесь по умолчанию нужно точное совпадение.</p>
+<div class="callout callout-note" role="note"><p>В примерах поиска на этой странице используются английские имена того, что есть в Anki изначально: типа записи, полей и конфигурации параметров колоды, например Basic, Front <abbr class="en-tag" title="Название на английском">EN</abbr> и Default. В поиске нужно указывать имена из вашей собственной коллекции. Поля Front <abbr class="en-tag" title="Название на английском">EN</abbr> и Back <abbr class="en-tag" title="Название на английском">EN</abbr> и в Anki с русским интерфейсом называются по-английски, поэтому поиск front:dog работает в том виде, в каком он написан. Тип записи Basic и конфигурация Default, напротив, получают русские имена, если их создала Anki с русским интерфейсом: «Простая» и «По умолчанию». В этом случае ищите «note:Простая» вместо note:basic и «preset:&quot;По умолчанию&quot;» вместо preset:&quot;Default&quot;.</p>
+</div>
+<p><code>front:dog</code><br>
+находит записи, у которых поле Front <abbr class="en-tag" title="Название на английском">EN</abbr> содержит ровно «dog». Поле с текстом «a dog» не подойдёт.</p>
+<p><code>&quot;animal front:a dog&quot;</code><br>
+находит записи, у которых поле «Animal Front» содержит ровно «a dog». Двойные кавычки обязательны: см. <a href="searching.html#matching-special-characters">ниже в этом разделе</a>.</p>
+<p><code>front:*dog*</code><br>
+находит записи, у которых в поле Front <abbr class="en-tag" title="Название на английском">EN</abbr> где-нибудь встречается dog.</p>
+<p><code>front:</code><br>
+находит записи с пустым полем Front <abbr class="en-tag" title="Название на английском">EN</abbr>.</p>
+<p><code>front:_*</code><br>
+находит записи с непустым полем Front <abbr class="en-tag" title="Название на английском">EN</abbr>.</p>
+<p><code>front:*</code><br>
+находит записи, у которых есть поле Front <abbr class="en-tag" title="Название на английском">EN</abbr>, пустое или нет.</p>
+<p><code>fr*:text</code><br>
+находит записи по полю, имя которого начинается с «fr». Требуется Anki 2.1.24+, AnkiMobile 2.1.60+ или AnkiDroid 2.17+.</p>
+<h2 id="tags-decks-cards-and-notes">Метки, колоды, карточки и записи<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><code>tag:animal</code><br>
+находит записи с меткой «animal» или с её подметками, например «animal::mammal».</p>
+<p><code>tag:none</code><br>
+находит записи без меток.</p>
+<p><code>tag:ani*</code><br>
+находит записи с метками, начинающимися с «ani».</p>
+<p><code>deck:french</code><br>
+находит карточки в колоде верхнего уровня «French» или в её подколодах, например «French::Words». Подколоды с таким же именем, например «Languages::French», не найдутся.</p>
+<p><code>deck:french::words</code><br>
+находит карточки в подколоде «French::Words».</p>
+<p><code>deck:french -deck:french::*</code><br>
+находит карточки в колоде «French», но не в её подколодах.</p>
+<p><code>deck:&quot;french words&quot;</code><br>
+поиск, когда в имени колоды есть пробел.</p>
+<p><code>&quot;deck:french words&quot;</code><br>
+то же самое.</p>
+<p><code>deck:filtered</code><br>
+только фильтрованные колоды.</p>
+<p><code>-deck:filtered</code><br>
+только обычные колоды.</p>
+<p><code>preset:&quot;Default&quot;</code><br>
+карточки во всех колодах, которые используют конфигурацию параметров колоды «Default». Требуется Anki 23.10+, AnkiMobile 23.10+ или AnkiDroid 2.17+.</p>
+<p><code>card:forward</code><br>
+находит карточки, созданные по типу карточки с именем «Forward».</p>
+<p><code>card:1</code><br>
+ищет карточки по номеру типа карточки; например, чтобы найти второй пропуск записи, используйте <code>card:2</code></p>
+<p><code>note:basic</code><br>
+ищет карточки, созданные с типом записи «Basic».</p>
+<h2 id="ignoring-accentscombining-characters">Игнорирование диакритических знаков и комбинируемых символов<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
+<p>Требуется Anki 2.1.24+, AnkiMobile 2.0.60+ или AnkiDroid 2.17+.</p>
+<p>С помощью <code>nc:</code> (nc означает «no combining», то есть «без комбинируемых символов») можно искать без учёта таких символов. Например:</p>
+<p><code>nc:uber</code><br>
+находит записи с «uber», «über», «Über» и т. д.</p>
+<p><code>nc:は</code><br>
+находит «は», «ば» и «ぱ».</p>
+<p><code>nc:heisen</code> или <code>nc:heißen</code><br>
+находит записи с «heißen» и с «heisen», поскольку ß считается равным s (а не ss), а s — равным ß.</p>
+<p>Поиск без учёта комбинируемых символов работает медленнее обычного.</p>
+<h2 id="searching-in-cloze-deletions">Поиск в пропусках<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
+<p>Требуется Anki 25.07+.</p>
+<p>С помощью <code>sc:</code> (sc означает «strip clozes», то есть «убрать пропуски») можно искать по полному тексту записей с пропусками, не обращая внимания на их разметку. Например:</p>
+<p><code>sc:mnemonic</code><br>
+находит запись, содержащую <code>{{c1::mn}}{{c2::e}}monic</code>.</p>
+<p><code>sc:capital of France</code><br>
+находит запись, содержащую <code>The {{c1::capital}} of {{c2::France}}</code>.</p>
+<p>Поиск без разметки пропусков работает медленнее обычного.</p>
+<h2 id="regular-expressions">Регулярные выражения<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
+<p>В Anki 2.1.24+, AnkiMobile 2.0.60+ и AnkiDroid 2.17+ для поиска в записях можно использовать регулярные выражения — стандартный и мощный способ находить нужное в тексте.</p>
+<p>Чтобы искать с помощью регулярных выражений, начните поиск с <code>re:</code>. Для удобства Anki воспринимает следующий за ним текст как <a href="searching.html#raw-input">необработанный ввод</a>, поэтому учитывайте перечисленные там правила.</p>
+<p>Несколько примеров:</p>
+<p><code>&quot;re:(some|another).*thing&quot;</code><br>
+находит записи, в которых есть «some» или «another», затем 0 или больше любых символов, а затем «thing».</p>
+<p><code>re:\d{3}</code><br>
+находит записи, в которых есть 3 цифры подряд.</p>
+<p>Поиск по регулярному выражению тоже можно ограничить одним полем. Но, в отличие от обычного поиска по полю, точного совпадения здесь не требуется:</p>
+<p><code>front:re:[a-c]1</code><br>
+находит a1, B1 или c1 в верхнем или нижнем регистре в любом месте поля «Front» <abbr class="en-tag" title="Название на английском">EN</abbr>.</p>
+<p><code>front:re:^[a-c]1$</code><br>
+то же, что предыдущий пример, но совпадения не будет, если до или после a1/b1/c1 есть какой-либо другой текст.</p>
+<p>Anki 2.1.50+ поддерживает регулярные выражения для меток:</p>
+<p><code>tag:re:^parent$</code><br>
+находит записи с меткой ровно «parent», не учитывая дочерние метки вроде «parent::child».</p>
+<p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
+находит записи с метками от «lesson-17» до «lesson-25».</p>
+<p>Подробнее о регулярных выражениях см. <a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">на этом сайте</a> (на английском).</p>
+<p>Что нужно учитывать:</p>
+<ul>
+<li>По умолчанию поиск не различает регистр; если регистр важен, добавьте в начало <code>(?-i)</code>.</li>
+<li>Некоторые элементы текста, например пробелы и переводы строк, в HTML могут быть записаны не так, как выглядят на экране, — чтобы увидеть исходный HTML, откройте редактор HTML в окне редактирования.</li>
+<li>Подробности о поддержке регулярных выражений в Anki см. в <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">документации крейта regex</a> (на английском).</li>
+</ul>
+<h2 id="card-state">Состояние карточки<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
+<p><code>is:due</code><br>
+повторяемые и изучаемые карточки, срок которых уже наступил.</p>
+<p><code>is:new</code><br>
+новые карточки.</p>
+<p><code>is:learn</code><br>
+изучаемые карточки.</p>
+<p><code>is:review</code><br>
+повторяемые карточки (как с наступившим, так и с ещё не наступившим сроком) и забытые карточки.</p>
+<p><code>is:suspended</code><br>
+карточки, которые были исключены <a href="leeches.html">автоматически</a> или вручную.</p>
+<p><code>is:buried</code><br>
+карточки, которые были отложены <a href="studying.html#siblings-and-burying">автоматически</a> или вручную.</p>
+<p><code>is:buried-sibling</code><br>
+карточки, отложенные автоматически.</p>
+<p><code>is:buried-manually</code><br>
+карточки, отложенные вручную.</p>
+<p>Карточки, которые были <a href="deck-options.html#lapses">забыты</a>, попадают сразу в несколько из перечисленных категорий, поэтому для более точных результатов полезно сочетать разные условия поиска:</p>
+<p><code>is:learn is:review</code><br>
+забытые карточки, ожидающие переучивания.</p>
+<p><code>-is:learn is:review</code><br>
+повторяемые карточки, кроме забытых.</p>
+<p><code>is:learn -is:review</code><br>
+карточки, которые изучаются впервые.</p>
+<h2 id="flags">Флажки<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
+<p><code>flag:0</code><br>
+карточки без флажка.</p>
+<p><code>flag:1</code><br>
+карточки с красным флажком.</p>
+<p><code>flag:2</code><br>
+карточки с оранжевым флажком.</p>
+<p><code>flag:3</code><br>
+карточки с зелёным флажком.</p>
+<p><code>flag:4</code><br>
+карточки с синим флажком.</p>
+<p><code>flag:5</code><br>
+карточки с розовым флажком.</p>
+<p><code>flag:6</code><br>
+карточки с бирюзовым флажком.</p>
+<p><code>flag:7</code><br>
+карточки с фиолетовым флажком.</p>
+<h2 id="card-properties">Свойства карточек<a class="anchor" href="#card-properties" aria-hidden="true">#</a></h2>
+<p><code>prop:ivl&gt;=10</code><br>
+карточки с интервалом 10 дней или больше.</p>
+<p><code>prop:due=1</code><br>
+карточки, срок повторения которых наступает завтра.</p>
+<p><code>prop:due=-1</code><br>
+карточки, срок которых был вчера и на которые ещё не ответили.</p>
+<p><code>prop:due&gt;=1</code><br>
+все карточки со сроком в будущем, включая завтра.</p>
+<p><code>prop:due&lt;=-1</code><br>
+все просроченные карточки.</p>
+<p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
+карточки со сроком вчера, сегодня и завтра.</p>
+<p><code>prop:reps&lt;10</code><br>
+карточки, на которые отвечали меньше 10 раз.</p>
+<p><code>prop:lapses&gt;3</code><br>
+карточки, которые забывали больше 3 раз.</p>
+<p><code>prop:ease!=2.5</code><br>
+карточки, лёгкость которых отличается от значения по умолчанию.</p>
+<p><code>prop:pos&lt;=100</code><br>
+новые карточки с позицией в очереди не больше 100.</p>
+<p>Для следующих видов поиска нужны Anki 23.10+ и включённый FSRS:</p>
+<p><code>prop:s&gt;21</code><br>
+карточки со стабильностью больше 21 дня.</p>
+<p><code>prop:d&gt;0.3</code><br>
+карточки со сложностью больше 0.3.</p>
+<p><code>prop:r&lt;0.9</code><br>
+карточки со вспоминаемостью меньше 0.9.</p>
+<h2 id="recent-events">Недавние события<a class="anchor" href="#recent-events" aria-hidden="true">#</a></h2>
+<h3 id="added">Добавленные<a class="anchor" href="#added" aria-hidden="true">#</a></h3>
+<p><code>added:1</code><br>
+карточки, добавленные сегодня.</p>
+<p><code>added:7</code><br>
+карточки, добавленные за последние 7 дней.</p>
+<p>Проверяется время создания карточки, а не записи, поэтому карточки, созданные в этот период, будут найдены, даже если их записи были добавлены давно.</p>
+<h3 id="edited">Изменённые<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
+<p><code>edited:n</code><br>
+карточки, текст записи которых был добавлен или изменён за последние n дней.</p>
+<p>Требуется Anki 2.1.28+ или AnkiMobile 2.0.64+.</p>
+<h3 id="answered">Отвеченные<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
+<p><code>rated:1</code><br>
+карточки, на которые отвечали сегодня.</p>
+<p><code>rated:1:2</code><br>
+карточки, на которые сегодня ответили «Трудно» (2).</p>
+<p><code>rated:7:1</code><br>
+карточки, на которые за последние 7 дней ответили «Снова» (1).</p>
+<p><code>rated:31:4</code><br>
+карточки, на которые за последние 31 день ответили «Легко» (4).</p>
+<p>Anki 2.1.39+ поддерживает поиск по оценкам за период больше 31 дня.</p>
+<p>Учтите, что для поиска карточек, на которые отвечали в определённый день, <code>rated:n -rated:(n-1)</code> может срабатывать не всегда. Вместо этого используйте следующее:</p>
+<p><code>prop:rated=0</code><br>
+карточки, на которые отвечали сегодня.</p>
+<p><code>prop:rated=-1</code><br>
+карточки, на которые отвечали день назад.</p>
+<p><code>prop:rated=-7</code><br>
+карточки, на которые отвечали 7 дней назад.</p>
+<h3 id="first-answered">Впервые отвеченные<a class="anchor" href="#first-answered" aria-hidden="true">#</a></h3>
+<p>Требуется Anki 2.1.45+.</p>
+<p><code>introduced:1</code><br>
+карточки, на которые впервые ответили сегодня.</p>
+<p><code>introduced:365</code><br>
+карточки, на которые впервые ответили за последние 365 дней.</p>
+<h2 id="matching-special-characters">Поиск специальных символов<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
+<p>Если вы используете версию Anki ниже 2.1.36, следующие виды поиска могут не работать.</p>
+<p>Как показано в предыдущем разделе, некоторые символы, например <code>*</code>, <code>_</code> и <code>&quot;</code>, имеют в поиске особое значение. Чтобы найти сами эти символы, это значение нужно с них снять. Это называется «экранированием» и обычно делается с помощью двойных кавычек и обратной косой черты.</p>
+<ul>
+<li><em>Пробел</em><br>
+Чтобы найти текст с пробелами, заключите всё условие в двойные кавычки: <code>&quot;entire term&quot;</code>. Если это поиск с двоеточием, можно взять в кавычки только часть после двоеточия: <code>part:&quot;after the colon&quot;</code>.</li>
+<li><code>And</code>/<code>Or</code><br>
+Чтобы искать эти слова, заключите их в двойные кавычки. Например, <code>dog &quot;and&quot; cat</code> ищет «dog», «cat» и слово «and». Если всё условие поиска взято в кавычки, как в предыдущем примере, экранировать <code>and</code> или <code>or</code> не нужно.</li>
+<li><code>&quot;</code>, <code>*</code> и <code>_</code><br>
+Чтобы эти символы воспринимались буквально, поставьте перед ними обратную косую черту. Например, <code>_</code> соответствует любому одиночному символу, а <code>\_</code> — только самому символу подчёркивания.</li>
+<li><code>\</code><br>
+Поскольку обратная косая черта снимает особое значение с других символов, она и сама считается специальным символом. Если нужно найти саму обратную косую черту, используйте <code>\\</code> вместо <code>\</code>.</li>
+<li><code>(</code> и <code>)</code><br>
+Чтобы найти скобки, либо заключите всё условие в кавычки, либо поставьте перед скобками обратную косую черту, либо сделайте и то и другое. Например, <code>&quot;(text)&quot;</code>, <code>\(text\)</code> и <code>&quot;\(text\)&quot;</code> — равнозначные запросы, и все они ищут <code>(text)</code>.</li>
+<li><code>-</code><br>
+Знак <code>-</code> в начале условия поиска обычно инвертирует его: например, <code>-dog</code> находит всё, кроме dog. Если же нужно найти сам дефис, либо поставьте перед ним обратную косую черту, либо заключите текст в кавычки. Например, <code>\-free</code> или <code>&quot;-free&quot;</code> найдёт «guilt-free» и «cruelty-free».</li>
+<li><code>:</code><br>
+Двоеточия нужно экранировать обратной косой чертой, если перед ними нет другого, неэкранированного двоеточия. Например, <code>w:3:30</code> ищет «3:30» как целое слово, и обратная косая черта не нужна. Но если это не поиск с двоеточием (без ключевого слова вроде w), двоеточия нужно экранировать так: <code>3\:30</code>.</li>
+<li><code>&amp;</code>, <code>&lt;</code> и <code>&gt;</code><br>
+При поиске в Anki символы <code>&amp;</code>, <code>&lt;</code> и <code>&gt;</code> обрабатываются как HTML, поэтому запросы с ними работают не так, как ожидается. Однако их можно найти с помощью соответствующих HTML-сущностей (<code>&amp;amp;</code> для <code>&amp;</code>, <code>&amp;lt;</code> для <code>&lt;</code> и <code>&amp;gt;</code> для <code>&gt;</code>). Например, запрос <code>&amp;amp;text</code> ищет записи, у которых в поле есть <code>&amp;text</code>.</li>
+</ul>
+<h3 id="raw-input">Необработанный ввод<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
+<p>Текст после определённых ключевых слов (например, <code>re:</code>) воспринимается как необработанный ввод. Это значит, что перечисленные выше символы в основном теряют особое значение. Экранировать здесь приходится совсем немного — только чтобы не было неоднозначности:</p>
+<ul>
+<li>Двойные кавычки (<code>&quot;</code>) нужно экранировать.</li>
+<li>Если в условии поиска есть пробелы или неэкранированные скобки, его нужно взять в кавычки.</li>
+<li>Условие поиска не должно заканчиваться нечётным числом обратных косых черт.</li>
+</ul>
+<h2 id="object-ids">Идентификаторы объектов<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
+<p><code>nid:123</code><br>
+запись с ID записи 123.</p>
+<p><code>cid:123,456,789</code><br>
+все карточки с ID карточки 123, 456 или 789.</p>
+<p>ID записей и карточек можно найти в окне <a href="stats.html">Сведения о карточке</a>, которое открывается из окна «Список». Эти виды поиска также могут пригодиться при разработке дополнений или другой работе непосредственно с базой данных.</p>
+<h2 id="custom-data">Особые данные<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
+<p>В карточках можно хранить небольшие объёмы особых данных — это пригодится для сложных задач, например для собственных планировщиков. Один из известных примеров — ранние реализации FSRS. В Anki 23.10+ по этим данным можно искать несколькими способами:</p>
+<p><code>has-cd:v</code><br>
+карточки, в особых данных которых есть свойство <code>v</code>.</p>
+<p><code>prop:cdn:d&gt;5</code><br>
+карточки, у которых значение <code>d</code> в особых данных (обычно это сложность в FSRS) больше 5.</p>
+<p><code>prop:cds:v=reschedule</code><br>
+карточки, у которых строка <code>v</code> в особых данных равна <code>reschedule</code>.</p>
+<h2 id="other-searches">Другие виды поиска<a class="anchor" href="#other-searches" aria-hidden="true">#</a></h2>
+<p><code>prop:due=1 is:learn</code><br>
+изучаемые карточки, перенесённые на следующий день, со сроком на завтра.</p>
+<p><code>prop:due=0 is:learn -introduced:1</code><br>
+изучаемые карточки, перенесённые на следующий день, со сроком на сегодня.</p>
+<p><code>prop:resched=0</code><br>
+карточки, перепланированные сегодня с помощью действия <strong>Задать срок</strong> или параметра <strong>Перепланировать карточки при изменениях</strong>.</p>
+
+</article>
+<div class="pager"><a class="prev" href="filtered-decks.html">← Фильтрованные колоды</a><a class="next" href="importing/intro.html">Импорт →</a></div>
+</main>
+<nav class="toc" aria-label="На этой странице"><div class="toc-title">На этой странице</div><ul><li class="d2"><a href="#simple-searches">Простой поиск</a></li><li class="d2"><a href="#limiting-to-a-field">Поиск в определённом поле</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">Метки, колоды, карточки и записи</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">Игнорирование диакритических знаков и комбинируемых символов</a></li><li class="d2"><a href="#searching-in-cloze-deletions">Поиск в пропусках</a></li><li class="d2"><a href="#regular-expressions">Регулярные выражения</a></li><li class="d2"><a href="#card-state">Состояние карточки</a></li><li class="d2"><a href="#flags">Флажки</a></li><li class="d2"><a href="#card-properties">Свойства карточек</a></li><li class="d2"><a href="#recent-events">Недавние события</a></li><li class="d3"><a href="#added">Добавленные</a></li><li class="d3"><a href="#edited">Изменённые</a></li><li class="d3"><a href="#answered">Отвеченные</a></li><li class="d3"><a href="#first-answered">Впервые отвеченные</a></li><li class="d2"><a href="#matching-special-characters">Поиск специальных символов</a></li><li class="d3"><a href="#raw-input">Необработанный ввод</a></li><li class="d2"><a href="#object-ids">Идентификаторы объектов</a></li><li class="d2"><a href="#custom-data">Особые данные</a></li><li class="d2"><a href="#other-searches">Другие виды поиска</a></li></ul></nav>
+</div>
+</body>
+</html>

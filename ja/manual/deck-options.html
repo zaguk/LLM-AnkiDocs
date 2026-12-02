@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>デッキオプション · 非公式・AI 翻訳の Anki ドキュメント</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/deck-options.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/deck-options">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/deck-options.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/deck-options.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/deck-options.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/deck-options.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/deck-options.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/deck-options.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/deck-options.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/deck-options.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/deck-options.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/deck-options.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/deck-options.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/deck-options.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/deck-options">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ja" data-root="../../" data-noresults="見つかりませんでした" data-unmark="検索した語句です。クリックするか Esc キーを押すと強調表示が消えます">
+<header class="top">
+<button class="menu" aria-label="メニュー" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="メニュー">☰</a></noscript>
+<a class="brand" href="../index.html">非公式・AI 翻訳の Anki ドキュメント</a>
+<div class="search"><input type="search" placeholder="検索" aria-label="検索" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="言語" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/deck-options.html" data-lang="en" data-same>English</option><option value="deck-options.html" data-lang="ja" data-same selected>日本語</option><option value="../../pt-BR/manual/deck-options.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/deck-options.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/deck-options.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/deck-options.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/deck-options.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/deck-options.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/deck-options.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/deck-options.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/deck-options.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/deck-options.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/deck-options.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="言語">日本語</summary><ul><li><a href="../../manual/deck-options.html" hreflang="en" lang="en">English</a></li><li><a href="deck-options.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="../../pt-BR/manual/deck-options.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/deck-options.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/deck-options.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/deck-options.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/deck-options.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/deck-options.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/deck-options.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/deck-options.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/deck-options.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/deck-options.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/deck-options.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">公式 Anki ドキュメント (英語)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="メニュー"><details class="tab" open><summary class="tab-title">パソコン版マニュアル</summary><ul><li><a href="intro.html">はじめに</a></li><li><a href="getting-started.html">入門</a></li><li><a href="background.html">背景</a></li><li class="group"><details><summary>プラットフォーム別の注意事項</summary><ul><li><a href="platform/intro.html">プラットフォーム別の注意事項</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">インストールとアップグレード</a></li><li><a href="platform/windows/installation-issues.html">インストールの問題</a></li><li><a href="platform/windows/startup-issues.html">起動時の問題</a></li><li><a href="platform/windows/display-issues.html">表示の問題</a></li><li><a href="platform/windows/copy-and-paste.html">コピーと貼り付けの問題</a></li><li><a href="platform/windows/text-size.html">文字サイズ</a></li><li><a href="platform/windows/permission-problems.html">権限の問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">インストールとアップグレード</a></li><li><a href="platform/mac/display-issues.html">表示の問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">インストールとアップグレード</a></li><li><a href="platform/linux/missing-libraries.html">不足しているライブラリ</a></li><li><a href="platform/linux/display-issues.html">表示の問題</a></li><li><a href="platform/linux/blank-window.html">空白のメインウィンドウ</a></li><li><a href="platform/linux/distro-packages.html">Linux ディストリビューションのパッケージ</a></li><li><a href="platform/linux/gtk-theme.html">GTK テーマが正しくない</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">インプットメソッド</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">困ったときは</a></li><li><a href="studying.html">学習</a></li><li><a href="editing.html">追加と編集</a></li><li class="group"><details><summary>カードテンプレート</summary><ul><li><a href="templates/intro.html">カードテンプレート</a></li><li><a href="templates/fields.html">フィールドの参照</a></li><li><a href="templates/generation.html">カードの生成</a></li><li><a href="templates/styling.html">スタイルと HTML</a></li><li><a href="templates/errors.html">検査とエラー</a></li></ul></details></li><li><a href="preferences.html">環境設定</a></li><li><a href="deck-options.html" aria-current="page" class="current">デッキオプション</a></li><li><a href="syncing.html">AnkiWeb との同期</a></li><li><a href="profiles.html">プロファイル</a></li><li><a href="browsing.html">カード管理</a></li><li><a href="filtered-decks.html">フィルターデッキ</a></li><li><a href="searching.html">検索</a></li><li class="group"><details><summary>読み込み</summary><ul><li><a href="importing/intro.html">読み込み</a></li><li><a href="importing/text-files.html">テキストファイル</a></li><li><a href="importing/packaged-decks.html">パッケージ化されたデッキ</a></li></ul></details></li><li><a href="exporting.html">書き出し</a></li><li><a href="backups.html">バックアップ</a></li><li><a href="files.html">ファイルの管理</a></li><li><a href="stats.html">統計</a></li><li><a href="media.html">メディア</a></li><li><a href="math.html">数式と記号</a></li><li><a href="leeches.html">定着しにくいカード</a></li><li><a href="addons.html">アドオン</a></li><li><a href="troubleshooting.html">トラブルシューティング</a></li><li><a href="sync-server.html">同期サーバー</a></li><li><a href="misc.html">その他</a></li><li><a href="contrib.html">貢献</a></li><li><a href="resources.html">リソース</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">はじめに</a></li><li><a href="../ankimobile/support.html">サポート</a></li><li><a href="../ankimobile/interface-language.html">表示言語</a></li><li><a href="../ankimobile/syncing.html">クラウド同期</a></li><li><a href="../ankimobile/shared-decks.html">共有デッキ</a></li><li><a href="../ankimobile/deck-list.html">デッキ一覧</a></li><li><a href="../ankimobile/study-screen.html">学習画面</a></li><li><a href="../ankimobile/study-tools.html">学習ツール</a></li><li><a href="../ankimobile/editing.html">追加と編集</a></li><li><a href="../ankimobile/preferences.html">環境設定</a></li><li><a href="../ankimobile/collection-transfer.html">コレクションの転送</a></li><li><a href="../ankimobile/tts.html">音声合成 (TTS)</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">カスタムフォント</a></li><li><a href="../ankimobile/night-mode.html">ダークモードのスタイル設定</a></li><li><a href="../ankimobile/url-schemes.html">URL スキーム</a></li><li><a href="../ankimobile/reinstalling.html">AnkiMobile を複数の端末にインストールする</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile のベータテスト</a></li><li><a href="../ankimobile/more.html">その他の機能</a></li></ul></details><details class="tab"><summary class="tab-title">よくある質問</summary><ul><li><a href="../faqs/intro.html">はじめに</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">自動バックアップの復元 (データ消失からの回復)</a></li><li class="group"><details><summary>カードとノート</summary><ul><li><a href="../faqs/linking-cards-together.html">カード同士を関連付けることはできますか？</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">カードの一部を 1 つずつ表示できますか？</a></li><li><a href="../faqs/card-template-has-a-problem.html">カードテンプレートに問題がある</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">カードが反転している/2 回表示される</a></li><li><a href="../faqs/characters-are-cut-off.html">文字の一部が欠ける</a></li><li><a href="../faqs/customizing-mathjax.html">MathJax のカスタマイズ</a></li><li><a href="../faqs/errors-when-recording.html">録音時のエラー</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">カードに余分な文字が表示される</a></li><li><a href="../faqs/multiple-choice-questions.html">多肢選択問題</a></li><li><a href="../faqs/no-cloze-found-on-card.html">カードに穴埋めがないと表示される</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">コレクションのカードの印刷</a></li><li><a href="../faqs/removing-duplicate-note-types.html">重複したノートタイプの削除</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「最初の読み込み以降にノートタイプが変更され、[ノートタイプを統合する] が無効なため、ノートを更新しませんでした。」</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">音声や画像のメディアファイルがなくなった</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">1 つのフィールドを複数のフィールドに分割する</a></li><li><a href="../faqs/text-to-speech-support.html">音声合成 (TTS) への対応</a></li><li><a href="../faqs/sticky-fields.html">新しいカードを追加すると、一部のフィールドがリセットされない</a></li></ul></details></li><li class="group"><details><summary>デッキ</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">使いたいデッキが AnkiWeb から消えた</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共有デッキの画像が表示されない/音声が再生されない</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">カードが「既定」デッキに入ってしまう</a></li><li><a href="../faqs/hiding-decks.html">デッキを非表示にする</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">ほかの人と共同でデッキを作るにはどうすればよいですか？</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">カードを別のデッキに移動するにはどうすればよいですか？</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">2 つのデッキの統合</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">JavaScript が動かない共有デッキ</a></li><li><a href="../faqs/timestamps-in-the-future.html">未来のタイムスタンプが原因で読み込み/書き出しに失敗する</a></li></ul></details></li><li class="group"><details><summary>スケジュール</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki がすべてのカードを表示してくれない</a></li><li><a href="../faqs/study-in-a-particular-order.html">カードを特定の順番で学習できますか？</a></li><li><a href="../faqs/due-times-after-a-break.html">しばらく学習を休んだあとの復習予定</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">同じカードの余分なコピーが表示される</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">「難しい」/「正解」の間隔が「正解」/「簡単」より長い</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">休暇に出かけます。スケジューラーを一時停止できますか？</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">学習ステップが飛ばされる/繰り返される</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">デッキの学習進捗のリセット</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">大きな試験の準備に Anki を使うための設定</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 のスケジューラー</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki の V3 スケジューラー</a></li><li><a href="../faqs/timezone-handling-changes.html">タイムゾーンの扱いの変更</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki はどの間隔反復アルゴリズムを使っていますか？</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS についてのよくある質問</a></li></ul></details></li><li class="group"><details><summary>同期と AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb アカウントの削除</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb にファイルサイズの上限はありますか？</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">一部のデッキだけを同期できますか？</a></li><li><a href="../faqs/email-verification.html">メールアドレスの確認</a></li><li><a href="../faqs/emails-not-being-received.html">メールが届かない</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">同期時に「ネットワークエラーが発生しました。」と表示される</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">メディアファイルの同期には時間がかかることがある</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com でメールが知らないうちに破棄される</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">複数のプロファイルの同期</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同期時の「接続がタイムアウトしました。」エラー</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">AnkiWeb やモバイル版で音声や画像が再生・表示されない</a></li></ul></details></li><li class="group"><details><summary>パソコン版 Anki</summary><ul><li><a href="../faqs/shortcut-not-working.html">ショートカットキーが効かない</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki はローカルのポートに接続できる必要がある</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki で時計が正しくないと表示される</a></li><li><a href="../faqs/changing-the-font.html">フォントの変更</a></li><li><a href="../faqs/changing-the-interface-language.html">表示言語の変更</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">ウイルス対策ソフトウェアが Anki の感染を警告する</a></li><li><a href="../faqs/running-from-python.html">Python から実行する</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina ディスプレイでスクリーンショットが大きくぼやけて表示される</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">AnkiMobile の返金の申請</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">AnkiMobile のクラッシュログの取得</a></li></ul></details></li><li class="group"><details><summary>他のアプリ</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid には専用のサポートサイトがある</a></li><li><a href="../faqs/anki-knockoffs.html">Anki の模倣アプリ</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal はここではサポート対象外</a></li><li><a href="../faqs/we-do-not-make-robots.html">ロボットは製造していません</a></li></ul></details></li><li class="group"><details><summary>その他</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 のサポート終了</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 用のアドオン</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">会社や学校で Anki を使えますか？</a></li><li><a href="../faqs/how-can-i-donate.html">寄付をするにはどうすればよいですか？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">この翻訳について</a></div></nav>
+<main>
+<article>
+<h1>デッキオプション</h1>
+
+<div class="callout callout-info" role="note"><p>このページは、Anki ドキュメントの<a href="https://docs.ankiweb.net/manual/deck-options" rel="noopener">英語の原文ページ</a>をもとに Claude が作成した非公式の AI 翻訳です (英語版 db1458ced9)。Ankitects とは関係ありません。ライセンス: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../about.html">この翻訳について・誤りの報告</a>。</p>
+</div>
+<p>デッキオプションでは、主にカードのスケジュール方法を設定します。オプションを調整し始める前に、まず数週間は既定の設定のまま使って、Anki の動作に慣れることをお勧めします。オプションを変更する前に、その内容をよく理解してください。設定を誤ると Anki の効果が下がることがあります。</p>
+<p>コンピューターでデッキオプションを開くには、次のいずれかの操作をします:</p>
+<ul>
+<li>デッキ画面で歯車アイコンをクリックします。</li>
+<li>デッキ画面でデッキを選択し、画面下部の<strong>オプション</strong>をクリックします。</li>
+<li>学習画面で<strong>その他 &gt; オプション</strong>をクリックします。</li>
+<li>学習画面で <kbd>O</kbd> キーを押します。</li>
+</ul>
+<p>デッキオプションについては、これまでにコミュニティから次のような投稿が寄せられています:</p>
+<ul>
+<li><a href="https://forums.ankiweb.net/t/deck-options-explained/213" rel="noopener">デッキオプションの解説 (英語)</a> (英語)</li>
+<li><a href="https://forums.ankiweb.net/t/deck-options-in-a-mental-map/15757" rel="noopener">デッキオプションのマインドマップ (英語)</a> (英語)</li>
+</ul>
+<h2 id="presets">プリセット<a class="anchor" href="#presets" aria-hidden="true">#</a></h2>
+<p>Anki では複数のデッキでオプションを共有できるので、多くのデッキの設定を一度に簡単に変更できます。共有するオプションのまとまりを<em>プリセット</em>と呼びます。プリセットのオプションを変更すると、その変更は同じプリセットを使っているすべてのデッキに適用されます。新しく作成したデッキは、すべて「既定」プリセットを使います。</p>
+<p>あるデッキだけオプションを変え、ほかのデッキは変えたくない場合は、デッキオプション画面の右上にある矢印アイコンをクリックします。次の操作ができます:</p>
+<ul>
+<li><strong>保存</strong>: デッキオプションで行ったすべての変更を保存します。</li>
+<li><strong>プリセットを追加</strong>: このデッキに、既定のオプションで新しいプリセットを追加します。</li>
+<li><strong>プリセットを複製</strong>: 現在のプリセットを複製します。一部のオプションだけ変更し、残りはそのままにしたい場合に便利です。</li>
+<li><strong>プリセット名を変更</strong>: 現在のプリセットの名前を変更します。</li>
+<li><strong>プリセットを削除</strong>: 現在のプリセットを削除します。次回の同期は<a href="syncing.html#conflicts">一方向の同期</a>になります。</li>
+<li><strong>すべてのサブデッキに保存</strong>: <strong>保存</strong>と同じですが、選択したプリセットを、現在選択しているデッキのすべてのサブデッキにも割り当てます。</li>
+</ul>
+<p>デッキオプションは過去にさかのぼって適用されません。たとえば、カードを間違えたあとの待ち時間を決めるオプションを変更しても、変更前に間違えたカードには、新しい待ち時間ではなく古い待ち時間が適用されたままになります。</p>
+<h2 id="subdecks">サブデッキ<a class="anchor" href="#subdecks" aria-hidden="true">#</a></h2>
+<p>デッキにサブデッキがあり、その一部に上位デッキとは異なる設定を使いたい場合は、それらのサブデッキに別のプリセットを割り当てられます。Anki はカードを表示するとき、そのカードがどのサブデッキにあるかを確認し、そのデッキのオプションを使います。ただし、例外が 2 つあります:</p>
+<ul>
+<li>サブデッキの<a href="deck-options.html#daily-limits">上限</a> (<strong>1 日の新規カード上限</strong>と<strong>1 日の復習上限</strong>) は、そのサブデッキから集められるカードの数に影響します。ただし、学習セッション中に表示されるカードの総数は、学習するために選択したデッキの上限によって決まります。</li>
+<li><a href="deck-options.html#display-order">表示順</a>のオプションは、現在のカードがあるデッキではなく、学習を始めたデッキの設定に従います。</li>
+</ul>
+<p>たとえば、次のようなコレクションがあるとします:</p>
+<pre><code class="language-text">    - デッキ A (プリセット 1)
+      - デッキ A::サブデッキ B (プリセット 2)</code></pre>
+<p>プリセット 1 とプリセット 2 は、次の 2 点を除いて同じです:</p>
+<ul>
+<li>プリセット 1:<ul>
+<li><strong>学習ステップ</strong>: <code>1m 10m</code></li>
+<li><strong>新規カードと復習カードの表示順</strong>: <code>Mix with reviews</code> (復習カードと混ぜる)</li>
+</ul>
+</li>
+<li>プリセット 2:<ul>
+<li><strong>学習ステップ</strong>: <code>20m 2h</code></li>
+<li><strong>新規カードと復習カードの表示順</strong>: <code>Show after reviews</code> (復習カードの後)</li>
+</ul>
+</li>
+</ul>
+<p>サブデッキ B を学習する場合:</p>
+<ul>
+<li>すべての新規カードの学習ステップは <code>20m 2h</code> になります (プリセット 2 が適用されます)。</li>
+<li>すべての新規カードは、復習カードの後に表示されます (プリセット 2 が適用されます)。</li>
+</ul>
+<p>デッキ A を学習する場合:</p>
+<ul>
+<li>デッキ A の新規カードの学習ステップは <code>1m 10m</code> になります (プリセット 1 が適用されます)。</li>
+<li>サブデッキ B の新規カードの学習ステップは <code>20m 2h</code> になります (プリセット 2 が適用されます)。</li>
+<li>すべての新規カードは、復習カードと混ぜて表示されます (プリセット 1 が適用されます)。</li>
+</ul>
+<h2 id="daily-limits">1 日の上限<a class="anchor" href="#daily-limits" aria-hidden="true">#</a></h2>
+<h3 id="new-cardsday">1 日の新規カード上限<a class="anchor" href="#new-cardsday" aria-hidden="true">#</a></h3>
+<p>このオプションでは、Anki を使う日ごとに学習を開始できる新規カードの数を指定します。上限より少ない枚数しか学習しなかった場合や、1 日休んだ場合でも、翌日の枚数は元の設定に戻ります。上限を超える枚数のカードが出題されることはありません。</p>
+<p>サブデッキを含むデッキを学習する場合、各サブデッキに設定された上限によって、そのサブデッキから集められるカードの最大数が決まります。選択したデッキの上限によって、表示されるカードの総数が決まります。</p>
+<p>以前のバージョンについては、<a href="../faqs/the-anki-2.1-scheduler.html">こちらの FAQ ページ</a>をご覧ください。</p>
+<p>新規カードを学習すると、1 日に行う必要のある復習の数が一時的に増えます。新しく覚えた内容は、復習の間隔が大きく延びるまでに何度か繰り返す必要があるからです。毎日 20 枚の新規カードを学習し続けると、1 日の復習はおよそ 200 枚になると考えられます。復習の負担が落ち着くまで 1 日に学習を開始する新規カードを少なめにすれば、必要な復習の数を抑えられます。Anki を使い始めた最初の数日に張り切って何百枚もの新規カードを学習し、その後の復習に追われてしまった Anki ユーザーは少なくありません。</p>
+<h3 id="maximum-reviewsday">1 日の復習上限<a class="anchor" href="#maximum-reviewsday" aria-hidden="true">#</a></h3>
+<p>1 日に表示する復習カードの数の上限を設定できます。この上限に達すると、まだ待っているカードがあっても、その日はそれ以上復習カードを表示しません。継続的に学習している場合は、期限が来るカードの数が時々急に増えても、この設定でその山をならせます。また、1 週間休んだあとに Anki に戻ってきたときも、肝を冷やさずに済みます。このオプションによって復習が非表示になった場合は、学習完了画面に、時間があれば上限を増やすよう勧めるメッセージが表示されます。</p>
+<p>サブデッキを含むデッキを学習する場合、復習上限は新規カードの上限と同じように働きます。</p>
+<p><a href="preferences.html#scheduler">日の区切りをまたいだ</a>学習カード (日をまたぐ学習カード) は復習の数に含まれるため、復習上限の対象にもなります。</p>
+<h3 id="per-deck-daily-limits">デッキごとの 1 日の上限<a class="anchor" href="#per-deck-daily-limits" aria-hidden="true">#</a></h3>
+<p>同じプリセットを複数のデッキで使いながら、デッキごとに上限をカスタマイズできます。そのためだけにプリセットを複製する必要がなくなり、サブデッキに独自の上限を設定するのも簡単になります。</p>
+<p>1 日の上限について、Anki には次の 3 つの選択肢があります:</p>
+<ul>
+<li><strong>プリセット</strong>: そのプリセットを使っているすべてのデッキに適用されます。</li>
+<li><strong>このデッキ</strong>: 特定のデッキだけに適用されます。</li>
+<li><strong>今日のみ</strong>: 特定のデッキだけに、一時的に適用されます。</li>
+</ul>
+<h3 id="new-cards-ignore-review-limit">新規カードを復習上限の対象外にする<a class="anchor" href="#new-cards-ignore-review-limit" aria-hidden="true">#</a></h3>
+<p>通常、復習上限は新規カードにも適用され、復習上限に達すると新規カードは表示されません。このオプションを有効にすると、復習上限にかかわらず新規カードが表示されます。</p>
+<p>期限を過ぎた復習カードがたまっている場合は、その未消化分を片付けるまで新規カードの学習を開始しないことをお勧めします。すでに遅れているのに新規カードの学習を続けると、未消化分がさらに増えることがあります。</p>
+<h3 id="limits-start-from-top">最上位のデッキから上限を適用する<a class="anchor" href="#limits-start-from-top" aria-hidden="true">#</a></h3>
+<p>通常、サブデッキを選択した場合、その上位デッキの 1 日の上限は適用されません。上位デッキの新規カード上限が 1 日 10 枚で、そのサブデッキの新規カード上限が 1 日 20 枚ということもありえます。上位デッキに設定された上限は、そのサブデッキから学習できる新規カードの数に影響しません。</p>
+<p>このオプションを有効にすると、サブデッキを選択したときにも、より上位のデッキに設定された上限がそのサブデッキに適用されます。先ほどの例では、サブデッキから学習できる新規カードは 20 枚ではなく 10 枚だけになります。</p>
+<p>このオプションは、個々のサブデッキを学習しつつ、すべてのサブデッキのカードに合計の上限をかけたい場合に便利です。</p>
+<h2 id="new-cards">新規カード<a class="anchor" href="#new-cards" aria-hidden="true">#</a></h2>
+<p>ここのオプションは、新規カードと<a href="getting-started.html#card-states">学習カード</a>にのみ影響します。カードが卒業すると (つまり、すべての学習ステップを終えると)、このセクションのオプションはそのカードに適用されなくなります。</p>
+<h3 id="learning-steps">学習ステップ<a class="anchor" href="#learning-steps" aria-hidden="true">#</a></h3>
+<p>学習段階での繰り返しの回数と、その間の待ち時間を指定します。待ち時間は 1 つ以上、スペースで区切って入力する必要があります。復習中に<strong>正解</strong>をクリックするたびに、カードは次のステップに進みます。<strong>もう一度</strong>をクリックするたびに、カードは最初のステップに戻ります。</p>
+<p>たとえば、学習ステップが <code>1m 10m 1d</code> だとします。</p>
+<ul>
+<li><strong>もう一度</strong>をクリックすると、カードは最初のステップに入り、1 分後に再び表示されます。</li>
+<li>新規カード、または 1 分のステップを終えたカードで<strong>正解</strong>をクリックすると、カードは次のステップに進み、10 分後に再び表示されます。</li>
+<li>10 分のステップのあとのカードで<strong>正解</strong>をクリックすると、カードは翌日に再び表示されます。</li>
+<li>翌日にそのカードで<strong>正解</strong>をクリックすると、カードは卒業して復習カードになり、<em>初回学習後の間隔</em>で設定した日数のあとに再び表示されます。</li>
+</ul>
+<p><strong>難しい</strong>ボタンは、どのステップにいるかによって動作が変わります。</p>
+<ul>
+<li>最初のステップにいるときは、<strong>難しい</strong>ボタンの待ち時間は <code>6m</code> と表示されます。この <code>6m</code> は、最初の 2 つのステップ (<code>1m</code> と <code>10m</code>) の平均です。<ul>
+<li>例外: 学習ステップが 1 つしかない場合、<strong>難しい</strong>ボタンの待ち時間はそのステップの 1.5 倍になります。この待ち時間は、学習ステップより最大で 1 日長くなります。</li>
+</ul>
+</li>
+<li>それ以外のステップにいるときは、<strong>難しい</strong>ボタンはそのステップを繰り返します。</li>
+</ul>
+<p>ほかに学習するものがない場合、Anki は既定で、学習カードを最大 20 分早く表示します。これをオフにしたり、先取りする時間を変えたりするには、<a href="preferences.html">環境設定</a>をご覧ください。</p>
+<h4 id="day-boundaries">日の区切り<a class="anchor" href="#day-boundaries" aria-hidden="true">#</a></h4>
+<p>短いステップと<a href="preferences.html#review">日の区切りをまたぐ</a>ステップとでは、Anki の扱いが異なります。短いステップでは、待ち時間が過ぎるとすぐに、復習カードや新規カードより優先してカードが表示されます。これは、指定した待ち時間にできるだけ近いタイミングでカードに答えられるようにするためです。一方、ステップが日の区切りをまたぐ場合は、待ち時間が自動的に日数に変換されます。たとえば、次の日が始まるまで 5 時間で、待ち時間が 6 時間の場合、Anki は待ち時間を 1 日に変換します。</p>
+<h3 id="graduating-interval">初回学習後の間隔<a class="anchor" href="#graduating-interval" aria-hidden="true">#</a></h3>
+<p>最後の学習ステップで「正解」ボタンを使ったあと、カードを再び表示するまでに待つ日数です。つまり、学習カードが卒業したあとの最初の間隔です。<a href="deck-options.html#learning-steps">このセクションの前半</a>の例をご覧ください。</p>
+<h3 id="easy-interval">[簡単] の間隔<a class="anchor" href="#easy-interval" aria-hidden="true">#</a></h3>
+<p>カードで「簡単」ボタンを使ったあと、カードを再び表示するまでに待つ日数です。</p>
+<p><strong>簡単</strong>ボタンは、どのステップにいても学習カードを復習カードに変え、このオプションで設定した待ち時間を割り当てます。[簡単] の間隔は、常に初回学習後の間隔以上の長さにし、通常は数日長くします。</p>
+<h3 id="insertion-order">追加位置<a class="anchor" href="#insertion-order" aria-hidden="true">#</a></h3>
+<p>Anki が新規カードをデッキにランダムに追加するか、順番に追加するかを指定します。このオプションを変更すると、Anki は現在のプリセットのデッキを並べ替えます。</p>
+<p>最近の Anki のバージョンでは、このオプションは <code>Sequential</code> (追加が古い順) のままにして、代わりに<a href="deck-options.html#display-order">表示順</a>を調整してください。</p>
+<h2 id="lapses">忘却<a class="anchor" href="#lapses" aria-hidden="true">#</a></h2>
+<p>復習カードで<strong>もう一度</strong>をクリックすることを<em>忘却</em>と呼びます。ここで挙げるオプションは、このように忘却したカードに影響します。</p>
+<h3 id="relearning-steps">再学習ステップ<a class="anchor" href="#relearning-steps" aria-hidden="true">#</a></h3>
+<p>学習ステップと同じですが、忘却したカードが対象です。復習カードを間違える (<strong>もう一度</strong>を押す) と、そのカードは<em>再学習ステップ</em>を経てから、再び復習カードになります。</p>
+<p>ステップを空欄にすると、カードは再学習を飛ばし、既定では 1 日の新しい間隔が割り当てられます。</p>
+<h3 id="minimum-interval">最小間隔<a class="anchor" href="#minimum-interval" aria-hidden="true">#</a></h3>
+<p>再学習を終えたカードが次に表示されるまでの最小の日数を指定します。既定値は 1 日で、再学習が終わると翌日に再び表示されます。</p>
+<h3 id="leeches">定着しにくいカード<a class="anchor" href="#leeches" aria-hidden="true">#</a></h3>
+<p>Anki が定着しにくいカードをどう扱うかを指定します。詳しくは、<a href="leeches.html">定着しにくいカード</a>のセクションをご覧ください。</p>
+<h2 id="display-order">表示順<a class="anchor" href="#display-order" aria-hidden="true">#</a></h2>
+<p>このセクションのオプションは、現在表示されているカードのデッキではなく、学習を始めたデッキの設定に従います。</p>
+<p>表示順についての詳しい情報は、<a href="studying.html#display-order">学習のセクション</a>にもあります。</p>
+<h3 id="new-card-gather-order">新規カードの収集順<a class="anchor" href="#new-card-gather-order" aria-hidden="true">#</a></h3>
+<p>Anki がデッキから新規カードを集める方法を指定します。選択肢は次のとおりです:</p>
+<ul>
+<li><p><strong>デッキ順</strong>: 一番上から順に、各サブデッキのカードを集めます。各サブデッキのカードは、位置番号が小さい順に集められます。選択したデッキの 1 日の上限に達すると、すべてのサブデッキを確認する前に収集が止まることがあります。この順序は大きなコレクションで最も速く、上の方にあるサブデッキを優先できます。</p>
+<p>デッキやサブデッキは常にアルファベット順に並ぶため、001 のような数字を名前の頭に付ければ、並び順を決められます。<code>_</code> や <code>~</code> を頭に付けると、項目を一番上または一番下に置くこともできます。</p>
+<p>位置番号の順序は、はじめは追加位置のオプションで決まりますが、あとから手動で<a href="browsing.html#cards">新規カードの順番を変更</a>することもできます。方法はいくつかあります。</p>
+</li>
+<li><strong>デッキ順、次にノートをランダム</strong>: 一番上から順に、各サブデッキのカードを集めます。各サブデッキのカードは、ランダムに選んだノートから集められます。</li>
+<li><strong>位置番号が小さい順</strong>: 位置 (期限番号) の小さい順にカードを集めます。通常は、最初に追加したカードが先になります。</li>
+<li><strong>位置番号が大きい順</strong>: 位置 (期限番号) の大きい順にカードを集めます。通常は、最後に追加したカードが先になります。</li>
+<li><strong>ノートをランダム</strong>: ランダムに選んだノートからカードを集めます。</li>
+<li><strong>カードをランダム</strong>: カードをランダムな順序で集めます。</li>
+</ul>
+<h3 id="new-card-sort-order">新規カードの表示順<a class="anchor" href="#new-card-sort-order" aria-hidden="true">#</a></h3>
+<p>集めた新規カードをどのように並べるかを指定します。選択肢は次のとおりです:</p>
+<ul>
+<li><strong>カードタイプ順、次に収集順</strong>: カードタイプ番号の順にカードを表示します。同じカードタイプ番号のカードは、集められた順に表示されます。関連カードの出題を分ける設定を無効にしている場合、この順序ではすべての「表→裏」カードが「裏→表」カードより先に表示されます。関連カード同士が近すぎる間隔で出てほしくない場合に便利です。</li>
+<li><strong>収集順</strong>: 集められたとおりの順序でカードを表示します。関連カードの出題を分ける設定が無効な場合、通常は関連カードがすべて続けて表示されます。</li>
+<li><strong>カードタイプ順、次にランダム</strong>: カードタイプ番号の順にカードを表示しますが、同じカードタイプ番号のカードはシャッフルします。関連カード同士が近すぎる間隔で出てほしくないが、カードはランダムな順序で表示したい場合に便利です。</li>
+<li><strong>ノートをランダム、次にカードタイプ順</strong>: ノートをランダムに選び、そのノートの関連カードをすべて順番に表示します。</li>
+<li><strong>ランダム</strong>: 集めたカードを完全にシャッフルします。</li>
+</ul>
+<h3 id="newreview-order">新規カードと復習カードの表示順<a class="anchor" href="#newreview-order" aria-hidden="true">#</a></h3>
+<p>新規カードを復習カードと混ぜるか、復習カードより前に表示するか、後に表示するかを指定します。</p>
+<h3 id="interday-learningreview-order">日をまたぐ学習カードと復習カードの表示順<a class="anchor" href="#interday-learningreview-order" aria-hidden="true">#</a></h3>
+<p>日の区切りをまたぐ (再) 学習カードを、復習カードと混ぜるか、復習カードより前に表示するか、後に表示するかを指定します。学習カードは復習カードより難しい傾向があるため、最後に回して簡単なものから片付ける人もいれば、最初に表示して忘れたカードの復習に時間をかける人もいます。</p>
+<h3 id="review-sort-order">復習カードの表示順<a class="anchor" href="#review-sort-order" aria-hidden="true">#</a></h3>
+<p>復習カードの並べ方を指定します。選択肢は次のとおりです:</p>
+<ul>
+<li><strong>復習日順、同じ日ではランダム</strong>: 既定の順序では、長く待っているカードを優先します。復習が遅れていない場合や、未消化分が少しだけの場合に推奨される順序です。長い休みを取った場合や、復習が遅れている場合は、一時的に表示順を変えるとよいでしょう。</li>
+<li><strong>復習日順、次にデッキ順</strong>: これも長く待っているカードを優先し、そのうえで各サブデッキの復習カードを順番に表示します。</li>
+<li><strong>デッキ順、次に復習日順</strong>: 各サブデッキの復習カードを順番に表示します。この順序は一般にお勧めしません。内容が常に同じ順序で出てくると、文脈から答えを推測しやすくなり、記憶が弱くなるからです。</li>
+<li><strong>復習間隔が短い順</strong>: 間隔の短いカードから先に表示します。</li>
+<li><strong>復習間隔が長い順</strong>: 間隔の長いカードから先に表示します。</li>
+<li><strong>間隔係数が低い順</strong>: より難しいカードから先に表示します。</li>
+<li><strong>間隔係数が高い順</strong>: 比較的易しいカードから先に表示します。</li>
+<li><p><strong>忘れている可能性が高い順</strong>: 忘れている可能性が高いカードから先に表示します。未消化分が大量にたまっていて片付けるのにしばらくかかり、これ以上カードを忘れないようにしたい場合に、一般にお勧めの順序です。</p>
+<p>SM-2 アルゴリズムを使っている場合、期限の超過度合いは、カードの期限がどれだけ過ぎているかと、間隔の長さを比べて決まります。たとえば、現在の間隔が 5 日で 2 日超過しているカードは、現在の間隔が 10 日で 3 日超過しているカードより先に表示されます。</p>
+<p>FSRS を有効にすると、この表示順はなくなります。FSRS で相当するのは <strong>思い出せる確率が低い順</strong> で、各カードを思い出せる確率と、プリセットの目標保持率に基づいて計算されます。</p>
+</li>
+</ul>
+<h2 id="burying">関連カードの出題を分ける<a class="anchor" href="#burying" aria-hidden="true">#</a></h2>
+<p>Anki はカードを集めるとき、まず当日中に再表示する学習カード、次に日をまたぐ学習カード、次に復習カード、最後に新規カードの順に集めます。この順序によって、関連カードを同じ日に表示しない設定がどう働くかが変わります:</p>
+<ul>
+<li>関連カードを同じ日に表示しない設定をすべて有効にしている場合は、この順で最も先に来る関連カードが表示されます。たとえば、復習カードは新規カードより優先して表示されます。</li>
+<li>この順で後に来る種類の関連カードが、先に来る種類のカードを今日の学習から除外することはありません。たとえば、「関連する新規カードを同じ日に表示しない」を無効にして新規カードを学習した場合、その新規カードによって日をまたぐ学習カードや復習カードが除外されることはないため、同じセッションで関連する復習カードと新規カードの両方が表示されることがあります。</li>
+</ul>
+<p>選択肢は次のとおりです:</p>
+<ul>
+<li><strong>関連する新規カードを同じ日に表示しない</strong>: 同じノートのほかの新規カード (反転カードや、隣り合う穴埋めなど) を翌日まで延期するかどうかを指定します。</li>
+<li><strong>関連する復習カードを同じ日に表示しない</strong>: 同じノートのほかの復習カードを翌日まで延期するかどうかを指定します。</li>
+<li><strong>日をまたぐ関連学習カードを同じ日に表示しない</strong>: 同じノートのほかの学習カードのうち、日の区切りをまたいだものを翌日まで延期するかどうかを指定します。</li>
+</ul>
+<p>カードを除外する仕組みについて詳しくは、マニュアルの<a href="studying.html#siblings-and-burying">このセクション</a>をご覧ください。</p>
+<h2 id="audio">音声<a class="anchor" href="#audio" aria-hidden="true">#</a></h2>
+<ul>
+<li><strong>音声を自動再生しない</strong>: 既定では、Anki はカードにある音声を自動的に再生します。このオプションをオンにすると、音声を再生するキー (<kbd>R</kbd> または <kbd>F5</kbd>) を押すまで音声は再生されません。</li>
+<li><strong>解答面で音声を再生するときは問題面を省く</strong>: 解答面で再生操作をしたときに、問題面の音声も再生するかどうかを指定します。なお、Anki は <code>{{FrontSide}}</code> フィールドの音声を<a href="templates/fields.html#special-fields">自動再生しません</a>。このオプションは自動再生の動作には影響しません。</li>
+</ul>
+<h2 id="timers">タイマー<a class="anchor" href="#timers" aria-hidden="true">#</a></h2>
+<a id="timer"></a><p>Anki は各カードに答えるまでにかかった時間を計測し、日ごとの学習時間を表示します。かかった時間はスケジュールには影響しません。</p>
+<h3 id="internal-timer">内部タイマー<a class="anchor" href="#internal-timer" aria-hidden="true">#</a></h3>
+<ul>
+<li>解答時間の上限 (秒): 既定の上限は 60 秒です。それ以上かかった場合、Anki はコンピューターの前を離れたか気が散ったものとみなし、記録する時間を 60 秒までにします。こうして統計が不正確になるのを防ぎます。</li>
+<li>この内部タイマーは、問題が表示されたときから、解答を評価するボタンを押すまで動きます。1 枚のカードにいつも 60 秒以上かかる場合は、この上限を上げるとよいでしょう。カードをもっと簡単にすれば、なおよいでしょう。</li>
+</ul>
+<h3 id="on-screen-timer">画面上のタイマー<a class="anchor" href="#on-screen-timer" aria-hidden="true">#</a></h3>
+<ul>
+<li>画面にタイマーを表示する: 学習画面に、各カードの学習にかかっている時間を計測するタイマーを表示します。(このタイマーは、内部タイマーに設定した解答時間の上限 (秒) に達すると止まります。)</li>
+<li>解答表示時に画面上のタイマーを停止する: 解答を表示してから解答を評価するボタンを押すまでの間も、画面上のタイマーを動かし続けるかどうかを指定します。このオプションは、統計に記録される時間には影響しません。</li>
+</ul>
+<h2 id="auto-advance">自動進行<a class="anchor" href="#auto-advance" aria-hidden="true">#</a></h2>
+<p>Anki 23.12 以降が必要です。自動進行を使うと、一定の時間が経過したあとに自動的にいくつかの操作を行えます。使うには、まず <strong>問題を表示する秒数</strong> と <strong>解答を表示する秒数</strong> のどちらか、または両方に 0 以外の時間を設定する必要があります。そのうえで、学習画面の <strong>その他</strong> ボタンから自動進行を開始します。</p>
+<h2 id="easy-days">負荷の軽い曜日<a class="anchor" href="#easy-days" aria-hidden="true">#</a></h2>
+<p>日曜日など、曜日によって Anki に使う時間を減らしたい場合は、この機能が役に立ちます。間隔を計算したあと、その間隔を少しだけ調整して期限日をずらします。なお、すべての曜日を「少なめ」または「最少」に設定すると、すべての曜日を「通常」に設定したのと同じ負荷になります。この機能は、FSRS と従来の SM-2 アルゴリズムのどちらでも動作します。負荷の軽い曜日の設定を変更しても、既存の間隔はさかのぼって変更されず、今後の間隔にのみ影響します。つまり、期限の来たカードの数がすぐに変わるわけではありません。</p>
+<h2 id="fsrs">FSRS<a class="anchor" href="#fsrs" aria-hidden="true">#</a></h2>
+<p><a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki/ABC-of-FSRS" rel="noopener">Free Spaced Repetition Scheduler (FSRS)</a> (英語) は、Anki の従来の SuperMemo 2 (SM-2) アルゴリズムに代わるものです。どのくらい忘れそうかをより正確に見積もることで、同じ学習時間でもっと多くの内容を覚えられるようにします。</p>
+<p>FSRS をオンにすると、いくつかの新しいオプションが使えるようになり、<strong>初回学習後の間隔</strong>、<strong>[簡単] のボーナス</strong> など SM-2 専用のオプションは非表示になります。このオプションは、すべてのプリセットで共通です。</p>
+<p><strong>有効にする前に</strong></p>
+<ul>
+<li>お使いのすべての Anki クライアントが FSRS に対応していることを確認してください。Anki 23.10、AnkiMobile 23.10、AnkiWeb はすべて対応しています。AnkiDroid は 2.17 以降で対応しています。対応していないクライアントがあると、正しく動作しません。</li>
+<li>以前に FSRS の「カスタムスケジューリング」版を使っていた場合は、FSRS を有効にする前に、カスタムスケジューリングの欄を空にしてください。</li>
+</ul>
+<h3 id="a-short-guide">簡単なガイド<a class="anchor" href="#a-short-guide" aria-hidden="true">#</a></h3>
+<ul>
+<li>デッキオプションのページの一番下にある「FSRS」セクションで FSRS を有効にします。FSRS はすべてのデッキで一括してしか有効にできません。一部のプリセットだけで有効にし、ほかでは無効にすることはできません。</li>
+<li>学習ステップと再学習ステップは、すべて 1d より短くし、同じ日のうちに終えられるようにしてください。23h は 1 日未満ですが、初回の復習と同じ日にこのステップを終えられないため、お勧めしません。10m や 30m のようなステップが適しています。</li>
+<li>「FSRS パラメーター」欄の下にある「現在のプリセットを最適化」ボタンをクリックします。「FSRS パラメーターは現在最適な状態のようです」というメッセージが表示されても問題ありません。</li>
+<li>目標保持率の値を選びます。これは、期限が来たときにうまく思い出せるカードの割合です。<strong>これは FSRS で最も重要な設定です。保持率を高くすると、間隔が短くなり、1 日の復習が増えます。</strong> 既定値は 90% で、保持率と負荷のバランスが良い値です。90% を超えると負荷は急速に増え、97% を超えると手に負えないほどの負荷になることがあります。目標保持率の値を選ぶのに、<a href="deck-options.html#compute-minimum-recommended-retention">「有益な目標正答率の下限を推定」</a>を利用できます。</li>
+</ul>
+<p>パラメーターと目標保持率はプリセットごとに設定するため、設定の異なる複数のプリセットを作成できます。</p>
+<p>FSRS はほとんどどんな癖にも適応できますが、1 つだけ例外があります。内容を忘れたときに「もう一度」ではなく「難しい」を押すことです。「難しい」を押すと、FSRS は内容を正しく思い出せた (ただし、迷いながら、かなり頭を使って) とみなします。思い出せなかったときに「難しい」を押すと、すべての間隔が不当に長くなってしまいます。この癖がある場合はそれを改め、内容を忘れたときは「もう一度」を使ってください。</p>
+<p>アドオンとの互換性については、間隔やスケジュールに何らかの形で影響するものは FSRS と一緒に使わない、というのが大まかな目安です。</p>
+<h3 id="desired-retention">目標保持率<a class="anchor" href="#desired-retention" aria-hidden="true">#</a></h3>
+<p>目標保持率は、カードの復習予定日に、そのカードをどのくらいの確率で覚えているかを決めます。既定値の 90% では、カードを再び復習するときに 90% の確率で覚えているようにスケジュールされます。通常は、復習するカードの約 90% を覚えていて、約 10% を間違えることになります。</p>
+<p>次のグラフは、目標保持率の調整が負荷にどう影響するかを示しています:</p>
+<p><img src="../../media/FSRS_retention.webp" alt="目標保持率が 1 に近づくにつれて負荷が指数関数的に増えることを示すグラフ。" loading="lazy"></p>
+<p>グラフの正確な形は人によって異なります。しかし、全体的な形はおおむね同じです。一般に、目標保持率が低いほど 1 日に行う復習は大幅に少なくなりますが、忘れるカードも増えます。目標保持率が 100% に近づくと、負荷は急激に増えます。そのため、この数値は控えめに調整し、97% 未満にしておくことをお勧めします。</p>
+<p>最新バージョンの Anki では、同じプリセット内のデッキごとに、異なる目標保持率を設定できます。</p>
+<h3 id="help-me-decide">目標保持率を決める<a class="anchor" href="#help-me-decide" aria-hidden="true">#</a></h3>
+<p><strong>目標保持率を決める (試験的機能)</strong> を使うと、さまざまな保持率での負荷をシミュレーションできます。言い換えると、自分専用の保持率と負荷のグラフがどのような形になるかがわかります。自分に最も合った目標保持率を選ぶ手がかりになります。</p>
+<p>この情報をどう使えばよいかわからない場合は、「1 日に現実的にこなせる復習は何回か」や「1 日に現実的に復習に使えるのは何分か」と自問し、対応する負荷のグラフを見て、どの目標保持率の値なら負荷が許容範囲に収まるかを確認するとよいでしょう。</p>
+<p>あるいは、<em>現在の</em>目標保持率での 1 日の復習回数 (または 1 日の時間) を確認し、目標保持率を変えるとそれがどう変わるかを確かめて、「これだけ多く覚えられるなら、これだけ学習が増えてもよいか」や「これだけ学習が減るなら、覚える量がこれだけ減ってもよいか」と自問することもできます。</p>
+<p>シミュレーターについて詳しくは、<a href="deck-options.html#the-simulator">このセクション</a>をお読みください。</p>
+<h3 id="fsrs-parameters">FSRS パラメーター<a class="anchor" href="#fsrs-parameters" aria-hidden="true">#</a></h3>
+<p>FSRS パラメーターは、カードのスケジュールの決め方に影響します。パラメーターを手動で変更したり、ほかの人からコピーしたりしないでください。</p>
+<p><strong>FSRS パラメーターを最適化</strong></p>
+<p>FSRS のオプティマイザーは機械学習を使って記憶のパターンを学習し、復習履歴に最もよく合うパラメーターを見つけます。そのため、オプティマイザーがパラメーターを細かく調整するには、ある程度の数の復習が必要です。</p>
+<p><strong>現在のプリセットを最適化</strong> ボタンをクリックすると、FSRS が復習履歴を分析し、自分の記憶と学習内容に最も合ったパラメーターを生成します。主観的な難しさが大きく異なるデッキがある場合は、それぞれに別のプリセットを割り当てることをお勧めします。簡単なデッキと難しいデッキでは、パラメーターが異なるからです。パラメーターを頻繁に最適化する必要はありません。1 か月に 1 回で十分です。</p>
+<p>既定では、パラメーターは現在のプリセットを使っているすべてのデッキの復習履歴から計算されます。最適化に使うカードを変えたい場合は、パラメーターを最適化する前に、必要に応じて<a href="searching.html">検索条件を調整</a>できます。</p>
+<p><strong>すべてのプリセットを最適化</strong> をクリックすると、すべてのプリセットのパラメーターを一度に最適化することもできます。</p>
+<p><strong>学習データの診断</strong></p>
+<p><strong>最適化時に学習データを診断する (時間がかかります)</strong> を有効にすると、FSRS が復習履歴にどのくらいうまく適応できるかを確認できます。FSRS がうまく機能しない主な理由には、次のようなものがあります:</p>
+<ul>
+<li>復習の数が少ない (数百回未満)。FSRS は機械学習アルゴリズムなので、学習するためのデータが必要です。</li>
+<li><a href="studying.html#answer-buttons">「難しい」の誤用</a>。答えを忘れたときに「難しい」を使っては<strong>いけません</strong>。これは合格の評価であり、不合格の評価ではありません。</li>
+<li>答えを忘れたときに「もう一度」を使わないこと。Anki は、答えを忘れたときには「もう一度」を押し、思い出せたときには「難しい」「正解」「簡単」のいずれかを押すものとみなしています。</li>
+</ul>
+<h3 id="reschedule-cards-on-change">変更時に復習予定を再計算する<a class="anchor" href="#reschedule-cards-on-change" aria-hidden="true">#</a></h3>
+<p>このオプションでは、FSRS を有効にしたとき、目標保持率を変更したとき、またはパラメーターを変更したときに、カードの期限日を変更するかどうかを指定します。既定では、カードの復習予定を再計算しません。今後の復習には新しいスケジュールが使われますが、負荷がすぐに変わることはありません。再計算を有効にすると、カードの期限日が変更されます。目標保持率によっては、多くのカードが一度に期限を迎えることがよくあるため、SM-2 から初めて切り替えるときには、<strong>このオプションはお勧めしません</strong>。</p>
+<p>このオプションを使うと、すべてのカードに復習の記録が 1 件ずつ追加され、コレクションのサイズが大きくなるため、使用は控えめにしてください。</p>
+<p>SM-2 から初めて切り替えるときに、それでもこのオプションを使いたい場合は、まずバックアップを作成し、再計算を有効にして FSRS をオンにしてください。必要であれば、元に戻すか、バックアップから復元できます。</p>
+<h3 id="compute-minimum-recommended-retention">有益な目標正答率の下限を推定 (&lt;25.07)<a class="anchor" href="#compute-minimum-recommended-retention" aria-hidden="true">#</a></h3>
+<div class="callout callout-warning" role="note"><p><em><strong>削除された機能</strong></em></p>
+<p>この機能は Anki のバージョン 25.07 で削除されました</p>
+</div>
+<p>「有益な目標正答率の下限を推定」(CMRR) は、最も少ない時間で最も多くの内容を学習できる目標保持率の値を見つけようとするものです。計算された数値は、目標保持率をいくつに設定するかを決めるときの参考になります。学習時間が増えてもより高い保持率を得たい場合は、より高い目標保持率を選んでもかまいません。ただし、目標保持率を下限より低く設定することはお勧めしません。忘れるカードが増えるため、必要以上に学習に時間がかかるからです。</p>
+<h3 id="the-simulator">シミュレーター<a class="anchor" href="#the-simulator" aria-hidden="true">#</a></h3>
+<p>シミュレーターを使うと、負荷を 1 日の復習回数、または 1 日の学習時間 (分) で見積もれます。</p>
+<ul>
+<li><strong>シミュレーション日数</strong> では、シミュレーションする学習履歴の期間を指定します。</li>
+<li><strong>シミュレーションに追加する新規カード</strong> では、このプリセットに現在あるカードより多くのカードをシミュレーションするかどうかを指定します。たとえば、このプリセットに現在 100 枚のカードがあり、<strong>シミュレーションに追加する新規カード</strong> を 50 に設定すると、シミュレーターは合計 150 枚のカードをシミュレーションします。今後さらに新規カードを作成する予定がある場合に便利です。</li>
+<li><strong>1 日の新規カード上限</strong> と <strong>1 日の復習上限</strong> では、1 日に学習する新規カードの数と、1 日の復習の最大数を指定します。</li>
+<li><strong>最大間隔</strong> では、間隔の最大の長さ (日数) を指定します。</li>
+</ul>
+<p>シミュレーションをできるだけ現実に近づけるため、シミュレーターは手持ちのカードの実際の記憶の状態 (難しさ、安定性、思い出せる確率) を考慮します。また、FSRS パラメーターと目標保持率の値も使うため、それらを変更するとシミュレーションの結果も変わります。</p>
+<h4 id="learning-and-relearning-steps">学習ステップと再学習ステップ<a class="anchor" href="#learning-and-relearning-steps" aria-hidden="true">#</a></h4>
+<p>FSRS を使う場合、1 日以上の (再) 学習ステップはお勧めしません。従来の SM-2 アルゴリズムでこうしたステップがよく使われていた主な理由は、学習段階を卒業したカードを繰り返し間違えると間隔係数が大きく下がり、「ease hell」と呼ばれる状態になることがあったためです。FSRS にはこの問題はありません。学習ステップを 1 日未満にしておくと、FSRS は、学習内容と記憶にとって最適と計算したタイミングでカードをスケジュールできます。長い学習ステップを使わないほうがよいもう 1 つの理由は、FSRS が初回の復習を最後の学習ステップより短い時間に設定してしまうことがあり、その結果 <strong>難しい</strong> ボタンに <strong>正解</strong> より長い時間が表示されることがあるからです。</p>
+<p>また、学習ステップの数はできるだけ少なくすることをお勧めします。1 日のうちにカードを何度も繰り返しても長期記憶にはあまり役立たないことがわかっているため、その時間はほかのカードに回すか、学習セッションを短めに切り上げたほうが有益です。</p>
+<p>最新バージョンの Anki では、(再) 学習ステップの欄を空にしておくと、短期のスケジュールを FSRS に任せることができます。これは試験的な機能です。なお、FSRS-5 が 1 日より短い間隔を出すことが<em>できる</em>からといって、必ずしも<em>そうする</em>とは限りません。<strong>もう一度</strong> の間隔が 1 日、あるいはそれ以上になることもあります。</p>
+<h4 id="add-on-compatibility">アドオンとの互換性<a class="anchor" href="#add-on-compatibility" aria-hidden="true">#</a></h4>
+<p>一部のアドオンは FSRS と競合することがあります。カードの間隔に影響するアドオンは FSRS と一緒に使わない、というのが大まかな目安です。よく使われるアドオンとその FSRS との互換性の一覧は、<a href="https://github.com/open-spaced-repetition/fsrs4anki#add-on-compatibility" rel="noopener">アドオンとの互換性 (英語)</a> (英語)にあります。</p>
+<h4 id="more">その他<a class="anchor" href="#more" aria-hidden="true">#</a></h4>
+<p>FSRS についてのよくある質問には、<a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS の FAQ</a> で回答しています。</p>
+<p>FSRS について詳しくは、次をご覧ください:</p>
+<ul>
+<li><a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki" rel="noopener">FSRS4Anki Wiki (英語)</a> (英語)</li>
+<li><a href="https://github.com/open-spaced-repetition/fsrs4anki" rel="noopener">GitHub の FSRS4Anki (英語)</a> (英語)</li>
+</ul>
+<h2 id="advanced">高度な設定<a class="anchor" href="#advanced" aria-hidden="true">#</a></h2>
+<h3 id="maximum-interval">最大間隔<a class="anchor" href="#maximum-interval" aria-hidden="true">#</a></h3>
+<p>復習カードを次に表示するまでに待つ最大の日数です。復習がこの上限に達すると、<strong>難しい</strong>、<strong>正解</strong>、<strong>簡単</strong> はすべて同じ待ち時間になります。この値を短く設定するほど、負荷は大きくなります。既定値は 100 年です。学習時間が増えてもより高い保持率を得たい場合は、これより小さい数値に減らしてもかまいません。</p>
+<h3 id="historical-retention">過去の保持率<a class="anchor" href="#historical-retention" aria-hidden="true">#</a></h3>
+<p>この設定は、FSRS がオンになっているときにだけ表示されます。</p>
+<p>復習履歴の一部がない場合、FSRS はその欠けた部分を補う必要があります。既定では、過去にそれらの復習をしたとき、内容の 90% を覚えていたものとみなします。過去の保持率が 90% より明らかに高かった、または低かった場合は、このオプションを調整すると、FSRS は欠けた復習をより正確に推定できます。</p>
+<p>復習履歴が不完全になる理由は 2 つあります:</p>
+<ul>
+<li><strong>指定日より前の復習を除外</strong> オプションを使っているため。</li>
+<li>以前に容量を空けるために復習の記録を削除したか、ほかの SRS プログラムから内容を読み込んだため。</li>
+</ul>
+<p>後者はかなりまれなので、前者のオプションを使っていない限り、この設定を調整する必要はおそらくありません。</p>
+<h3 id="ignore-cards-reviewed-before">指定日より前の復習を除外<a class="anchor" href="#ignore-cards-reviewed-before" aria-hidden="true">#</a></h3>
+<p>設定すると、指定した日より前に復習したカードは、FSRS パラメーターの最適化で無視されます。ほかの人のスケジュールデータを読み込んだ場合や、解答ボタンの使い方を変えた場合に便利です。</p>
+<h3 id="starting-ease">初期間隔係数<a class="anchor" href="#starting-ease" aria-hidden="true">#</a></h3>
+<p>カードの最初の間隔係数を指定します。これは、カードが初めて学習を卒業したときに設定されます。既定値は 2.50 で、学習を終えたあとの復習で <strong>正解</strong> と答えると、待ち時間がおよそ 2.5 倍になります (たとえば、前回の待ち時間が 10 日なら、次の待ち時間は約 25 日になります)。その後の復習でカードをどう評価するかによって、間隔係数は最初の値から増えたり減ったりします。</p>
+<h3 id="easy-bonus">[簡単] のボーナス<a class="anchor" href="#easy-bonus" aria-hidden="true">#</a></h3>
+<p>復習カードに <strong>簡単</strong> と答えたときに、間隔にかけられる追加の倍率です。既定値の 1.30 では、<strong>簡単</strong> の間隔は「正解」の間隔の 1.3 倍になります (たとえば、「正解」の間隔が 10 日なら、「簡単」の間隔は約 13 日になります)。</p>
+<h3 id="interval-modifier">間隔の倍率<a class="anchor" href="#interval-modifier" aria-hidden="true">#</a></h3>
+<p>すべての復習にかけられる追加の倍率です。既定値の 1.00 では何も変わりません。0.80 に設定すると、間隔は通常の 80% の長さになります (つまり、10 日の間隔は 8 日になります)。このように、この倍率を使って復習の頻度を減らしたり増やしたりできます。</p>
+<p>中程度の難しさの内容であれば、平均的なユーザーは、定着カードが復習に出てきたときに、その約 90% を覚えているはずです。自分の成績は、デッキのグラフ/統計を開いて「解答ボタン」のグラフを見るとわかります。定着カードの保持率は、グラフの右側にある正解率です。学習を始めてまだ日が浅い場合は、定着カードがまだないかもしれません。新規カードや日の浅いカードの成績は大きくばらつくことがあるため、保持率について結論を出す前に、定着カードの復習がある程度たまるまで待つのがよいでしょう。</p>
+<p>SuperMemo のウェブサイトでは、目標とする保持率に適した倍率を求める方法が提案されています。その式は、要するに次のようになります:</p>
+<pre><code class="language-text">    log(目標の保持率%) / log(現在の保持率%)</code></pre>
+<p>現在の保持率が 85% で、これを 90% に上げたいとします。倍率は次のように計算します:</p>
+<pre><code class="language-text">    log(90%) / log(85%) = 0.65</code></pre>
+<p>この計算には、どの<a href="https://duckduckgo.com/?q=log(0.90)+%2F+log(0.85)" rel="noopener">検索エンジンでも使えます</a>。</p>
+<p>得られた 65% を間隔の倍率に入力すると、時間がたつにつれて、保持率が目標の保持率に近づいていくはずです。</p>
+<p>ただし、学習に使う時間と保持率のトレードオフは直線的ではないことに注意してください。この例のように、保持率を 5 パーセントポイント上げるには、学習の頻度を 35% 増やす必要があります。学習している内容がとても重要なら、その追加の労力に見合う価値があるかもしれません。もちろん、それは自分で判断する必要があります。単に忘れすぎていることが心配なら、最初の学習段階にもっと時間をかけたり、記憶術を使ったりするほうが、少ない労力で大きな効果が得られるかもしれません。</p>
+<p>最後に、Anki は新しい間隔を必ず前回より 1 日以上長くするので、同じ間隔で延々と復習し続けることはありません。複数の日にわたって 1 日 1 回カードを繰り返したい場合は、この倍率を調整するのではなく、学習ステップを増やしてください。</p>
+<h3 id="hard-interval">[難しい] の間隔<a class="anchor" href="#hard-interval" aria-hidden="true">#</a></h3>
+<p><strong>難しい</strong> ボタンを使ったときにかけられる倍率です。この割合は前回の間隔に対するもので、たとえば既定値の 1.20 では、間隔が 10 日のカードには 12 日が割り当てられます。</p>
+<h3 id="new-interval">忘却後の間隔<a class="anchor" href="#new-interval" aria-hidden="true">#</a></h3>
+<p>復習カードで <strong>もう一度</strong> ボタンを使ったときにかけられる倍率です。既定値の 0.00 では、カードを忘れると復習カードの待ち時間が 0 にリセットされます (その後、<a href="deck-options.html#minimum-interval">最小間隔</a>が適用されて 1 日になります)。</p>
+<p>既定値から変更すると、忘れたカードが前回の待ち時間の一部を保てるようになります。たとえば、カードの間隔が 100 日で、<strong>忘却後の間隔</strong> を 0.20 に設定すると、新しい間隔は 20 日になります。</p>
+<p>間隔の一部を保つのは理にかなっているように思えるかもしれませんが、SuperMemo は、待ち時間の一部を保つことがかえって<a href="https://supermemo.guru/wiki/Post-lapse_stability" rel="noopener">逆効果になりうる (英語)</a> (英語)ことを確認しています。そのため、既定値のままにしておくことをお勧めします。</p>
+<h3 id="custom-scheduling">カスタムスケジューリング<a class="anchor" href="#custom-scheduling" aria-hidden="true">#</a></h3>
+<p>カスタムスケジューリングの欄に独自の JavaScript を書くと、Anki によるカードのスケジュールをさらに細かく制御できます。これはすべてのデッキに共通のオプションなので、ここに入力したコードはすべてのプリセットに適用されます。</p>
+<p>次はカスタムスケジューリングのスクリプトの例です。なお、Qt5 版の Anki では、コードをトランスパイルする必要があります。</p>
+<pre><code class="language-javascript">// 既存の状態を出力する
+console.log(JSON.stringify(states, null, 4));
+
+// Web インスペクターが開いていればデバッガーを読み込む
+debugger;
+
+// 「難しい」を押すと学習ステップになる場合は、
+// 123 分の待ち時間にする
+if (states.hard.normal?.learning) {
+    states.hard.normal.learning.scheduledSecs = 123 * 60;
+}
+
+// 復習予定の組み直しを有効にしたフィルターデッキでも同じ変更を適用する
+if (states.hard.filtered?.rescheduling?.originalState?.learning) {
+    states.hard.filtered.rescheduling.originalState.learning.scheduledSecs = 123 * 60;
+}
+
+// 復習で「簡単」が使われたら、間隔係数を 0.2 増やす
+if (states.good.normal?.review) {
+    states.easy.normal.review.easeFactor = states.good.normal.review.easeFactor + 0.2;
+}</code></pre>
+<p>例として、<a href="https://github.com/open-spaced-repetition/fsrs4anki/blob/main/fsrs4anki_scheduler.js" rel="noopener">FSRS のカスタムスケジューリングのコード (英語)</a> (英語)も参照できます。</p>
+<p>カードのさまざまなスケジュールの状態は、<a href="https://github.com/ankitects/anki/blob/main/proto/anki/scheduler.proto" rel="noopener">SchedulingStates</a> (英語) で説明されています。</p>
+
+</article>
+<div class="pager"><a class="prev" href="preferences.html">← 環境設定</a><a class="next" href="syncing.html">AnkiWeb との同期 →</a></div>
+</main>
+<nav class="toc" aria-label="このページの内容"><div class="toc-title">このページの内容</div><ul><li class="d2"><a href="#presets">プリセット</a></li><li class="d2"><a href="#subdecks">サブデッキ</a></li><li class="d2"><a href="#daily-limits">1 日の上限</a></li><li class="d3"><a href="#new-cardsday">1 日の新規カード上限</a></li><li class="d3"><a href="#maximum-reviewsday">1 日の復習上限</a></li><li class="d3"><a href="#per-deck-daily-limits">デッキごとの 1 日の上限</a></li><li class="d3"><a href="#new-cards-ignore-review-limit">新規カードを復習上限の対象外にする</a></li><li class="d3"><a href="#limits-start-from-top">最上位のデッキから上限を適用する</a></li><li class="d2"><a href="#new-cards">新規カード</a></li><li class="d3"><a href="#learning-steps">学習ステップ</a></li><li class="d3"><a href="#graduating-interval">初回学習後の間隔</a></li><li class="d3"><a href="#easy-interval">[簡単] の間隔</a></li><li class="d3"><a href="#insertion-order">追加位置</a></li><li class="d2"><a href="#lapses">忘却</a></li><li class="d3"><a href="#relearning-steps">再学習ステップ</a></li><li class="d3"><a href="#minimum-interval">最小間隔</a></li><li class="d3"><a href="#leeches">定着しにくいカード</a></li><li class="d2"><a href="#display-order">表示順</a></li><li class="d3"><a href="#new-card-gather-order">新規カードの収集順</a></li><li class="d3"><a href="#new-card-sort-order">新規カードの表示順</a></li><li class="d3"><a href="#newreview-order">新規カードと復習カードの表示順</a></li><li class="d3"><a href="#interday-learningreview-order">日をまたぐ学習カードと復習カードの表示順</a></li><li class="d3"><a href="#review-sort-order">復習カードの表示順</a></li><li class="d2"><a href="#burying">関連カードの出題を分ける</a></li><li class="d2"><a href="#audio">音声</a></li><li class="d2"><a href="#timers">タイマー</a></li><li class="d3"><a href="#internal-timer">内部タイマー</a></li><li class="d3"><a href="#on-screen-timer">画面上のタイマー</a></li><li class="d2"><a href="#auto-advance">自動進行</a></li><li class="d2"><a href="#easy-days">負荷の軽い曜日</a></li><li class="d2"><a href="#fsrs">FSRS</a></li><li class="d3"><a href="#a-short-guide">簡単なガイド</a></li><li class="d3"><a href="#desired-retention">目標保持率</a></li><li class="d3"><a href="#help-me-decide">目標保持率を決める</a></li><li class="d3"><a href="#fsrs-parameters">FSRS パラメーター</a></li><li class="d3"><a href="#reschedule-cards-on-change">変更時に復習予定を再計算する</a></li><li class="d3"><a href="#compute-minimum-recommended-retention">有益な目標正答率の下限を推定 (&lt;25.07)</a></li><li class="d3"><a href="#the-simulator">シミュレーター</a></li><li class="d2"><a href="#advanced">高度な設定</a></li><li class="d3"><a href="#maximum-interval">最大間隔</a></li><li class="d3"><a href="#historical-retention">過去の保持率</a></li><li class="d3"><a href="#ignore-cards-reviewed-before">指定日より前の復習を除外</a></li><li class="d3"><a href="#starting-ease">初期間隔係数</a></li><li class="d3"><a href="#easy-bonus">[簡単] のボーナス</a></li><li class="d3"><a href="#interval-modifier">間隔の倍率</a></li><li class="d3"><a href="#hard-interval">[難しい] の間隔</a></li><li class="d3"><a href="#new-interval">忘却後の間隔</a></li><li class="d3"><a href="#custom-scheduling">カスタムスケジューリング</a></li></ul></nav>
+</div>
+</body>
+</html>

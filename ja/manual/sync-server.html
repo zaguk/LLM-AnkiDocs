@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>自分で運用する同期サーバー · 非公式・AI 翻訳の Anki ドキュメント</title>
+<meta name="description" content="同期サーバー">
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/sync-server.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/sync-server">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/sync-server.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/sync-server.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/sync-server.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/sync-server.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/sync-server.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/sync-server.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/sync-server.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/sync-server.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/sync-server.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/sync-server.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/sync-server.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/sync-server.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/sync-server">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ja" data-root="../../" data-noresults="見つかりませんでした" data-unmark="検索した語句です。クリックするか Esc キーを押すと強調表示が消えます">
+<header class="top">
+<button class="menu" aria-label="メニュー" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="メニュー">☰</a></noscript>
+<a class="brand" href="../index.html">非公式・AI 翻訳の Anki ドキュメント</a>
+<div class="search"><input type="search" placeholder="検索" aria-label="検索" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="言語" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/sync-server.html" data-lang="en" data-same>English</option><option value="sync-server.html" data-lang="ja" data-same selected>日本語</option><option value="../../pt-BR/manual/sync-server.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/sync-server.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/sync-server.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/sync-server.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/sync-server.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/sync-server.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/sync-server.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/sync-server.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/sync-server.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/sync-server.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/sync-server.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="言語">日本語</summary><ul><li><a href="../../manual/sync-server.html" hreflang="en" lang="en">English</a></li><li><a href="sync-server.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="../../pt-BR/manual/sync-server.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/sync-server.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/sync-server.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/sync-server.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/sync-server.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/sync-server.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/sync-server.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/sync-server.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/sync-server.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/sync-server.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/sync-server.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">公式 Anki ドキュメント (英語)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="メニュー"><details class="tab" open><summary class="tab-title">パソコン版マニュアル</summary><ul><li><a href="intro.html">はじめに</a></li><li><a href="getting-started.html">入門</a></li><li><a href="background.html">背景</a></li><li class="group"><details><summary>プラットフォーム別の注意事項</summary><ul><li><a href="platform/intro.html">プラットフォーム別の注意事項</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">インストールとアップグレード</a></li><li><a href="platform/windows/installation-issues.html">インストールの問題</a></li><li><a href="platform/windows/startup-issues.html">起動時の問題</a></li><li><a href="platform/windows/display-issues.html">表示の問題</a></li><li><a href="platform/windows/copy-and-paste.html">コピーと貼り付けの問題</a></li><li><a href="platform/windows/text-size.html">文字サイズ</a></li><li><a href="platform/windows/permission-problems.html">権限の問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">インストールとアップグレード</a></li><li><a href="platform/mac/display-issues.html">表示の問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">インストールとアップグレード</a></li><li><a href="platform/linux/missing-libraries.html">不足しているライブラリ</a></li><li><a href="platform/linux/display-issues.html">表示の問題</a></li><li><a href="platform/linux/blank-window.html">空白のメインウィンドウ</a></li><li><a href="platform/linux/distro-packages.html">Linux ディストリビューションのパッケージ</a></li><li><a href="platform/linux/gtk-theme.html">GTK テーマが正しくない</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">インプットメソッド</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">困ったときは</a></li><li><a href="studying.html">学習</a></li><li><a href="editing.html">追加と編集</a></li><li class="group"><details><summary>カードテンプレート</summary><ul><li><a href="templates/intro.html">カードテンプレート</a></li><li><a href="templates/fields.html">フィールドの参照</a></li><li><a href="templates/generation.html">カードの生成</a></li><li><a href="templates/styling.html">スタイルと HTML</a></li><li><a href="templates/errors.html">検査とエラー</a></li></ul></details></li><li><a href="preferences.html">環境設定</a></li><li><a href="deck-options.html">デッキオプション</a></li><li><a href="syncing.html">AnkiWeb との同期</a></li><li><a href="profiles.html">プロファイル</a></li><li><a href="browsing.html">カード管理</a></li><li><a href="filtered-decks.html">フィルターデッキ</a></li><li><a href="searching.html">検索</a></li><li class="group"><details><summary>読み込み</summary><ul><li><a href="importing/intro.html">読み込み</a></li><li><a href="importing/text-files.html">テキストファイル</a></li><li><a href="importing/packaged-decks.html">パッケージ化されたデッキ</a></li></ul></details></li><li><a href="exporting.html">書き出し</a></li><li><a href="backups.html">バックアップ</a></li><li><a href="files.html">ファイルの管理</a></li><li><a href="stats.html">統計</a></li><li><a href="media.html">メディア</a></li><li><a href="math.html">数式と記号</a></li><li><a href="leeches.html">定着しにくいカード</a></li><li><a href="addons.html">アドオン</a></li><li><a href="troubleshooting.html">トラブルシューティング</a></li><li><a href="sync-server.html" aria-current="page" class="current">同期サーバー</a></li><li><a href="misc.html">その他</a></li><li><a href="contrib.html">貢献</a></li><li><a href="resources.html">リソース</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">はじめに</a></li><li><a href="../ankimobile/support.html">サポート</a></li><li><a href="../ankimobile/interface-language.html">表示言語</a></li><li><a href="../ankimobile/syncing.html">クラウド同期</a></li><li><a href="../ankimobile/shared-decks.html">共有デッキ</a></li><li><a href="../ankimobile/deck-list.html">デッキ一覧</a></li><li><a href="../ankimobile/study-screen.html">学習画面</a></li><li><a href="../ankimobile/study-tools.html">学習ツール</a></li><li><a href="../ankimobile/editing.html">追加と編集</a></li><li><a href="../ankimobile/preferences.html">環境設定</a></li><li><a href="../ankimobile/collection-transfer.html">コレクションの転送</a></li><li><a href="../ankimobile/tts.html">音声合成 (TTS)</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">カスタムフォント</a></li><li><a href="../ankimobile/night-mode.html">ダークモードのスタイル設定</a></li><li><a href="../ankimobile/url-schemes.html">URL スキーム</a></li><li><a href="../ankimobile/reinstalling.html">AnkiMobile を複数の端末にインストールする</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile のベータテスト</a></li><li><a href="../ankimobile/more.html">その他の機能</a></li></ul></details><details class="tab"><summary class="tab-title">よくある質問</summary><ul><li><a href="../faqs/intro.html">はじめに</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">自動バックアップの復元 (データ消失からの回復)</a></li><li class="group"><details><summary>カードとノート</summary><ul><li><a href="../faqs/linking-cards-together.html">カード同士を関連付けることはできますか？</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">カードの一部を 1 つずつ表示できますか？</a></li><li><a href="../faqs/card-template-has-a-problem.html">カードテンプレートに問題がある</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">カードが反転している/2 回表示される</a></li><li><a href="../faqs/characters-are-cut-off.html">文字の一部が欠ける</a></li><li><a href="../faqs/customizing-mathjax.html">MathJax のカスタマイズ</a></li><li><a href="../faqs/errors-when-recording.html">録音時のエラー</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">カードに余分な文字が表示される</a></li><li><a href="../faqs/multiple-choice-questions.html">多肢選択問題</a></li><li><a href="../faqs/no-cloze-found-on-card.html">カードに穴埋めがないと表示される</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">コレクションのカードの印刷</a></li><li><a href="../faqs/removing-duplicate-note-types.html">重複したノートタイプの削除</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「最初の読み込み以降にノートタイプが変更され、[ノートタイプを統合する] が無効なため、ノートを更新しませんでした。」</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">音声や画像のメディアファイルがなくなった</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">1 つのフィールドを複数のフィールドに分割する</a></li><li><a href="../faqs/text-to-speech-support.html">音声合成 (TTS) への対応</a></li><li><a href="../faqs/sticky-fields.html">新しいカードを追加すると、一部のフィールドがリセットされない</a></li></ul></details></li><li class="group"><details><summary>デッキ</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">使いたいデッキが AnkiWeb から消えた</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共有デッキの画像が表示されない/音声が再生されない</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">カードが「既定」デッキに入ってしまう</a></li><li><a href="../faqs/hiding-decks.html">デッキを非表示にする</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">ほかの人と共同でデッキを作るにはどうすればよいですか？</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">カードを別のデッキに移動するにはどうすればよいですか？</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">2 つのデッキの統合</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">JavaScript が動かない共有デッキ</a></li><li><a href="../faqs/timestamps-in-the-future.html">未来のタイムスタンプが原因で読み込み/書き出しに失敗する</a></li></ul></details></li><li class="group"><details><summary>スケジュール</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki がすべてのカードを表示してくれない</a></li><li><a href="../faqs/study-in-a-particular-order.html">カードを特定の順番で学習できますか？</a></li><li><a href="../faqs/due-times-after-a-break.html">しばらく学習を休んだあとの復習予定</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">同じカードの余分なコピーが表示される</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">「難しい」/「正解」の間隔が「正解」/「簡単」より長い</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">休暇に出かけます。スケジューラーを一時停止できますか？</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">学習ステップが飛ばされる/繰り返される</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">デッキの学習進捗のリセット</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">大きな試験の準備に Anki を使うための設定</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 のスケジューラー</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki の V3 スケジューラー</a></li><li><a href="../faqs/timezone-handling-changes.html">タイムゾーンの扱いの変更</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki はどの間隔反復アルゴリズムを使っていますか？</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS についてのよくある質問</a></li></ul></details></li><li class="group"><details><summary>同期と AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb アカウントの削除</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb にファイルサイズの上限はありますか？</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">一部のデッキだけを同期できますか？</a></li><li><a href="../faqs/email-verification.html">メールアドレスの確認</a></li><li><a href="../faqs/emails-not-being-received.html">メールが届かない</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">同期時に「ネットワークエラーが発生しました。」と表示される</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">メディアファイルの同期には時間がかかることがある</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com でメールが知らないうちに破棄される</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">複数のプロファイルの同期</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同期時の「接続がタイムアウトしました。」エラー</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">AnkiWeb やモバイル版で音声や画像が再生・表示されない</a></li></ul></details></li><li class="group"><details><summary>パソコン版 Anki</summary><ul><li><a href="../faqs/shortcut-not-working.html">ショートカットキーが効かない</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki はローカルのポートに接続できる必要がある</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki で時計が正しくないと表示される</a></li><li><a href="../faqs/changing-the-font.html">フォントの変更</a></li><li><a href="../faqs/changing-the-interface-language.html">表示言語の変更</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">ウイルス対策ソフトウェアが Anki の感染を警告する</a></li><li><a href="../faqs/running-from-python.html">Python から実行する</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina ディスプレイでスクリーンショットが大きくぼやけて表示される</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">AnkiMobile の返金の申請</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">AnkiMobile のクラッシュログの取得</a></li></ul></details></li><li class="group"><details><summary>他のアプリ</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid には専用のサポートサイトがある</a></li><li><a href="../faqs/anki-knockoffs.html">Anki の模倣アプリ</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal はここではサポート対象外</a></li><li><a href="../faqs/we-do-not-make-robots.html">ロボットは製造していません</a></li></ul></details></li><li class="group"><details><summary>その他</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 のサポート終了</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 用のアドオン</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">会社や学校で Anki を使えますか？</a></li><li><a href="../faqs/how-can-i-donate.html">寄付をするにはどうすればよいですか？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">この翻訳について</a></div></nav>
+<main>
+<article>
+<h1>自分で運用する同期サーバー</h1>
+<p class="lead">同期サーバー</p>
+<div class="callout callout-info" role="note"><p>このページは、Anki ドキュメントの<a href="https://docs.ankiweb.net/manual/sync-server" rel="noopener">英語の原文ページ</a>をもとに Claude が作成した非公式の AI 翻訳です (英語版 db1458ced9)。Ankitects とは関係ありません。ライセンス: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../about.html">この翻訳について・誤りの報告</a>。</p>
+</div>
+<p>AnkiWeb を使えない、または使いたくない上級ユーザーは、代わりに自分で運用する同期サーバーを使えます。</p>
+<p>注意すべき点がいくつかあります。</p>
+<ul>
+<li>これは、ネットワークやコマンドラインの扱いに慣れたユーザー向けの高度な機能です。この機能を使う場合、設定、ネットワーク、ファイアウォールに関する問題が起きても自分で解決できることが前提となり、使用はすべて自己責任となります。</li>
+<li>新しいクライアントでは同期プロトコルが変わっていることがあるため、サーバーを更新せずに Anki クライアントだけを更新すると、同期できなくなることがあります。</li>
+<li>サードパーティ製の同期サーバーもありますが、動作確認はしておらず、同期プロトコルが変わったときの対応も遅れがちなので、お勧めしません。</li>
+<li>独自のサーバーを設定していても、Anki 内のメッセージでは「AnkiWeb」という言葉が使われます (たとえば、サーバーが停止しているときの「AnkiWeb に接続できません」など)。</li>
+</ul>
+<h2 id="installingrunning">インストールと実行<a class="anchor" href="#installingrunning" aria-hidden="true">#</a></h2>
+<p>サーバーをインストールして実行する方法はいくつかあります。次のいずれかを使えます。</p>
+<ul>
+<li>パソコン版の Anki に同梱されている同期サーバー</li>
+<li>Anki の GUI の依存関係を含まない、独立した最小限の同期サーバー。Python と Rust による実装があります。</li>
+</ul>
+<h3 id="from-a-packaged-build">パッケージ版のビルドから<a class="anchor" href="#from-a-packaged-build" aria-hidden="true">#</a></h3>
+<p>バージョン 2.1.57 以降のパソコン版 Anki に組み込まれている同期サーバーを使います。</p>
+<p>Windows では、cmd.exe のセッションで次を実行します。</p>
+<pre><code>set SYNC_USER1=user:pass
+&quot;\Program Files\anki\anki-console&quot; --syncserver</code></pre>
+<p>または macOS では、ターミナル (Terminal.app) で次を実行します。</p>
+<pre><code>SYNC_USER1=user:pass /Applications/Anki.app/Contents/MacOS/anki --syncserver</code></pre>
+<p><div class="callout callout-note" role="note">バージョン 25.07〜25.09.4 では、'anki' を 'launcher' に置き換えてください。</div>
+</p>
+<p>または Linux では、次を実行します。</p>
+<pre><code>SYNC_USER1=user:pass anki --syncserver</code></pre>
+<h3 id="with-pip">pip を使う<a class="anchor" href="#with-pip" aria-hidden="true">#</a></h3>
+<p>パソコン版 Anki の GUI の依存関係をダウンロードしたくない場合は、代わりに PyPI からダウンロードした Python パッケージを使って、単独の Anki 同期サーバーを実行できます。Python 3.9 以降がインストールされていることを確認してください。</p>
+<pre><code>python3 -m venv ~/syncserver
+~/syncserver/bin/pip install anki
+SYNC_USER1=user:pass ~/syncserver/bin/python -m anki.syncserver</code></pre>
+<h3 id="with-cargo">Cargo を使う<a class="anchor" href="#with-cargo" aria-hidden="true">#</a></h3>
+<p>Anki 2.1.66 以降では、代わりに次のコマンドを使って、単独の同期サーバーの Rust 実装をビルドすることもできます。Rustup がインストールされていることを確認してください。</p>
+<pre><code>cargo install --locked --git https://github.com/ankitects/anki.git --tag 25.02.5 anki-sync-server</code></pre>
+<p>25.02.5 は、最新の Anki のバージョンに置き換えてください。</p>
+<p>Protobuf (protoc) をインストールしておく必要があります。</p>
+<p>ビルドした後は、次のコマンドで実行できます。</p>
+<pre><code>SYNC_USER1=user:pass anki-sync-server</code></pre>
+<h3 id="from-a-source-checkout">ソースのチェックアウトから<a class="anchor" href="#from-a-source-checkout" aria-hidden="true">#</a></h3>
+<p>GitHub から Anki のリポジトリをクローンしている場合は、そこからインストールできます。</p>
+<pre><code>./ninja extract:protoc ftl_repo
+cargo install --path rslib/sync</code></pre>
+<h3 id="with-docker">Docker を使う<a class="anchor" href="#with-docker" aria-hidden="true">#</a></h3>
+<p>ユーザーが提供している Dockerfile と手順は、<a href="https://github.com/ankitects/anki/tree/main/docs/syncserver" rel="noopener">こちら</a> (英語)にあります。</p>
+<h2 id="multiple-users">複数のユーザー<a class="anchor" href="#multiple-users" aria-hidden="true">#</a></h2>
+<p><code>SYNC_USER1</code> は 1 人目のユーザーとパスワードを宣言するもので、必ず設定する必要があります。複数のアカウントを設定したい場合は、必要に応じて <code>SYNC_USER2</code>、<code>SYNC_USER3</code> などを宣言できます。</p>
+<h2 id="hashed-passwords">ハッシュ化したパスワード<a class="anchor" href="#hashed-passwords" aria-hidden="true">#</a></h2>
+<p>上級ユーザーは、平文のパスワードの代わりにハッシュ化したパスワードを使うこともできます。その場合は、別のツール (<a href="https://git.sr.ht/~laalsaas/pbkdf2-password-hash" rel="noopener">こちらのツール</a>など) を使ってパスワードのハッシュを生成する必要があります。その後、環境変数 PASSWORDS_HASHED を 1 (またはほかの任意の値) に設定すると、サーバーはパスワードをハッシュ化されたものとして扱うようになります。</p>
+<p>ハッシュ化したパスワードを使う場合、SYNC_USER 変数は username:password_hash の形式で指定します。password_hash は、パスワードを PHC 形式でハッシュ化したものです。</p>
+<h2 id="storage-location">保存場所<a class="anchor" href="#storage-location" aria-hidden="true">#</a></h2>
+<p>サーバーは、コレクションとメディアのコピーをフォルダーに保存する必要があります。既定では ~/.syncserver ですが、<code>SYNC_BASE</code> 環境変数を定義すると変更できます。</p>
+<ul>
+<li>サーバーとクライアントは別々のコピーを保存する必要があるため、通常の Anki のデータフォルダーと同じ場所にしてはいけません。</li>
+<li>データは同期でサーバーに送ってください。サーバーのフォルダーにファイルを手動でコピーしてはいけません。</li>
+</ul>
+<h2 id="public-access">外部からのアクセス<a class="anchor" href="#public-access" aria-hidden="true">#</a></h2>
+<p>サーバーは暗号化されていない HTTP 接続で待ち受けるため、インターネットに直接公開するのはお勧めしません。使用をローカルネットワーク内に限定するか、VPN (Tailscale は簡単なようです) や HTTPS リバースプロキシなど、何らかの暗号化の仕組みをサーバーの前に置くとよいでしょう。</p>
+<p><code>SYNC_HOST</code> と <code>SYNC_PORT</code> を定義すると、サーバーがバインドするホストとポートを変更できます。</p>
+<h2 id="client-setup">クライアントの設定<a class="anchor" href="#client-setup" aria-hidden="true">#</a></h2>
+<h3 id="server-url">サーバーの URL<a class="anchor" href="#server-url" aria-hidden="true">#</a></h3>
+<p>コンピューターのネットワーク上の IP アドレスを調べ、各 Anki クライアントでそのアドレス (たとえば <code>http://192.168.1.200:8080/</code> のようなもの) を指定する必要があります。URL は環境設定で設定できます。</p>
+<p>AnkiMobile を使っていて、ローカルネットワーク上のサーバーに接続できない場合は、iOS の「設定」で下のほうにある Anki を選び、Anki にローカルネットワークへのアクセスを許可する設定 (「ローカルネットワーク」) をいったんオフにしてから、もう一度オンにしてください。</p>
+<p>以前のパソコン版クライアントでは、<code>SYNC_ENDPOINT</code> と <code>SYNC_ENDPOINT_MEDIA</code> を定義する必要がありました。以前のクライアントを使っている場合は、それぞれ <code>http://192.168.1.200:8080/sync/</code> と <code>http://192.168.1.200:8080/msync/</code> のように指定します。2.16 より前の AnkiDroid クライアントでは、2 つのエンドポイントを別々に設定する必要があります。</p>
+<h3 id="credentials">認証情報<a class="anchor" href="#credentials" aria-hidden="true">#</a></h3>
+<p>同期できるようにするには、環境設定の <strong>AnkiWeb アカウント</strong> セクションに、ユーザーの認証情報 (たとえば <code>SYNC_USER1</code> に設定したもの) を入力します。</p>
+<h2 id="reverse-proxies">リバースプロキシ<a class="anchor" href="#reverse-proxies" aria-hidden="true">#</a></h2>
+<p>HTTPS でアクセスできるようにするためにリバースプロキシ (nginx など) を使い、サブパスにバインドする場合 (たとえば <code>http://example.com/custom/</code> -&gt; <code>http://localhost:8080/</code>)、Anki を設定するときに末尾のスラッシュを必ず含めてください。末尾のスラッシュを付けずに <code>http://example.com/custom</code> と入力すると、うまく動作しません。</p>
+<p>Caddy を使っている場合は、メディアファイルをダウンロードするときの接続の問題を避けるため、<a href="https://caddyserver.com/docs/caddyfile/directives/reverse_proxy#read_buffer" rel="noopener">HTTP の読み取りバッファーのサイズ</a>を大きくしてください。</p>
+<pre><code class="language-caddyfile">reverse_proxy http://127.0.0.1:8080 {
+	transport http {
+		read_buffer 512k
+	}
+}</code></pre>
+<p>iOS では TLS 1.3 がサポートされていないため、リバースプロキシで TLS 1.2 を有効にする必要があります。そうしないと、「error code -9836」が発生します。</p>
+<h2 id="large-requests">大きなリクエスト<a class="anchor" href="#large-requests" aria-hidden="true">#</a></h2>
+<p>既定では、AnkiWeb の標準のアップロード上限が適用されます。上限を引き上げたい場合は、必要に応じて <code>MAX_SYNC_PAYLOAD_MEGS</code> を 100 より大きい値に設定できます。リバースプロキシを使っている場合は、そちらの上限も調整が必要になることがあります。</p>
+<h2 id="contributing-changes">変更の提供<a class="anchor" href="#contributing-changes" aria-hidden="true">#</a></h2>
+<p>このサーバーは Anki に同梱されるものなので、シンプルであることを重視して設計しています。個人や家族での使用を想定しており、REST API や外部データベースなどを追加する PR は、現時点では受け入れられる可能性は低いでしょう。迷う場合は、PR の作業を始める前に連絡してください。</p>
+<p>既存の API ソリューションを探している場合は、AnkiConnect アドオンが役立つかもしれません。</p>
+
+</article>
+<div class="pager"><a class="prev" href="troubleshooting.html">← トラブルシューティング</a><a class="next" href="misc.html">その他 →</a></div>
+</main>
+<nav class="toc" aria-label="このページの内容"><div class="toc-title">このページの内容</div><ul><li class="d2"><a href="#installingrunning">インストールと実行</a></li><li class="d3"><a href="#from-a-packaged-build">パッケージ版のビルドから</a></li><li class="d3"><a href="#with-pip">pip を使う</a></li><li class="d3"><a href="#with-cargo">Cargo を使う</a></li><li class="d3"><a href="#from-a-source-checkout">ソースのチェックアウトから</a></li><li class="d3"><a href="#with-docker">Docker を使う</a></li><li class="d2"><a href="#multiple-users">複数のユーザー</a></li><li class="d2"><a href="#hashed-passwords">ハッシュ化したパスワード</a></li><li class="d2"><a href="#storage-location">保存場所</a></li><li class="d2"><a href="#public-access">外部からのアクセス</a></li><li class="d2"><a href="#client-setup">クライアントの設定</a></li><li class="d3"><a href="#server-url">サーバーの URL</a></li><li class="d3"><a href="#credentials">認証情報</a></li><li class="d2"><a href="#reverse-proxies">リバースプロキシ</a></li><li class="d2"><a href="#large-requests">大きなリクエスト</a></li><li class="d2"><a href="#contributing-changes">変更の提供</a></li></ul></nav>
+</div>
+</body>
+</html>

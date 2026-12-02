@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Налаштування колоди · Неофіційна документація Anki в перекладі ШІ</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/deck-options.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/deck-options">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/deck-options.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/deck-options.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/deck-options.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/deck-options.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/deck-options.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/deck-options.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/deck-options.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/deck-options.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/deck-options.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/deck-options.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/deck-options.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/deck-options.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/deck-options">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="uk" data-stem="1" data-root="../../" data-noresults="Нічого не знайдено" data-unmark="Шукані слова. Клацніть будь-яке з них або натисніть Esc, щоб прибрати виділення">
+<header class="top">
+<button class="menu" aria-label="Меню" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Меню">☰</a></noscript>
+<a class="brand" href="../index.html">Неофіційна документація Anki в перекладі ШІ</a>
+<div class="search"><input type="search" placeholder="Пошук" aria-label="Пошук" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Мова" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/deck-options.html" data-lang="en" data-same>English</option><option value="../../ja/manual/deck-options.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/deck-options.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/deck-options.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/deck-options.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/deck-options.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/deck-options.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/deck-options.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/deck-options.html" data-lang="fr" data-same>Français</option><option value="deck-options.html" data-lang="uk" data-same selected>Українська</option><option value="../../it/manual/deck-options.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/deck-options.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/deck-options.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Мова">Українська</summary><ul><li><a href="../../manual/deck-options.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/deck-options.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/deck-options.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/deck-options.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/deck-options.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/deck-options.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/deck-options.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/deck-options.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/deck-options.html" hreflang="fr" lang="fr">Français</a></li><li><a href="deck-options.html" hreflang="uk" lang="uk" aria-current="true">Українська</a></li><li><a href="../../it/manual/deck-options.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/deck-options.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/deck-options.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Офіційна документація Anki (англійською)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Меню"><details class="tab" open><summary class="tab-title">Довідник з Anki для комп’ютера</summary><ul><li><a href="intro.html">Вступ</a></li><li><a href="getting-started.html">Початок роботи</a></li><li><a href="background.html">Загальні відомості</a></li><li class="group"><details><summary>Особливості платформ</summary><ul><li><a href="platform/intro.html">Особливості платформ</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Встановлення та оновлення</a></li><li><a href="platform/windows/installation-issues.html">Проблеми зі встановленням</a></li><li><a href="platform/windows/startup-issues.html">Проблеми із запуском</a></li><li><a href="platform/windows/display-issues.html">Проблеми з відображенням</a></li><li><a href="platform/windows/copy-and-paste.html">Проблеми з копіюванням і вставлянням</a></li><li><a href="platform/windows/text-size.html">Розмір тексту</a></li><li><a href="platform/windows/permission-problems.html">Проблеми з дозволами</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Встановлення та оновлення</a></li><li><a href="platform/mac/display-issues.html">Проблеми з відображенням</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Встановлення та оновлення</a></li><li><a href="platform/linux/missing-libraries.html">Відсутні бібліотеки</a></li><li><a href="platform/linux/display-issues.html">Проблеми з відображенням</a></li><li><a href="platform/linux/blank-window.html">Порожнє головне вікно</a></li><li><a href="platform/linux/distro-packages.html">Пакети дистрибутивів Linux</a></li><li><a href="platform/linux/gtk-theme.html">Неправильна тема GTK</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Методи введення</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Отримання допомоги</a></li><li><a href="studying.html">Навчання</a></li><li><a href="editing.html">Додавання та редагування</a></li><li class="group"><details><summary>Шаблони карток</summary><ul><li><a href="templates/intro.html">Шаблони карток</a></li><li><a href="templates/fields.html">Заміна полів</a></li><li><a href="templates/generation.html">Створення карток</a></li><li><a href="templates/styling.html">Стиль і HTML</a></li><li><a href="templates/errors.html">Перевірки та помилки</a></li></ul></details></li><li><a href="preferences.html">Налаштування</a></li><li><a href="deck-options.html" aria-current="page" class="current">Налаштування колоди</a></li><li><a href="syncing.html">Синхронізація з AnkiWeb</a></li><li><a href="profiles.html">Профілі</a></li><li><a href="browsing.html">Навігація</a></li><li><a href="filtered-decks.html">Відфільтровані колоди</a></li><li><a href="searching.html">Пошук</a></li><li class="group"><details><summary>Імпорт</summary><ul><li><a href="importing/intro.html">Імпорт</a></li><li><a href="importing/text-files.html">Текстові файли</a></li><li><a href="importing/packaged-decks.html">Запаковані колоди</a></li></ul></details></li><li><a href="exporting.html">Експорт</a></li><li><a href="backups.html">Резервні копії</a></li><li><a href="files.html">Керування файлами</a></li><li><a href="stats.html">Статистика</a></li><li><a href="media.html">Медіа-файли</a></li><li><a href="math.html">Математика та символи</a></li><li><a href="leeches.html">Приставучі картки</a></li><li><a href="addons.html">Доповнення</a></li><li><a href="troubleshooting.html">Розв’язання проблем</a></li><li><a href="sync-server.html">Сервер синхронізації</a></li><li><a href="misc.html">Різне</a></li><li><a href="contrib.html">Як долучитися</a></li><li><a href="resources.html">Ресурси</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Вступ</a></li><li><a href="../ankimobile/support.html">Підтримка</a></li><li><a href="../ankimobile/interface-language.html">Мова інтерфейсу</a></li><li><a href="../ankimobile/syncing.html">Хмарна синхронізація</a></li><li><a href="../ankimobile/shared-decks.html">Спільні колоди</a></li><li><a href="../ankimobile/deck-list.html">Список колод</a></li><li><a href="../ankimobile/study-screen.html">Екран пригадування</a></li><li><a href="../ankimobile/study-tools.html">Інструменти навчання</a></li><li><a href="../ankimobile/editing.html">Додавання та редагування</a></li><li><a href="../ankimobile/preferences.html">Налаштування</a></li><li><a href="../ankimobile/collection-transfer.html">Перенесення колекції</a></li><li><a href="../ankimobile/tts.html">Синтез мовлення</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Власні шрифти</a></li><li><a href="../ankimobile/night-mode.html">Стиль для нічного режиму</a></li><li><a href="../ankimobile/url-schemes.html">Схеми URL</a></li><li><a href="../ankimobile/reinstalling.html">Встановлення AnkiMobile на кілька пристроїв</a></li><li><a href="../ankimobile/beta-testing.html">Бета-тестування AnkiMobile</a></li><li><a href="../ankimobile/more.html">Інші можливості</a></li></ul></details><details class="tab"><summary class="tab-title">Часті запитання</summary><ul><li><a href="../faqs/intro.html">Вступ</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Відновлення з автоматичної резервної копії (після втрати даних)</a></li><li class="group"><details><summary>Картки та нотатки</summary><ul><li><a href="../faqs/linking-cards-together.html">Чи можна пов’язувати картки між собою?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Чи можна показувати частини картки по одній?</a></li><li><a href="../faqs/card-template-has-a-problem.html">Проблема в шаблоні картки</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Картки обернені / з’являються двічі</a></li><li><a href="../faqs/characters-are-cut-off.html">Символи обрізаються</a></li><li><a href="../faqs/customizing-mathjax.html">Налаштування MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Помилки під час запису</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Зайві символи на картках</a></li><li><a href="../faqs/multiple-choice-questions.html">Запитання з варіантами відповідей</a></li><li><a href="../faqs/no-cloze-found-on-card.html">У картці не знайдено закритий текст</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Друк карток колекції</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Видалення дубльованих типів нотаток</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">«Нотатку не оновлено, оскільки тип нотатки змінився відколи її імпортували вперше і Об’єднати типи нотаток не увімкнено»</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Зникли медіа-файли: звуки чи зображення!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Розділення поля на кілька полів</a></li><li><a href="../faqs/text-to-speech-support.html">Підтримка синтезу мовлення</a></li><li><a href="../faqs/sticky-fields.html">Коли я додаю нову картку, деякі поля не очищаються!</a></li></ul></details></li><li class="group"><details><summary>Колоди</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Потрібна мені колода зникла з AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">У спільній колоді не показуються зображення або не відтворюється аудіо</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Картки потрапляють у колоду «Типовий»</a></li><li><a href="../faqs/hiding-decks.html">Як сховати колоди</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Як створити колоду разом з іншою людиною?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">Як переміщувати картки між колодами?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Об’єднання двох колод</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Спільні колоди з несправним кодом Javascript</a></li><li><a href="../faqs/timestamps-in-the-future.html">Імпорт або експорт не вдається через часові мітки в майбутньому</a></li></ul></details></li><li class="group"><details><summary>Планування</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki показує мені не всі картки!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Чи можна вчити картки в певному порядку?</a></li><li><a href="../faqs/due-times-after-a-break.html">Дати пригадування після перерви</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">З’являються зайві копії картки</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">Інтервал «Тяжко»/«Добре» довший, ніж «Добре»/«Легко»</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Я їду у відпустку. Чи можна поставити планувальник на паузу?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Кроки вивчення пропускаються або повторюються</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Скидання прогресу в колоді</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Налаштування Anki для підготовки до великого іспиту</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Планувальник Anki 2.1</a></li><li><a href="../faqs/the-2021-scheduler.html">Планувальник v3 в Anki</a></li><li><a href="../faqs/timezone-handling-changes.html">Зміни в обробці часових поясів</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Який алгоритм інтервального повторення використовує Anki?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Часті запитання про FSRS</a></li></ul></details></li><li class="group"><details><summary>Синхронізація та AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">Видалення облікового запису AnkiWeb</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Чи є на AnkiWeb обмеження на розмір файлів?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Чи можна синхронізувати лише деякі колоди?</a></li><li><a href="../faqs/email-verification.html">Підтвердження адреси електронної пошти</a></li><li><a href="../faqs/emails-not-being-received.html">Листи не доходять</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">«Відбулася мережева помилка.» під час синхронізації</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Синхронізація медіа-файлів може тривати певний час</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com мовчки відкидає листи</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Синхронізація кількох профілів</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Помилки «Час на з'єднання вийшов.» під час синхронізації</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Звуки/зображення не з’являються на AnkiWeb або в мобільних застосунках</a></li></ul></details></li><li class="group"><details><summary>Anki для комп’ютера</summary><ul><li><a href="../faqs/shortcut-not-working.html">Гаряча клавіша не працює</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki потрібен доступ до локального порту</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki повідомляє, що мій годинник іде неправильно</a></li><li><a href="../faqs/changing-the-font.html">Зміна шрифту</a></li><li><a href="../faqs/changing-the-interface-language.html">Зміна мови інтерфейсу</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">Мій антивірус каже, що Anki заражена!</a></li><li><a href="../faqs/running-from-python.html">Запуск із Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Знімки екрана великі й розмиті на дисплеях Retina</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Повернення коштів за AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Отримання журналів збоїв AnkiMobile</a></li></ul></details></li><li class="group"><details><summary>Інші програми</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">В AnkiDroid окремий сайт підтримки</a></li><li><a href="../faqs/anki-knockoffs.html">Підробки під Anki</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal тут не підтримується</a></li><li><a href="../faqs/we-do-not-make-robots.html">Ми не виробляємо роботів</a></li></ul></details></li><li class="group"><details><summary>Різне</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Підтримку Anki 2.0 припинено</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Доповнення для Anki 2.0</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Чи можна користуватися Anki в компанії або школі?</a></li><li><a href="../faqs/how-can-i-donate.html">Як можна зробити пожертву?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">Про переклади</a></div></nav>
+<main>
+<article>
+<h1>Налаштування колоди</h1>
+
+<div class="callout callout-info" role="note"><p>Ця сторінка — неофіційний переклад <a href="https://docs.ankiweb.net/manual/deck-options" rel="noopener">англійської сторінки</a> документації Anki (версія db1458ced9), який зробив ШІ Claude. Переклад не пов’язаний з Ankitects. Ліцензія: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Про ці переклади і як повідомити про помилку</a>.</p>
+</div>
+<p>Налаштування колоди передусім визначають, як Anki планує картки. Перш ніж змінювати налаштування, радимо кілька тижнів користуватися типовими, щоб відчути, як працює Anki. Змінюйте параметри, лише коли розумієте, що вони роблять: помилки можуть знизити ефективність Anki.</p>
+<p>Щоб відкрити налаштування колоди на комп’ютері, скористайтеся одним із цих способів:</p>
+<ul>
+<li>Натисніть значок шестерні на екрані колод.</li>
+<li>Виберіть колоду на екрані колод, а потім натисніть <strong>Налаштування</strong> внизу екрана.</li>
+<li>У режимі пригадування натисніть <strong>Більше &gt; Налаштування</strong>.</li>
+<li>У режимі пригадування натисніть <kbd>O</kbd>.</li>
+</ul>
+<p>Ось кілька дописів спільноти про налаштування колоди, опублікованих раніше:</p>
+<ul>
+<li><a href="https://forums.ankiweb.net/t/deck-options-explained/213" rel="noopener">Налаштування колоди: пояснення</a> (англійською)</li>
+<li><a href="https://forums.ankiweb.net/t/deck-options-in-a-mental-map/15757" rel="noopener">Налаштування колоди на ментальній карті</a> (англійською)</li>
+</ul>
+<h2 id="presets">Конфігурації<a class="anchor" href="#presets" aria-hidden="true">#</a></h2>
+<p>В Anki кілька колод можуть мати спільні налаштування, тож їх легко змінити для багатьох колод одразу. Для цього налаштування об’єднано в <em>конфігурації</em>. Якщо змінити параметр у конфігурації, це вплине на всі колоди, що її використовують. Усі новостворені колоди використовують конфігурацію «Типовий».</p>
+<p>Щоб змінити налаштування однієї колоди, не змінюючи інших, натисніть значок стрілки в правому верхньому куті вікна «Налаштування колоди». Там можна зробити таке:</p>
+<ul>
+<li><strong>Зберегти</strong>: зберегти всі зміни, які ви внесли в налаштування колоди.</li>
+<li><strong>Додати конфігурацію</strong>: додати для цієї колоди нову конфігурацію з типовими налаштуваннями.</li>
+<li><strong>Дублювати конфігурацію</strong>: створити копію поточної конфігурації. Це знадобиться, якщо ви хочете змінити деякі параметри, а решту залишити як є.</li>
+<li><strong>Перейменувати конфігурацію</strong>: змінити назву поточної конфігурації.</li>
+<li><strong>Видалити конфігурацію</strong>: видалити поточну конфігурацію. Через це наступна синхронізація стане <a href="syncing.html#conflicts">односторонньою</a>.</li>
+<li><strong>Зберегти до усіх підколод</strong>: те саме, що <strong>Зберегти</strong>, але ще й призначає вибрану конфігурацію всім підколодам поточної колоди.</li>
+</ul>
+<p>Налаштування колоди не діють заднім числом. Наприклад, якщо змінити параметр, що визначає затримку після того, як ви забули картку, то картки, забуті до цієї зміни, матимуть стару затримку, а не нову.</p>
+<h2 id="subdecks">Підколоди<a class="anchor" href="#subdecks" aria-hidden="true">#</a></h2>
+<p>Якщо колода має підколоди і ви хочете, щоб одна чи кілька з них мали інші налаштування, ніж материнська колода, можна призначити цим підколодам окремі конфігурації. Показуючи картку, Anki перевіряє, у якій підколоді вона міститься, і застосовує налаштування цієї підколоди. Є два винятки:</p>
+<ul>
+<li><a href="deck-options.html#daily-limits">Обмеження</a> підколоди (<strong>Нових карток/день</strong> і <strong>Максимальна кількість повторених карток в день</strong>) впливають на те, скільки карток можна зібрати з цієї підколоди. Але загальну кількість карток, які ви побачите під час сесії навчання, визначають обмеження колоди, яку ви вибрали для навчання.</li>
+<li>Параметри <a href="deck-options.html#display-order">порядку показу</a> беруться з колоди, яку ви вибрали для навчання, а не з колоди поточної картки.</li>
+</ul>
+<p>Припустімо, у вас така колекція:</p>
+<pre><code class="language-text">    - Колода A (Конфігурація 1)
+      - Колода A::Підколода B (Конфігурація 2)</code></pre>
+<p>Конфігурація 1 і Конфігурація 2 однакові, за двома винятками:</p>
+<ul>
+<li>Конфігурація 1:<ul>
+<li><strong>Кроки вивчення</strong>: <code>1m 10m</code></li>
+<li><strong>Порядок нових/пригадувальних</strong>: <code>Mix with reviews</code> (Перемішати з пригадувальними)</li>
+</ul>
+</li>
+<li>Конфігурація 2:<ul>
+<li><strong>Кроки вивчення</strong>: <code>20m 2h</code></li>
+<li><strong>Порядок нових/пригадувальних</strong>: <code>Show after reviews</code> (Показувати після пригадувальних)</li>
+</ul>
+</li>
+</ul>
+<p>Якщо ви вирішите вчити Підколоду B:</p>
+<ul>
+<li>Кроки вивчення для всіх нових карток становитимуть <code>20m 2h</code> (діє Конфігурація 2).</li>
+<li>Усі нові картки буде показано після пригадувальних (діє Конфігурація 2).</li>
+</ul>
+<p>Якщо ви вирішите вчити Колоду A:</p>
+<ul>
+<li>Кроки вивчення для нових карток у Колоді A становитимуть <code>1m 10m</code> (діє Конфігурація 1).</li>
+<li>Кроки вивчення для нових карток у Підколоді B становитимуть <code>20m 2h</code> (діє Конфігурація 2).</li>
+<li>Усі нові картки буде перемішано з пригадувальними (діє Конфігурація 1).</li>
+</ul>
+<h2 id="daily-limits">Щоденні обмеження<a class="anchor" href="#daily-limits" aria-hidden="true">#</a></h2>
+<h3 id="new-cardsday">Нових карток/день<a class="anchor" href="#new-cardsday" aria-hidden="true">#</a></h3>
+<p>Цей параметр визначає, скільки нових карток може з’являтися в кожен день, коли ви відкриваєте програму. Якщо ви вивчите менше карток, ніж дозволяє межа, або пропустите день, наступного дня лічильники повернуться до початкового значення: карток понад установлену межу не додасться.</p>
+<p>Коли ви вивчаєте колоду з підколодами, обмеження кожної підколоди визначають максимальну кількість карток, яку можна взяти саме з неї. Загальну кількість карток, які буде показано, визначають обмеження вибраної колоди.</p>
+<p>Про старіші версії див. <a href="../faqs/the-anki-2.1-scheduler.html">цю сторінку частих запитань</a>.</p>
+<p>Коли ви вивчаєте нові картки, вам тимчасово доводиться щодня більше пригадувати: щойно вивчений матеріал потрібно пройти ще кілька разів, перш ніж затримка між повтореннями помітно зросте. Якщо ви постійно вивчаєте 20 нових карток на день, можна очікувати приблизно 200 пригадувань на день. Щоб пригадувань стало менше, починайте вивчати щодня менше нових карток, доки навантаження не спаде. Не один користувач Anki в перші дні захоплено брався за сотні нових карток, а потім не встигав за пригадуваннями, яких це вимагало.</p>
+<h3 id="maximum-reviewsday">Максимальна кількість повторених карток в день<a class="anchor" href="#maximum-reviewsday" aria-hidden="true">#</a></h3>
+<p>Тут можна обмежити, скільки пригадувальних карток Anki показує щодня. Коли межі досягнуто, Anki до кінця дня більше не показуватиме пригадувальних карток, навіть якщо ще є картки, що чекають. Якщо ви вчитеся регулярно, цей параметр допоможе згладити випадкові сплески кількості пригадувань і вбереже вас від інфаркту, коли ви повернетеся до Anki після тижневої перерви. Якщо через цей параметр частину пригадувальних карток не показано, на екрані «Вітаємо!», який з’являється після завершення колоди, буде повідомлення з порадою збільшити межу, коли дозволяє час.</p>
+<p>Коли ви вивчаєте колоду з підколодами, межа пригадування діє подібно до межі нових карток.</p>
+<p>Anki зараховує до кількості пригадувальних карток усі навчальні картки, які <a href="preferences.html#scheduler">перейшли на наступний день</a> (навчальні картки наступного дня), тож на них поширюється межа пригадування.</p>
+<h3 id="per-deck-daily-limits">Щоденні обмеження для окремих колод<a class="anchor" href="#per-deck-daily-limits" aria-hidden="true">#</a></h3>
+<p>Одну конфігурацію можна використовувати для різних колод, задавши для кожної з них власні обмеження. Тоді не потрібно створювати копії конфігурації лише заради цього, і простіше налаштувати обмеження для підколод окремо.</p>
+<p>Для щоденних обмежень в Anki є три варіанти:</p>
+<ul>
+<li><strong>Конфігурація</strong>: обмеження діє для всіх колод, які використовують цю конфігурацію.</li>
+<li><strong>Ця колода</strong>: обмеження для конкретної колоди.</li>
+<li><strong>Лише сьогодні</strong>: тимчасове обмеження для конкретної колоди.</li>
+</ul>
+<h3 id="new-cards-ignore-review-limit">Межа пригадування не застосовується для нових карток<a class="anchor" href="#new-cards-ignore-review-limit" aria-hidden="true">#</a></h3>
+<p>Типово межа пригадування діє й на нові картки: коли її досягнуто, нові картки не показуються. Якщо цей параметр увімкнено, нові картки показуватимуться незалежно від межі пригадування.</p>
+<p>Якщо у вас накопичилися прострочені пригадувальні картки, радимо не братися за нові картки, доки ви не надолужите відставання. Якщо в такий момент і далі братися за нові картки, відставання може ще більше зрости.</p>
+<h3 id="limits-start-from-top">Накладати обмеження верхнього рівня<a class="anchor" href="#limits-start-from-top" aria-hidden="true">#</a></h3>
+<p>Типово щоденні обмеження колоди вищого рівня не діють, якщо ви вибрали одну з її підколод. Наприклад, у материнської колоди може бути межа 10 нових карток на день, а в її підколод — 20. Обмеження, задані для материнської колоди, не впливають на кількість нових карток, які можна вивчати з її підколоди.</p>
+<p>Якщо цей параметр увімкнено, обмеження колод вищого рівня діють і тоді, коли ви вибрали одну з їхніх підколод. У попередньому прикладі з підколод можна буде вивчити лише 10 нових карток замість 20.</p>
+<p>Цей параметр знадобиться, якщо ви хочете вивчати окремі підколоди і водночас обмежити загальну кількість карток з усіх них.</p>
+<h2 id="new-cards">Нові картки<a class="anchor" href="#new-cards" aria-hidden="true">#</a></h2>
+<p>Параметри цього розділу стосуються лише нових і <a href="getting-started.html#card-states">навчальних карток</a>. Коли картка завершила навчання (тобто пройшла всі кроки вивчення), ці параметри на неї більше не діють.</p>
+<h3 id="learning-steps">Кроки вивчення<a class="anchor" href="#learning-steps" aria-hidden="true">#</a></h3>
+<p>Визначає кількість повторень під час навчання і затримку між ними. Потрібно ввести одну чи кілька затримок через пробіл. Щоразу, коли під час пригадування ви натискаєте <strong>Добре</strong>, картка переходить на наступний крок. Щоразу, коли ви натискаєте <strong>Знову</strong>, картка повертається на перший крок.</p>
+<p>Наприклад, нехай кроки вивчення у вас — <code>1m 10m 1d</code>.</p>
+<ul>
+<li>Коли ви натискаєте <strong>Знову</strong>, картка переходить на перший крок і з’являється знову через 1 хвилину.</li>
+<li>Коли ви натискаєте <strong>Добре</strong> на новій картці або після кроку в 1 хвилину, картка переходить на наступний крок і з’являється знову через 10 хвилин.</li>
+<li>Коли ви натискаєте <strong>Добре</strong> на картці після кроку в 10 хвилин, вона з’являється знову лише наступного дня.</li>
+<li>Коли наступного дня ви натискаєте <strong>Добре</strong> на цій картці, вона завершує навчання й стає пригадувальною. Після цього картку буде показано знову через затримку, задану параметром <em>Градуйований інтервал</em>.</li>
+</ul>
+<p>Кнопка <strong>Тяжко</strong> працює по-різному залежно від того, на якому кроці картка.</p>
+<ul>
+<li>На першому кроці кнопка <strong>Тяжко</strong> показує затримку <code>6m</code>. Ці <code>6m</code> — середнє двох перших кроків, <code>1m</code> і <code>10m</code>.<ul>
+<li>Виняток: якщо крок вивчення лише один, кнопка <strong>Тяжко</strong> показує затримку, що дорівнює цьому кроку, помноженому на 1,5. Ця затримка щонайбільше на 1 день довша за крок вивчення.</li>
+</ul>
+</li>
+<li>На будь-якому іншому кроці кнопка <strong>Тяжко</strong> повторює цей крок.</li>
+</ul>
+<p>Якщо більше нічого вчити, Anki типово показує навчальні картки раніше строку — щонайбільше на 20 хвилин. Щоб вимкнути це або змінити межу навчання наперед, див. розділ <a href="preferences.html">Налаштування</a>.</p>
+<h4 id="day-boundaries">Перехід на наступний день<a class="anchor" href="#day-boundaries" aria-hidden="true">#</a></h4>
+<p>Короткі кроки і кроки, які <a href="preferences.html#review">переходять на наступний день</a>, Anki обробляє по-різному. Картки з короткими кроками показуються, щойно мине затримка, раніше за пригадувальні й нові картки. Так ви зможете відповісти на картку якомога ближче до моменту, коли мине задана затримка. Натомість якщо крок переходить на наступний день, затримка автоматично перетворюється на дні. Наприклад, якщо наступний день починається через 5 годин, а затримка становить 6 годин, Anki перетворить затримку на 1 день.</p>
+<h3 id="graduating-interval">Градуйований інтервал<a class="anchor" href="#graduating-interval" aria-hidden="true">#</a></h3>
+<p>Через скільки днів картка з’явиться знову, якщо на останньому кроці вивчення натиснути кнопку «Добре». Тобто це перший інтервал після завершення навчання картки. Див. приклад <a href="deck-options.html#learning-steps">вище в цьому розділі</a>.</p>
+<h3 id="easy-interval">Інтервал легкості<a class="anchor" href="#easy-interval" aria-hidden="true">#</a></h3>
+<p>Через скільки днів картка з’явиться знову, якщо натиснути на ній кнопку «Легко».</p>
+<p>Кнопка <strong>Легко</strong> робить навчальну картку пригадувальною незалежно від того, на якому кроці вона перебуває, і призначає їй затримку, задану в цьому параметрі. Інтервал легкості завжди має бути не коротшим за градуйований інтервал, а зазвичай — на кілька днів довшим.</p>
+<h3 id="insertion-order">Порядок вставки<a class="anchor" href="#insertion-order" aria-hidden="true">#</a></h3>
+<p>Визначає, як Anki додаватиме нові картки в колоду: у випадковому порядку чи послідовно. Коли ви змінюєте цей параметр, Anki пересортовує колоди, що використовують поточну конфігурацію.</p>
+<p>У нових версіях Anki варто залишати для цього параметра значення <code>Sequential</code> («Послідовний (спочатку найстаріші)»), а натомість налаштовувати <a href="deck-options.html#display-order">порядок показу</a>.</p>
+<h2 id="lapses">Невдачі<a class="anchor" href="#lapses" aria-hidden="true">#</a></h2>
+<p>Натискання <strong>Знову</strong> на пригадувальній картці називають <em>невдачею</em>. Параметри нижче стосуються таких забутих карток.</p>
+<h3 id="relearning-steps">Кроки перенавчання<a class="anchor" href="#relearning-steps" aria-hidden="true">#</a></h3>
+<p>Те саме, що кроки вивчення, але для забутих карток. Коли ви забуваєте пригадувальну картку (натискаєте <strong>Знову</strong>), вона проходить <em>Кроки перенавчання</em>, а потім знову стає пригадувальною.</p>
+<p>Якщо не задати жодного кроку, картка пропустить перенавчання і типово отримає новий інтервал 1 день.</p>
+<h3 id="minimum-interval">Мінімальний інтервал<a class="anchor" href="#minimum-interval" aria-hidden="true">#</a></h3>
+<p>Задає, скільки днів щонайменше має чекати картка після перенавчання. Типове значення — один день: картка з’явиться знову наступного дня.</p>
+<h3 id="leeches">Приставучі картки<a class="anchor" href="#leeches" aria-hidden="true">#</a></h3>
+<p>Параметри цього розділу визначають, як Anki поводиться з приставучими картками. Детальніше див. розділ <a href="leeches.html">Приставучі картки</a>.</p>
+<h2 id="display-order">Порядок показу<a class="anchor" href="#display-order" aria-hidden="true">#</a></h2>
+<p>Параметри цього розділу беруться з колоди, яку ви вибрали для навчання, а не з колоди картки, показаної зараз.</p>
+<p>Додаткові відомості про порядок показу є в <a href="studying.html#display-order">розділі «Навчання»</a>.</p>
+<h3 id="new-card-gather-order">Порядок збирання нових карток<a class="anchor" href="#new-card-gather-order" aria-hidden="true">#</a></h3>
+<p>Визначає, як Anki збирає нові картки з колоди. Варіанти:</p>
+<ul>
+<li><p><strong>За колодою</strong>: збирає картки з кожної підколоди по черзі, починаючи згори. Картки з кожної підколоди збираються за зростанням позиції. Якщо досягнуто щоденної межі вибраної колоди, збирання може зупинитися ще до того, як буде перевірено всі підколоди. Цей порядок найшвидший у великих колекціях і дає змогу віддавати перевагу підколодам, розташованим ближче до верху.</p>
+<p>Колоди й підколоди завжди впорядковано за абеткою, тож, щоб розставити їх у потрібному порядку, можна додати до назв числовий префікс, наприклад 001. Можна також використати префікси <code>_</code> і <code>~</code>, щоб розмістити елементи вгорі або внизу.</p>
+<p>Спочатку позиції карток визначає параметр «Порядок вставки», але розташування можна вручну <a href="browsing.html#cards">змінити</a> різними способами.</p>
+</li>
+<li><strong>За колодою, потім за випадковими нотатками</strong>: збирає картки з кожної підколоди по черзі, починаючи згори. Картки з кожної підколоди збираються з випадково вибраних нотаток.</li>
+<li><strong>За зростанням</strong>: збирає картки за зростанням позиції (номера в стовпці «Пригадати»), тобто зазвичай спершу ті, що додані найраніше.</li>
+<li><strong>За спаданням</strong>: збирає картки за спаданням позиції (номера в стовпці «Пригадати»), тобто зазвичай спершу ті, що додані найпізніше.</li>
+<li><strong>За випадковими нотатками</strong>: збирає картки з випадково вибраних нотаток.</li>
+<li><strong>За випадковими картками</strong>: збирає картки у випадковому порядку.</li>
+</ul>
+<h3 id="new-card-sort-order">Порядок сортування нових карток<a class="anchor" href="#new-card-sort-order" aria-hidden="true">#</a></h3>
+<p>Визначає, як сортуються нові картки після того, як їх зібрано. Варіанти:</p>
+<ul>
+<li><strong>За типом картки</strong>: показує картки за номером типу картки. Картки з однаковим номером типу показуються в тому порядку, у якому їх зібрано. Якщо відкладення сестринських карток вимкнено, це гарантує, що всі картки «передня→зворотна» буде показано раніше за будь-яку картку «зворотна→передня». Цей порядок знадобиться, якщо ви не хочете, щоб сестринські картки з’являлися надто близько одна до одної.</li>
+<li><strong>За порядком збору</strong>: показує картки точно в тому порядку, у якому їх зібрано. Якщо відкладення сестринських карток вимкнено, зазвичай усі сестринські картки з’являються одна за одною.</li>
+<li><strong>За типом картки, далі випадково</strong>: показує картки за номером типу картки, але перемішує картки з однаковим номером типу. Цей порядок знадобиться, якщо ви не хочете, щоб сестринські картки з’являлися надто близько одна до одної, але все ж хочете бачити картки у випадковому порядку.</li>
+<li><strong>За випадковою нотаткою, далі за типом картки</strong>: вибирає нотатки випадково, а потім показує всі їхні сестринські картки по порядку.</li>
+<li><strong>Випадково</strong>: повністю перемішує зібрані картки.</li>
+</ul>
+<h3 id="newreview-order">Порядок нових/пригадувальних<a class="anchor" href="#newreview-order" aria-hidden="true">#</a></h3>
+<p>Чи перемішувати нові картки з пригадувальними, показувати їх перед пригадувальними чи після них.</p>
+<h3 id="interday-learningreview-order">Порядок навчальних/пригадувальних для наступного дня<a class="anchor" href="#interday-learningreview-order" aria-hidden="true">#</a></h3>
+<p>Чи показувати (пере)навчальні картки, які переходять на наступний день, упереміш із пригадувальними, перед ними чи після них. Оскільки навчальні картки зазвичай складніші за пригадувальні, деякі користувачі воліють бачити їх наприкінці (щоб спершу впоратися з легшим) або на початку (щоб мати більше часу на пригадування забутих).</p>
+<h3 id="review-sort-order">Порядок сортування пригадувальних карток<a class="anchor" href="#review-sort-order" aria-hidden="true">#</a></h3>
+<p>Визначає, як сортуються пригадувальні картки. Варіанти:</p>
+<ul>
+<li><strong>За датою пригадування, далі - випадково</strong>: цей типовий порядок віддає перевагу карткам, які чекають довше; його радимо, коли у вас немає відставання або воно невелике. Якщо у вас була тривала перерва або ви відстали з пригадуваннями, можна тимчасово змінити порядок сортування.</li>
+<li><strong>За датою пригадування, далі - за колодою</strong>: цей порядок теж віддає перевагу карткам, які чекають довше, а потім показує пригадувальні картки кожної підколоди по черзі.</li>
+<li><strong>За колодою. далі - за датою пригадування</strong>: показує пригадувальні картки кожної підколоди по черзі. Зазвичай цей порядок не радимо: коли матеріал постійно з’являється в тому самому порядку, відповідь легше вгадати з контексту, і запам’ятовування стає слабшим.</li>
+<li><strong>За зростанням інтервалів</strong>: спершу показує картки з коротшими інтервалами.</li>
+<li><strong>За спаданням інтервалів</strong>: спершу показує картки з довшими інтервалами.</li>
+<li><strong>За зростанням легкості</strong>: спершу показує складніші картки.</li>
+<li><strong>За спаданням легкості</strong>: спершу показує менш складні картки.</li>
+<li><p><strong>Відносне прострочення</strong>: спершу показує картки, які ви з більшою ймовірністю вже забули. Зазвичай радимо цей порядок, якщо у вас велике відставання, на подолання якого може піти певний час, і ви хочете зменшити ризик забути ще більше карток.</p>
+<p>В алгоритмі SM-2 прострочення визначають так: кількість днів, на які прострочено картку, зіставляють з її інтервалом. Наприклад, картку з поточним інтервалом 5 днів, прострочену на 2 дні, буде показано раніше за картку з поточним інтервалом 10 днів, прострочену на 3 дні.</p>
+<p>Коли FSRS увімкнено, цього порядку сортування немає; його відповідник — <strong>За легкістю пригадування</strong>: він ґрунтується на легкості пригадування кожної картки (тобто на ймовірності, що ви її згадаєте) і на бажаному рівні запам’ятовування (параметр «Бажана затримка») у конфігурації.</p>
+</li>
+</ul>
+<h2 id="burying">Відкладення<a class="anchor" href="#burying" aria-hidden="true">#</a></h2>
+<p>Anki збирає картки в такому порядку: спершу навчальні картки поточного дня, потім навчальні картки наступного дня, далі пригадувальні і, нарешті, нові. Це впливає на те, як працює відкладення:</p>
+<ul>
+<li>Якщо всі параметри відкладення увімкнено, буде показано ту сестринську картку, яка стоїть у цьому списку раніше. Наприклад, пригадувальну картку буде показано замість нової.</li>
+<li>Сестринські картки, що стоять у списку пізніше, не можуть відкласти ті, що стоять раніше. Наприклад, якщо вимкнути відкладення нових карток і вивчити нову картку, вона не відкладе жодної навчальної картки наступного дня чи пригадувальної картки, тож за одну сесію ви можете побачити і пригадувальну, і нову сестринську картку.</li>
+</ul>
+<p>Параметри такі:</p>
+<ul>
+<li><strong>Відкладати нові сестринські картки</strong>: чи переносити на наступний день інші нові картки тієї самої нотатки (наприклад, обернені картки або сусідні картки із закритим текстом).</li>
+<li><strong>Відкладати пригадувальні сестринські картки</strong>: чи переносити на наступний день інші пригадувальні картки тієї самої нотатки.</li>
+<li><strong>Відкладати сестринські картки, які вивчаються в різні дні</strong>: чи переносити на завтра інші навчальні картки тієї самої нотатки, що перейшли на наступний день.</li>
+</ul>
+<p>Детальніше про відкладення карток див. <a href="studying.html#siblings-and-burying">цей розділ</a> довідника.</p>
+<h2 id="audio">Аудіо<a class="anchor" href="#audio" aria-hidden="true">#</a></h2>
+<ul>
+<li><strong>Не відтворювати аудіо автоматично</strong>: типово Anki автоматично відтворює все аудіо на картках. Якщо ввімкнути цей параметр, Anki не відтворюватиме аудіо, доки ви не натиснете клавішу дії «Повторити аудіо» — <kbd>R</kbd> або <kbd>F5</kbd>.</li>
+<li><strong>Пропускати запитання при повторі відповіді</strong>: визначає, чи відтворюється аудіо зі сторони запитання, коли ви повторюєте аудіо на стороні відповіді. Зверніть увагу, що аудіо з поля <code>{{FrontSide}}</code> Anki <a href="templates/fields.html#special-fields">автоматично не відтворює</a>. Цей параметр не впливає на автоматичне відтворення.</li>
+</ul>
+<h2 id="timers">Зворотній відлік (таймери)<a class="anchor" href="#timers" aria-hidden="true">#</a></h2>
+<a id="timer"></a><p>Anki відстежує, скільки часу ви відповідаєте на кожну картку, щоб показувати, скільки ви вчилися кожного дня. Витрачений час не впливає на планування.</p>
+<h3 id="internal-timer">Внутрішній таймер<a class="anchor" href="#internal-timer" aria-hidden="true">#</a></h3>
+<ul>
+<li>Максимум секунд для відповіді: типова межа — 60 секунд. Якщо відповідь забирає більше часу, Anki вважає, що ви відійшли від комп’ютера або відволіклися, і обмежує записаний час 60 секундами, щоб статистика не виявилася неточною.</li>
+<li>Цей внутрішній таймер працює від показу запитання до того, як ви натиснете кнопку оцінки відповіді. Якщо ви постійно витрачаєте на картку понад 60 секунд, можна або збільшити цю межу, або, що ще краще, спростити картки.</li>
+</ul>
+<h3 id="on-screen-timer">Таймер на екрані<a class="anchor" href="#on-screen-timer" aria-hidden="true">#</a></h3>
+<ul>
+<li>Показати таймер відповіді: на екрані пригадування показувати таймер, який рахує час, що ви витрачаєте на кожну картку. (Цей таймер зупиниться, коли досягне значення «Максимум секунд для відповіді», заданого для внутрішнього таймера.)</li>
+<li>Зупиняти таймер при показі відповіді: чи має таймер на екрані йти далі від показу відповіді до натискання кнопки оцінки. Цей параметр не впливає на час, який записується для статистики.</li>
+</ul>
+<h2 id="auto-advance">Автоперехід<a class="anchor" href="#auto-advance" aria-hidden="true">#</a></h2>
+<p>Потрібна Anki 23.12 або новіша. Автоперехід сам виконує певні дії, коли мине заданий час. Щоб ним скористатися, спершу задайте ненульовий час у параметрі <strong>Кількість секунд на показ запитання</strong> та/або <strong>Кількість секунд на показ відповіді</strong>. Потім, щоб запустити його, на екрані пригадування виберіть «Автоперехід» у меню кнопки <strong>Більше</strong>.</p>
+<h2 id="easy-days">Легкі дні<a class="anchor" href="#easy-days" aria-hidden="true">#</a></h2>
+<p>Якщо в деякі дні тижня, наприклад у неділю, ви хочете приділяти Anki менше часу, допоможе ця функція. Anki трохи коригує обчислений інтервал, щоб зсунути дату пригадування. Зверніть увагу: якщо для всіх днів вибрати «Скорочений» або «Мінімум», навантаження буде таким самим, як коли для всіх днів вибрано «Звичайний». Функція працює і з FSRS, і зі старим алгоритмом SM-2. Якщо змінити налаштування розділу «Легкі дні», наявні інтервали заднім числом не перерахуються: це вплине лише на майбутні. Простіше кажучи, кількість карток до пригадування одразу не зміниться.</p>
+<h2 id="fsrs">FSRS<a class="anchor" href="#fsrs" aria-hidden="true">#</a></h2>
+<p><a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki/ABC-of-FSRS" rel="noopener">Вільний планувальник інтервального пригадування (FSRS; в інтерфейсі Anki — ВПІП)</a> (англійською) — це альтернатива старому алгоритму SuperMemo 2 (SM-2) в Anki. Точніше визначаючи, скільки інформації ви, імовірно, забудете, він може допомогти запам’ятати більше матеріалу за той самий час.</p>
+<p>Коли ви вмикаєте FSRS, з’являються нові параметри, а параметри, властиві лише SM-2, як-от <strong>Градуйований інтервал</strong>, <strong>Бонус легкості</strong> тощо, зникають. Сам перемикач FSRS спільний для всіх конфігурацій.</p>
+<p><strong>Перед увімкненням</strong></p>
+<ul>
+<li>Переконайтеся, що всі ваші клієнти Anki підтримують FSRS. Його підтримують Anki 23.10, AnkiMobile 23.10 і AnkiWeb. AnkiDroid підтримує FSRS з версії 2.17. Якщо один із ваших клієнтів його не підтримує, щось працюватиме неправильно.</li>
+<li>Якщо раніше ви користувалися версією FSRS через «Індивідуальне планування», перед увімкненням FSRS подбайте, щоб розділ «Індивідуальне планування» був порожній.</li>
+</ul>
+<h3 id="a-short-guide">Коротка інструкція<a class="anchor" href="#a-short-guide" aria-hidden="true">#</a></h3>
+<ul>
+<li>Увімкніть FSRS у розділі «FSRS» унизу сторінки налаштувань колоди. FSRS можна ввімкнути лише глобально: не можна ввімкнути його для одних конфігурацій і вимкнути для інших.</li>
+<li>Подбайте, щоб усі кроки вивчення й перенавчання були коротшими за 1d і їх можна було пройти того самого дня. 23h не рекомендовано, хоча це й менше за день: цей крок не вдасться завершити того самого дня, що й перше пригадування. Добре підходять кроки на зразок 10m чи 30m.</li>
+<li>Натисніть кнопку «Оптимізувати поточну конфігурацію» під полем «Параметри ВПІП». Якщо з’явиться повідомлення «Схоже, що параметри ВПІП є оптимальними», усе гаразд.</li>
+<li>Виберіть бажаний рівень запам’ятовування (параметр «Бажана затримка») — частку карток, які ви успішно пригадуєте, коли настає їхній час. <strong>Це найважливіший параметр FSRS. Вищий рівень запам’ятовування дає коротші інтервали й більше пригадувань на день.</strong> Типове значення — 90%: воно дає добрий баланс між запам’ятовуванням і навантаженням. Якщо задати понад 90%, навантаження зростає дуже швидко, а понад 97% воно може стати непосильним. Вибрати потрібне значення допоможе функція <a href="deck-options.html#compute-minimum-recommended-retention">«Обчислити оптимальне запам'ятовування»</a>.</li>
+</ul>
+<p>Параметри й бажаний рівень запам’ятовування задаються для кожної конфігурації окремо, тож можна створити кілька конфігурацій з різними налаштуваннями.</p>
+<p>FSRS може пристосуватися майже до будь-якої звички, крім однієї: натискати «Тяжко» замість «Знову», коли ви забули відповідь. Коли ви натискаєте «Тяжко», FSRS вважає, що ви пригадали правильно (хоч і вагаючись та з великим розумовим зусиллям). Якщо натискати «Тяжко», коли ви не змогли пригадати, усі інтервали будуть невиправдано великими. Тож якщо у вас є така звичка, позбудьтеся її і натискайте «Знову», коли щось забули.</p>
+<p>Щодо сумісності з доповненнями: загальне правило таке — якщо доповнення якось впливає на інтервали й планування, його не варто використовувати з FSRS.</p>
+<h3 id="desired-retention">Бажана затримка<a class="anchor" href="#desired-retention" aria-hidden="true">#</a></h3>
+<p>Бажаний рівень запам’ятовування (параметр «Бажана затримка») визначає, з якою ймовірністю ви пам’ятатимете картки, коли настане час їх пригадувати. За типового значення 90% FSRS планує картки так, щоб на момент наступного пригадування ви пам’ятали їх з імовірністю 90%. Зазвичай це має означати, що під час пригадування ви пам’ятатимете близько 90% карток і забуватимете лише близько 10%.</p>
+<p>Ось графік, який показує, як зміна бажаного рівня запам’ятовування вплине на навантаження:</p>
+<p><img src="../../media/FSRS_retention.webp" alt="графік, що показує експоненційне зростання навантаження, коли бажаний рівень запам’ятовування наближається до одиниці." loading="lazy"></p>
+<p>Точна форма графіка в кожного своя, але загалом він має приблизно однаковий вигляд. За нижчого бажаного рівня запам’ятовування пригадувань на день буде значно менше, але й забуватимете ви більше карток. Коли бажаний рівень запам’ятовування наближається до 100%, навантаження різко зростає. Тому радимо змінювати це значення обережно й тримати його нижче за 97%.</p>
+<p>В останній версії Anki кожній колоді однієї конфігурації можна задати власний бажаний рівень запам’ятовування.</p>
+<h3 id="help-me-decide">Допоможіть мені вирішити<a class="anchor" href="#help-me-decide" aria-hidden="true">#</a></h3>
+<p>Кнопкою <strong>Допоможіть мені вирішити (Експериментально)</strong> можна симулювати навантаження за різних рівнів запам’ятовування. Іншими словами, можна побачити, який вигляд має ваш власний графік залежності навантаження від рівня запам’ятовування. Це може допомогти вибрати бажаний рівень запам’ятовування, який вам найкраще підходить.</p>
+<p>Якщо ви не знаєте, що робити з цією інформацією, запитайте себе: «Скільки карток на день я реально можу пригадувати?» або «Скільки хвилин на день я реально можу витрачати на пригадування?» — і подивіться на відповідний графік навантаження, щоб знайти бажаний рівень запам’ятовування, за якого навантаження буде прийнятним.</p>
+<p>Або ж подивіться, скільки пригадувань на день (чи скільки часу на день) потрібно за <em>поточного</em> бажаного рівня запам’ятовування, потім — як це число зміниться за іншого рівня, і запитайте себе: «Чи хочу я вчитися на стільки більше, щоб пам’ятати на стільки більше?» або «Чи хочу я вчитися на стільки менше, якщо пам’ятатиму на стільки менше?».</p>
+<p>Детальніше про симулятор читайте в <a href="deck-options.html#the-simulator">цьому розділі</a>.</p>
+<h3 id="fsrs-parameters">Параметри ВПІП<a class="anchor" href="#fsrs-parameters" aria-hidden="true">#</a></h3>
+<p>Параметри ВПІП впливають на те, як плануються картки. Не змінюйте параметри вручну й не копіюйте їх в інших людей.</p>
+<p><strong>Оптимізувати параметри ВПІП</strong></p>
+<p>Оптимізатор FSRS за допомогою машинного навчання вивчає закономірності вашої пам’яті й знаходить параметри, які найкраще відповідають вашій історії пригадувань. Для точного налаштування параметрів оптимізаторові потрібна певна кількість пригадувань.</p>
+<p>Коли ви натискаєте кнопку <strong>Оптимізувати поточну конфігурацію</strong>, FSRS аналізує вашу історію пригадувань і створює параметри, оптимальні для вашої пам’яті та матеріалу, який ви вивчаєте. Якщо ваші колоди дуже різняться за суб’єктивною складністю, радимо призначити їм окремі конфігурації, адже параметри для легших колод відрізнятимуться від параметрів для складніших. Оптимізувати параметри не треба часто — досить раз на місяць.</p>
+<p>Типово параметри обчислюються з історії пригадувань усіх колод, що використовують поточну конфігурацію. За бажання можна заздалегідь <a href="searching.html">налаштувати пошук</a>, щоб вибрати, на яких картках оптимізувати параметри.</p>
+<p>Можна також оптимізувати параметри всіх конфігурацій одразу, натиснувши <strong>Оптимізувати усе</strong>.</p>
+<p><strong>Перевірка стану</strong></p>
+<p>Щоб перевірити, наскільки добре FSRS може пристосуватися до вашої історії пригадувань, увімкніть <strong>Перевіряти стан при оптимізації</strong> (повільно). Ось кілька поширених причин, чому FSRS може працювати погано:</p>
+<ul>
+<li>Мало пригадувань (менше кількох сотень). FSRS — алгоритм машинного навчання, тож йому потрібні дані, на яких він навчатиметься.</li>
+<li><a href="studying.html#answer-buttons">Неправильне використання «Тяжко»</a>. «Тяжко» <strong>не</strong> слід натискати, коли ви забули відповідь: це оцінка успішної відповіді, а не невдачі.</li>
+<li>Ви не натискаєте «Знову», коли забули відповідь. Anki припускає, що, якщо ви забули відповідь, ви натиснете «Знову», а якщо пригадали — «Тяжко»/«Добре»/«Легко».</li>
+</ul>
+<h3 id="reschedule-cards-on-change">Переплановувати картки при змінах<a class="anchor" href="#reschedule-cards-on-change" aria-hidden="true">#</a></h3>
+<p>Цей параметр визначає, чи змінюватимуться дати пригадування карток, коли ви вмикаєте FSRS, змінюєте бажаний рівень запам’ятовування або параметри. Типово картки не переплановуються: майбутні пригадування відбуватимуться за новим плануванням, але навантаження одразу не зміниться. Якщо перепланування ввімкнено, дати пригадування карток зміняться. Залежно від бажаного рівня запам’ятовування, через це часто з’являється багато карток до пригадування, тому під час першого переходу з SM-2 <strong>цей параметр не радимо вмикати</strong>.</p>
+<p>Користуйтеся цим параметром якомога рідше: він додає до кожної картки запис про пригадування і збільшує розмір колекції.</p>
+<p>Якщо ви вперше переходите з SM-2 і все ж хочете скористатися цим параметром, радимо спершу створити резервну копію, а потім увімкнути FSRS з переплануванням; за потреби дію можна скасувати або відновити колекцію з резервної копії.</p>
+<h3 id="compute-minimum-recommended-retention">Обчислити оптимальне запам'ятовування (&lt;25.07)<a class="anchor" href="#compute-minimum-recommended-retention" aria-hidden="true">#</a></h3>
+<div class="callout callout-warning" role="note"><p><em><strong>Функцію вилучено</strong></em></p>
+<p>Цю функцію вилучено, починаючи з версії Anki 25.07</p>
+</div>
+<p>Функція «Обчислити оптимальне запам'ятовування» (CMRR) намагається знайти бажаний рівень запам’ятовування, за якого ви вивчите найбільше матеріалу за найменший час. Обчислене число може слугувати орієнтиром, коли ви вирішуєте, який бажаний рівень запам’ятовування задати. Можна вибрати вищий рівень, якщо ви готові витрачати більше часу на навчання заради кращого запам’ятовування. Проте задавати рівень, нижчий за обчислене значення, не радимо: через частіше забування ви витрачатимете на навчання більше часу, ніж потрібно.</p>
+<h3 id="the-simulator">Симулятор<a class="anchor" href="#the-simulator" aria-hidden="true">#</a></h3>
+<p>За допомогою симулятора можна оцінити навантаження — або в пригадуваннях на день, або в хвилинах навчання на день.</p>
+<ul>
+<li>Параметр <strong>Кількість днів для симуляції</strong> визначає тривалість симульованої історії навчання.</li>
+<li>Параметр <strong>Додаткові нові картки для симуляції</strong> визначає, чи додавати до симуляції більше карток, ніж уже є в цій конфігурації. Наприклад, якщо зараз у цій конфігурації 100 карток і ви задасте параметру <strong>Додаткові нові картки для симуляції</strong> значення 50, симуляція охопить загалом 150 карток. Це знадобиться, якщо ви плануєте згодом створити більше нових карток.</li>
+<li>Параметри <strong>Нових карток/день</strong> і <strong>Максимальна кількість повторених карток в день</strong> визначають, скільки нових карток вивчатиметься щодня і скільки щонайбільше буде пригадувань на день.</li>
+<li>Параметр <strong>Максимальний інтервал</strong> визначає найбільшу тривалість інтервалу (у днях).</li>
+</ul>
+<p>Щоб симуляція була якомога реалістичнішою, симулятор враховує справжній стан пам’яті для ваших карток (складність, стійкість, легкість пригадування). Він також використовує ваші параметри ВПІП і бажаний рівень запам’ятовування, тож якщо їх змінити, це вплине на симуляцію.</p>
+<h4 id="learning-and-relearning-steps">Кроки вивчення та кроки перенавчання<a class="anchor" href="#learning-and-relearning-steps" aria-hidden="true">#</a></h4>
+<p>Кроки вивчення та перенавчання тривалістю 1 день і більше не рекомендовано використовувати з FSRS. Зі старим алгоритмом SM-2 вони були популярні головним чином тому, що, коли картку раз у раз забували після завершення етапу навчання, її легкість могла сильно знизитися, і виникало те, що дехто називав «пеклом легкості» (ease hell). FSRS такої проблеми не має. Якщо кроки вивчення коротші за день, FSRS зможе планувати картки на той час, який він обчислив як оптимальний для вашого матеріалу й пам’яті. Ще одна причина не використовувати довших кроків вивчення: FSRS може запланувати перше пригадування на коротший час, ніж ваш останній крок вивчення, і тоді кнопка <strong>Тяжко</strong> показуватиме довший час, ніж <strong>Добре</strong>.</p>
+<p>Радимо також звести кількість кроків вивчення до мінімуму. Дані свідчать, що повторення картки кілька разів за один день не дає помітного внеску в довготривалу пам’ять, тож краще витратити час на інші картки або скоротити сесію навчання.</p>
+<p>В останній версії Anki можна доручити FSRS короткострокове планування, залишивши поле кроків вивчення й перенавчання порожнім. Це експериментальна функція. Зверніть увагу: те, що FSRS-5 <em>може</em> давати інтервали, коротші за день, ще не означає, що він їх <em>даватиме</em>. Інтервал для <strong>Знову</strong> може становити день або навіть більше.</p>
+<h4 id="add-on-compatibility">Сумісність із доповненнями<a class="anchor" href="#add-on-compatibility" aria-hidden="true">#</a></h4>
+<p>Деякі доповнення можуть конфліктувати з FSRS. Загальне правило таке: якщо доповнення впливає на інтервали картки, його не варто використовувати з FSRS. Перелік поширених доповнень і відомості про їхню сумісність із FSRS наведено в розділі <a href="https://github.com/open-spaced-repetition/fsrs4anki#add-on-compatibility" rel="noopener">Сумісність із доповненнями</a> (англійською).</p>
+<h4 id="more">Додатково<a class="anchor" href="#more" aria-hidden="true">#</a></h4>
+<p>Відповіді на деякі часті запитання про FSRS зібрано на сторінці <a href="../faqs/frequently-asked-questions-about-fsrs.html">Часті запитання про FSRS</a>.</p>
+<p>Детальніше про FSRS читайте тут:</p>
+<ul>
+<li><a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki" rel="noopener">Вікі FSRS4Anki</a> (англійською)</li>
+<li><a href="https://github.com/open-spaced-repetition/fsrs4anki" rel="noopener">FSRS4Anki на GitHub</a> (англійською)</li>
+</ul>
+<h2 id="advanced">Розширені<a class="anchor" href="#advanced" aria-hidden="true">#</a></h2>
+<h3 id="maximum-interval">Максимальний інтервал<a class="anchor" href="#maximum-interval" aria-hidden="true">#</a></h3>
+<p>Максимальна кількість днів, протягом яких пригадувальна картка чекатиме, перш ніж її буде показано знову. Коли інтервал картки досягне цієї межі, <strong>Тяжко</strong>, <strong>Добре</strong> і <strong>Легко</strong> даватимуть однакову затримку. Що менше значення, то більше навантаження. Типове значення — 100 років; його можна зменшити, якщо ви готові витрачати більше часу на навчання заради кращого запам’ятовування.</p>
+<h3 id="historical-retention">Історична затримка<a class="anchor" href="#historical-retention" aria-hidden="true">#</a></h3>
+<p>Цей параметр показано, лише коли FSRS увімкнено.</p>
+<p>Коли частини історії пригадувань бракує, FSRS доводиться заповнювати прогалини. Типово він припускає, що під час тих давніх пригадувань ви пам’ятали 90% матеріалу. Якщо раніше ваше запам’ятовування було помітно вищим чи нижчим за 90%, налаштуйте цей параметр, щоб FSRS точніше відтворив відсутні пригадування.</p>
+<p>Історія пригадувань може бути неповною з двох причин:</p>
+<ul>
+<li>Ви користуєтеся параметром <strong>Ігнорувати попередні пригадування</strong>.</li>
+<li>Ви раніше видалили журнали пригадувань, щоб звільнити місце, або імпортували матеріал з іншої програми інтервального повторення.</li>
+</ul>
+<p>Друге трапляється досить рідко, тож, якщо ви не користуєтеся згаданим вище параметром, змінювати це налаштування, мабуть, не потрібно.</p>
+<h3 id="ignore-cards-reviewed-before">Ігнорувати попередні пригадування<a class="anchor" href="#ignore-cards-reviewed-before" aria-hidden="true">#</a></h3>
+<p>Якщо цей параметр задано, під час оптимізації параметрів ВПІП картки, пригадані до вказаної дати, не враховуватимуться. Це знадобиться, якщо ви імпортували чужі дані планування або почали інакше натискати кнопки відповіді.</p>
+<h3 id="starting-ease">Початкова легкість<a class="anchor" href="#starting-ease" aria-hidden="true">#</a></h3>
+<p>Задає початкову легкість карток. Її встановлюють, коли картка вперше завершує навчання. Типове значення — 2,50: коли ви завершили вивчати картку, відповідь <strong>Добре</strong> на наступних пригадуваннях помножуватиме затримку приблизно на 2,5 (наприклад, якщо остання затримка була 10 днів, наступна буде близько 25 днів). Залежно від того, як ви оцінюватимете картку на наступних пригадуваннях, легкість може зрости або знизитися відносно початкового значення.</p>
+<h3 id="easy-bonus">Бонус легкості<a class="anchor" href="#easy-bonus" aria-hidden="true">#</a></h3>
+<p>Додатковий множник, який застосовується до інтервалу, коли на пригадувальну картку відповідають <strong>Легко</strong>. За типового значення 1,30 кнопка <strong>Легко</strong> дасть інтервал для «Добре», помножений на 1,3 (наприклад, якщо інтервал для «Добре» становив 10 днів, інтервал для «Легко» буде близько 13 днів).</p>
+<h3 id="interval-modifier">Модифікатор інтервалу<a class="anchor" href="#interval-modifier" aria-hidden="true">#</a></h3>
+<p>Додатковий множник, який застосовується до всіх пригадувань. Типове значення 1,00 нічого не змінює. Якщо задати 0,80, інтервали становитимуть 80% звичайної тривалості (тож замість 10 днів інтервал становитиме 8). Отже, за допомогою множника можна пригадувати картки рідше або частіше.</p>
+<p>Для матеріалу середньої складності пересічний користувач зазвичай пам’ятає близько 90% зрілих карток, коли настає час їх пригадувати. Свої результати можна дізнатися, відкривши графіки/статистику колоди й подивившись на графік «Кнопки відповіді»: показник запам’ятовування зрілих карток — це відсоток правильних відповідей у правій частині графіка. Якщо ви почали вчитися недавно, зрілих карток у вас може ще не бути. Оскільки результати з новими й незрілими картками можуть сильно різнитися, варто зачекати, доки назбирається достатньо пригадувань зрілих карток, і лише тоді робити висновки про своє запам’ятовування.</p>
+<p>На сайті SuperMemo пропонують спосіб знайти відповідний множник для бажаного рівня запам’ятовування. Їхня формула зводиться до такого:</p>
+<pre><code class="language-text">    log(бажаний рівень запам’ятовування%) / log(поточний рівень запам’ятовування%)</code></pre>
+<p>Припустімо, поточний рівень запам’ятовування — 85%, а ми хочемо підвищити його до 90%. Тоді модифікатор обчислюємо так:</p>
+<pre><code class="language-text">    log(90%) / log(85%) = 0.65</code></pre>
+<p>Це можна <a href="https://duckduckgo.com/?q=log(0.90)+%2F+log(0.85)" rel="noopener">обчислити в будь-якій пошуковій системі</a>.</p>
+<p>Якщо ввести отримані 65% у поле «Модифікатор інтервалу», з часом ваше запам’ятовування має наблизитися до бажаного рівня.</p>
+<p>Проте важливо зважати на те, що залежність між часом на навчання і запам’ятовуванням не лінійна: як бачимо, щоб підвищити запам’ятовування на 5 відсоткових пунктів, довелося б учитися на 35% частіше. Якщо матеріал, який ви вивчаєте, дуже важливий, додаткові зусилля можуть бути виправдані — але це, звісно, вирішувати вам. Якщо ж вас просто турбує, що ви забуваєте забагато, можливо, більший виграш за менших зусиль дадуть додатковий час на початковому етапі навчання або мнемотехніка.</p>
+<p>І останнє: Anki завжди робить новий інтервал щонайменше на 1 день довшим за попередній, щоб ви не застрягли назавжди на пригадуваннях з тим самим інтервалом. Якщо ви хочете повторювати картку раз на день протягом кількох днів, задайте більше кроків вивчення, а не змінюйте цей модифікатор.</p>
+<h3 id="hard-interval">Інтервал для «Тяжко»<a class="anchor" href="#hard-interval" aria-hidden="true">#</a></h3>
+<p>Множник, який застосовується, коли ви натискаєте кнопку <strong>Тяжко</strong>. Відсоток рахується від попереднього інтервалу: наприклад, за типового значення 1,20 картка з інтервалом 10 днів отримає 12 днів.</p>
+<h3 id="new-interval">Новий інтервал<a class="anchor" href="#new-interval" aria-hidden="true">#</a></h3>
+<p>Множник, який застосовується, коли ви натискаєте кнопку <strong>Знову</strong> на пригадувальній картці. Типове значення 0,00 означає, що коли ви забуваєте пригадувальну картку, її затримка скидається до нуля (а після застосування параметра <a href="deck-options.html#minimum-interval">Мінімальний інтервал</a> стає 1 день).</p>
+<p>Якщо змінити типове значення, забуті картки можуть зберігати частину попередньої затримки. Наприклад, якщо картка мала інтервал 100 днів, а ви задали параметру <strong>Новий інтервал</strong> значення 0,20, новий інтервал становитиме 20 днів.</p>
+<p>Зберігати частину інтервалу ніби логічно, проте в SuperMemo помітили, що насправді це може <a href="https://supermemo.guru/wiki/Post-lapse_stability" rel="noopener">дати зворотний ефект</a> (англійською). Тому радимо залишити типове значення.</p>
+<h3 id="custom-scheduling">Індивідуальне планування<a class="anchor" href="#custom-scheduling" aria-hidden="true">#</a></h3>
+<p>Щоб краще керувати тим, як Anki планує картки, можна вписати власний код JavaScript у поле «Індивідуальне планування». Це глобальний параметр, тож введений тут код діє для всіх конфігурацій.</p>
+<p>Ось приклад скрипта індивідуального планування. Зверніть увагу: для версій Anki на Qt5 код потрібно транспілювати.</p>
+<pre><code class="language-javascript">// вивести наявні стани
+console.log(JSON.stringify(states, null, 4));
+
+// запустити налагоджувач, якщо відкрито вебінспектор
+debugger;
+
+// якщо кнопка «Тяжко» веде до кроку навчання, задати йому
+// затримку 123 хвилини
+if (states.hard.normal?.learning) {
+    states.hard.normal.learning.scheduledSecs = 123 * 60;
+}
+
+// застосувати ту саму зміну у відфільтрованій колоді з переплануванням
+if (states.hard.filtered?.rescheduling?.originalState?.learning) {
+    states.hard.filtered.rescheduling.originalState.learning.scheduledSecs = 123 * 60;
+}
+
+// збільшити коефіцієнт легкості на 0.2, коли на пригадуванні натиснуто «Легко»
+if (states.good.normal?.review) {
+    states.easy.normal.review.easeFactor = states.good.normal.review.easeFactor + 0.2;
+}</code></pre>
+<p>Як приклад можна також переглянути <a href="https://github.com/open-spaced-repetition/fsrs4anki/blob/main/fsrs4anki_scheduler.js" rel="noopener">код індивідуального планування FSRS</a> (англійською).</p>
+<p>Різні стани планування карток описано в <a href="https://github.com/ankitects/anki/blob/main/proto/anki/scheduler.proto" rel="noopener">SchedulingStates</a> (англійською).</p>
+
+</article>
+<div class="pager"><a class="prev" href="preferences.html">← Налаштування</a><a class="next" href="syncing.html">Синхронізація з AnkiWeb →</a></div>
+</main>
+<nav class="toc" aria-label="На цій сторінці"><div class="toc-title">На цій сторінці</div><ul><li class="d2"><a href="#presets">Конфігурації</a></li><li class="d2"><a href="#subdecks">Підколоди</a></li><li class="d2"><a href="#daily-limits">Щоденні обмеження</a></li><li class="d3"><a href="#new-cardsday">Нових карток/день</a></li><li class="d3"><a href="#maximum-reviewsday">Максимальна кількість повторених карток в день</a></li><li class="d3"><a href="#per-deck-daily-limits">Щоденні обмеження для окремих колод</a></li><li class="d3"><a href="#new-cards-ignore-review-limit">Межа пригадування не застосовується для нових карток</a></li><li class="d3"><a href="#limits-start-from-top">Накладати обмеження верхнього рівня</a></li><li class="d2"><a href="#new-cards">Нові картки</a></li><li class="d3"><a href="#learning-steps">Кроки вивчення</a></li><li class="d3"><a href="#graduating-interval">Градуйований інтервал</a></li><li class="d3"><a href="#easy-interval">Інтервал легкості</a></li><li class="d3"><a href="#insertion-order">Порядок вставки</a></li><li class="d2"><a href="#lapses">Невдачі</a></li><li class="d3"><a href="#relearning-steps">Кроки перенавчання</a></li><li class="d3"><a href="#minimum-interval">Мінімальний інтервал</a></li><li class="d3"><a href="#leeches">Приставучі картки</a></li><li class="d2"><a href="#display-order">Порядок показу</a></li><li class="d3"><a href="#new-card-gather-order">Порядок збирання нових карток</a></li><li class="d3"><a href="#new-card-sort-order">Порядок сортування нових карток</a></li><li class="d3"><a href="#newreview-order">Порядок нових/пригадувальних</a></li><li class="d3"><a href="#interday-learningreview-order">Порядок навчальних/пригадувальних для наступного дня</a></li><li class="d3"><a href="#review-sort-order">Порядок сортування пригадувальних карток</a></li><li class="d2"><a href="#burying">Відкладення</a></li><li class="d2"><a href="#audio">Аудіо</a></li><li class="d2"><a href="#timers">Зворотній відлік (таймери)</a></li><li class="d3"><a href="#internal-timer">Внутрішній таймер</a></li><li class="d3"><a href="#on-screen-timer">Таймер на екрані</a></li><li class="d2"><a href="#auto-advance">Автоперехід</a></li><li class="d2"><a href="#easy-days">Легкі дні</a></li><li class="d2"><a href="#fsrs">FSRS</a></li><li class="d3"><a href="#a-short-guide">Коротка інструкція</a></li><li class="d3"><a href="#desired-retention">Бажана затримка</a></li><li class="d3"><a href="#help-me-decide">Допоможіть мені вирішити</a></li><li class="d3"><a href="#fsrs-parameters">Параметри ВПІП</a></li><li class="d3"><a href="#reschedule-cards-on-change">Переплановувати картки при змінах</a></li><li class="d3"><a href="#compute-minimum-recommended-retention">Обчислити оптимальне запам'ятовування (&lt;25.07)</a></li><li class="d3"><a href="#the-simulator">Симулятор</a></li><li class="d2"><a href="#advanced">Розширені</a></li><li class="d3"><a href="#maximum-interval">Максимальний інтервал</a></li><li class="d3"><a href="#historical-retention">Історична затримка</a></li><li class="d3"><a href="#ignore-cards-reviewed-before">Ігнорувати попередні пригадування</a></li><li class="d3"><a href="#starting-ease">Початкова легкість</a></li><li class="d3"><a href="#easy-bonus">Бонус легкості</a></li><li class="d3"><a href="#interval-modifier">Модифікатор інтервалу</a></li><li class="d3"><a href="#hard-interval">Інтервал для «Тяжко»</a></li><li class="d3"><a href="#new-interval">Новий інтервал</a></li><li class="d3"><a href="#custom-scheduling">Індивідуальне планування</a></li></ul></nav>
+</div>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Замена полей · Неофициальная документация Anki в переводе ИИ</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/templates/fields.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/templates/fields">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/templates/fields.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/templates/fields.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/templates/fields.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/templates/fields.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/templates/fields.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/templates/fields.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/templates/fields.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/templates/fields.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/templates/fields.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/templates/fields.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/templates/fields.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/templates/fields.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/templates/fields">
+<link rel="icon" href="../../../favicon.svg">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ru" data-stem="1" data-root="../../../" data-noresults="Ничего не найдено" data-unmark="Искомые слова. Щёлкните по любому из них или нажмите Esc, чтобы убрать выделение">
+<header class="top">
+<button class="menu" aria-label="Меню" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Меню">☰</a></noscript>
+<a class="brand" href="../../index.html">Неофициальная документация Anki в переводе ИИ</a>
+<div class="search"><input type="search" placeholder="Поиск" aria-label="Поиск" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Язык" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../../manual/templates/fields.html" data-lang="en" data-same>English</option><option value="../../../ja/manual/templates/fields.html" data-lang="ja" data-same>日本語</option><option value="../../../pt-BR/manual/templates/fields.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="fields.html" data-lang="ru" data-same selected>Русский</option><option value="../../../zh-Hans/manual/templates/fields.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../../id/manual/templates/fields.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../../de/manual/templates/fields.html" data-lang="de" data-same>Deutsch</option><option value="../../../es/manual/templates/fields.html" data-lang="es" data-same>Español</option><option value="../../../fr/manual/templates/fields.html" data-lang="fr" data-same>Français</option><option value="../../../uk/manual/templates/fields.html" data-lang="uk" data-same>Українська</option><option value="../../../it/manual/templates/fields.html" data-lang="it" data-same>Italiano</option><option value="../../../pl/manual/templates/fields.html" data-lang="pl" data-same>Polski</option><option value="../../../zh-Hant/manual/templates/fields.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Язык">Русский</summary><ul><li><a href="../../../manual/templates/fields.html" hreflang="en" lang="en">English</a></li><li><a href="../../../ja/manual/templates/fields.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../../pt-BR/manual/templates/fields.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="fields.html" hreflang="ru" lang="ru" aria-current="true">Русский</a></li><li><a href="../../../zh-Hans/manual/templates/fields.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../id/manual/templates/fields.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../de/manual/templates/fields.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../es/manual/templates/fields.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/manual/templates/fields.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../uk/manual/templates/fields.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../../it/manual/templates/fields.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../../pl/manual/templates/fields.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../../zh-Hant/manual/templates/fields.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Официальная документация Anki (англ.)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Меню"><details class="tab" open><summary class="tab-title">Руководство по Anki для компьютера</summary><ul><li><a href="../intro.html">Введение</a></li><li><a href="../getting-started.html">Начало работы</a></li><li><a href="../background.html">Теоретические основы</a></li><li class="group"><details><summary>Особенности платформ</summary><ul><li><a href="../platform/intro.html">Особенности платформ</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html">Windows</a></li><li><a href="../platform/windows/installing.html">Установка и обновление</a></li><li><a href="../platform/windows/installation-issues.html">Проблемы при установке</a></li><li><a href="../platform/windows/startup-issues.html">Проблемы при запуске</a></li><li><a href="../platform/windows/display-issues.html">Проблемы с отображением</a></li><li><a href="../platform/windows/copy-and-paste.html">Проблемы с копированием и вставкой</a></li><li><a href="../platform/windows/text-size.html">Размер текста</a></li><li><a href="../platform/windows/permission-problems.html">Проблемы с правами доступа</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="../platform/mac/intro.html">macOS</a></li><li><a href="../platform/mac/installing.html">Установка и обновление</a></li><li><a href="../platform/mac/display-issues.html">Проблемы с отображением</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html">Linux</a></li><li><a href="../platform/linux/installing.html">Установка и обновление</a></li><li><a href="../platform/linux/missing-libraries.html">Отсутствующие библиотеки</a></li><li><a href="../platform/linux/display-issues.html">Проблемы с отображением</a></li><li><a href="../platform/linux/blank-window.html">Пустое главное окно</a></li><li><a href="../platform/linux/distro-packages.html">Пакеты дистрибутивов Linux</a></li><li><a href="../platform/linux/gtk-theme.html">Неправильная тема GTK</a></li><li><a href="../platform/linux/wayland.html">Wayland</a></li><li><a href="../platform/linux/input-methods.html">Способы ввода</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">Получение помощи</a></li><li><a href="../studying.html">Изучение</a></li><li><a href="../editing.html">Добавление и редактирование</a></li><li class="group"><details open><summary>Шаблоны карточек</summary><ul><li><a href="intro.html">Шаблоны карточек</a></li><li><a href="fields.html" aria-current="page" class="current">Замена полей</a></li><li><a href="generation.html">Создание карточек</a></li><li><a href="styling.html">Стили и HTML</a></li><li><a href="errors.html">Проверки и ошибки</a></li></ul></details></li><li><a href="../preferences.html">Настройки</a></li><li><a href="../deck-options.html">Параметры колоды</a></li><li><a href="../syncing.html">Синхронизация с AnkiWeb</a></li><li><a href="../profiles.html">Профили</a></li><li><a href="../browsing.html">Просмотр</a></li><li><a href="../filtered-decks.html">Фильтрованные колоды</a></li><li><a href="../searching.html">Поиск</a></li><li class="group"><details><summary>Импорт</summary><ul><li><a href="../importing/intro.html">Импорт</a></li><li><a href="../importing/text-files.html">Текстовые файлы</a></li><li><a href="../importing/packaged-decks.html">Упакованные колоды</a></li></ul></details></li><li><a href="../exporting.html">Экспорт</a></li><li><a href="../backups.html">Резервные копии</a></li><li><a href="../files.html">Управление файлами</a></li><li><a href="../stats.html">Статистика</a></li><li><a href="../media.html">Медиафайлы</a></li><li><a href="../math.html">Математика и символы</a></li><li><a href="../leeches.html">Приставучие карточки</a></li><li><a href="../addons.html">Дополнения</a></li><li><a href="../troubleshooting.html">Устранение неполадок</a></li><li><a href="../sync-server.html">Сервер синхронизации</a></li><li><a href="../misc.html">Разное</a></li><li><a href="../contrib.html">Участие в проекте</a></li><li><a href="../resources.html">Ресурсы</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">Введение</a></li><li><a href="../../ankimobile/support.html">Поддержка</a></li><li><a href="../../ankimobile/interface-language.html">Язык интерфейса</a></li><li><a href="../../ankimobile/syncing.html">Облачная синхронизация</a></li><li><a href="../../ankimobile/shared-decks.html">Общие колоды</a></li><li><a href="../../ankimobile/deck-list.html">Список колод</a></li><li><a href="../../ankimobile/study-screen.html">Экран изучения</a></li><li><a href="../../ankimobile/study-tools.html">Инструменты для изучения</a></li><li><a href="../../ankimobile/editing.html">Добавление и редактирование</a></li><li><a href="../../ankimobile/preferences.html">Настройки</a></li><li><a href="../../ankimobile/collection-transfer.html">Перенос коллекции</a></li><li><a href="../../ankimobile/tts.html">Озвучивание текста</a></li><li><a href="../../ankimobile/mathjax.html">MathJax</a></li><li><a href="../../ankimobile/custom-fonts.html">Свои шрифты</a></li><li><a href="../../ankimobile/night-mode.html">Стили для тёмного режима</a></li><li><a href="../../ankimobile/url-schemes.html">URL-схемы</a></li><li><a href="../../ankimobile/reinstalling.html">Установка AnkiMobile на несколько устройств</a></li><li><a href="../../ankimobile/beta-testing.html">Бета-тестирование AnkiMobile</a></li><li><a href="../../ankimobile/more.html">Другие возможности</a></li></ul></details><details class="tab"><summary class="tab-title">Частые вопросы</summary><ul><li><a href="../../faqs/intro.html">Введение</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Восстановление из автоматической резервной копии (после потери данных)</a></li><li class="group"><details><summary>Карточки и записи</summary><ul><li><a href="../../faqs/linking-cards-together.html">Можно ли связывать карточки между собой?</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Можно ли открывать части карточки по одной?</a></li><li><a href="../../faqs/card-template-has-a-problem.html">Проблема с шаблоном карточки</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">Карточки показываются в обратном направлении или появляются дважды</a></li><li><a href="../../faqs/characters-are-cut-off.html">Символы обрезаются</a></li><li><a href="../../faqs/customizing-mathjax.html">Настройка MathJax</a></li><li><a href="../../faqs/errors-when-recording.html">Ошибки при записи звука</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">На карточках появляются лишние символы</a></li><li><a href="../../faqs/multiple-choice-questions.html">Вопросы с выбором ответа</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">Задание с пропусками не найдено в карточке</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">Печать карточек из коллекции</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">Удаление дубликатов типов записей</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">«Запись не обновлена, так как тип записи был изменен с момента первого импорта этой записи, а „Объединить типы записей“ не был включен»</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">Пропали медиафайлы: звуки или изображения!</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">Разделение поля на несколько полей</a></li><li><a href="../../faqs/text-to-speech-support.html">Поддержка озвучивания текста</a></li><li><a href="../../faqs/sticky-fields.html">При добавлении новой карточки некоторые поля не очищаются!</a></li></ul></details></li><li class="group"><details><summary>Колоды</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Нужная мне колода исчезла с AnkiWeb</a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">В общей колоде не показываются изображения или не воспроизводится звук</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">Карточки попадают в колоду «По умолчанию»</a></li><li><a href="../../faqs/hiding-decks.html">Скрытие колод</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Как создавать колоду вместе с кем-то ещё?</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">Как перемещать карточки между колодами?</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">Слияние/объединение двух колод</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">Общие колоды с неработающим Javascript</a></li><li><a href="../../faqs/timestamps-in-the-future.html">Импорт или экспорт не удаётся из-за отметок времени в будущем</a></li></ul></details></li><li class="group"><details><summary>Расписание</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html">Anki показывает мне не все карточки!</a></li><li><a href="../../faqs/study-in-a-particular-order.html">Можно ли изучать карточки в определённом порядке?</a></li><li><a href="../../faqs/due-times-after-a-break.html">Сроки повторения после перерыва</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">Появляются лишние копии карточки</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">Интервал «Трудно»/«Хорошо» длиннее, чем «Хорошо»/«Легко»</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Я уезжаю в отпуск. Можно ли приостановить планировщик?</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">Шаги изучаемых пропускаются или повторяются</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">Сброс прогресса в колоде</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Настройки Anki для подготовки к большому экзамену</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">Планировщик Anki 2.1</a></li><li><a href="../../faqs/the-2021-scheduler.html">Планировщик V3 в Anki</a></li><li><a href="../../faqs/timezone-handling-changes.html">Изменения в обработке часовых поясов</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">Какой алгоритм интервального повторения использует Anki?</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">Частые вопросы о FSRS</a></li></ul></details></li><li class="group"><details><summary>Синхронизация и AnkiWeb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">Удаление учётной записи AnkiWeb</a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Есть ли на AnkiWeb ограничения на размер файлов?</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">Можно ли синхронизировать только некоторые колоды?</a></li><li><a href="../../faqs/email-verification.html">Подтверждение адреса электронной почты</a></li><li><a href="../../faqs/emails-not-being-received.html">Письма не приходят</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">«Произошла сетевая ошибка.» при синхронизации</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">Синхронизация медиафайлов может занять время</a></li><li><a href="../../faqs/outlook-silently-discards-email.html">Outlook.com молча удаляет письма</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">Синхронизация нескольких профилей</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Ошибки «Время ожидания подключения истекло.» при синхронизации</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Звуки и изображения не отображаются на AnkiWeb или в мобильных приложениях</a></li></ul></details></li><li class="group"><details><summary>Anki для компьютера</summary><ul><li><a href="../../faqs/shortcut-not-working.html">Не работает сочетание клавиш</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki нужен доступ к локальному порту</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">Anki пишет, что часы установлены неправильно</a></li><li><a href="../../faqs/changing-the-font.html">Изменение шрифта</a></li><li><a href="../../faqs/changing-the-interface-language.html">Изменение языка интерфейса</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">Антивирус сообщает, что Anki заражена!</a></li><li><a href="../../faqs/running-from-python.html">Запуск из Python</a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">Скриншоты на дисплеях Retina слишком большие и размытые</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">Запрос возврата денег за AnkiMobile</a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">Получение журналов сбоев AnkiMobile</a></li></ul></details></li><li class="group"><details><summary>Другие приложения</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">У AnkiDroid есть отдельный сайт поддержки</a></li><li><a href="../../faqs/anki-knockoffs.html">Подделки под Anki</a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal здесь не поддерживается</a></li><li><a href="../../faqs/we-do-not-make-robots.html">Мы не делаем роботов</a></li></ul></details></li><li class="group"><details><summary>Разное</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">Поддержка Anki 2.0 прекращена</a></li><li><a href="../../faqs/anki-2.0-add-ons.html">Дополнения для Anki 2.0</a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">Можно ли использовать Anki в компании или учебном заведении?</a></li><li><a href="../../faqs/how-can-i-donate.html">Как сделать пожертвование?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">О переводах</a></div></nav>
+<main>
+<article>
+<h1>Замена полей</h1>
+
+<div class="callout callout-info" role="note"><p>Эта страница — неофициальный перевод <a href="https://docs.ankiweb.net/manual/templates/fields" rel="noopener">английской страницы</a> документации Anki (версия db1458ced9), выполненный ИИ Claude. Перевод не связан с Ankitects. Лицензия: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../../about.html">Об этих переводах и о том, как сообщить об ошибке</a>.</p>
+</div>
+<div class="callout callout-note" role="note"><p>Названия с пометкой <abbr class="en-tag" title="Название на английском">EN</abbr> даны так, как их показывает английская версия приложения. Причина в том, что либо их официальный русский перевод подтвердить не удалось (например, тексты интерфейса самого AnkiMobile не опубликованы), либо само приложение показывает их по-английски. Иногда для удобства после названия в скобках дан перевод. В вашем приложении они могут называться иначе.</p>
+</div>
+<h2 id="basic-replacements">Простая замена<a class="anchor" href="#basic-replacements" aria-hidden="true">#</a></h2>
+<p>Самый простой шаблон выглядит примерно так:</p>
+<pre><code class="language-text">    {{Front}}</code></pre>
+<div class="callout callout-note" role="note"><p>Имена полей в этих примерах — такие же, как во встроенных типах записей, которые Anki создаёт при русском языке интерфейса: Front <abbr class="en-tag" title="Название на английском">EN</abbr> и Back <abbr class="en-tag" title="Название на английском">EN</abbr> остаются английскими, а поле Text называется «Текст». В типах записей, созданных при другом языке интерфейса Anki (например, в старой коллекции или в общей колоде), имена полей могут отличаться: скажем, английское Text вместо «Текст». Используйте те имена полей, которые есть в вашем типе записи.</p>
+</div>
+<p>Когда вы заключаете текст в фигурные скобки, Anki ищет поле с таким именем и заменяет этот текст содержимым поля.</p>
+<p>В именах полей учитывается регистр. Если у вас есть поле с именем <code>Front</code>, то <code>{{front}}</code> правильно работать не будет.</p>
+<p>В шаблон можно вставлять не только поля, но и произвольный текст. Например, если вы изучаете столицы и создали тип записи с полем «Страна», шаблон лица может выглядеть так:</p>
+<pre><code class="language-text">    Какая столица у страны {{Страна}}?</code></pre>
+<p>Шаблон оборота по умолчанию выглядит примерно так:</p>
+<pre><code class="language-text">    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{Back}}</code></pre>
+<p>Это означает: «покажи текст с лицевой стороны, затем разделительную линию, а затем поле Back <abbr class="en-tag" title="Название на английском">EN</abbr>».</p>
+<p>Часть «id=answer» сообщает Anki, где проходит граница между вопросом и ответом. Благодаря этому, когда вы нажимаете <strong>Показать ответ</strong> на длинной карточке, Anki может автоматически прокрутить её до места, где начинается ответ (это особенно полезно на мобильных устройствах с маленьким экраном). Если вам не нужна горизонтальная линия в начале ответа, можно использовать вместо неё другой HTML-элемент, например абзац или div.</p>
+<h2 id="newlines">Переносы строк<a class="anchor" href="#newlines" aria-hidden="true">#</a></h2>
+<p>Шаблоны карточек устроены как веб-страницы, поэтому для перехода на новую строку нужна специальная команда. Например, если написать в шаблоне следующее:</p>
+<pre><code class="language-text">    один
+    два</code></pre>
+<p>то в предпросмотре вы на самом деле увидите:</p>
+<pre><code class="language-text">    один два</code></pre>
+<p>Чтобы перейти на новую строку, нужно добавить в конец строки код &lt;br&gt;, вот так:</p>
+<pre><code class="language-text">    один&lt;br&gt;
+    два</code></pre>
+<p>Код br — сокращение от английского «(line) br(eak)», то есть «разрыв строки».</p>
+<p>То же относится и к полям. Если вы хотите показать два поля, каждое на своей строке, напишите</p>
+<pre><code class="language-text">    {{Field 1}}&lt;br&gt;
+    {{Field 2}}</code></pre>
+<h2 id="text-to-speech-for-individual-fields">Озвучивание отдельных полей<a class="anchor" href="#text-to-speech-for-individual-fields" aria-hidden="true">#</a></h2>
+<p>Для этой функции требуется Anki 2.1.20, AnkiMobile 2.0.56 или AnkiDroid 2.17.</p>
+<p>Чтобы Anki зачитывала поле Front <abbr class="en-tag" title="Название на английском">EN</abbr> на американском английском, добавьте в шаблон карточки следующее:</p>
+<pre><code class="language-text">    {{tts en_US:Front}}</code></pre>
+<p>В Windows, macOS и iOS Anki использует встроенные голоса операционной системы.</p>
+<p>В Linux Anki поставляется без движка синтеза речи. На карточках с тегами <code>{{tts}}</code> будет выводиться <code>no players found for TTSTag(...)</code>, пока вы не установите дополнение для TTS. Многим хватает, например, дополнения <a href="https://ankiweb.net/shared/info/391644525" rel="noopener">gTTS text to speech support</a> (на английском):</p>
+<ol>
+<li><strong>Инструменты → Дополнения → Установить дополнения…</strong></li>
+<li>Вставьте <code>391644525</code> и нажмите OK.</li>
+<li>Перезапустите Anki.</li>
+</ol>
+<p>После установки дополнения и перезапуска Anki в тегах TTS можно использовать языки, которые оно поддерживает.</p>
+<p>Чтобы увидеть список всех доступных языков и голосов, добавьте в шаблон карточки следующее:</p>
+<pre><code class="language-text">    {{tts-voices:}}</code></pre>
+<p>Если для выбранного языка есть несколько голосов, можно перечислить нужные через запятую, и Anki выберет первый доступный. Например:</p>
+<pre><code class="language-text">    {{tts ja_JP voices=Apple_Otoya,Microsoft_Haruka:Field}}</code></pre>
+<p>Здесь на устройстве Apple будет использоваться голос Otoya, а на компьютере с Windows — Haruka.</p>
+<p>В некоторых реализациях TTS можно задать другую скорость речи:</p>
+<pre><code class="language-text">    {{tts fr_FR speed=0.8:SomeField}}</code></pre>
+<p>Скорость и голоса можно не указывать, а язык — обязательно.</p>
+<p>На Mac можно настроить доступные голоса:</p>
+<ul>
+<li>Откройте окно «Системные настройки». </li>
+<li>Выберите «Универсальный доступ».</li>
+<li>Выберите «Чтение вслух» (в старых версиях macOS — «Устный контент»). </li>
+<li>Нажмите кнопку информации рядом с меню «Голос системы» (в старых версиях macOS выберите в этом меню либо «Управление голосами», либо «Настроить»). </li>
+</ul>
+<p>Одни голоса звучат лучше других, поэтому поэкспериментируйте и выберите тот, который вам больше нравится. Учтите, что голосом Siri могут пользоваться только приложения Apple. После установки новых голосов нужно перезапустить Anki, чтобы они стали доступны.</p>
+<p>В Windows некоторые голоса, например Cortana, выбрать нельзя: Microsoft не открывает к ним доступ другим приложениям.</p>
+<p>В типе записи с пропусками можно с помощью фильтра <code>cloze-only</code> сделать так, чтобы Anki читала только скрытые фрагменты, например:</p>
+<pre><code class="language-text">    {{tts en_US:cloze-only:Текст}}</code></pre>
+<p>Фильтр cloze-only поддерживается в Anki 2.1.29+, AnkiMobile 2.0.65+ и AnkiDroid 2.17+.</p>
+<h2 id="text-to-speech-for-multiple-fields-and-static-text">Озвучивание нескольких полей и статичного текста<a class="anchor" href="#text-to-speech-for-multiple-fields-and-static-text" aria-hidden="true">#</a></h2>
+<p>Для этой функции требуется Anki 2.1.50+, AnkiMobile 2.0.84+ или AnkiDroid 2.17+.</p>
+<p>Если нужно, чтобы TTS читал несколько полей или статичный текст шаблона, можно использовать следующее:</p>
+<pre><code>[anki:tts lang=ru_RU] Этот текст должен читаться. Вот {{Field1}} и {{Field2}}[/anki:tts]
+
+Это другой текст шаблона. Он находится вне тегов, поэтому читаться не должен.</code></pre>
+<h2 id="special-fields">Специальные поля<a class="anchor" href="#special-fields" aria-hidden="true">#</a></h2>
+<p>В шаблоны можно включать несколько специальных полей:</p>
+<pre><code class="language-text">    Метки записи: {{Tags}}
+
+    Тип записи: {{Type}}
+
+    Колода карточки: {{Deck}}
+
+    Подколода карточки: {{Subdeck}}
+
+    Флажок карточки: {{CardFlag}}
+
+    Тип карточки («Карточка 1» и т. п.): {{Card}}
+
+    Содержимое шаблона лица
+    (действует только в шаблоне оборота): {{FrontSide}}</code></pre>
+<p>FrontSide не воспроизводит автоматически звук, который был на лицевой стороне карточки. Если вы хотите, чтобы один и тот же звук автоматически воспроизводился и на лицевой, и на оборотной стороне карточки, придётся вручную добавить поля со звуком и в оборот.</p>
+<p>Как и у других полей, в именах специальных полей учитывается регистр: например, нужно писать <code>{{Tags}}</code>, а не <code>{{tags}}</code>.</p>
+<h2 id="hint-fields">Поля-подсказки<a class="anchor" href="#hint-fields" aria-hidden="true">#</a></h2>
+<p>Можно добавить поле на лицевую или оборотную сторону карточки, но скрыть его, пока вы сами его не откроете. Мы называем такое поле <em>полем-подсказкой</em>. Прежде чем добавлять подсказку, помните: чем легче вам ответить на вопрос в Anki, тем меньше вероятность, что вы вспомните ответ, когда встретите этот вопрос в реальной жизни. Перед тем как продолжить, прочитайте о «принципе минимума информации» на странице <a href="https://super-memory.com/articles/20rules.htm" rel="noopener">https://super-memory.com/articles/20rules.htm</a> (на английском).</p>
+<p>Сначала, если вы этого ещё не сделали, добавьте поле, в котором будет храниться подсказка. Если не знаете, как это сделать, см. раздел <a href="../editing.html#customizing-fields">Настройка полей</a>.</p>
+<p>Допустим, вы создали поле с именем MyField. Чтобы Anki показывала его на карточке, но по умолчанию скрывала, добавьте в шаблон следующее:</p>
+<pre><code class="language-text">    {{hint:MyField}}</code></pre>
+<p>На карточке появится ссылка, подписанная именем поля (здесь — MyField); если щёлкнуть по ней, отобразится содержимое поля. (Если поле MyField пустое, ничего показано не будет.) </p>
+<p>Если вы откроете подсказку на стороне вопроса, а затем перейдёте к ответу, подсказка снова будет скрыта. Если вы хотите, чтобы при показе ответа подсказка всегда была раскрыта, удалите <code>{{FrontSide}}</code> из шаблона оборота и вручную добавьте нужные поля.</p>
+<p>Сейчас поле-подсказку нельзя использовать для звука: звук будет воспроизводиться независимо от того, щёлкнули ли вы по ссылке подсказки.</p>
+<p>Чтобы изменить внешний вид или поведение, поле-подсказку придётся реализовать самостоятельно. Помочь с этим мы не можем, но для начала пригодится приведённый ниже код:</p>
+<pre><code class="language-text">    {{#Back}}
+    &lt;a class=hint href=&quot;#&quot;
+    onclick=&quot;this.style.display='none';document.getElementById('hint4753594160').style.display='inline-block';return false;&quot;&gt;
+    Показать поле Back&lt;/a&gt;&lt;div id=&quot;hint4753594160&quot; class=hint style=&quot;display: none&quot;&gt;{{Back}}&lt;/div&gt;
+    {{/Back}}</code></pre>
+<h2 id="dictionary-links">Ссылки на словари<a class="anchor" href="#dictionary-links" aria-hidden="true">#</a></h2>
+<p>С помощью замены полей можно также создавать ссылки на словари. Допустим, вы изучаете язык, а ваш любимый онлайн-словарь позволяет искать текст по веб-адресу вида:</p>
+<pre><code class="language-text">    http://example.com/search?q=myword</code></pre>
+<p>Чтобы добавить автоматическую ссылку, поместите в шаблон следующее:</p>
+<pre><code class="language-text">    {{Выражение}}
+
+    &lt;a href=&quot;http://example.com/search?q={{Выражение}}&quot;&gt;проверить в словаре&lt;/a&gt;</code></pre>
+<p>С таким шаблоном во время повторения можно будет искать выражение из каждой записи, щёлкнув по ссылке. Однако здесь есть подвох, поэтому прочитайте следующий раздел.</p>
+<h2 id="html-stripping">Удаление HTML-разметки<a class="anchor" href="#html-stripping" aria-hidden="true">#</a></h2>
+<p>Как и шаблоны, поля хранятся в формате HTML. Если в приведённом выше примере со ссылкой на словарь выражение содержало слово «myword» без какого-либо форматирования, то и HTML будет таким же: «myword». Но если в полях есть форматирование, туда попадает дополнительный HTML. Например, если слово «myword» выделено полужирным, то на самом деле HTML будет таким: «&lt;b&gt;myword&lt;/b&gt;».</p>
+<p>Это может создать проблемы, например, для ссылок на словари. В примере выше ссылка на словарь в итоге получится такой:</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q=&lt;b&gt;myword&lt;/b&gt;&quot;&gt;проверить в словаре&lt;/a&gt;</code></pre>
+<p>Лишние символы в ссылке, скорее всего, собьют с толку сайт словаря, и вы, вероятно, ничего не найдёте.</p>
+<p>Чтобы решить эту проблему, Anki умеет удалять форматирование из полей при их подстановке. Если добавить перед именем поля префикс text:, Anki не будет включать никакой разметки. Таким образом, ссылка на словарь, которая работает даже с отформатированным текстом, будет выглядеть так:</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q={{text:Выражение}}&quot;&gt;проверить в словаре&lt;/a&gt;</code></pre>
+<h2 id="right-to-left-text">Текст справа налево<a class="anchor" href="#right-to-left-text" aria-hidden="true">#</a></h2>
+<p>Если вы используете язык, в котором пишут справа налево, шаблон нужно изменить так:</p>
+<pre><code class="language-text">    &lt;div dir=rtl&gt;{{FieldThatHasRTLTextInIt}}&lt;/div&gt;</code></pre>
+<h2 id="ruby-characters">Руби<a class="anchor" href="#ruby-characters" aria-hidden="true">#</a></h2>
+<p>В некоторых языках над текстом часто пишут пометки, которые показывают произношение символов. Такие пометки называются <a href="https://en.wikipedia.org/wiki/Ruby_character" rel="noopener">руби</a> (на английском). В японском языке это <a href="https://en.wikipedia.org/wiki/Furigana" rel="noopener">фуригана</a> (на английском).</p>
+<p>В Anki руби можно отображать с помощью следующего синтаксиса:</p>
+<pre><code class="language-text">    Text[Ruby]</code></pre>
+<p>Допустим, приведённый выше текст записан в поле MyField. По умолчанию, если просто использовать <code>{{Myfield}}</code>, поле будет показано как есть. Чтобы руби правильно располагались над текстом, используйте в шаблонах фильтр <code>furigana</code>, вот так:</p>
+<pre><code class="language-text">    {{furigana:MyField}}</code></pre>
+<p>Несколько примеров:</p>
+<div class="table-wrap"><table><thead><tr><th>Исходный текст</th><th>Результат</th></tr></thead><tbody><tr><td><code>Text[Ruby]</code></td><td><ruby><rb>Text</rb><rt>Ruby</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>世[よ]の 中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby>の<ruby><rb>中</rb><rt>なか</rt></ruby></td></tr>
+<tr><td><code>世[よ]の中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby><ruby><rb>の中</rb><rt>なか</rt></ruby> <em>(неправильно!)</em></td></tr></tbody></table></div>
+<p>Обратите внимание, что в третьем примере перед символом 中 стоит пробел. Он нужен, чтобы указать, что текст руби относится только к этому символу. Без пробела текст руби окажется не на своём месте — над символом の, как видно в четвёртом примере.</p>
+<h3 id="additional-ruby-character-filters">Дополнительные фильтры для руби<a class="anchor" href="#additional-ruby-character-filters" aria-hidden="true">#</a></h3>
+<p>Помимо фильтра <code>furigana</code>, с помощью фильтров <code>kana</code> и <code>kanji</code> можно показывать только определённые части текста с руби. Фильтр <code>kana</code> показывает только текст руби, а фильтр <code>kanji</code> полностью убирает текст руби.</p>
+<div class="table-wrap"><table><thead><tr><th>Исходный текст</th><th>Фильтр поля</th><th>Результат</th></tr></thead><tbody><tr><td><code>日本語[にほんご]</code></td><td><code>{{furigana:MyField}}</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kana:MyField}}</code></td><td>にほんご</td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kanji:MyField}}</code></td><td>日本語</td></tr></tbody></table></div>
+<p>Эти названия тоже заимствованы из японского. Термин <a href="https://en.wikipedia.org/wiki/Kana" rel="noopener">кана</a> (на английском) обозначает фонетическую систему, которой записывают произношение слов, а термин <a href="https://en.wikipedia.org/wiki/Kanji" rel="noopener">кандзи</a> (на английском) — используемые в японском китайские иероглифы.</p>
+<h2 id="media--latex">Медиафайлы и LaTeX<a class="anchor" href="#media--latex" aria-hidden="true">#</a></h2>
+<p>Anki не ищет ссылки на медиафайлы в шаблонах, потому что это замедлило бы работу. Это нужно учитывать, если вы добавляете медиафайлы в шаблон.</p>
+<h3 id="static-soundsimages">Постоянные звуки и изображения<a class="anchor" href="#static-soundsimages" aria-hidden="true">#</a></h3>
+<p>Если вы хотите, чтобы на всех карточках были одни и те же изображения или звуки (например, логотип компании вверху):</p>
+<ol>
+<li>Переименуйте файл так, чтобы его имя начиналось с подчёркивания, например «_logo.jpg». Подчёркивание сообщает Anki, что файл используется шаблоном и его нужно экспортировать, когда вы делитесь колодой.</li>
+<li>Добавьте ссылку на медиафайл в шаблон лица или оборота, например:</li>
+</ol>
+<pre><code class="language-text">    &lt;img src=&quot;_logo.jpg&quot;&gt;</code></pre>
+<h3 id="field-references">Ссылки на поля<a class="anchor" href="#field-references" aria-hidden="true">#</a></h3>
+<p>Ссылки на медиафайлы, построенные с помощью замены полей, не поддерживаются. При повторении такие файлы могут отображаться, а могут и нет, и при поиске неиспользуемых медиафайлов, импорте/экспорте и т. п. они работать не будут. Примеры, которые не сработают:</p>
+<pre><code class="language-text">    &lt;img src=&quot;{{Выражение}}.jpg&quot;&gt;
+
+    [sound:{{Слово}}]
+
+    [latex]{{Field 1}}[/latex]</code></pre>
+<p>Вместо этого ссылки на медиафайлы нужно помещать в само поле. Подробнее см. в <a href="../importing/text-files.html#importing-media">разделе об импорте</a>.</p>
+<h2 id="checking-your-answer">Проверка ответа<a class="anchor" href="#checking-your-answer" aria-hidden="true">#</a></h2>
+<p><a href="http://www.youtube.com/watch?v=5tYObQ3ocrw&amp;yt:cc=on" rel="noopener">Видео об этой функции</a> (на английском) можно посмотреть на YouTube.</p>
+<p>Проще всего проверять ответ так: щёлкните «Простая» слева вверху окна «Добавить» и выберите «Простая (с вводом ответа)».</p>
+<p>Если вы скачали общую колоду и хотите вводить в ней ответы, можно изменить её шаблон карточки. Допустим, шаблон выглядит так:</p>
+<pre><code class="language-text">    {{Слово на родном языке}}
+
+    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{Слово на иностранном языке}}</code></pre>
+<p>Чтобы вводить иностранное слово и проверять, правильно ли вы его написали, измените шаблон лица так:</p>
+<pre><code class="language-text">    {{Слово на родном языке}}
+    {{type:Слово на иностранном языке}}</code></pre>
+<p>Здесь мы добавили <code>type:</code> перед полем, которое хотим сравнивать. Поскольку FrontSide находится на оборотной стороне карточки, поле для ввода ответа тоже появится на обороте.</p>
+<p>Во время повторения Anki выведет текстовое поле для ввода ответа, а когда вы нажмёте <kbd>Enter</kbd> или откроете ответ, отметит, какие части вы ввели правильно, а какие — нет. Размер шрифта в текстовом поле будет тем же, что вы задали для поля записи (кнопкой «Поля» при редактировании).</p>
+<p>Обратите внимание, что поля для ввода ответа не отображаются в окне предпросмотра и на AnkiWeb.</p>
+<p>Эта функция не меняет того, как вы отвечаете на карточки: решать, насколько хорошо вы вспомнили ответ, по-прежнему вам.</p>
+<p>На одной карточке можно сравнивать только один введённый ответ. Если добавить приведённый выше текст несколько раз, работать это не будет. Кроме того, поддерживается только одна строка, поэтому для сравнения с многострочным полем эта функция не подходит.</p>
+<p>Для сравнения ответа Anki использует моноширинный шрифт, чтобы «введённая» и «правильная» части располагались друг под другом. Если вы хотите заменить шрифт для сравнения ответа, добавьте в конец таблицы стилей следующее:</p>
+<pre><code class="language-text">    code#typeans { font-family: &quot;myfontname&quot;; }</code></pre>
+<p>Это правило применится к следующему HTML-коду сравнения ответа:</p>
+<pre><code class="language-text">    &lt;code id=typeans&gt;...&lt;/code&gt;</code></pre>
+<p>Опытные пользователи могут переопределить стандартные цвета проверки ответа с помощью CSS-классов «typeGood», «typeBad» и «typeMissed». AnkiMobile поддерживает «typeGood» и «typeBad», но не «typeMissed».</p>
+<p>Если вы хотите изменить размер поля ввода, не меняя шрифт в окне «Поля», можно переопределить встроенный стиль по умолчанию с помощью <code>!important</code>, вот так:</p>
+<pre><code class="language-python">    #typeans { font-size: 50px !important; }</code></pre>
+<p>Вводить ответ можно и в карточках с пропусками. Для этого добавьте <code>{{type:cloze:Текст}}</code> и в шаблон лица, и в шаблон оборота, чтобы оборот выглядел примерно так:</p>
+<pre><code class="language-text">    {{cloze:Текст}}
+    {{type:cloze:Текст}}
+    {{Дополнение оборота}}
+</code></pre>
+<p>Если скрыто несколько фрагментов, ответы в текстовом поле можно разделять запятой.</p>
+<h3 id="ignoring-diacritics">Игнорирование диакритических знаков<a class="anchor" href="#ignoring-diacritics" aria-hidden="true">#</a></h3>
+<p>Если вы не хотите, чтобы Anki сравнивала диакритические знаки во введённом тексте с верным ответом, используйте в полях <code>type:nc</code>.</p>
+<pre><code class="language-text">    {{type:nc:Front}}</code></pre>
+<p>Так Anki не будет отмечать различие в диакритических знаках как ошибку. Например, <code>بطيخ</code> будет считаться тем же, что и <code>بَطِّيخ</code>, а <code>elite</code> — тем же, что и <code>élite</code>.</p>
+<h3 id="ignoring-capitalization">Игнорирование регистра<a class="anchor" href="#ignoring-capitalization" aria-hidden="true">#</a></h3>
+<p>Если заглавные буквы проверять не нужно, используйте <code>type:ci</code>, чтобы регистр при сравнении не учитывался.</p>
+<pre><code class="language-text">{{type:ci:Front}}</code></pre>
+<p>Тогда, если в поле записано <code>Paris</code>, а вы введёте <code>paris</code>, это не будет отмечено как ошибка. Верный ответ при этом по-прежнему показывается с исходными заглавными буквами.</p>
+<p>Модификаторы можно сочетать в любом порядке, чтобы игнорировались и диакритические знаки, и регистр:</p>
+<pre><code class="language-text">{{type:nc:ci:Front}}</code></pre>
+<p>Их можно сочетать и с <code>cloze</code>, например <code>{{type:cloze:ci:Текст}}</code>.</p>
+
+</article>
+<div class="pager"><a class="prev" href="intro.html">← Шаблоны карточек</a><a class="next" href="generation.html">Создание карточек →</a></div>
+</main>
+<nav class="toc" aria-label="На этой странице"><div class="toc-title">На этой странице</div><ul><li class="d2"><a href="#basic-replacements">Простая замена</a></li><li class="d2"><a href="#newlines">Переносы строк</a></li><li class="d2"><a href="#text-to-speech-for-individual-fields">Озвучивание отдельных полей</a></li><li class="d2"><a href="#text-to-speech-for-multiple-fields-and-static-text">Озвучивание нескольких полей и статичного текста</a></li><li class="d2"><a href="#special-fields">Специальные поля</a></li><li class="d2"><a href="#hint-fields">Поля-подсказки</a></li><li class="d2"><a href="#dictionary-links">Ссылки на словари</a></li><li class="d2"><a href="#html-stripping">Удаление HTML-разметки</a></li><li class="d2"><a href="#right-to-left-text">Текст справа налево</a></li><li class="d2"><a href="#ruby-characters">Руби</a></li><li class="d3"><a href="#additional-ruby-character-filters">Дополнительные фильтры для руби</a></li><li class="d2"><a href="#media--latex">Медиафайлы и LaTeX</a></li><li class="d3"><a href="#static-soundsimages">Постоянные звуки и изображения</a></li><li class="d3"><a href="#field-references">Ссылки на поля</a></li><li class="d2"><a href="#checking-your-answer">Проверка ответа</a></li><li class="d3"><a href="#ignoring-diacritics">Игнорирование диакритических знаков</a></li><li class="d3"><a href="#ignoring-capitalization">Игнорирование регистра</a></li></ul></nav>
+</div>
+</body>
+</html>

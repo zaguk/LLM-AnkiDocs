@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>自託管同步伺服器 · 非官方 AI 翻譯版 Anki 說明文件</title>
+<meta name="description" content="同步伺服器">
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/sync-server.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/sync-server">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/sync-server.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/sync-server.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/sync-server.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/sync-server.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/sync-server.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/sync-server.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/sync-server.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/sync-server.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/sync-server.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/sync-server.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/sync-server.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/sync-server.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/sync-server">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="zh-Hant" data-root="../../" data-noresults="沒有結果" data-unmark="搜尋的字詞。點選其中一個或按 Esc 鍵可清除醒目提示">
+<header class="top">
+<button class="menu" aria-label="選單" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="選單">☰</a></noscript>
+<a class="brand" href="../index.html">非官方 AI 翻譯版 Anki 說明文件</a>
+<div class="search"><input type="search" placeholder="搜尋" aria-label="搜尋" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="語言" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/sync-server.html" data-lang="en" data-same>English</option><option value="../../ja/manual/sync-server.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/sync-server.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/sync-server.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/sync-server.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/sync-server.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/sync-server.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/sync-server.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/sync-server.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/sync-server.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/sync-server.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/sync-server.html" data-lang="pl" data-same>Polski</option><option value="sync-server.html" data-lang="zh-Hant" data-same selected>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="語言">繁體中文</summary><ul><li><a href="../../manual/sync-server.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/sync-server.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/sync-server.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/sync-server.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/sync-server.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/sync-server.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/sync-server.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/sync-server.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/sync-server.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/sync-server.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/sync-server.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/sync-server.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="sync-server.html" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Anki 官方文件（英文）</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="選單"><details class="tab" open><summary class="tab-title">電腦版使用手冊</summary><ul><li><a href="intro.html">簡介</a></li><li><a href="getting-started.html">入門指南</a></li><li><a href="background.html">背景知識</a></li><li class="group"><details><summary>各平台說明</summary><ul><li><a href="platform/intro.html">各平台說明</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">安裝與升級</a></li><li><a href="platform/windows/installation-issues.html">安裝問題</a></li><li><a href="platform/windows/startup-issues.html">啟動問題</a></li><li><a href="platform/windows/display-issues.html">顯示問題</a></li><li><a href="platform/windows/copy-and-paste.html">複製與貼上問題</a></li><li><a href="platform/windows/text-size.html">文字大小</a></li><li><a href="platform/windows/permission-problems.html">權限問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">安裝與升級</a></li><li><a href="platform/mac/display-issues.html">顯示問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">安裝與升級</a></li><li><a href="platform/linux/missing-libraries.html">缺少程式庫</a></li><li><a href="platform/linux/display-issues.html">顯示問題</a></li><li><a href="platform/linux/blank-window.html">主視窗空白</a></li><li><a href="platform/linux/distro-packages.html">Linux 發行版套件</a></li><li><a href="platform/linux/gtk-theme.html">GTK 佈景主題不正確</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">輸入法</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">取得協助</a></li><li><a href="studying.html">學習</a></li><li><a href="editing.html">新增/編輯</a></li><li class="group"><details><summary>卡片模板</summary><ul><li><a href="templates/intro.html">卡片模板</a></li><li><a href="templates/fields.html">欄位取代</a></li><li><a href="templates/generation.html">產生卡片</a></li><li><a href="templates/styling.html">樣式與 HTML</a></li><li><a href="templates/errors.html">檢查與錯誤</a></li></ul></details></li><li><a href="preferences.html">偏好設定</a></li><li><a href="deck-options.html">牌組選項</a></li><li><a href="syncing.html">與 AnkiWeb 同步</a></li><li><a href="profiles.html">設定檔</a></li><li><a href="browsing.html">瀏覽</a></li><li><a href="filtered-decks.html">篩選牌組</a></li><li><a href="searching.html">搜尋</a></li><li class="group"><details><summary>匯入</summary><ul><li><a href="importing/intro.html">匯入</a></li><li><a href="importing/text-files.html">文字檔</a></li><li><a href="importing/packaged-decks.html">封裝牌組</a></li></ul></details></li><li><a href="exporting.html">匯出</a></li><li><a href="backups.html">備份</a></li><li><a href="files.html">管理檔案</a></li><li><a href="stats.html">統計資料</a></li><li><a href="media.html">媒體</a></li><li><a href="math.html">數學與符號</a></li><li><a href="leeches.html">低效卡</a></li><li><a href="addons.html">附加元件</a></li><li><a href="troubleshooting.html">疑難排解</a></li><li><a href="sync-server.html" aria-current="page" class="current">同步伺服器</a></li><li><a href="misc.html">其他</a></li><li><a href="contrib.html">參與貢獻</a></li><li><a href="resources.html">資源</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">簡介</a></li><li><a href="../ankimobile/support.html">技術支援</a></li><li><a href="../ankimobile/interface-language.html">使用者介面語言</a></li><li><a href="../ankimobile/syncing.html">雲端同步</a></li><li><a href="../ankimobile/shared-decks.html">共享牌組</a></li><li><a href="../ankimobile/deck-list.html">牌組清單</a></li><li><a href="../ankimobile/study-screen.html">學習畫面</a></li><li><a href="../ankimobile/study-tools.html">學習工具</a></li><li><a href="../ankimobile/editing.html">新增與編輯</a></li><li><a href="../ankimobile/preferences.html">偏好設定</a></li><li><a href="../ankimobile/collection-transfer.html">集合傳輸</a></li><li><a href="../ankimobile/tts.html">文字轉語音</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">自訂字型</a></li><li><a href="../ankimobile/night-mode.html">夜間模式樣式</a></li><li><a href="../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../ankimobile/reinstalling.html">在多部裝置上安裝 AnkiMobile</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile Beta 測試</a></li><li><a href="../ankimobile/more.html">更多功能</a></li></ul></details><details class="tab"><summary class="tab-title">常見問題</summary><ul><li><a href="../faqs/intro.html">簡介</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">回復自動備份（救回遺失的資料）</a></li><li class="group"><details><summary>卡片與筆記</summary><ul><li><a href="../faqs/linking-cards-together.html">可以把卡片連結在一起嗎？</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">可以逐一顯示卡片的各個部分嗎？</a></li><li><a href="../faqs/card-template-has-a-problem.html">卡片模板有問題</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">卡片正反顛倒／出現兩次</a></li><li><a href="../faqs/characters-are-cut-off.html">字元顯示不完整</a></li><li><a href="../faqs/customizing-mathjax.html">自訂 MathJax</a></li><li><a href="../faqs/errors-when-recording.html">錄音時發生錯誤</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">卡片上出現多餘的字元</a></li><li><a href="../faqs/multiple-choice-questions.html">選擇題</a></li><li><a href="../faqs/no-cloze-found-on-card.html">卡片上找不到克漏字</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">列印集合中的卡片</a></li><li><a href="../faqs/removing-duplicate-note-types.html">移除重複的筆記類型</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「由於首次匯入筆記後修改過筆記類型，且未啟用『合併筆記類型』，因此筆記未被更新」</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">音訊/影像媒體檔不見了！</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">將一個欄位拆分成多個欄位</a></li><li><a href="../faqs/text-to-speech-support.html">文字轉語音支援</a></li><li><a href="../faqs/sticky-fields.html">新增卡片時，有些欄位沒有清空！</a></li></ul></details></li><li class="group"><details><summary>牌組</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">我想要的牌組從 AnkiWeb 上消失了</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共享牌組沒有顯示影像或播放音訊</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">卡片被放進「預設」牌組</a></li><li><a href="../faqs/hiding-decks.html">隱藏牌組</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">如何與他人合作製作牌組？</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">如何在牌組之間移動卡片？</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">合併/整合兩個牌組</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Javascript 無法正常運作的共享牌組</a></li><li><a href="../faqs/timestamps-in-the-future.html">匯入/匯出因未來的時間戳記而失敗</a></li></ul></details></li><li class="group"><details><summary>排程</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki 沒有顯示我所有的卡片！</a></li><li><a href="../faqs/study-in-a-particular-order.html">可以依照特定順序學習卡片嗎？</a></li><li><a href="../faqs/due-times-after-a-break.html">中斷學習後的到期時間</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">同一張卡片出現了多餘的副本</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">「困難」/「良好」的間隔比「良好」/「簡單」更長</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">我要去度假了，可以暫停排程器嗎？</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">學習階段被略過或重複</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">重置牌組的學習進度</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">使用 Anki 準備大型考試的設定</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 排程器</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki V3 排程器</a></li><li><a href="../faqs/timezone-handling-changes.html">時區處理方式的變更</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki 使用哪種間隔重複演算法？</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS 常見問題</a></li></ul></details></li><li class="group"><details><summary>同步與 AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb 帳號刪除</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb 對檔案大小有上限嗎？</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">可以只同步部分牌組嗎？</a></li><li><a href="../faqs/email-verification.html">電子郵件驗證</a></li><li><a href="../faqs/emails-not-being-received.html">收不到電子郵件</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">同步時出現「發生網路錯誤。」</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">媒體檔可能需要一段時間才能同步完成</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com 會悄悄丟棄電子郵件</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">同步多個設定檔</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同步時出現「連線逾時。」錯誤</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">音訊/影像無法在 AnkiWeb 或行動版應用程式上顯示</a></li></ul></details></li><li class="group"><details><summary>Anki 電腦版</summary><ul><li><a href="../faqs/shortcut-not-working.html">快速鍵沒有作用</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki 必須能連線到本機連接埠</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki 顯示我的時鐘有誤</a></li><li><a href="../faqs/changing-the-font.html">更改字型</a></li><li><a href="../faqs/changing-the-interface-language.html">更改介面語言</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">防毒軟體說 Anki 感染了病毒！</a></li><li><a href="../faqs/running-from-python.html">從 Python 執行 Anki</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina 顯示器上的螢幕截圖又大又模糊</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">申請 AnkiMobile 退款</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">取得 AnkiMobile 的當機記錄</a></li></ul></details></li><li class="group"><details><summary>其他應用程式</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid 有獨立的支援網站</a></li><li><a href="../faqs/anki-knockoffs.html">Anki 仿冒應用程式</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">這裡不提供 AnkiUniversal 的支援</a></li><li><a href="../faqs/we-do-not-make-robots.html">我們不製造機器人</a></li></ul></details></li><li class="group"><details><summary>其他問題</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 已停止支援</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 附加元件</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">可以在公司或學校中使用 Anki 嗎？</a></li><li><a href="../faqs/how-can-i-donate.html">如何捐款？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">關於本站翻譯</a></div></nav>
+<main>
+<article>
+<h1>自託管同步伺服器</h1>
+<p class="lead">同步伺服器</p>
+<div class="callout callout-info" role="note"><p>本頁是非官方的 AI 翻譯，由 Claude 根據 Anki 說明文件的<a href="https://docs.ankiweb.net/manual/sync-server" rel="noopener">英文原始頁面</a>（英文版本 db1458ced9）製作而成，與 Ankitects 沒有隸屬關係。授權條款：<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../about.html">關於本站翻譯及錯誤回報</a>。</p>
+</div>
+<p>無法或不想使用 AnkiWeb 的進階使用者，可以改用自託管同步伺服器。</p>
+<p>需要注意的幾點：</p>
+<ul>
+<li>這是進階功能，適合熟悉網路和命令列的使用者。使用這項功能時，我們預期你能自行解決遇到的任何設定、網路或防火牆問題，而且使用風險完全由你自行承擔。</li>
+<li>較新版的 Anki 應用程式可能依賴同步協定的變更，因此如果只更新 Anki 應用程式，而沒有同時更新伺服器，同步可能會無法運作。</li>
+<li>另外也有第三方同步伺服器。Anki 沒有針對這些伺服器測試過，而且同步協定變更時，這些伺服器往往需要一段時間才能跟上，因此不建議使用。</li>
+<li>即使設定了自訂伺服器，Anki 中的訊息仍會使用「AnkiWeb」一詞，例如伺服器停止運作時，會顯示「無法連線到 AnkiWeb」。</li>
+</ul>
+<h2 id="installingrunning">安裝/執行<a class="anchor" href="#installingrunning" aria-hidden="true">#</a></h2>
+<p>安裝和執行伺服器的方式有很多種，可以使用以下任一種：</p>
+<ul>
+<li>Anki 電腦版內建的同步伺服器</li>
+<li>獨立的精簡同步伺服器，不包含 Anki 圖形介面所需的相依套件。有 Python 和 Rust 兩種實作可以選擇。</li>
+</ul>
+<h3 id="from-a-packaged-build">使用預先建置版本<a class="anchor" href="#from-a-packaged-build" aria-hidden="true">#</a></h3>
+<p>這種方式使用 Anki 電腦版 2.1.57 以上版本內建的同步伺服器。</p>
+<p>在 Windows 上，於 cmd.exe 中執行：</p>
+<pre><code>set SYNC_USER1=user:pass
+&quot;\Program Files\anki\anki-console&quot; --syncserver</code></pre>
+<p>或在 macOS 上，於「終端機」（Terminal.app）中執行：</p>
+<pre><code>SYNC_USER1=user:pass /Applications/Anki.app/Contents/MacOS/anki --syncserver</code></pre>
+<p><div class="callout callout-note" role="note">如果是 25.07 到 25.09.4 版，請將「anki」換成「launcher」。</div>
+</p>
+<p>或在 Linux 上執行：</p>
+<pre><code>SYNC_USER1=user:pass anki --syncserver</code></pre>
+<h3 id="with-pip">使用 Pip<a class="anchor" href="#with-pip" aria-hidden="true">#</a></h3>
+<p>如果不想下載 Anki 電腦版的圖形介面相依套件，可以改用從 PyPI 下載的 Python 套件，執行獨立的 Anki 同步伺服器。請確定已安裝 Python 3.9 以上版本。</p>
+<pre><code>python3 -m venv ~/syncserver
+~/syncserver/bin/pip install anki
+SYNC_USER1=user:pass ~/syncserver/bin/python -m anki.syncserver</code></pre>
+<h3 id="with-cargo">使用 Cargo<a class="anchor" href="#with-cargo" aria-hidden="true">#</a></h3>
+<p>從 Anki 2.1.66 起，也可以使用以下指令，建置獨立同步伺服器的 Rust 實作。請確定已安裝 Rustup。</p>
+<pre><code>cargo install --locked --git https://github.com/ankitects/anki.git --tag 25.02.5 anki-sync-server</code></pre>
+<p>請將 25.02.5 換成最新的 Anki 版本號。</p>
+<p>另外需要安裝 Protobuf（protoc）。</p>
+<p>建置完成後，可以用以下指令執行：</p>
+<pre><code>SYNC_USER1=user:pass anki-sync-server</code></pre>
+<h3 id="from-a-source-checkout">從原始碼安裝<a class="anchor" href="#from-a-source-checkout" aria-hidden="true">#</a></h3>
+<p>如果已經從 GitHub 複製（clone）了 Anki 的儲存庫，可以從那裡安裝：</p>
+<pre><code>./ninja extract:protoc ftl_repo
+cargo install --path rslib/sync</code></pre>
+<h3 id="with-docker">使用 Docker<a class="anchor" href="#with-docker" aria-hidden="true">#</a></h3>
+<p><a href="https://github.com/ankitects/anki/tree/main/docs/syncserver" rel="noopener">這裡</a>（英文）有使用者貢獻的 Dockerfile 和一些說明。</p>
+<h2 id="multiple-users">多位使用者<a class="anchor" href="#multiple-users" aria-hidden="true">#</a></h2>
+<p><code>SYNC_USER1</code> 宣告第一位使用者及其密碼，而且必須設定。如果想設定多個帳號，可以視需要再宣告 <code>SYNC_USER2</code>、<code>SYNC_USER3</code> 等。</p>
+<h2 id="hashed-passwords">雜湊密碼<a class="anchor" href="#hashed-passwords" aria-hidden="true">#</a></h2>
+<p>進階使用者可能會想使用雜湊密碼，而不是純文字密碼。如果想這麼做，需要用另外的工具產生密碼雜湊值，例如<a href="https://git.sr.ht/~laalsaas/pbkdf2-password-hash" rel="noopener">這個工具</a>。接著將環境變數 PASSWORDS_HASHED 設為 1（或任何其他值），告訴伺服器使用的是雜湊密碼。</p>
+<p>使用雜湊密碼時，SYNC_USER 變數的格式應為 username:password_hash，其中 password_hash 是以 PHC 格式表示的密碼雜湊值。</p>
+<h2 id="storage-location">儲存位置<a class="anchor" href="#storage-location" aria-hidden="true">#</a></h2>
+<p>伺服器需要在一個資料夾中儲存集合和媒體的副本。預設資料夾是 ~/.syncserver；可以定義 <code>SYNC_BASE</code> 環境變數來更改位置。</p>
+<ul>
+<li>這個位置不能與平常使用的 Anki 資料夾相同，因為伺服器和 Anki 應用程式必須各自儲存一份副本。</li>
+<li>必須將資料同步到伺服器，而不是手動將檔案複製到伺服器資料夾中。</li>
+</ul>
+<h2 id="public-access">公開存取<a class="anchor" href="#public-access" aria-hidden="true">#</a></h2>
+<p>伺服器以未加密的 HTTP 接聽連線，因此不建議直接公開在網際網路上。建議只在區域網路中使用，或在伺服器前加上某種加密機制，例如 VPN（據說 Tailscale 很容易使用）或 HTTPS 反向代理伺服器。</p>
+<p>可以定義 <code>SYNC_HOST</code> 和 <code>SYNC_PORT</code>，更改伺服器繫結的主機和連接埠。</p>
+<h2 id="client-setup">應用程式端設定<a class="anchor" href="#client-setup" aria-hidden="true">#</a></h2>
+<h3 id="server-url">伺服器網址<a class="anchor" href="#server-url" aria-hidden="true">#</a></h3>
+<p>你需要先查出電腦的網路 IP 位址，然後讓每個 Anki 應用程式都指向這個位址，例如 <code>http://192.168.1.200:8080/</code> 之類的網址。網址可以在偏好設定中指定。</p>
+<p>如果使用 AnkiMobile 時無法連線到區域網路中的伺服器，請打開 iOS 的「設定」，在下方找到 Anki，然後將「區域網路」（Allow Anki to access local network）切換為關閉，再重新開啟。</p>
+<p>舊版的 Anki 電腦版需要定義 <code>SYNC_ENDPOINT</code> 和 <code>SYNC_ENDPOINT_MEDIA</code>。如果使用的是舊版，可以分別設為 <code>http://192.168.1.200:8080/sync/</code> 和 <code>http://192.168.1.200:8080/msync/</code> 這樣的值。2.16 之前的 AnkiDroid 需要分別設定這兩個端點。</p>
+<h3 id="credentials">登入資訊<a class="anchor" href="#credentials" aria-hidden="true">#</a></h3>
+<p>如要同步，請在偏好設定的 <strong>AnkiWeb 帳號</strong> 部分輸入你的使用者登入資訊（例如 <code>SYNC_USER1</code>）。</p>
+<h2 id="reverse-proxies">反向代理伺服器<a class="anchor" href="#reverse-proxies" aria-hidden="true">#</a></h2>
+<p>如果使用反向代理伺服器（例如 nginx）提供 HTTPS 存取，並繫結到子路徑（例如 <code>http://example.com/custom/</code> -&gt; <code>http://localhost:8080/</code>），在 Anki 中設定時，請務必在網址結尾加上斜線。如果改填 <code>http://example.com/custom</code>，就會無法運作。</p>
+<p>如果使用的是 Caddy，請調高 <a href="https://caddyserver.com/docs/caddyfile/directives/reverse_proxy#read_buffer" rel="noopener">HTTP 讀取緩衝區大小</a>，以免下載媒體檔時發生連線問題。</p>
+<pre><code class="language-caddyfile">reverse_proxy http://127.0.0.1:8080 {
+	transport http {
+		read_buffer 512k
+	}
+}</code></pre>
+<p>iOS 不支援 TLS 1.3，因此反向代理伺服器需要啟用 TLS 1.2，否則會出現「error code -9836」錯誤。</p>
+<h2 id="large-requests">大型請求<a class="anchor" href="#large-requests" aria-hidden="true">#</a></h2>
+<p>預設會套用 AnkiWeb 標準的上傳上限。如果想提高上限，可以將 <code>MAX_SYNC_PAYLOAD_MEGS</code> 設為大於 100 的值。請注意，如果使用反向代理伺服器，可能也需要在那裡調整上限。</p>
+<h2 id="contributing-changes">貢獻修改<a class="anchor" href="#contributing-changes" aria-hidden="true">#</a></h2>
+<p>由於這個伺服器隨附於 Anki，設計上力求簡單，以個人或家庭使用為對象；目前不太可能接受加入 REST API、外部資料庫等功能的 PR。如有疑問，請在開始撰寫 PR 之前先與我們聯絡。</p>
+<p>如果想找現成的 API 解決方案，AnkiConnect 附加元件或許能滿足你的需求。</p>
+
+</article>
+<div class="pager"><a class="prev" href="troubleshooting.html">← 疑難排解</a><a class="next" href="misc.html">其他 →</a></div>
+</main>
+<nav class="toc" aria-label="本頁內容"><div class="toc-title">本頁內容</div><ul><li class="d2"><a href="#installingrunning">安裝/執行</a></li><li class="d3"><a href="#from-a-packaged-build">使用預先建置版本</a></li><li class="d3"><a href="#with-pip">使用 Pip</a></li><li class="d3"><a href="#with-cargo">使用 Cargo</a></li><li class="d3"><a href="#from-a-source-checkout">從原始碼安裝</a></li><li class="d3"><a href="#with-docker">使用 Docker</a></li><li class="d2"><a href="#multiple-users">多位使用者</a></li><li class="d2"><a href="#hashed-passwords">雜湊密碼</a></li><li class="d2"><a href="#storage-location">儲存位置</a></li><li class="d2"><a href="#public-access">公開存取</a></li><li class="d2"><a href="#client-setup">應用程式端設定</a></li><li class="d3"><a href="#server-url">伺服器網址</a></li><li class="d3"><a href="#credentials">登入資訊</a></li><li class="d2"><a href="#reverse-proxies">反向代理伺服器</a></li><li class="d2"><a href="#large-requests">大型請求</a></li><li class="d2"><a href="#contributing-changes">貢獻修改</a></li></ul></nav>
+</div>
+</body>
+</html>

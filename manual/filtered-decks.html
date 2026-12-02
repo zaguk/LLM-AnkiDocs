@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Filtered Decks &amp; Cramming · Unofficial AI-translated Anki Docs</title>
+<meta name="description" content="Filtered Decks">
+<link rel="canonical" href="https://docs.ankiweb.net/manual/filtered-decks">
+<link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="en" data-root="../" data-noresults="No results" data-unmark="Search words. Click one, or press Esc, to clear the highlighting">
+<header class="top">
+<button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menu">☰</a></noscript>
+<a class="brand" href="../index.html">Unofficial AI-translated Anki Docs</a>
+<div class="search"><input type="search" placeholder="Search" aria-label="Search" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Language" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="filtered-decks.html" data-lang="en" data-same selected>English</option><option value="../ja/manual/filtered-decks.html" data-lang="ja" data-same>日本語</option><option value="../pt-BR/manual/filtered-decks.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../ru/manual/filtered-decks.html" data-lang="ru" data-same>Русский</option><option value="../zh-Hans/manual/filtered-decks.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../id/manual/filtered-decks.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../de/manual/filtered-decks.html" data-lang="de" data-same>Deutsch</option><option value="../es/manual/filtered-decks.html" data-lang="es" data-same>Español</option><option value="../fr/manual/filtered-decks.html" data-lang="fr" data-same>Français</option><option value="../uk/manual/filtered-decks.html" data-lang="uk" data-same>Українська</option><option value="../it/manual/filtered-decks.html" data-lang="it" data-same>Italiano</option><option value="../pl/manual/filtered-decks.html" data-lang="pl" data-same>Polski</option><option value="../zh-Hant/manual/filtered-decks.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Language">English</summary><ul><li><a href="filtered-decks.html" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="../ja/manual/filtered-decks.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../pt-BR/manual/filtered-decks.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../ru/manual/filtered-decks.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../zh-Hans/manual/filtered-decks.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../id/manual/filtered-decks.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../de/manual/filtered-decks.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../es/manual/filtered-decks.html" hreflang="es" lang="es">Español</a></li><li><a href="../fr/manual/filtered-decks.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../uk/manual/filtered-decks.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../it/manual/filtered-decks.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../pl/manual/filtered-decks.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../zh-Hant/manual/filtered-decks.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Official Anki docs (English)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menu"><details class="tab" open><summary class="tab-title">Desktop Manual</summary><ul><li><a href="intro.html">Introduction</a></li><li><a href="getting-started.html">Getting Started</a></li><li><a href="background.html">Background</a></li><li class="group"><details><summary>Platform Notes</summary><ul><li><a href="platform/intro.html">Platform Notes</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Install &amp; Upgrade</a></li><li><a href="platform/windows/installation-issues.html">Installation Issues</a></li><li><a href="platform/windows/startup-issues.html">Startup Issues</a></li><li><a href="platform/windows/display-issues.html">Display Issues</a></li><li><a href="platform/windows/copy-and-paste.html">Copy and paste issues</a></li><li><a href="platform/windows/text-size.html">Text Size</a></li><li><a href="platform/windows/permission-problems.html">Permission Problems</a></li></ul></details></li><li class="group"><details><summary>MacOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Install &amp; Upgrade</a></li><li><a href="platform/mac/display-issues.html">Display Issues</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Install &amp; Upgrade</a></li><li><a href="platform/linux/missing-libraries.html">Missing Libraries</a></li><li><a href="platform/linux/display-issues.html">Display Issues</a></li><li><a href="platform/linux/blank-window.html">Blank Main Window</a></li><li><a href="platform/linux/distro-packages.html">Linux Distro Packages</a></li><li><a href="platform/linux/gtk-theme.html">Incorrect GTK Theme</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Input Methods</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Getting help</a></li><li><a href="studying.html">Studying</a></li><li><a href="editing.html">Adding/Editing</a></li><li class="group"><details><summary>Card Templates</summary><ul><li><a href="templates/intro.html">Card Templates</a></li><li><a href="templates/fields.html">Field Replacements</a></li><li><a href="templates/generation.html">Card Generation</a></li><li><a href="templates/styling.html">Styling &amp; HTML</a></li><li><a href="templates/errors.html">Checks and Errors</a></li></ul></details></li><li><a href="preferences.html">Preferences</a></li><li><a href="deck-options.html">Deck Options</a></li><li><a href="syncing.html">Syncing with AnkiWeb</a></li><li><a href="profiles.html">Profiles</a></li><li><a href="browsing.html">Browsing</a></li><li><a href="filtered-decks.html" aria-current="page" class="current">Filtered Decks</a></li><li><a href="searching.html">Searching</a></li><li class="group"><details><summary>Importing</summary><ul><li><a href="importing/intro.html">Importing</a></li><li><a href="importing/text-files.html">Text Files</a></li><li><a href="importing/packaged-decks.html">Packaged Decks</a></li></ul></details></li><li><a href="exporting.html">Exporting</a></li><li><a href="backups.html">Backups</a></li><li><a href="files.html">Managing Files</a></li><li><a href="stats.html">Statistics</a></li><li><a href="media.html">Media</a></li><li><a href="math.html">Math &amp; Symbols</a></li><li><a href="leeches.html">Leeches</a></li><li><a href="addons.html">Add-ons</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li><li><a href="sync-server.html">Sync Server</a></li><li><a href="misc.html">Miscellaneous</a></li><li><a href="contrib.html">Contributing</a></li><li><a href="resources.html">Resources</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Introduction</a></li><li><a href="../ankimobile/support.html">Support</a></li><li><a href="../ankimobile/interface-language.html">User Interface Language</a></li><li><a href="../ankimobile/syncing.html">Cloud Sync</a></li><li><a href="../ankimobile/shared-decks.html">Shared Decks</a></li><li><a href="../ankimobile/deck-list.html">The Deck List</a></li><li><a href="../ankimobile/study-screen.html">The Study Screen</a></li><li><a href="../ankimobile/study-tools.html">Study Tools</a></li><li><a href="../ankimobile/editing.html">Adding &amp; Editing</a></li><li><a href="../ankimobile/preferences.html">Preferences</a></li><li><a href="../ankimobile/collection-transfer.html">Collection Transfer</a></li><li><a href="../ankimobile/tts.html">Text to Speech</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Custom Fonts</a></li><li><a href="../ankimobile/night-mode.html">Night Mode Styling</a></li><li><a href="../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../ankimobile/reinstalling.html">Installing AnkiMobile on multiple devices</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile beta testing</a></li><li><a href="../ankimobile/more.html">More Features</a></li></ul></details><details class="tab"><summary class="tab-title">FAQs</summary><ul><li><a href="../faqs/intro.html">Introduction</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Restoring an Automatic Backup (Recovering from Data Loss)</a></li><li class="group"><details><summary>Cards and Notes</summary><ul><li><a href="../faqs/linking-cards-together.html">Can I link cards together?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Can I reveal parts of a card one at a time?</a></li><li><a href="../faqs/card-template-has-a-problem.html">Card template has a problem</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Cards are reversed / appearing twice</a></li><li><a href="../faqs/characters-are-cut-off.html">Characters are cut off</a></li><li><a href="../faqs/customizing-mathjax.html">Customizing MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Errors when recording</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Extra characters appearing on cards</a></li><li><a href="../faqs/multiple-choice-questions.html">Multiple choice questions</a></li><li><a href="../faqs/no-cloze-found-on-card.html">No cloze found on card</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Printing cards in your collection</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Removing duplicate note types</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">&quot;Some updates were ignored because note type has changed&quot;</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Sound/image media files have gone missing!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Splitting a field into multiple fields</a></li><li><a href="../faqs/text-to-speech-support.html">Text to speech support</a></li><li><a href="../faqs/sticky-fields.html">When adding a new card, some fields do not reset!</a></li></ul></details></li><li class="group"><details><summary>Decks</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">A deck I want has disappeared from AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">A shared deck is not showing images/playing audio</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Cards are being placed in the &quot;Default&quot; deck</a></li><li><a href="../faqs/hiding-decks.html">Hiding Decks</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">How can I work with someone else to create a deck?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">How do I move cards between decks?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Merging/combining two decks</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Shared decks with broken Javascript</a></li><li><a href="../faqs/timestamps-in-the-future.html">Importing/exporting fails due to timestamps in the future</a></li></ul></details></li><li class="group"><details><summary>Scheduling</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki's not showing me all my cards!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Can I study my cards in a particular order?</a></li><li><a href="../faqs/due-times-after-a-break.html">Due times after a break</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Extra copies of a card are coming up</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">Hard/good interval is longer than good/easy</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">I'm going on vacation. Can I pause the scheduler?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Learning steps are skipped or repeated</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Resetting progress in a deck</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Settings for using Anki to prepare for a large exam</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">The Anki 2.1 scheduler</a></li><li><a href="../faqs/the-2021-scheduler.html">The Anki v3 Scheduler</a></li><li><a href="../faqs/timezone-handling-changes.html">Timezone handling changes</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">What spaced repetition algorithm does Anki use?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Frequently asked questions about FSRS</a></li></ul></details></li><li class="group"><details><summary>Synchronising and Ankiweb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb account removal</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Are there limits on file sizes on AnkiWeb?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Can I sync only some of my decks?</a></li><li><a href="../faqs/email-verification.html">Email verification</a></li><li><a href="../faqs/emails-not-being-received.html">Emails not being received</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">&quot;Error establishing a secure connection.&quot; when syncing</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Media files may take time to sync</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com silently discards email</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Synchronizing multiple profiles</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">'Syncing failed: Connection timed out' errors when syncing</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Sounds/images are not appearing on AnkiWeb or the mobile clients</a></li></ul></details></li><li class="group"><details><summary>Anki Desktop</summary><ul><li><a href="../faqs/shortcut-not-working.html">A shortcut key is not working</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki must be able to connect to a local port</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki says my clock is wrong</a></li><li><a href="../faqs/changing-the-font.html">Changing the font</a></li><li><a href="../faqs/changing-the-interface-language.html">Changing the interface language</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">My antivirus program says Anki is infected!</a></li><li><a href="../faqs/running-from-python.html">Running from Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Screenshots large and blurry on retina displays</a></li></ul></details></li><li class="group"><details><summary>Anki Mobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Requesting a refund for AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Retrieving AnkiMobile crash logs</a></li></ul></details></li><li class="group"><details><summary>Other Apps</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid has a separate support site</a></li><li><a href="../faqs/anki-knockoffs.html">Anki knockoffs</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal is not supported here</a></li><li><a href="../faqs/we-do-not-make-robots.html">We do not make robots</a></li></ul></details></li><li class="group"><details><summary>Misc</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 support has ended</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 add-ons</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Can I use Anki in a company or school?</a></li><li><a href="../faqs/how-can-i-donate.html">How can I donate?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">About these translations</a></div></nav>
+<main>
+<article>
+<h1>Filtered Decks &amp; Cramming</h1>
+<p class="lead">Filtered Decks</p>
+<div class="callout callout-note" role="note"><p>This is a copy of the official Anki documentation page, kept here so you can switch languages. The official page is <a href="https://docs.ankiweb.net/manual/filtered-decks" rel="noopener">https://docs.ankiweb.net/manual/filtered-decks</a>.</p>
+</div>
+<p>When you study a regular deck in Anki, only a limited number of cards
+are shown: the cards Anki thinks you are about to forget, and a daily
+limit of new cards. This is generally useful, as it ensures you don't
+spend more time studying than necessary. But sometimes it can be useful
+to step outside of these normal limits, such as when you need to review
+for a test, focus on particular material, and so on. To make this
+possible, Anki provides a different type of deck called a &quot;filtered
+deck&quot;.</p>
+<p>Filtered decks offer a lot of possibilities. They can be used for
+previewing cards, cramming cards before a test, studying particular
+tags, catching up on a backlog with a particular sort order, reviewing
+ahead of schedule, going over the day's failed cards, and more.</p>
+<h2 id="custom-study">Custom Study<a class="anchor" href="#custom-study" aria-hidden="true">#</a></h2>
+<p>The easiest way to create a filtered deck is with the Custom Study
+button, which appears at the bottom of the screen when you click on a
+deck. It offers some convenient preset filters for common tasks like reviewing
+the cards that you have failed that day. It will create a filtered deck called
+&quot;Custom Study Session&quot; and automatically open it for you.</p>
+<p>If an existing &quot;Custom Study Session&quot; deck exists, it will be emptied
+before a new one is created. If you wish to keep a custom study deck,
+you can rename it from the deck list.</p>
+<p>Here is a summary of each of the options:</p>
+<p><strong>Increase today's new card limit</strong><br>
+Add more new cards to the deck you are currently studying. Note that
+unlike other options, this does &quot;not&quot; create a new filtered deck, it
+modifies the existing deck.</p>
+<p><strong>Increase today's review card limit</strong><br>
+If not all reviews due today were shown because of the daily review limit,
+this option allows you to show more of them. As with the new cards
+option, this modifies the existing deck.</p>
+<p><strong>Review forgotten cards</strong><br>
+Show all the cards, for which you've answered Again (1) within the number of days
+you specify.</p>
+<p><strong>Review ahead</strong><br>
+Show cards that will be due in the near future (the number of days you
+specify). This is useful for working through some of your older cards
+before a vacation, but it will not help with cards you have learned
+recently. See the <a href="filtered-decks.html#reviewing-ahead">reviewing ahead</a> section
+below for more info.</p>
+<p><strong>Preview new cards</strong><br>
+Show cards that you have recently added, without converting them to
+review cards as they are answered.</p>
+<p><strong>Study by card state or tag</strong><br>
+Select a certain number of cards from the current deck to study. You can
+choose to select new cards only, due cards only, or all cards; after you
+click &quot;Choose Tags&quot;, you can also limit the selected cards by tags. If
+you wish to see all the cards in the deck (for instance, to study before
+a big test), you can set the number of cards to more than the number of
+cards in the deck.</p>
+<h2 id="home-decks">Home Decks<a class="anchor" href="#home-decks" aria-hidden="true">#</a></h2>
+<p>When a card is moved to a filtered deck, it retains a link to the deck,
+from which it came. That previous deck is said to be the card's &quot;home
+deck&quot;.</p>
+<p>Cards automatically return to their home deck after they are studied in
+the filtered deck. This can be after a single review, or after multiple
+reviews, depending on your settings.</p>
+<p>It is also possible to move all cards back to their home decks at once:</p>
+<ul>
+<li>The &quot;Empty&quot; button in the study overview moves all cards in the
+filtered deck back to their home deck, but does not delete the empty
+filtered deck. This can be useful if you want to fill it again later
+(using the Rebuild button).</li>
+<li>Deleting a filtered deck does the same thing as &quot;Empty&quot; does, but
+also removes the emptied deck from the deck list. No cards are
+deleted when you delete a filtered deck.</li>
+</ul>
+<h2 id="creating-manually">Creating Manually<a class="anchor" href="#creating-manually" aria-hidden="true">#</a></h2>
+<p>Advanced users can create filtered decks with arbitrary search strings
+(or &quot;filters&quot;),
+instead of relying on the preset filters. To create a filtered deck manually,
+choose Create Filtered Deck from the Tools menu.</p>
+<p>When you click the Build button, Anki finds cards that match the
+settings you specified, and temporarily moves them from their existing
+decks into your new filtered deck for study.</p>
+<p>If you wish to fetch cards again using the same filter options (for
+instance, if you want to study all cards with a particular tag every
+day), you can use the Rebuild button at the bottom of the deck's
+overview screen.</p>
+<p>The <strong>search</strong> area controls what cards Anki will gather. All of the
+searches possible in the browser are also possible for filtered decks,
+such as limiting to tags, finding cards forgotten a certain number of
+times, and so on. See the <a href="searching.html">searching</a> section of the
+manual for more information on the different possibilities.</p>
+<p>Filtered decks cannot pull in cards that are suspended, buried, or already in a
+different filtered deck. For this reason, a search in the
+browser may reveal cards that do not end up in the filtered deck.</p>
+<p>The <strong>limit</strong> option controls how many cards will be gathered into the
+deck. The order you select controls both the order cards are gathered
+in, and the order they will be reviewed in. If you select &quot;most lapses&quot;
+and a limit of 20 for example, then Anki will show you only the 20 most
+lapsed cards.</p>
+<p>The <strong>enable second filter</strong> option allows you to create a filtered deck
+comprised of two different searches, so that you can, for example, include
+due cards with one order, and a smaller amount of new cards with a different order.</p>
+<h2 id="order">Order<a class="anchor" href="#order" aria-hidden="true">#</a></h2>
+<p>The &quot;cards selected by&quot; option controls the order that cards will appear
+in. If the maximum number of cards you select is lower than the number
+of cards that match the filter criteria, Anki will exclude the cards at
+the end of this sorted list first.</p>
+<p><strong>Oldest seen first</strong><br>
+Display those cards first, that you haven't seen in reviews for the longest
+time.</p>
+<p><strong>Random</strong><br>
+Randomize the order of all cards that match the filter criteria (use no
+set order).</p>
+<p><strong>Increasing intervals</strong><br>
+Display cards that have the smallest interval first.</p>
+<p><strong>Decreasing intervals</strong><br>
+Display cards that have the largest interval first.</p>
+<p><strong>Most lapses</strong><br>
+Display those cards first, that you have failed the most times.</p>
+<p><strong>Order added</strong><br>
+Display cards that you added first (i.e. those cards that have the earliest
+creation date).</p>
+<p><strong>Order due</strong><br>
+Display cards with the earliest due date first.</p>
+<p><strong>Latest added first</strong><br>
+Display cards that you have most recently added to the deck first.
+(This is the opposite of &quot;Order added&quot;.)</p>
+<p><strong>Relative overdueness</strong><br>
+Display cards that you're most likely to have forgotten first. This is useful if
+you have a large backlog that may take some time to get through, and you want to
+reduce the chances of forgetting more cards.</p>
+<p>When using the SM-2 algorithm, overdueness is determined by comparing how
+overdue cards are, and how long their interval is. For example, a card with a
+current interval of 5 days that is overdue by 2 days, will display before a card
+with a current interval of 10 days that is overdue by 3 days.</p>
+<p>When using FSRS, overdueness is calculated based on each card's retrievability,
+and the desired retention in the deck preset.</p>
+<h2 id="steps--returning">Steps &amp; Returning<a class="anchor" href="#steps--returning" aria-hidden="true">#</a></h2>
+<p>By default, Anki will use the steps of a card’s home deck. If a new card
+would normally be reviewed twice when being learned, the same thing will
+happen when you study it in a filtered deck.
+To learn about how (re)learning steps work, see <a href="deck-options.html#learning-steps">Deck Options</a> section.</p>
+<p>Cards return to their home deck when (re)learning is complete. Thus if
+you have 3 learning steps, a new card will return to its home deck upon
+three presses of &quot;Good&quot; or a single press of &quot;Easy&quot;.</p>
+<p>Filtered decks with rescheduling disabled show 4 buttons. The <strong>Again</strong>, <strong>Hard</strong>, and <strong>Good</strong> buttons have configurable delays. The <strong>Easy</strong> button removes cards from the filtered deck.</p>
+<h2 id="due-reviews">Due Reviews<a class="anchor" href="#due-reviews" aria-hidden="true">#</a></h2>
+<p>If the filtered deck includes cards that were due for review, they will
+be shown like they would have been in their original deck: they appear
+in the review card count at the bottom of the screen, and there are four
+choices for how well you remembered. Upon a correct answer, the card
+will be moved back to its home deck, and its next delay adjusted using
+the home deck's settings. If you forget the card, it will be shown
+according to the relearning steps defined in the home deck.</p>
+<h2 id="reviewing-ahead">Reviewing Ahead<a class="anchor" href="#reviewing-ahead" aria-hidden="true">#</a></h2>
+<p>If your search included cards that are not due, Anki will show the
+reviews ahead of time.</p>
+<p>Anki uses a special algorithm for these reviews that takes into account
+how early you are reviewing. If the cards were almost due to be shown,
+they will be given a new delay similar to what they would have received
+if you had reviewed them on time. If the cards are reviewed soon after
+they were scheduled however, their new delay will be similar to their
+previous delay. This calculation works on a sliding scale.</p>
+<p>Because reviewing a card shortly after it is scheduled has little impact
+on scheduling (e.g. a card due tomorrow with a one day interval will
+remain due tomorrow if reviewed early), <strong>the &quot;review ahead&quot; custom
+study setting is not appropriate for repeated use</strong>. If used to go
+through a week's worth of cards before a trip, the mature cards will be
+rescheduled into the future and the new cards will remain at small
+intervals, because you don't know them well enough for them to be
+rescheduled further. If you review ahead again the next day, all you'll
+end up doing is going through those same new cards again, to little
+benefit.</p>
+<h2 id="rescheduling">Rescheduling<a class="anchor" href="#rescheduling" aria-hidden="true">#</a></h2>
+<p>By default, Anki will return cards to their home decks with altered scheduling,
+based on your performance in the filtered deck.</p>
+<p>To change this behaviour, turn off <strong>Reschedule
+cards based on my answers</strong>. When this is turned off, cards are shown in a simple &quot;preview mode&quot;, and
+when they are returned to their original deck, they are returned exactly as they started.</p>
+<h2 id="catching-up">Catching Up<a class="anchor" href="#catching-up" aria-hidden="true">#</a></h2>
+<p>Filtered decks can be useful for catching up when you've fallen behind
+in your reviews. One Anki user describes the way they use the filtered
+decks to catch up as follows:</p>
+<pre><code class="language-text">    I did this for a backlog of 800 cards with filtered subdecks. Worked
+    very well for me.
+
+    Just Due filter with: &quot;is:due prop:due&gt;-7&quot;
+
+    Over Due filter with: &quot;is:due prop:due&lt;=-7&quot;
+
+    The Just Due deck will then contain cards that became due in the past
+    week. That's the deck you should study every day as it gets the cards
+    that become due regularly. With this you can study as if there weren't
+    any backlog.
+
+    The Over Due deck will contain your backlog — cards which you didn't
+    study in time. You can study them the same way you would study new
+    cards. They go back into the regular cards, so the number of overdue
+    will never grow as long as you keep your Just Due deck in check.
+
+    How long it takes depends on how many overdue cards you study each day
+    in addition to the ones that become due regularly. You can still motor
+    through them when you feel like it - or you can do a specific number per
+    day like you would for new cards. Up to you.</code></pre>
+
+</article>
+<div class="pager"><a class="prev" href="browsing.html">← Browsing</a><a class="next" href="searching.html">Searching →</a></div>
+</main>
+<nav class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="d2"><a href="#custom-study">Custom Study</a></li><li class="d2"><a href="#home-decks">Home Decks</a></li><li class="d2"><a href="#creating-manually">Creating Manually</a></li><li class="d2"><a href="#order">Order</a></li><li class="d2"><a href="#steps--returning">Steps &amp; Returning</a></li><li class="d2"><a href="#due-reviews">Due Reviews</a></li><li class="d2"><a href="#reviewing-ahead">Reviewing Ahead</a></li><li class="d2"><a href="#rescheduling">Rescheduling</a></li><li class="d2"><a href="#catching-up">Catching Up</a></li></ul></nav>
+</div>
+</body>
+</html>

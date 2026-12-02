@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pesquisa · Documentação não oficial do Anki traduzida por IA</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/searching.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/searching.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/searching.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/searching.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/searching.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="pt-BR" data-stem="1" data-root="../../" data-noresults="Nenhum resultado" data-unmark="Palavras pesquisadas. Clique em uma delas ou pressione Esc para remover o destaque">
+<header class="top">
+<button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menu">☰</a></noscript>
+<a class="brand" href="../index.html">Documentação não oficial do Anki traduzida por IA</a>
+<div class="search"><input type="search" placeholder="Pesquisar" aria-label="Pesquisar" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Idioma" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="searching.html" data-lang="pt-BR" data-same selected>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/searching.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Idioma">Português (Brasil)</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="searching.html" hreflang="pt-BR" lang="pt-BR" aria-current="true">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/searching.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Documentação oficial do Anki (inglês)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menu"><details class="tab" open><summary class="tab-title">Manual do Anki para computador</summary><ul><li><a href="intro.html">Introdução</a></li><li><a href="getting-started.html">Primeiros passos</a></li><li><a href="background.html">Fundamentos</a></li><li class="group"><details><summary>Observações sobre plataformas</summary><ul><li><a href="platform/intro.html">Observações sobre plataformas</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Instalação e atualização</a></li><li><a href="platform/windows/installation-issues.html">Problemas de instalação</a></li><li><a href="platform/windows/startup-issues.html">Problemas de inicialização</a></li><li><a href="platform/windows/display-issues.html">Problemas de exibição</a></li><li><a href="platform/windows/copy-and-paste.html">Problemas ao copiar e colar</a></li><li><a href="platform/windows/text-size.html">Tamanho do texto</a></li><li><a href="platform/windows/permission-problems.html">Problemas de permissão</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Instalação e atualização</a></li><li><a href="platform/mac/display-issues.html">Problemas de exibição</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Instalação e atualização</a></li><li><a href="platform/linux/missing-libraries.html">Bibliotecas ausentes</a></li><li><a href="platform/linux/display-issues.html">Problemas de exibição</a></li><li><a href="platform/linux/blank-window.html">Janela principal em branco</a></li><li><a href="platform/linux/distro-packages.html">Pacotes das distribuições Linux</a></li><li><a href="platform/linux/gtk-theme.html">Tema GTK incorreto</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Métodos de entrada</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Como obter ajuda</a></li><li><a href="studying.html">Estudo</a></li><li><a href="editing.html">Adicionar/editar</a></li><li class="group"><details><summary>Modelos de cartão</summary><ul><li><a href="templates/intro.html">Modelos de cartão</a></li><li><a href="templates/fields.html">Substituições de campo</a></li><li><a href="templates/generation.html">Geração de cartões</a></li><li><a href="templates/styling.html">Estilo e HTML</a></li><li><a href="templates/errors.html">Verificações e erros</a></li></ul></details></li><li><a href="preferences.html">Preferências</a></li><li><a href="deck-options.html">Opções do Baralho</a></li><li><a href="syncing.html">Sincronização com o AnkiWeb</a></li><li><a href="profiles.html">Perfis</a></li><li><a href="browsing.html">Navegar</a></li><li><a href="filtered-decks.html">Baralhos filtrados</a></li><li><a href="searching.html" aria-current="page" class="current">Pesquisa</a></li><li class="group"><details><summary>Importação</summary><ul><li><a href="importing/intro.html">Importação</a></li><li><a href="importing/text-files.html">Arquivos de texto</a></li><li><a href="importing/packaged-decks.html">Baralhos empacotados</a></li></ul></details></li><li><a href="exporting.html">Exportação</a></li><li><a href="backups.html">Cópias de segurança</a></li><li><a href="files.html">Gerenciamento de arquivos</a></li><li><a href="stats.html">Estatísticas</a></li><li><a href="media.html">Mídia</a></li><li><a href="math.html">Matemática e símbolos</a></li><li><a href="leeches.html">Sanguessugas</a></li><li><a href="addons.html">Extensões</a></li><li><a href="troubleshooting.html">Solução de problemas</a></li><li><a href="sync-server.html">Servidor de sincronização</a></li><li><a href="misc.html">Diversos</a></li><li><a href="contrib.html">Como contribuir</a></li><li><a href="resources.html">Recursos</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Introdução</a></li><li><a href="../ankimobile/support.html">Suporte</a></li><li><a href="../ankimobile/interface-language.html">Idioma da interface do usuário</a></li><li><a href="../ankimobile/syncing.html">Sincronização na nuvem</a></li><li><a href="../ankimobile/shared-decks.html">Baralhos compartilhados</a></li><li><a href="../ankimobile/deck-list.html">A lista de baralhos</a></li><li><a href="../ankimobile/study-screen.html">A tela de estudo</a></li><li><a href="../ankimobile/study-tools.html">Ferramentas de estudo</a></li><li><a href="../ankimobile/editing.html">Adicionar e editar</a></li><li><a href="../ankimobile/preferences.html">Preferências</a></li><li><a href="../ankimobile/collection-transfer.html">Transferência da coleção</a></li><li><a href="../ankimobile/tts.html">Texto para fala</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Fontes personalizadas</a></li><li><a href="../ankimobile/night-mode.html">Estilo do modo noturno</a></li><li><a href="../ankimobile/url-schemes.html">Esquemas de URL</a></li><li><a href="../ankimobile/reinstalling.html">Instalar o AnkiMobile em vários dispositivos</a></li><li><a href="../ankimobile/beta-testing.html">Testes beta do AnkiMobile</a></li><li><a href="../ankimobile/more.html">Mais recursos</a></li></ul></details><details class="tab"><summary class="tab-title">Perguntas frequentes</summary><ul><li><a href="../faqs/intro.html">Introdução</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Como restaurar uma cópia de segurança automática (recuperação após perda de dados)</a></li><li class="group"><details><summary>Cartões e notas</summary><ul><li><a href="../faqs/linking-cards-together.html">Posso vincular cartões entre si?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Posso revelar partes de um cartão uma de cada vez?</a></li><li><a href="../faqs/card-template-has-a-problem.html">O modelo de cartão tem um problema</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Os cartões estão invertidos / aparecem duas vezes</a></li><li><a href="../faqs/characters-are-cut-off.html">Os caracteres aparecem cortados</a></li><li><a href="../faqs/customizing-mathjax.html">Personalizar o MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Erros ao gravar</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Caracteres extras nos cartões</a></li><li><a href="../faqs/multiple-choice-questions.html">Questões de múltipla escolha</a></li><li><a href="../faqs/no-cloze-found-on-card.html">Nenhuma omissão de palavras encontrada no cartão</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Imprimir os cartões da sua coleção</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Remover tipos de nota duplicados</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">&quot;A nota não foi atualizada, pois o tipo de nota foi modificado desde a primeira importação, e 'Tipo de Cartão Mesclar' não estava ativado.&quot;</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Os arquivos de mídia (sons/imagens) sumiram!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Dividir um campo em vários campos</a></li><li><a href="../faqs/text-to-speech-support.html">Suporte a texto para fala</a></li><li><a href="../faqs/sticky-fields.html">Ao adicionar um cartão novo, alguns campos não são limpos!</a></li></ul></details></li><li class="group"><details><summary>Baralhos</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Um baralho que eu queria desapareceu do AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">Um baralho compartilhado não mostra imagens/não reproduz áudio</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Os cartões vão parar no baralho &quot;Padrão&quot;</a></li><li><a href="../faqs/hiding-decks.html">Esconder baralhos</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Como posso trabalhar com outra pessoa para criar um baralho?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">Como mover cartões entre baralhos?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Mesclar/combinar dois baralhos</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Baralhos compartilhados com JavaScript quebrado</a></li><li><a href="../faqs/timestamps-in-the-future.html">A importação/exportação falha por causa de datas no futuro</a></li></ul></details></li><li class="group"><details><summary>Agendamento</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">O Anki não está me mostrando todos os meus cartões!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Posso estudar os meus cartões em uma ordem específica?</a></li><li><a href="../faqs/due-times-after-a-break.html">Datas de revisão depois de uma pausa</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Aparecem cópias extras de um cartão</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">O intervalo de Difícil/Bom é mais longo que o de Bom/Fácil</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Vou sair de férias. Posso pausar o agendador?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Etapas de aprendizagem puladas ou repetidas</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Redefinir o progresso de um baralho</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Configurações do Anki para uma prova importante</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">O agendador do Anki 2.1</a></li><li><a href="../faqs/the-2021-scheduler.html">O agendador V3 do Anki</a></li><li><a href="../faqs/timezone-handling-changes.html">Mudanças no tratamento de fusos horários</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Qual algoritmo de repetição espaçada o Anki usa?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Perguntas frequentes sobre o FSRS</a></li></ul></details></li><li class="group"><details><summary>Sincronização e AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">Remoção da conta do AnkiWeb</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Há limites de tamanho de arquivo no AnkiWeb?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Posso sincronizar só alguns dos meus baralhos?</a></li><li><a href="../faqs/email-verification.html">Verificação de e-mail</a></li><li><a href="../faqs/emails-not-being-received.html">E-mails não recebidos</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">&quot;Ocorreu um erro de rede.&quot; ao sincronizar</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Os arquivos de mídia podem demorar para sincronizar</a></li><li><a href="../faqs/outlook-silently-discards-email.html">O Outlook.com descarta e-mails sem avisar</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Sincronizar vários perfis</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Erros &quot;A conexão expirou.&quot; ao sincronizar</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Os sons/imagens não aparecem no AnkiWeb nem nos aplicativos para dispositivos móveis</a></li></ul></details></li><li class="group"><details><summary>Anki para computador</summary><ul><li><a href="../faqs/shortcut-not-working.html">Um atalho de teclado não está funcionando</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">O Anki precisa conseguir se conectar a uma porta local</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">O Anki diz que o meu relógio está errado</a></li><li><a href="../faqs/changing-the-font.html">Mudar a fonte</a></li><li><a href="../faqs/changing-the-interface-language.html">Mudar o idioma da interface</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">Meu programa antivírus diz que o Anki está infectado!</a></li><li><a href="../faqs/running-from-python.html">Executar a partir do Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Capturas de tela grandes e borradas em telas Retina</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Pedir reembolso do AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Obter os registros de falhas do AnkiMobile</a></li></ul></details></li><li class="group"><details><summary>Outros aplicativos</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">O AnkiDroid tem um site de suporte separado</a></li><li><a href="../faqs/anki-knockoffs.html">Imitações do Anki</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">O AnkiUniversal não tem suporte aqui</a></li><li><a href="../faqs/we-do-not-make-robots.html">Não fabricamos robôs</a></li></ul></details></li><li class="group"><details><summary>Diversos</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">O suporte ao Anki 2.0 terminou</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Extensões do Anki 2.0</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Posso usar o Anki em uma empresa ou escola?</a></li><li><a href="../faqs/how-can-i-donate.html">Como posso fazer uma doação?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">Sobre estas traduções</a></div></nav>
+<main>
+<article>
+<h1>Pesquisa</h1>
+
+<div class="callout callout-info" role="note"><p>Esta página é uma tradução não oficial, feita pela IA Claude a partir da <a href="https://docs.ankiweb.net/manual/searching" rel="noopener">página original em inglês</a> da documentação do Anki (versão db1458ced9 do original). Não tem vínculo com a Ankitects. Licença: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Sobre estas traduções e como relatar erros</a>.</p>
+</div>
+<p>A tela do Painel e o recurso de baralhos filtrados do Anki usam um mesmo método para pesquisar cartões/notas específicos. Esse método também serve para ajustar o escopo da otimização do FSRS.</p>
+<h2 id="simple-searches">Pesquisas simples<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
+<p>Quando você digita algum texto na caixa de pesquisa, o Anki encontra as notas correspondentes e mostra os cartões delas. A pesquisa abrange todos os campos das notas, mas não as etiquetas (veja <a href="searching.html#tags-decks-cards-and-notes">mais adiante nesta seção</a> como pesquisá-las). Alguns exemplos:</p>
+<p><code>dog</code><br>
+pesquisa &quot;dog&quot;; também vai encontrar palavras como &quot;doggy&quot; e &quot;underdog&quot;.</p>
+<p><code>dog cat</code><br>
+encontra notas que têm tanto &quot;dog&quot; quanto &quot;cat&quot;, como &quot;raining cats and dogs&quot;.</p>
+<p><code>dog or cat</code><br>
+encontra notas com &quot;dog&quot; ou &quot;cat&quot;.</p>
+<p><code>dog (cat or mouse)</code><br>
+encontra notas com &quot;dog&quot; e &quot;cat&quot;, ou com &quot;dog&quot; e &quot;mouse&quot;.</p>
+<p><code>-cat</code><br>
+encontra notas sem &quot;cat&quot;.</p>
+<p><code>-cat -mouse</code><br>
+encontra notas que não têm nem &quot;cat&quot; nem &quot;mouse&quot;.</p>
+<p><code>-(cat or mouse)</code><br>
+igual ao exemplo anterior.</p>
+<p><code>&quot;a dog&quot;</code><br>
+encontra notas que contêm exatamente a sequência de caracteres &quot;a dog&quot;, como &quot;atta dog&quot;, mas não &quot;dog a&quot; ou &quot;adog&quot;.</p>
+<p><code>-&quot;a dog&quot;</code><br>
+encontra notas que não contêm exatamente a sequência de caracteres &quot;a dog&quot;.</p>
+<p><code>d_g</code><br>
+encontra notas com d, &lt;um caractere&gt;, g, como dog, dig, dug e assim por diante.</p>
+<p><code>d*g</code><br>
+encontra notas com d, &lt;zero ou mais caracteres&gt;, g, como dg, dog, dung etc.</p>
+<p><code>w:dog</code><br>
+pesquisa a palavra &quot;dog&quot;, e não uma sequência de caracteres: vai encontrar &quot;dog&quot;, mas não &quot;doggy&quot; ou &quot;underdog&quot;. Requer o Anki 2.1.24+, o AnkiMobile 2.1.61+ ou o AnkiDroid 2.17+. Observe que mudanças de formatação podem ser interpretadas como limites de palavra; por exemplo, pesquisar <code>w:exam</code> vai encontrar <strong>exam</strong>ple, já que a parte &quot;exam&quot; de example está em negrito.</p>
+<p><code>w:dog*</code><br>
+vai encontrar &quot;dog&quot; e &quot;doggy&quot;, mas não &quot;underdog&quot;.</p>
+<p><code>w:*dog</code><br>
+vai encontrar &quot;dog&quot; e &quot;underdog&quot;, mas não &quot;doggy&quot;.</p>
+<p>Pontos a observar nos exemplos acima:</p>
+<ul>
+<li>Os termos de pesquisa são separados por espaços.</li>
+<li>Quando você digita vários termos de pesquisa, o Anki procura notas que correspondam a todos eles, como se houvesse um <code>and</code> entre os termos. No Anki 2.1.24+, no AnkiMobile 2.0.60+ e no AnkiDroid 2.17+, você pode deixar isso explícito se quiser (<code>dog and cat</code> é o mesmo que <code>dog cat</code>), mas as versões mais antigas do Anki vão tratar <code>and</code> como só mais uma palavra a pesquisar.</li>
+<li>Você pode usar <code>or</code> se bastar que um dos termos corresponda.</li>
+<li>Você pode colocar um sinal de menos (<code>-</code>) antes de um termo para encontrar notas que não correspondem a ele.</li>
+<li>Você pode agrupar termos de pesquisa colocando-os entre parênteses, como no exemplo <code>dog (cat or mouse)</code>. Os parênteses fazem diferença quando você combina OR e AND: no exemplo, com eles, a pesquisa encontra &quot;dog cat&quot; ou &quot;dog mouse&quot;, enquanto sem eles encontraria &quot;dog and cat&quot; ou &quot;mouse&quot;.</li>
+<li>O Anki só encontra uma palavra cuja formatação muda no meio se ela estiver no <a href="editing.html#customizing-fields">campo de classificação</a> que você configurou. Por exemplo, se você adicionar &quot;<strong>exa</strong>mple&quot; a um dos seus campos, com a parte &quot;exa&quot; em negrito, a pesquisa por <code>example</code> não vai encontrar essa palavra, a menos que esse campo seja o campo de classificação. Se uma palavra não estiver formatada, ou se a formatação não mudar no meio da palavra, o Anki vai conseguir encontrá-la em qualquer campo.</li>
+<li>As pesquisas padrão não diferenciam maiúsculas de minúsculas nos caracteres latinos: a-z corresponde a A-Z e vice-versa. Outros caracteres, como os cirílicos, diferenciam maiúsculas de minúsculas em uma pesquisa padrão, mas podem deixar de diferenciar se você pesquisar por limite de palavra ou com expressão regular (<code>w:</code>, <code>re:</code>).</li>
+</ul>
+<h2 id="limiting-to-a-field">Limitar a pesquisa a um campo<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
+<p>Também é possível restringir a pesquisa às notas em que um campo específico contém determinado texto. Diferente dos exemplos de pesquisa anteriores, a pesquisa em campos exige, por padrão, uma correspondência exata.</p>
+<div class="callout callout-note" role="note"><p>As pesquisas desta página usam os nomes em inglês do tipo de nota, dos campos e da predefinição de opções de baralho que já vêm no Anki, como Basic, Front e Default. A pesquisa precisa usar os nomes da sua própria coleção: se o Anki criou esse tipo de nota, esses campos e essa predefinição enquanto estava configurado em português, eles têm nomes em português. Nesse caso, pesquise com esses nomes, por exemplo &quot;Frente:dog&quot; em vez de front:dog, &quot;note:Básico&quot; em vez de note:basic e &quot;preset:Padrão&quot; em vez de preset:&quot;Default&quot;.</p>
+</div>
+<p><code>front:dog</code><br>
+encontra notas com um campo Front exatamente igual a &quot;dog&quot;. Um campo com &quot;a dog&quot; não será encontrado.</p>
+<p><code>&quot;animal front:a dog&quot;</code><br>
+encontra notas em que o campo &quot;Animal Front&quot; é exatamente &quot;a dog&quot;. As aspas duplas são obrigatórias: veja <a href="searching.html#matching-special-characters">mais adiante nesta seção</a>.</p>
+<p><code>front:*dog*</code><br>
+encontra notas em que o campo Front contém dog em algum lugar.</p>
+<p><code>front:</code><br>
+encontra notas que têm o campo Front vazio.</p>
+<p><code>front:_*</code><br>
+encontra notas que têm o campo Front não vazio.</p>
+<p><code>front:*</code><br>
+encontra notas que têm um campo Front, vazio ou não.</p>
+<p><code>fr*:text</code><br>
+encontra notas que têm &quot;text&quot; em um campo cujo nome começa com &quot;fr&quot;. Requer o Anki 2.1.24+, o AnkiMobile 2.1.60+ ou o AnkiDroid 2.17+.</p>
+<h2 id="tags-decks-cards-and-notes">Etiquetas, baralhos, cartões e notas<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><code>tag:animal</code><br>
+encontra notas com a etiqueta &quot;animal&quot; ou com subetiquetas como &quot;animal::mammal&quot;.</p>
+<p><code>tag:none</code><br>
+encontra notas sem etiquetas.</p>
+<p><code>tag:ani*</code><br>
+encontra notas com etiquetas que começam com &quot;ani&quot;.</p>
+<p><code>deck:french</code><br>
+encontra cartões em um baralho de nível superior chamado &quot;French&quot; ou nos sub-baralhos dele, como &quot;French::Words&quot;. Não encontra sub-baralhos com esse nome, como &quot;Languages::French&quot;.</p>
+<p><code>deck:french::words</code><br>
+encontra cartões no sub-baralho &quot;French::Words&quot;.</p>
+<p><code>deck:french -deck:french::*</code><br>
+encontra cartões em &quot;French&quot;, mas não nos sub-baralhos dele.</p>
+<p><code>deck:&quot;french words&quot;</code><br>
+pesquisa quando o nome do baralho tem um espaço.</p>
+<p><code>&quot;deck:french words&quot;</code><br>
+igual ao anterior.</p>
+<p><code>deck:filtered</code><br>
+somente baralhos filtrados.</p>
+<p><code>-deck:filtered</code><br>
+somente baralhos normais.</p>
+<p><code>preset:&quot;Default&quot;</code><br>
+cartões de todos os baralhos que usam a predefinição de opções de baralho &quot;Default&quot;. Requer o Anki 23.10+, o AnkiMobile 23.10+ ou o AnkiDroid 2.17+.</p>
+<p><code>card:forward</code><br>
+encontra cartões criados por um tipo de cartão chamado &quot;Forward&quot;.</p>
+<p><code>card:1</code><br>
+pesquisa cartões pelo número do tipo de cartão; por exemplo, para encontrar a segunda omissão de palavras de uma nota, use <code>card:2</code></p>
+<p><code>note:basic</code><br>
+pesquisa cartões criados com um tipo de nota chamado &quot;Basic&quot;.</p>
+<h2 id="ignoring-accentscombining-characters">Ignorar acentos/caracteres combinantes<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
+<p>Requer o Anki 2.1.24+, o AnkiMobile 2.0.60+ ou o AnkiDroid 2.17+.</p>
+<p>Você pode usar <code>nc:</code> (nc significa &quot;no combining&quot;, ou seja, sem caracteres combinantes) para fazer o Anki ignorar os caracteres combinantes. Por exemplo:</p>
+<p><code>nc:uber</code><br>
+encontra notas com &quot;uber&quot;, &quot;über&quot;, &quot;Über&quot; e assim por diante.</p>
+<p><code>nc:は</code><br>
+encontra &quot;は&quot;, &quot;ば&quot; e &quot;ぱ&quot;.</p>
+<p><code>nc:heisen</code> ou <code>nc:heißen</code><br>
+encontra notas com &quot;heißen&quot; e com &quot;heisen&quot;, já que ß é tratado como s (e não ss) e s é tratado como ß.</p>
+<p>As pesquisas que ignoram caracteres combinantes são mais lentas que as pesquisas normais.</p>
+<h2 id="searching-in-cloze-deletions">Pesquisar em omissões de palavras<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
+<p>Requer o Anki 25.07+.</p>
+<p>Você pode usar <code>sc:</code> (sc significa &quot;strip clozes&quot;, ou seja, remover as omissões) para pesquisar no texto completo de notas com omissões de palavras, ignorando a marcação das omissões. Por exemplo:</p>
+<p><code>sc:mnemonic</code><br>
+encontra uma nota que contém <code>{{c1::mn}}{{c2::e}}monic</code>.</p>
+<p><code>sc:capital of France</code><br>
+encontra uma nota que contém <code>The {{c1::capital}} of {{c2::France}}</code>.</p>
+<p>As pesquisas que removem as omissões de palavras são mais lentas que as pesquisas normais.</p>
+<h2 id="regular-expressions">Expressões regulares<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
+<p>No Anki 2.1.24+, no AnkiMobile 2.0.60+ e no AnkiDroid 2.17+, você pode pesquisar nas notas usando expressões regulares, uma forma padronizada e poderosa de fazer buscas em textos.</p>
+<p>Para usar expressões regulares, comece a pesquisa com <code>re:</code>. Por praticidade, o Anki vai tratar o que vier depois como <a href="searching.html#raw-input">entrada bruta</a>, então tenha em mente as regras listadas lá.</p>
+<p>Alguns exemplos:</p>
+<p><code>&quot;re:(some|another).*thing&quot;</code><br>
+encontra notas que têm &quot;some&quot; ou &quot;another&quot;, seguido de 0 ou mais caracteres e depois &quot;thing&quot;.</p>
+<p><code>re:\d{3}</code><br>
+encontra notas que têm 3 dígitos seguidos.</p>
+<p>Também é possível limitar uma expressão regular a um campo. Diferente das pesquisas normais em campos, ela não exige uma correspondência exata:</p>
+<p><code>front:re:[a-c]1</code><br>
+encontra a1, B1 ou c1, em maiúsculas ou minúsculas, em qualquer lugar do campo &quot;Front&quot;.</p>
+<p><code>front:re:^[a-c]1$</code><br>
+igual ao exemplo anterior, mas não encontra a nota se houver qualquer outro texto antes ou depois de a1/b1/c1.</p>
+<p>O Anki 2.1.50+ aceita expressões regulares para etiquetas:</p>
+<p><code>tag:re:^parent$</code><br>
+encontra notas com exatamente a etiqueta &quot;parent&quot;, desconsiderando etiquetas filhas como &quot;parent::child&quot;.</p>
+<p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
+encontra notas com as etiquetas de &quot;lesson-17&quot; a &quot;lesson-25&quot;.</p>
+<p>Para mais informações sobre expressões regulares, consulte <a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">este site</a> (em inglês).</p>
+<p>Alguns pontos a observar:</p>
+<ul>
+<li>Por padrão, a pesquisa não diferencia maiúsculas de minúsculas; use <code>(?-i)</code> no início para ativar essa diferenciação.</li>
+<li>Alguns caracteres, como espaços e quebras de linha, podem estar representados de outra forma no HTML; para ver o código de um campo, use o editor HTML na tela de edição.</li>
+<li>Para os detalhes do suporte a regex do Anki, consulte a <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">documentação do crate regex</a> (em inglês).</li>
+</ul>
+<h2 id="card-state">Estado do cartão<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
+<p><code>is:due</code><br>
+cartões de revisão e cartões em aprendizagem que estão aguardando estudo.</p>
+<p><code>is:new</code><br>
+cartões novos.</p>
+<p><code>is:learn</code><br>
+cartões em aprendizagem.</p>
+<p><code>is:review</code><br>
+cartões de revisão (pendentes ou não) e cartões com falhas.</p>
+<p><code>is:suspended</code><br>
+cartões que foram suspensos <a href="leeches.html">automaticamente</a> ou manualmente.</p>
+<p><code>is:buried</code><br>
+cartões que foram ocultados <a href="studying.html#siblings-and-burying">automaticamente</a> ou manualmente.</p>
+<p><code>is:buried-sibling</code><br>
+cartões que foram ocultados automaticamente.</p>
+<p><code>is:buried-manually</code><br>
+cartões que foram ocultados manualmente.</p>
+<p>Os cartões que tiveram <a href="deck-options.html#lapses">falhas</a> se encaixam em várias das categorias anteriores, então pode ser útil combinar diferentes termos de pesquisa para obter resultados mais precisos:</p>
+<p><code>is:learn is:review</code><br>
+cartões que tiveram falhas e estão aguardando reaprendizagem.</p>
+<p><code>-is:learn is:review</code><br>
+cartões de revisão, sem incluir os cartões com falhas que aguardam reaprendizagem.</p>
+<p><code>is:learn -is:review</code><br>
+cartões que estão em aprendizagem pela primeira vez.</p>
+<h2 id="flags">Bandeiras<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
+<p><code>flag:0</code><br>
+cartões sem bandeira.</p>
+<p><code>flag:1</code><br>
+cartões com bandeira vermelha.</p>
+<p><code>flag:2</code><br>
+cartões com bandeira laranja.</p>
+<p><code>flag:3</code><br>
+cartões com bandeira verde.</p>
+<p><code>flag:4</code><br>
+cartões com bandeira azul.</p>
+<p><code>flag:5</code><br>
+cartões com bandeira rosa.</p>
+<p><code>flag:6</code><br>
+cartões com bandeira turquesa.</p>
+<p><code>flag:7</code><br>
+cartões com bandeira roxa.</p>
+<h2 id="card-properties">Propriedades do cartão<a class="anchor" href="#card-properties" aria-hidden="true">#</a></h2>
+<p><code>prop:ivl&gt;=10</code><br>
+cartões com intervalo de 10 dias ou mais.</p>
+<p><code>prop:due=1</code><br>
+cartões a revisar amanhã.</p>
+<p><code>prop:due=-1</code><br>
+cartões que deviam ser revisados ontem e ainda não foram respondidos.</p>
+<p><code>prop:due&gt;=1</code><br>
+todos os cartões a revisar no futuro, incluindo amanhã.</p>
+<p><code>prop:due&lt;=-1</code><br>
+todos os cartões atrasados.</p>
+<p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
+cartões a revisar ontem, hoje e amanhã.</p>
+<p><code>prop:reps&lt;10</code><br>
+cartões que foram respondidos menos de 10 vezes.</p>
+<p><code>prop:lapses&gt;3</code><br>
+cartões que tiveram mais de 3 falhas.</p>
+<p><code>prop:ease!=2.5</code><br>
+cartões mais fáceis ou mais difíceis que a facilidade padrão.</p>
+<p><code>prop:pos&lt;=100</code><br>
+cartões novos com posição na fila menor ou igual a 100.</p>
+<p>As pesquisas a seguir exigem o Anki 23.10+ e o FSRS ativado:</p>
+<p><code>prop:s&gt;21</code><br>
+cartões com estabilidade maior que 21 dias.</p>
+<p><code>prop:d&gt;0.3</code><br>
+cartões com dificuldade maior que 0.3.</p>
+<p><code>prop:r&lt;0.9</code><br>
+cartões com recuperabilidade menor que 0.9.</p>
+<h2 id="recent-events">Eventos recentes<a class="anchor" href="#recent-events" aria-hidden="true">#</a></h2>
+<h3 id="added">Adicionados<a class="anchor" href="#added" aria-hidden="true">#</a></h3>
+<p><code>added:1</code><br>
+cartões adicionados hoje.</p>
+<p><code>added:7</code><br>
+cartões adicionados nos últimos 7 dias.</p>
+<p>A verificação usa a data de criação do cartão, e não a da nota, então cartões gerados dentro do período serão incluídos mesmo que as notas deles tenham sido adicionadas há muito tempo.</p>
+<h3 id="edited">Editados<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
+<p><code>edited:n</code><br>
+cartões cujo texto da nota foi adicionado/editado nos últimos n dias.</p>
+<p>Requer o Anki 2.1.28+ ou o AnkiMobile 2.0.64+.</p>
+<h3 id="answered">Respondidos<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
+<p><code>rated:1</code><br>
+cartões respondidos hoje.</p>
+<p><code>rated:1:2</code><br>
+cartões respondidos com &quot;Difícil&quot; (2) hoje.</p>
+<p><code>rated:7:1</code><br>
+cartões respondidos com &quot;De novo&quot; (1) nos últimos 7 dias.</p>
+<p><code>rated:31:4</code><br>
+cartões respondidos com &quot;Fácil&quot; (4) nos últimos 31 dias.</p>
+<p>O Anki 2.1.39+ aceita pesquisas por classificação de mais de 31 dias.</p>
+<p>Observe que, para pesquisar cartões respondidos em um dia específico, <code>rated:n -rated:(n-1)</code> nem sempre funciona. Use o seguinte:</p>
+<p><code>prop:rated=0</code><br>
+cartões respondidos hoje.</p>
+<p><code>prop:rated=-1</code><br>
+cartões respondidos há um dia.</p>
+<p><code>prop:rated=-7</code><br>
+cartões respondidos há 7 dias.</p>
+<h3 id="first-answered">Respondidos pela primeira vez<a class="anchor" href="#first-answered" aria-hidden="true">#</a></h3>
+<p>Requer o Anki 2.1.45+.</p>
+<p><code>introduced:1</code><br>
+cartões respondidos pela primeira vez hoje.</p>
+<p><code>introduced:365</code><br>
+cartões respondidos pela primeira vez nos últimos 365 dias.</p>
+<h2 id="matching-special-characters">Como encontrar caracteres especiais<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
+<p>Se você estiver usando uma versão anterior ao Anki 2.1.36, as pesquisas a seguir podem não funcionar.</p>
+<p>Como mostrado na seção anterior, alguns caracteres como <code>*</code>, <code>_</code> e <code>&quot;</code> têm um significado especial na pesquisa. Para encontrar esses caracteres, é preciso indicar ao Anki que não os trate de forma especial. Isso se chama &quot;escapar um caractere&quot; e é feito principalmente com aspas duplas e barras invertidas.</p>
+<ul>
+<li><em>Espaço</em><br>
+Para encontrar algo que inclua espaços, coloque o termo inteiro entre aspas duplas: <code>&quot;entire term&quot;</code>. Se for uma pesquisa com dois-pontos, você também pode colocar entre aspas só a parte depois dos dois-pontos: <code>part:&quot;after the colon&quot;</code>.</li>
+<li><code>And</code>/<code>Or</code><br>
+Para pesquisar essas palavras, coloque-as entre aspas duplas. Por exemplo, <code>dog &quot;and&quot; cat</code> pesquisa &quot;dog&quot;, &quot;cat&quot; e a palavra &quot;and&quot;. Se você colocar o termo de pesquisa inteiro entre aspas, como no exemplo anterior, não precisa escapar <code>and</code> ou <code>or</code>.</li>
+<li><code>&quot;</code>, <code>*</code> e <code>_</code><br>
+Adicione uma barra invertida antes desses caracteres para tratá-los literalmente. Por exemplo, <code>_</code> encontra qualquer caractere único, mas <code>\_</code> encontra só um sublinhado de verdade.</li>
+<li><code>\</code><br>
+Como a barra invertida é usada para remover o significado especial de outros caracteres, ela também é tratada de forma especial. Se você precisar pesquisar uma barra invertida de verdade, use <code>\\</code> em vez de <code>\</code>.</li>
+<li><code>(</code> e <code>)</code><br>
+Você pode pesquisar parênteses colocando o termo inteiro entre aspas, usando uma barra invertida ou as duas coisas ao mesmo tempo. Por exemplo, <code>&quot;(text)&quot;</code>, <code>\(text\)</code> e <code>&quot;\(text\)&quot;</code> são equivalentes e encontram <code>(text)</code>.</li>
+<li><code>-</code><br>
+Um <code>-</code> no início de um termo de pesquisa geralmente indica uma negação: por exemplo, <code>-dog</code> encontra tudo, exceto dog. Se, em vez disso, você quiser pesquisar o próprio hífen, pode usar uma barra invertida ou colocar o texto entre aspas. Por exemplo, <code>\-free</code> ou <code>&quot;-free&quot;</code> vai encontrar &quot;guilt-free&quot; e &quot;cruelty-free&quot;.</li>
+<li><code>:</code><br>
+Os dois-pontos precisam ser escapados com barras invertidas, a menos que venham depois de outros dois-pontos não escapados. Por exemplo, <code>w:3:30</code> pesquisa &quot;3:30&quot; com limite de palavra e não exige barra invertida. No entanto, se você não usar uma pesquisa com prefixo e dois-pontos (como a do exemplo acima), é preciso escapar os dois-pontos assim: <code>3\:30</code>.</li>
+<li><code>&amp;</code>, <code>&lt;</code> e <code>&gt;</code><br>
+<code>&amp;</code>, <code>&lt;</code> e <code>&gt;</code> são tratados como HTML ao pesquisar no Anki e, por isso, pesquisas que os contêm não funcionam como esperado. No entanto, você pode pesquisá-los usando os nomes das entidades HTML correspondentes (<code>&amp;amp;</code> para <code>&amp;</code>, <code>&amp;lt;</code> para <code>&lt;</code> e <code>&amp;gt;</code> para <code>&gt;</code>). Por exemplo, pesquisar <code>&amp;amp;text</code> procura uma nota com <code>&amp;text</code> em um campo.</li>
+</ul>
+<h3 id="raw-input">Entrada bruta<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
+<p>Um texto precedido de certas palavras-chave (como <code>re:</code>) será tratado como entrada bruta. Ou seja, os caracteres listados acima perdem em grande parte o significado especial. Nesse contexto, só é preciso um mínimo de escape para evitar ambiguidades:</p>
+<ul>
+<li>As aspas duplas (<code>&quot;</code>) precisam ser escapadas.</li>
+<li>Espaços e parênteses não escapados exigem que o termo de pesquisa esteja entre aspas.</li>
+<li>O termo de pesquisa não pode terminar com um número ímpar de barras invertidas.</li>
+</ul>
+<h2 id="object-ids">IDs de objetos<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
+<p><code>nid:123</code><br>
+a nota com ID da nota igual a 123.</p>
+<p><code>cid:123,456,789</code><br>
+todos os cartões com IDs de cartão 123, 456 ou 789.</p>
+<p>Você encontra os IDs de notas e de cartões na caixa de diálogo <a href="stats.html">Informação do Cartão</a> do Painel. Essas pesquisas também podem ser úteis ao desenvolver extensões ou ao trabalhar diretamente com o banco de dados.</p>
+<h2 id="custom-data">Dados customizados<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
+<p>O Anki permite armazenar pequenas quantidades de dados customizados nos cartões, o que possibilita usos avançados, como agendadores personalizados. As primeiras implementações do FSRS foram uma das aplicações mais notáveis desse recurso. No Anki 23.10+, há algumas formas de pesquisar esses dados:</p>
+<p><code>has-cd:v</code><br>
+cartões que têm a propriedade <code>v</code> nos dados customizados.</p>
+<p><code>prop:cdn:d&gt;5</code><br>
+cartões em que o valor de <code>d</code> nos dados customizados (que geralmente se refere à dificuldade no FSRS) é maior que 5.</p>
+<p><code>prop:cds:v=reschedule</code><br>
+cartões em que o valor de texto <code>v</code> nos dados customizados é igual a <code>reschedule</code>.</p>
+<h2 id="other-searches">Outras pesquisas<a class="anchor" href="#other-searches" aria-hidden="true">#</a></h2>
+<p><code>prop:due=1 is:learn</code><br>
+cartões em aprendizagem entre dias a revisar amanhã.</p>
+<p><code>prop:due=0 is:learn -introduced:1</code><br>
+cartões em aprendizagem entre dias a revisar hoje.</p>
+<p><code>prop:resched=0</code><br>
+cartões reagendados hoje, seja com <strong>Definir Data de Revisão</strong>, seja com <strong>Reagendar cartões ao alterar</strong>.</p>
+
+</article>
+<div class="pager"><a class="prev" href="filtered-decks.html">← Baralhos filtrados</a><a class="next" href="importing/intro.html">Importação →</a></div>
+</main>
+<nav class="toc" aria-label="Nesta página"><div class="toc-title">Nesta página</div><ul><li class="d2"><a href="#simple-searches">Pesquisas simples</a></li><li class="d2"><a href="#limiting-to-a-field">Limitar a pesquisa a um campo</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">Etiquetas, baralhos, cartões e notas</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">Ignorar acentos/caracteres combinantes</a></li><li class="d2"><a href="#searching-in-cloze-deletions">Pesquisar em omissões de palavras</a></li><li class="d2"><a href="#regular-expressions">Expressões regulares</a></li><li class="d2"><a href="#card-state">Estado do cartão</a></li><li class="d2"><a href="#flags">Bandeiras</a></li><li class="d2"><a href="#card-properties">Propriedades do cartão</a></li><li class="d2"><a href="#recent-events">Eventos recentes</a></li><li class="d3"><a href="#added">Adicionados</a></li><li class="d3"><a href="#edited">Editados</a></li><li class="d3"><a href="#answered">Respondidos</a></li><li class="d3"><a href="#first-answered">Respondidos pela primeira vez</a></li><li class="d2"><a href="#matching-special-characters">Como encontrar caracteres especiais</a></li><li class="d3"><a href="#raw-input">Entrada bruta</a></li><li class="d2"><a href="#object-ids">IDs de objetos</a></li><li class="d2"><a href="#custom-data">Dados customizados</a></li><li class="d2"><a href="#other-searches">Outras pesquisas</a></li></ul></nav>
+</div>
+</body>
+</html>

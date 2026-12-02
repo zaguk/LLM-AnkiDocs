@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>新增/編輯 · 非官方 AI 翻譯版 Anki 說明文件</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/editing.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/editing">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/editing.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/editing.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/editing.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/editing.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/editing.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/editing.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/editing.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/editing.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/editing.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/editing.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/editing.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/editing.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/editing">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="zh-Hant" data-root="../../" data-noresults="沒有結果" data-unmark="搜尋的字詞。點選其中一個或按 Esc 鍵可清除醒目提示">
+<header class="top">
+<button class="menu" aria-label="選單" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="選單">☰</a></noscript>
+<a class="brand" href="../index.html">非官方 AI 翻譯版 Anki 說明文件</a>
+<div class="search"><input type="search" placeholder="搜尋" aria-label="搜尋" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="語言" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/editing.html" data-lang="en" data-same>English</option><option value="../../ja/manual/editing.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/editing.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/editing.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/editing.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/editing.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/editing.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/editing.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/editing.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/editing.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/editing.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/editing.html" data-lang="pl" data-same>Polski</option><option value="editing.html" data-lang="zh-Hant" data-same selected>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="語言">繁體中文</summary><ul><li><a href="../../manual/editing.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/editing.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/editing.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/editing.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/editing.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/editing.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/editing.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/editing.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/editing.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/editing.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/editing.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/editing.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="editing.html" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Anki 官方文件（英文）</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="選單"><details class="tab" open><summary class="tab-title">電腦版使用手冊</summary><ul><li><a href="intro.html">簡介</a></li><li><a href="getting-started.html">入門指南</a></li><li><a href="background.html">背景知識</a></li><li class="group"><details><summary>各平台說明</summary><ul><li><a href="platform/intro.html">各平台說明</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">安裝與升級</a></li><li><a href="platform/windows/installation-issues.html">安裝問題</a></li><li><a href="platform/windows/startup-issues.html">啟動問題</a></li><li><a href="platform/windows/display-issues.html">顯示問題</a></li><li><a href="platform/windows/copy-and-paste.html">複製與貼上問題</a></li><li><a href="platform/windows/text-size.html">文字大小</a></li><li><a href="platform/windows/permission-problems.html">權限問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">安裝與升級</a></li><li><a href="platform/mac/display-issues.html">顯示問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">安裝與升級</a></li><li><a href="platform/linux/missing-libraries.html">缺少程式庫</a></li><li><a href="platform/linux/display-issues.html">顯示問題</a></li><li><a href="platform/linux/blank-window.html">主視窗空白</a></li><li><a href="platform/linux/distro-packages.html">Linux 發行版套件</a></li><li><a href="platform/linux/gtk-theme.html">GTK 佈景主題不正確</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">輸入法</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">取得協助</a></li><li><a href="studying.html">學習</a></li><li><a href="editing.html" aria-current="page" class="current">新增/編輯</a></li><li class="group"><details><summary>卡片模板</summary><ul><li><a href="templates/intro.html">卡片模板</a></li><li><a href="templates/fields.html">欄位取代</a></li><li><a href="templates/generation.html">產生卡片</a></li><li><a href="templates/styling.html">樣式與 HTML</a></li><li><a href="templates/errors.html">檢查與錯誤</a></li></ul></details></li><li><a href="preferences.html">偏好設定</a></li><li><a href="deck-options.html">牌組選項</a></li><li><a href="syncing.html">與 AnkiWeb 同步</a></li><li><a href="profiles.html">設定檔</a></li><li><a href="browsing.html">瀏覽</a></li><li><a href="filtered-decks.html">篩選牌組</a></li><li><a href="searching.html">搜尋</a></li><li class="group"><details><summary>匯入</summary><ul><li><a href="importing/intro.html">匯入</a></li><li><a href="importing/text-files.html">文字檔</a></li><li><a href="importing/packaged-decks.html">封裝牌組</a></li></ul></details></li><li><a href="exporting.html">匯出</a></li><li><a href="backups.html">備份</a></li><li><a href="files.html">管理檔案</a></li><li><a href="stats.html">統計資料</a></li><li><a href="media.html">媒體</a></li><li><a href="math.html">數學與符號</a></li><li><a href="leeches.html">低效卡</a></li><li><a href="addons.html">附加元件</a></li><li><a href="troubleshooting.html">疑難排解</a></li><li><a href="sync-server.html">同步伺服器</a></li><li><a href="misc.html">其他</a></li><li><a href="contrib.html">參與貢獻</a></li><li><a href="resources.html">資源</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">簡介</a></li><li><a href="../ankimobile/support.html">技術支援</a></li><li><a href="../ankimobile/interface-language.html">使用者介面語言</a></li><li><a href="../ankimobile/syncing.html">雲端同步</a></li><li><a href="../ankimobile/shared-decks.html">共享牌組</a></li><li><a href="../ankimobile/deck-list.html">牌組清單</a></li><li><a href="../ankimobile/study-screen.html">學習畫面</a></li><li><a href="../ankimobile/study-tools.html">學習工具</a></li><li><a href="../ankimobile/editing.html">新增與編輯</a></li><li><a href="../ankimobile/preferences.html">偏好設定</a></li><li><a href="../ankimobile/collection-transfer.html">集合傳輸</a></li><li><a href="../ankimobile/tts.html">文字轉語音</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">自訂字型</a></li><li><a href="../ankimobile/night-mode.html">夜間模式樣式</a></li><li><a href="../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../ankimobile/reinstalling.html">在多部裝置上安裝 AnkiMobile</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile Beta 測試</a></li><li><a href="../ankimobile/more.html">更多功能</a></li></ul></details><details class="tab"><summary class="tab-title">常見問題</summary><ul><li><a href="../faqs/intro.html">簡介</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">回復自動備份（救回遺失的資料）</a></li><li class="group"><details><summary>卡片與筆記</summary><ul><li><a href="../faqs/linking-cards-together.html">可以把卡片連結在一起嗎？</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">可以逐一顯示卡片的各個部分嗎？</a></li><li><a href="../faqs/card-template-has-a-problem.html">卡片模板有問題</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">卡片正反顛倒／出現兩次</a></li><li><a href="../faqs/characters-are-cut-off.html">字元顯示不完整</a></li><li><a href="../faqs/customizing-mathjax.html">自訂 MathJax</a></li><li><a href="../faqs/errors-when-recording.html">錄音時發生錯誤</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">卡片上出現多餘的字元</a></li><li><a href="../faqs/multiple-choice-questions.html">選擇題</a></li><li><a href="../faqs/no-cloze-found-on-card.html">卡片上找不到克漏字</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">列印集合中的卡片</a></li><li><a href="../faqs/removing-duplicate-note-types.html">移除重複的筆記類型</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「由於首次匯入筆記後修改過筆記類型，且未啟用『合併筆記類型』，因此筆記未被更新」</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">音訊/影像媒體檔不見了！</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">將一個欄位拆分成多個欄位</a></li><li><a href="../faqs/text-to-speech-support.html">文字轉語音支援</a></li><li><a href="../faqs/sticky-fields.html">新增卡片時，有些欄位沒有清空！</a></li></ul></details></li><li class="group"><details><summary>牌組</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">我想要的牌組從 AnkiWeb 上消失了</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共享牌組沒有顯示影像或播放音訊</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">卡片被放進「預設」牌組</a></li><li><a href="../faqs/hiding-decks.html">隱藏牌組</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">如何與他人合作製作牌組？</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">如何在牌組之間移動卡片？</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">合併/整合兩個牌組</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Javascript 無法正常運作的共享牌組</a></li><li><a href="../faqs/timestamps-in-the-future.html">匯入/匯出因未來的時間戳記而失敗</a></li></ul></details></li><li class="group"><details><summary>排程</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki 沒有顯示我所有的卡片！</a></li><li><a href="../faqs/study-in-a-particular-order.html">可以依照特定順序學習卡片嗎？</a></li><li><a href="../faqs/due-times-after-a-break.html">中斷學習後的到期時間</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">同一張卡片出現了多餘的副本</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">「困難」/「良好」的間隔比「良好」/「簡單」更長</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">我要去度假了，可以暫停排程器嗎？</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">學習階段被略過或重複</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">重置牌組的學習進度</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">使用 Anki 準備大型考試的設定</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 排程器</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki V3 排程器</a></li><li><a href="../faqs/timezone-handling-changes.html">時區處理方式的變更</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki 使用哪種間隔重複演算法？</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS 常見問題</a></li></ul></details></li><li class="group"><details><summary>同步與 AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb 帳號刪除</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb 對檔案大小有上限嗎？</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">可以只同步部分牌組嗎？</a></li><li><a href="../faqs/email-verification.html">電子郵件驗證</a></li><li><a href="../faqs/emails-not-being-received.html">收不到電子郵件</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">同步時出現「發生網路錯誤。」</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">媒體檔可能需要一段時間才能同步完成</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com 會悄悄丟棄電子郵件</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">同步多個設定檔</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同步時出現「連線逾時。」錯誤</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">音訊/影像無法在 AnkiWeb 或行動版應用程式上顯示</a></li></ul></details></li><li class="group"><details><summary>Anki 電腦版</summary><ul><li><a href="../faqs/shortcut-not-working.html">快速鍵沒有作用</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki 必須能連線到本機連接埠</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki 顯示我的時鐘有誤</a></li><li><a href="../faqs/changing-the-font.html">更改字型</a></li><li><a href="../faqs/changing-the-interface-language.html">更改介面語言</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">防毒軟體說 Anki 感染了病毒！</a></li><li><a href="../faqs/running-from-python.html">從 Python 執行 Anki</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina 顯示器上的螢幕截圖又大又模糊</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">申請 AnkiMobile 退款</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">取得 AnkiMobile 的當機記錄</a></li></ul></details></li><li class="group"><details><summary>其他應用程式</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid 有獨立的支援網站</a></li><li><a href="../faqs/anki-knockoffs.html">Anki 仿冒應用程式</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">這裡不提供 AnkiUniversal 的支援</a></li><li><a href="../faqs/we-do-not-make-robots.html">我們不製造機器人</a></li></ul></details></li><li class="group"><details><summary>其他問題</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 已停止支援</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 附加元件</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">可以在公司或學校中使用 Anki 嗎？</a></li><li><a href="../faqs/how-can-i-donate.html">如何捐款？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">關於本站翻譯</a></div></nav>
+<main>
+<article>
+<h1>新增/編輯</h1>
+
+<div class="callout callout-info" role="note"><p>本頁是非官方的 AI 翻譯，由 Claude 根據 Anki 說明文件的<a href="https://docs.ankiweb.net/manual/editing" rel="noopener">英文原始頁面</a>（英文版本 db1458ced9）製作而成，與 Ankitects 沒有隸屬關係。授權條款：<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../about.html">關於本站翻譯及錯誤回報</a>。</p>
+</div>
+<h2 id="adding-cards-and-notes">新增卡片和筆記<a class="anchor" href="#adding-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><a href="getting-started.html">入門指南</a>中提過，在 Anki 中新增的是筆記，而不是卡片，卡片會由 Anki 自動建立。在<a href="studying.html#decks">主視窗</a>中按一下<strong>新增</strong>，就會出現「新增」視窗。</p>
+<p><img src="../../media/zh-Hant/add_screen.webp" alt="「新增」視窗" loading="lazy"></p>
+<p>視窗左上方會顯示當前<a href="getting-started.html#note-types">筆記類型</a>。如果顯示的不是「基本型」，可能是你在下載共享牌組時新增了一些筆記類型。以下的說明假設已選取「基本型」。</p>
+<p>視窗右上方會顯示卡片要加入的<a href="getting-started.html#decks">牌組</a>。如果想把卡片加入新的牌組，可以按一下顯示牌組名稱的按鈕，然後按一下<strong>新增</strong>。</p>
+<p>筆記類型下方有一些按鈕，以及標示為「正面」和「背面」的區域。「正面」和「背面」稱為<a href="getting-started.html#notes--fields">欄位</a>，按一下上方的「欄位」按鈕，就可以新增、移除欄位或重新命名欄位。</p>
+<p>欄位下方還有一個標示為「<strong>標籤</strong>」的區域。標籤是可以附加到筆記上的標示，讓整理和尋找筆記更方便。這個區域可以留空，也可以填入一個或多個標籤。標籤之間以空格分隔。如果標籤區域中填寫的是</p>
+<pre><code class="language-text">    詞彙 和老師確認</code></pre>
+<p>……那麼新增的筆記就會有兩個標籤。</p>
+<p>在正面和背面輸入文字後，可以按一下<strong>新增</strong>按鈕，或按下 <kbd>Ctrl</kbd>+<kbd>Enter</kbd>（Mac 上為 <kbd>Command</kbd>+<kbd>Enter</kbd>），將筆記新增到集合中。這時也會建立一張卡片，放入你選擇的牌組。如果想編輯已新增的卡片，可以按一下「歷程記錄」按鈕，在「<a href="browsing.html">瀏覽</a>」視窗中搜尋最近新增的卡片。</p>
+<p>關於筆記類型和欄位之間的按鈕，詳情請參閱<a href="editing.html">編輯器</a>一節。</p>
+<h3 id="duplicate-check">重複檢查<a class="anchor" href="#duplicate-check" aria-hidden="true">#</a></h3>
+<p>Anki 會檢查第一個欄位是否重複。例如，如果你輸入兩張「正面」欄位都是「蘋果」的卡片，Anki 就會發出警告。重複檢查只限於當前筆記類型，因此如果你在學習多種語言，只要每種語言使用不同的筆記類型，「正面」相同的兩張卡片就不會被列為重複項目。</p>
+<p>基於效率考量，Anki 不會自動檢查其他欄位是否重複，不過「瀏覽」視窗有「尋找重複項目」功能，可以定期執行。</p>
+<h3 id="effective-learning">有效學習<a class="anchor" href="#effective-learning" aria-hidden="true">#</a></h3>
+<p>每個人喜歡的複習方式各不相同，但有一些通用的概念值得記住。SuperMemo 網站上的<a href="https://super-memory.com/articles/20rules.htm" rel="noopener">這篇文章</a>（英文）是很好的入門介紹。其中特別重要的是：</p>
+<ul>
+<li><strong>保持簡單</strong>：卡片越短，複習起來就越容易。你可能會想「以防萬一」放進大量資訊，但這樣複習很快就會變得很痛苦。</li>
+<li><strong>不要在不理解的情況下死背</strong>：如果你在學習語言，盡量避免背誦一長串單字清單。學習語言最好的方式是透過上下文，也就是看到這些單字在句子中的用法。同樣地，假設你在修一門電腦課程，如果試圖死背堆積如山的縮寫，會發現很難有進展。但如果花時間理解這些縮寫背後的概念，學習縮寫就會容易得多。</li>
+</ul>
+<h2 id="adding-a-note-type">新增筆記類型<a class="anchor" href="#adding-a-note-type" aria-hidden="true">#</a></h2>
+<p>如果是每一面只有一個單字或片語的簡單卡片，「基本型」這類筆記類型就夠用了；但一旦想在正面或背面放入不只一項資訊，最好將這些資訊拆分到更多欄位中。</p>
+<p>你可能會想：「可是我只想要一張卡片，為什麼不能把音訊、圖片、提示和翻譯全都放在『正面』欄位裡？」如果你比較喜歡這樣做，也沒問題。但這種做法的缺點是所有資訊都混在一起。如果想依提示排序卡片，就無法做到，因為提示夾雜在其他內容中。此外，如果想把音訊從正面移到背面，也只能費力地逐一複製貼上每則筆記的內容。將內容放在不同的欄位中，日後調整卡片的版面配置就會容易得多。</p>
+<p>如要建立新的筆記類型，請在 Anki 主視窗中選擇 <strong>工具 &gt; 管理筆記類型</strong>，然後按一下<strong>新增</strong>。接著會出現另一個視窗，讓你選擇新類型要以哪個筆記類型為基礎。「新增」表示以 Anki 內建的類型為基礎建立新類型；「複製」表示以集合中已有的類型為基礎建立新類型。例如，如果你已經建立了法語詞彙類型，建立德語詞彙類型時就不妨複製法語詞彙類型。</p>
+<p>選擇「好」之後，Anki 會要求你為新類型命名。用你正在學習的科目命名是不錯的選擇，例如「日語」、「冷知識」等。命名之後，關閉「筆記類型」視窗，就會回到「新增」視窗。</p>
+<h2 id="customizing-fields">自訂欄位<a class="anchor" href="#customizing-fields" aria-hidden="true">#</a></h2>
+<p>如要自訂欄位，請在新增或編輯筆記時按一下<strong>欄位</strong>按鈕，或在「管理筆記類型」視窗中選取筆記類型後按一下該按鈕。</p>
+<p><img src="../../media/zh-Hant/fields.webp" alt="欄位" loading="lazy"></p>
+<p>按一下對應的按鈕，即可新增、移除欄位或重新命名欄位。</p>
+<p>如要更改欄位在這個對話方塊和「新增」視窗中出現的順序，可以使用「調整順序」按鈕，按下後會要求輸入欄位要放在第幾個位置。例如，要把某個欄位移到第一個，就輸入「1」。</p>
+<p>也可以拖放欄位名稱來重新排列順序：用滑鼠或手指將欄位拖曳到想要的位置，畫面上會有指示標記顯示欄位將移到哪裡。</p>
+<p>請勿使用「Tags」、「Type」、「Deck」、「Card」或「FrontSide」作為欄位名稱，因為這些是<a href="templates/fields.html#special-fields">特殊欄位</a>，無法正常運作。</p>
+<p>透過視窗底部的選項，可以編輯欄位的各種屬性，這些屬性會在新增和編輯卡片時使用。複習時卡片上顯示的內容<em>不是</em>在這裡自訂的；如要自訂，請參閱<a href="templates/intro.html">卡片模板</a>。</p>
+<ul>
+<li><strong>編輯器字型</strong>可以自訂編輯筆記時使用的字型和大小。如果想縮小不重要的資訊，或放大難以閱讀的非拉丁字元，就可以使用這個選項。這裡所做的更改不會影響複習時卡片的外觀：如要更改外觀，請參閱<a href="templates/intro.html">卡片模板</a>一節。不過，如果你啟用了「輸入答案」功能，輸入的文字就會使用這裡設定的字型大小。（關於如何更改輸入答案時實際使用的字型，請參閱<a href="templates/fields.html#checking-your-answer">檢查答案</a>一節。）</li>
+<li><strong>依此欄位在瀏覽器中排序</strong>會讓 Anki 在「瀏覽」視窗的「排序欄位」欄中顯示這個欄位，這樣就可以依這個欄位排序卡片。同一時間只能有一個欄位作為排序欄位。</li>
+<li><strong>反轉文字方向為由右至左</strong>適用於學習阿拉伯語或希伯來語這類文字從右向左（RTL）顯示的語言。這個設定目前只影響編輯；如要確保複習時文字能正確顯示，需要調整<a href="templates/styling.html#text-direction">模板</a>。</li>
+<li>如果偏好直接以 HTML 編輯欄位，可以啟用<strong>預設使用 HTML 編輯器</strong>。</li>
+<li><strong>預設摺疊此欄位</strong>。欄位可以摺疊或展開。摺疊和展開時的動畫可以在<a href="preferences.html">偏好設定</a>中停用。</li>
+<li>如果不希望某個欄位的內容出現在<a href="searching.html#limiting-to-a-field">不限定欄位</a>的搜尋中，可以使用<strong>若搜尋條件未指定欄位，則不搜尋此欄位的內容（較慢）</strong> 選項。</li>
+</ul>
+<p>新增欄位後，你可能會想把這些欄位加到卡片的正面或背面。詳情請參閱<a href="templates/intro.html">卡片模板</a>一節。</p>
+<h2 id="changing-deck--note-type">更改牌組 / 筆記類型<a class="anchor" href="#changing-deck--note-type" aria-hidden="true">#</a></h2>
+<p>新增時，按一下左上方的按鈕可以更改筆記類型，按一下右上方的按鈕可以更改牌組。在開啟的視窗中，除了可以選取牌組或筆記類型，還可以新增牌組或管理筆記類型。</p>
+<h2 id="organizing-content">整理內容<a class="anchor" href="#organizing-content" aria-hidden="true">#</a></h2>
+<h3 id="using-decks-appropriately">適當使用牌組<a class="anchor" href="#using-decks-appropriately" aria-hidden="true">#</a></h3>
+<p><a href="getting-started.html#decks">牌組</a>的設計目的，是將內容分成幾個想分開學習的大類別，例如英語、地理等。你可能會想建立許多小牌組來整理內容，例如「我的地理課本第 1 章」或「食物相關動詞」，但基於以下原因，不建議這樣做：</p>
+<ul>
+<li>小牌組太多，可能會讓卡片出現的順序變得有規律可循。在舊版的排程器中，新卡片只能依牌組順序出現。如果你要依序按一下每個牌組來學習（這樣很慢），最後看到的「第 1 章」或「食物相關動詞」複習就會全部集中在一起。這會讓回答卡片變得比較容易，因為可以從前後文猜出答案，結果記憶就比較不牢固。在 Anki 以外需要回想某個單字或片語時，可不一定能先看到相關的內容！</li>
+<li>雖然這個問題已不像舊版 Anki 那麼嚴重，但新增數百個牌組仍可能讓速度變慢；而在 2.1.50 之前的 Anki 版本中，包含數千個項目的龐大牌組樹甚至可能導致牌組清單無法正常顯示。</li>
+</ul>
+<h3 id="using-tags">使用標籤<a class="anchor" href="#using-tags" aria-hidden="true">#</a></h3>
+<p>與其建立許多小牌組，不如使用標籤或欄位來分類內容。標籤很適合用來讓搜尋更精準、尋找特定內容，以及讓集合保持條理。有效使用標籤和旗標的方法很多，事先想好要如何使用，有助於判斷哪種方式最適合自己。</p>
+<p>有些人喜歡用牌組和子牌組來整理卡片，但就這方面而言，標籤比牌組有一大優勢：一則筆記可以加上好幾個標籤，但一張卡片只能屬於一個牌組。因此在大多數情況下，標籤是比牌組更強大、更靈活的分類系統。標籤也可以<a href="getting-started.html#decks">和牌組一樣</a>以樹狀結構整理。</p>
+<p>例如，與其建立「食物相關動詞」牌組，不如將這些卡片加到主要的語言學習牌組中，再為卡片加上「食物」和「動詞」標籤。由於每張卡片都可以有多個標籤，你就可以<a href="searching.html#tags-decks-cards-and-notes">搜尋</a>所有動詞、所有與食物相關的詞彙，或所有與食物相關的動詞。</p>
+<p>你可以在「編輯」視窗和「<a href="browsing.html">瀏覽</a>」視窗中加入標籤，也可以在「瀏覽」視窗中新增、刪除、重新命名或整理標籤。請注意，標籤是以<a href="getting-started.html#notes--fields">筆記</a>為單位運作的，也就是說，為某張卡片加上標籤時，所有關聯卡片也會一併加上這個標籤。如果只想為單一卡片加上標籤，而不影響該卡片的關聯卡片，建議改用旗標。</p>
+<h3 id="using-flags">使用旗標<a class="anchor" href="#using-flags" aria-hidden="true">#</a></h3>
+<p>旗標與標籤類似，但會在學習時出現在學習畫面中，以彩色的旗標圖示顯示在畫面右上方。你也可以在「瀏覽」視窗中搜尋加上旗標的卡片、重新命名旗標，以及從加上旗標的卡片建立篩選牌組；但與標籤不同的是，一張卡片同一時間只能有一個旗標。另一個重要的差異是，旗標是以<a href="getting-started.html#cards">卡片</a>為單位運作的，因此為某張卡片加上旗標時，不會影響到關聯卡片。</p>
+<p>你可以直接在學習畫面中為卡片加上或移除旗標（在 Windows 上按</p>
+<p><kbd>Ctrl</kbd>+<kbd>1-7</kbd>，在 Mac 上按 <kbd>Cmd</kbd>+<kbd>1-7</kbd>），也可以在「<a href="browsing.html">瀏覽</a>」視窗中操作。</p>
+<h3 id="the-marked-tag">「marked」標籤<a class="anchor" href="#the-marked-tag" aria-hidden="true">#</a></h3>
+<p>Anki 會特別處理名為「marked」的標籤。學習畫面和「瀏覽」視窗中都有加入和移除「marked」標籤的選項。當前卡片的筆記帶有這個標籤時，學習畫面會顯示一顆星星。此外，筆記已標記的卡片，在「瀏覽」視窗中會以不同的顏色顯示。</p>
+<p>附註：保留標記功能主要是為了與舊版 Anki 相容；大多數使用者應該會比較想改用<a href="editing.html#using-flags">旗標</a>。</p>
+<h3 id="using-fields">使用欄位<a class="anchor" href="#using-fields" aria-hidden="true">#</a></h3>
+<p>如果你喜歡把內容整理得井井有條，可以在筆記中加入「book」、「page」等欄位來分類內容。Anki 支援在特定欄位中搜尋，因此只要搜尋 <code>&quot;book:my book&quot; page:63</code>，就能立刻找到想要的內容。</p>
+<h3 id="custom-study-and-filtered-decks">自訂學習和篩選牌組<a class="anchor" href="#custom-study-and-filtered-decks" aria-hidden="true">#</a></h3>
+<p>透過<a href="filtered-decks.html">自訂學習和篩選牌組</a>，可以用搜尋字詞建立臨時牌組。這樣一來，平常可以把內容混在同一個牌組中複習（記憶效果最好），需要專注於特定內容時（例如考試前），也能建立臨時牌組。一般原則是：如果你一直都希望能分開學習某些內容，這些內容就應該放在一般牌組中；如果只是偶爾需要分開學習（例如為了考試、有積壓的卡片時），那麼用標籤、旗標、標記或欄位建立的篩選牌組會比較適合。</p>
+<h2 id="editing-features">編輯功能<a class="anchor" href="#editing-features" aria-hidden="true">#</a></h2>
+<p>在<a href="editing.html">新增筆記</a>、複習時<a href="studying.html#editing-and-more">編輯筆記</a>或<a href="browsing.html">瀏覽</a>時，都會看到編輯器。</p>
+<p><img src="../../media/zh-Hant/editor_icons.webp" alt="編輯器圖示" loading="lazy"></p>
+<p>左上方有兩個按鈕，分別用來打開<a href="editing.html#customizing-fields">欄位</a>視窗和<a href="templates/intro.html">卡片</a>視窗。</p>
+<p>右側是控制格式的按鈕。粗體、斜體和底線的用法與文書處理程式相同。接下來的兩個按鈕可以將文字設為下標或上標，適合用於 H<sub>2</sub>O 這類化合物，或 x<sup>2</sup> 這類簡單的數學方程式。再來有兩個按鈕，可以更改文字顏色。</p>
+<p>橡皮擦按鈕會清除當前所選文字的所有格式，包括文字顏色、粗體等。接下來的三個按鈕分別用來建立清單、設定文字對齊和文字縮排。</p>
+<p>使用迴紋針按鈕，可以從電腦的硬碟中選取音訊、圖片和影片，附加到筆記中。也可以將媒體複製到電腦的剪貼板（例如在網頁圖片上按一下右鍵，選擇「複製圖片」），再貼到想放置的欄位中。關於媒體的詳細說明，請參閱<a href="media.html">媒體</a>一節。</p>
+<p>按一下麥克風圖示，可以用電腦的麥克風錄音，並將錄音附加到筆記中。</p>
+<p>Fx 按鈕提供在筆記中加入 MathJax 或 <a href="math.html">LaTeX</a> 的捷徑。</p>
+<p>選取克漏字筆記類型時，會顯示 […​] 按鈕。<img src="../../media/zh-Hant/cloze_icons.webp" alt="克漏字圖示" loading="lazy"></p>
+<p>按一下 <code>&lt;/&gt;</code> 按鈕，可以編輯欄位的 HTML 原始碼。<img src="../../media/zh-Hant/html_icon.webp" alt="HTML 圖示" loading="lazy"></p>
+<p>Anki 2.1.45 以上版本可以直接在編輯器中設定凍結欄位。按一下欄位右側的圖釘圖示，新增筆記後，Anki 就不會清除該欄位的內容。如果你經常在多則筆記中輸入相同的內容，這個功能或許會很實用。在舊版 Anki 中，凍結欄位是在「欄位」視窗中切換的。</p>
+<p><img src="../../media/zh-Hant/Pin_icon.webp" alt="圖釘圖示" loading="lazy"></p>
+<p>大多數按鈕都有快速鍵。將滑鼠游標停在按鈕上，就能看到該按鈕的快速鍵。</p>
+<p>貼上文字時，Anki 預設會保留大部分格式。如果貼上時按住 <kbd>Shift</kbd> 鍵，Anki 會去除大部分格式。你可以在偏好設定中切換「自動清除文字格式（按住 Shift 鍵來保留格式）」，更改預設的行為。</p>
+<h2 id="cloze-deletion">克漏字空格<a class="anchor" href="#cloze-deletion" aria-hidden="true">#</a></h2>
+<p><em>克漏字空格</em>是指將句子中的一個或多個字詞隱藏起來。例如，假設有以下句子：</p>
+<pre><code class="language-text">    坎培拉建立於 1913 年。</code></pre>
+<p>……而你在「1913」上建立克漏字空格，句子就會變成：</p>
+<pre><code class="language-text">    坎培拉建立於 [...] 年。</code></pre>
+<p>以這種方式移除的部分，有時也說是「被遮擋」了。</p>
+<p>想了解為什麼要使用克漏字空格，請參閱<a href="https://super-memory.com/articles/20rules.htm" rel="noopener">這篇文章</a>（英文）的第 5 條規則。</p>
+<p>為了讓建立克漏字更方便，Anki 提供了一種特殊的克漏字筆記類型。如要建立克漏字筆記，請選取「克漏字」筆記類型，然後在「文字」欄位中輸入一些文字。接著用滑鼠拖曳選取要隱藏的文字，再按一下 […​] 按鈕。Anki 會將文字取代為：</p>
+<pre><code class="language-text">    坎培拉建立於 {{c1::1913}} 年。</code></pre>
+<p>「c1」表示你在句子中建立了一個克漏字空格。也可以建立多個空格。例如，選取「坎培拉」後再按一次 […​]，文字就會變成：</p>
+<pre><code class="language-text">    {{c2::坎培拉}}建立於 {{c1::1913}} 年。</code></pre>
+<p>新增上述筆記時，Anki 會建立兩張卡片。第一張卡片會在問題中顯示：</p>
+<pre><code class="language-text">    坎培拉建立於 [...] 年。</code></pre>
+<p>……答案中則顯示完整的句子。另一張卡片的問題會顯示：</p>
+<pre><code class="language-text">    [...]建立於 1913 年。</code></pre>
+<p>也可以在同一張卡片上隱藏多個部分。在上面的例子中，如果把 c2 改成 c1，就只會建立一張卡片，「坎培拉」和「1913」都會隱藏起來。建立克漏字時如果按住 <kbd>Alt</kbd>（Mac 上為 <kbd>Option</kbd>），Anki 會自動使用相同的編號，而不會遞增編號。</p>
+<p>克漏字空格不必落在字詞的邊界上。因此，在上面的例子中，如果選取的是「培拉」而不是「坎培拉」，問題就會顯示為「坎[…​]建立於 1913 年」，為你提供提示。</p>
+<p>也可以給自己與文字內容不同的提示。如果將原本的句子改成：</p>
+<pre><code class="language-text">    坎培拉::城市建立於 1913 年</code></pre>
+<p>……然後選取「坎培拉::城市」並按下 […​]，Anki 會將兩個冒號之後的文字視為提示，把文字變成：</p>
+<pre><code class="language-text">    {{c1::坎培拉::城市}}建立於 1913 年</code></pre>
+<p>複習這張卡片時，會顯示為：</p>
+<pre><code class="language-text">    [城市]建立於 1913 年。</code></pre>
+<p>如要測試自己能否正確輸入克漏字空格的答案，請參閱<a href="templates/fields.html#checking-your-answer">檢查答案</a>一節。</p>
+<p>從 2.1.56 版開始支援巢狀克漏字空格。例如，下面的寫法是有效的：</p>
+<pre><code class="language-text">    {{c1::坎培拉{{c2::建立}}}}於 1913 年</code></pre>
+<p>內層的克漏字完全包含在外層之中。不支援部分重疊的情況，例如：</p>
+<pre><code class="language-text">    [...]於 1913 年 -&gt; 坎培拉建立
+    坎培拉[...] 1913 年 -&gt; 建立於</code></pre>
+<p>其中「建立」同時出現在兩個空格中。</p>
+<p>目前的實作只能處理有限的巢狀層數。在 Anki 24.11 中是 3 層；在其他版本中，上限約為 8 層，但越接近上限，Anki 可能會變得越慢。這個上限無法擴充。如果要使用這個功能，建議將巢狀層數控制在幾層以內。</p>
+<p>在 2.1.56 版之前，如果需要用重疊的文字建立克漏字，請在克漏字筆記類型中再新增一個「文字」欄位，並將這個欄位加入<a href="templates/intro.html">卡片模板</a>，然後在建立筆記時，將文字貼到兩個不同的欄位中，如下所示：</p>
+<pre><code class="language-text">    文字1 欄位：{{c1::坎培拉建立}}於 1913 年
+
+    文字2 欄位：{{c2::坎培拉}}建立於 1913 年</code></pre>
+<p>預設的克漏字筆記類型還有第二個欄位，名為「背面額外內容」，會顯示在每張卡片的答案面上，可用來加入一些用法說明或額外資訊。 </p>
+<p>Anki 會特別處理克漏字筆記類型，因此無法以普通筆記類型為基礎建立克漏字筆記類型。如要自訂，請務必複製現有的「克漏字」類型，而不是其他筆記類型。格式等項目可以自訂，但無法在克漏字筆記類型中新增額外的卡片模板。</p>
+<p>Anki 現在支援一種新語法，可以讓同一個克漏字空格出現在多張卡片上：</p>
+<pre><code class="language-text">    以 {{c1::-té}}、{{c2::-sion}} 或 {{c3::-tion}} 結尾的名詞是{{c1,2,3,4::陰性}}。</code></pre>
+<p>這樣會建立 4 張卡片，每張卡片都在不同的上下文中隱藏「陰性」。不過，使用較舊的巢狀語法，仍然可以得到相同的結果：</p>
+<pre><code class="language-text">    以 {{c1::-té}}、{{c2::-sion}}、{{c3::-tion}} 結尾的名詞是{{c4::{{c3::{{c2::{{c1::陰性}}}}}}}}</code></pre>
+<p>新語法比較容易閱讀和撰寫，舊語法則比較冗長。</p>
+<h2 id="image-occlusion">影像遮擋<a class="anchor" href="#image-occlusion" aria-hidden="true">#</a></h2>
+<p>Anki 23.10 以上版本內建支援影像遮擋卡片。影像遮擋（IO）筆記是一種特殊的克漏字空格，以影像而非文字為基礎，可以用來建立隱藏影像某些部分的卡片，測驗你對這些隱藏資訊的了解。</p>
+<p><img src="../../media/io.webp" alt="影像遮擋" loading="lazy"></p>
+<h3 id="adding-an-image">加入影像<a class="anchor" href="#adding-an-image" aria-hidden="true">#</a></h3>
+<p>如要將影像遮擋卡片加入集合，請打開「新增」視窗，按一下「類型」，然後從內建的筆記類型清單中選擇「影像遮擋」。接著按一下<strong>選取影像</strong>，載入儲存在電腦硬碟中的影像檔；如果剪貼板中已複製了影像，則按一下<strong>貼上剪貼板影像</strong>。</p>
+<h3 id="adding-io-cards">新增影像遮擋卡片<a class="anchor" href="#adding-io-cards" aria-hidden="true">#</a></h3>
+<p>載入影像後，會打開影像遮擋編輯器。按一下左側的圖示，即可在影像上加入任意數量的區域。可選擇的基本形狀有三種：</p>
+<ul>
+<li>矩形</li>
+<li>橢圓形</li>
+<li>多邊形</li>
+</ul>
+<p>也可以為每則筆記選用以下兩種影像遮擋模式之一：</p>
+<ul>
+<li><strong>全部遮住，猜測一個</strong>：所有區域都會遮住，學習時一次只揭開其中一個區域。</li>
+<li><strong>遮住一個，猜測一個</strong>：一次只遮住一個區域，並在學習時揭開。其他區域都會顯示出來。</li>
+</ul>
+<p><img src="../../media/io_modes.webp" alt="影像遮擋模式" loading="lazy"></p>
+<p>預設的影像遮擋筆記類型還有幾個標準欄位：<strong>頁首</strong>（顯示在每張卡片正面和背面的影像上方）、<strong>背面額外內容</strong>（顯示在每張卡片背面的影像下方）和<strong>註解</strong>（不會顯示在卡片上）。如要在影像遮擋編輯器中使用這些欄位，請按一下<strong>切換遮罩編輯器</strong>按鈕。在那裡也可以查看和編輯筆記的<strong>標籤</strong>。</p>
+<p>完成後，按一下視窗底部的「新增」按鈕。Anki 會為你在上一步加入的每個形狀或形狀群組各新增一張卡片，之後就可以照常複習這些卡片。</p>
+<h2 id="editing-io-notes">編輯影像遮擋筆記<a class="anchor" href="#editing-io-notes" aria-hidden="true">#</a></h2>
+<p>你可以在複習時按一下「編輯」，或直接在「瀏覽」視窗中編輯影像遮擋筆記。可用的工具有好幾種，值得一提的有：</p>
+<ul>
+<li>選取：可以選取一個或多個形狀，以便移動、調整大小、刪除或組成群組。</li>
+<li>縮放：可以自由移動影像，並用滑鼠滾輪放大或縮小。</li>
+<li>形狀（矩形、橢圓形或多邊形）：用來加入新的形狀 / 卡片。</li>
+<li>文字：在影像上加入文字區域。這些文字區域可以移動、調整大小或刪除，但使用這個工具不會建立任何卡片。</li>
+<li>復原 / 重做。</li>
+<li>放大 / 縮小 - 重置縮放。</li>
+<li>切換半透明：用這個工具可以暫時查看遮住的區域。</li>
+<li>刪除：用這個工具可以刪除所選的形狀和文字區域。請注意，刪除形狀並不會自動刪除對應的卡片；之後需要使用「工具 &gt; 空白卡片」，與一般的克漏字空格相同。</li>
+<li>複製。</li>
+<li>群組：用這個工具可以將多個形狀組成一群，以便同時移動、調整大小或刪除。請注意，兩個以上的單一形狀組成群組後，只會建立一張卡片。</li>
+<li>取消群組：選取一個群組，然後按一下這個按鈕，即可讓每個形狀再次各自獨立。</li>
+<li>對齊：可以用這個工具依需要對齊形狀 / 文字區域。</li>
+</ul>
+<p>複習影像遮擋卡片時，影像正下方會出現「切換遮罩」按鈕。使用「全部遮住，猜測一個」模式時，這個按鈕會暫時清除筆記的所有形狀。</p>
+<h2 id="inputting-non-latin-characters-and-accents">輸入非拉丁字元和重音符號<a class="anchor" href="#inputting-non-latin-characters-and-accents" aria-hidden="true">#</a></h2>
+<p>所有現代的電腦都內建支援輸入重音符號和非拉丁字元，而且有多種輸入方法。建議的方法是使用所學語言的鍵盤配置。</p>
+<p>日語、中文、泰語等使用獨立文字系統的語言，都有各自專用的鍵盤配置。</p>
+<p>使用重音符號的歐洲語言可能有自己的鍵盤配置，但通常也可以用通用的「國際鍵盤」配置輸入。這類配置的用法是先輸入重音符號，再輸入要加上重音的字母，例如先輸入撇號（<kbd>´</kbd>），再輸入字母 a（<kbd>a</kbd>），就會得到 á。</p>
+<h3 id="adding-international-keyboard-layouts">新增國際鍵盤配置<a class="anchor" href="#adding-international-keyboard-layouts" aria-hidden="true">#</a></h3>
+<p>國際鍵盤的使用方式，會因你使用的作業系統和桌面環境而不同。請先參閱以下連結。</p>
+<p>Windows：</p>
+<ul>
+<li><a href="https://thegeekpage.com/how-to-add-us-international-keyboard-in-windows-10/" rel="noopener">https://thegeekpage.com/how-to-add-us-international-keyboard-in-windows-10/</a></li>
+</ul>
+<p>Mac：</p>
+<ul>
+<li><a href="http://www.macworld.com/article/1147039/os-x/accentinput.html" rel="noopener">http://www.macworld.com/article/1147039/os-x/accentinput.html</a>（英文）</li>
+</ul>
+<p>Linux：</p>
+<ul>
+<li>Gnome：<a href="https://help.gnome.org/gnome-help/tips-specialchars.html" rel="noopener">https://help.gnome.org/gnome-help/tips-specialchars.html</a></li>
+<li>KDE Plasma：<a href="https://userbase.kde.org/Tutorials/ComposeKey" rel="noopener">https://userbase.kde.org/Tutorials/ComposeKey</a>（英文）</li>
+</ul>
+<h3 id="adding-keyboard-layouts-for-specific-languages">新增特定語言的鍵盤配置<a class="anchor" href="#adding-keyboard-layouts-for-specific-languages" aria-hidden="true">#</a></h3>
+<p>特定語言的鍵盤也是以類似的方式新增，但這裡無法一一介紹。如需更多資訊，請試著在網路上搜尋「Mac 輸入日文」、「Windows 10 輸入中文」等關鍵字。</p>
+<p>Linux 使用者最好查看所用發行版的 Wiki 頁面，例如 <a href="https://wiki.archlinux.org/title/Input_method" rel="noopener">Arch Linux</a> 和 <a href="https://wiki.debian.org/Keyboard#Modern_strategy" rel="noopener">Debian Linux</a>。舉例來說，在 Debian 上執行 <code>apt install ibus-anthy</code>，就可以輸入平假名。</p>
+<h3 id="right-to-left-languages">由右至左書寫的語言<a class="anchor" href="#right-to-left-languages" aria-hidden="true">#</a></h3>
+<p>如果你在學習由右至左書寫的語言，還有很多其他事項需要考慮。詳情請參閱<a href="http://dotancohen.com/howto/rtl_right_to_left.html" rel="noopener">這個頁面</a>。</p>
+<h3 id="limitations">限制<a class="anchor" href="#limitations" aria-hidden="true">#</a></h3>
+<p>Anki 所使用的工具套件無法順利處理少數幾種輸入方式，例如在 macOS 上按住按鍵來選取帶重音的字元，以及在 Windows 上按住 <kbd>Alt</kbd> 鍵並輸入數字代碼來輸入字元。</p>
+<h2 id="unicode-normalization">Unicode 正規化<a class="anchor" href="#unicode-normalization" aria-hidden="true">#</a></h2>
+<p>像 <code>á</code> 這樣的文字，在電腦上可以用多種方式表示，例如使用代表該符號的專用代碼，或使用標準的 <code>a</code> 再加上另一個代表上方重音的代碼。混用不同來源的輸入內容，或使用不同的電腦時，這就會造成問題：如果你的電腦以某種形式處理鍵盤輸入，但內容是以另一種形式儲存的，那麼即使最後顯示的結果看起來一模一樣，搜尋時也不會相符。</p>
+<p>為了確保內容能在搜尋中輕易找到，Anki 會將文字正規化為標準形式。大多數使用者都不會察覺這個過程，但如果你在學習古老的日文字元這類特定內容，正規化可能會將這些字元轉換為較現代的對應字元。</p>
+<p>如果想保留字元的異體，可以在<a href="misc.html">除錯控制台</a>中執行以下指令，關閉正規化：</p>
+<pre><code class="language-python">mw.col.conf[&quot;normalize_note_text&quot;] = False</code></pre>
+<p>之後新增的內容都會保持原樣。代價是，如果你在不同的作業系統之間切換，或貼上來自不同來源的內容，可能會很難搜尋到這些內容。</p>
+
+</article>
+<div class="pager"><a class="prev" href="studying.html">← 學習</a><a class="next" href="templates/intro.html">卡片模板 →</a></div>
+</main>
+<nav class="toc" aria-label="本頁內容"><div class="toc-title">本頁內容</div><ul><li class="d2"><a href="#adding-cards-and-notes">新增卡片和筆記</a></li><li class="d3"><a href="#duplicate-check">重複檢查</a></li><li class="d3"><a href="#effective-learning">有效學習</a></li><li class="d2"><a href="#adding-a-note-type">新增筆記類型</a></li><li class="d2"><a href="#customizing-fields">自訂欄位</a></li><li class="d2"><a href="#changing-deck--note-type">更改牌組 / 筆記類型</a></li><li class="d2"><a href="#organizing-content">整理內容</a></li><li class="d3"><a href="#using-decks-appropriately">適當使用牌組</a></li><li class="d3"><a href="#using-tags">使用標籤</a></li><li class="d3"><a href="#using-flags">使用旗標</a></li><li class="d3"><a href="#the-marked-tag">「marked」標籤</a></li><li class="d3"><a href="#using-fields">使用欄位</a></li><li class="d3"><a href="#custom-study-and-filtered-decks">自訂學習和篩選牌組</a></li><li class="d2"><a href="#editing-features">編輯功能</a></li><li class="d2"><a href="#cloze-deletion">克漏字空格</a></li><li class="d2"><a href="#image-occlusion">影像遮擋</a></li><li class="d3"><a href="#adding-an-image">加入影像</a></li><li class="d3"><a href="#adding-io-cards">新增影像遮擋卡片</a></li><li class="d2"><a href="#editing-io-notes">編輯影像遮擋筆記</a></li><li class="d2"><a href="#inputting-non-latin-characters-and-accents">輸入非拉丁字元和重音符號</a></li><li class="d3"><a href="#adding-international-keyboard-layouts">新增國際鍵盤配置</a></li><li class="d3"><a href="#adding-keyboard-layouts-for-specific-languages">新增特定語言的鍵盤配置</a></li><li class="d3"><a href="#right-to-left-languages">由右至左書寫的語言</a></li><li class="d3"><a href="#limitations">限制</a></li><li class="d2"><a href="#unicode-normalization">Unicode 正規化</a></li></ul></nav>
+</div>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anki 使用哪種間隔重複演算法？ · 非官方 AI 翻譯版 Anki 說明文件</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/faqs/what-spaced-repetition-algorithm.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/faqs/what-spaced-repetition-algorithm">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/faqs/what-spaced-repetition-algorithm.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/faqs/what-spaced-repetition-algorithm.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/faqs/what-spaced-repetition-algorithm.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/faqs/what-spaced-repetition-algorithm.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/faqs/what-spaced-repetition-algorithm.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/faqs/what-spaced-repetition-algorithm.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/faqs/what-spaced-repetition-algorithm.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/faqs/what-spaced-repetition-algorithm.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/faqs/what-spaced-repetition-algorithm.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/faqs/what-spaced-repetition-algorithm.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/faqs/what-spaced-repetition-algorithm.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/faqs/what-spaced-repetition-algorithm.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/faqs/what-spaced-repetition-algorithm">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="zh-Hant" data-root="../../" data-noresults="沒有結果" data-unmark="搜尋的字詞。點選其中一個或按 Esc 鍵可清除醒目提示">
+<header class="top">
+<button class="menu" aria-label="選單" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="選單">☰</a></noscript>
+<a class="brand" href="../index.html">非官方 AI 翻譯版 Anki 說明文件</a>
+<div class="search"><input type="search" placeholder="搜尋" aria-label="搜尋" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="語言" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../faqs/what-spaced-repetition-algorithm.html" data-lang="en" data-same>English</option><option value="../../ja/faqs/what-spaced-repetition-algorithm.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/faqs/what-spaced-repetition-algorithm.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/faqs/what-spaced-repetition-algorithm.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/faqs/what-spaced-repetition-algorithm.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/faqs/what-spaced-repetition-algorithm.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/faqs/what-spaced-repetition-algorithm.html" data-lang="de" data-same>Deutsch</option><option value="../../es/faqs/what-spaced-repetition-algorithm.html" data-lang="es" data-same>Español</option><option value="../../fr/faqs/what-spaced-repetition-algorithm.html" data-lang="fr" data-same>Français</option><option value="../../uk/faqs/what-spaced-repetition-algorithm.html" data-lang="uk" data-same>Українська</option><option value="../../it/faqs/what-spaced-repetition-algorithm.html" data-lang="it" data-same>Italiano</option><option value="../../pl/faqs/what-spaced-repetition-algorithm.html" data-lang="pl" data-same>Polski</option><option value="what-spaced-repetition-algorithm.html" data-lang="zh-Hant" data-same selected>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="語言">繁體中文</summary><ul><li><a href="../../faqs/what-spaced-repetition-algorithm.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/faqs/what-spaced-repetition-algorithm.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/faqs/what-spaced-repetition-algorithm.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/faqs/what-spaced-repetition-algorithm.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/faqs/what-spaced-repetition-algorithm.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/faqs/what-spaced-repetition-algorithm.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/faqs/what-spaced-repetition-algorithm.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/faqs/what-spaced-repetition-algorithm.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/faqs/what-spaced-repetition-algorithm.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/faqs/what-spaced-repetition-algorithm.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/faqs/what-spaced-repetition-algorithm.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/faqs/what-spaced-repetition-algorithm.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="what-spaced-repetition-algorithm.html" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Anki 官方文件（英文）</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="選單"><details class="tab"><summary class="tab-title">電腦版使用手冊</summary><ul><li><a href="../manual/intro.html">簡介</a></li><li><a href="../manual/getting-started.html">入門指南</a></li><li><a href="../manual/background.html">背景知識</a></li><li class="group"><details><summary>各平台說明</summary><ul><li><a href="../manual/platform/intro.html">各平台說明</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../manual/platform/windows/intro.html">Windows</a></li><li><a href="../manual/platform/windows/installing.html">安裝與升級</a></li><li><a href="../manual/platform/windows/installation-issues.html">安裝問題</a></li><li><a href="../manual/platform/windows/startup-issues.html">啟動問題</a></li><li><a href="../manual/platform/windows/display-issues.html">顯示問題</a></li><li><a href="../manual/platform/windows/copy-and-paste.html">複製與貼上問題</a></li><li><a href="../manual/platform/windows/text-size.html">文字大小</a></li><li><a href="../manual/platform/windows/permission-problems.html">權限問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="../manual/platform/mac/intro.html">macOS</a></li><li><a href="../manual/platform/mac/installing.html">安裝與升級</a></li><li><a href="../manual/platform/mac/display-issues.html">顯示問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../manual/platform/linux/intro.html">Linux</a></li><li><a href="../manual/platform/linux/installing.html">安裝與升級</a></li><li><a href="../manual/platform/linux/missing-libraries.html">缺少程式庫</a></li><li><a href="../manual/platform/linux/display-issues.html">顯示問題</a></li><li><a href="../manual/platform/linux/blank-window.html">主視窗空白</a></li><li><a href="../manual/platform/linux/distro-packages.html">Linux 發行版套件</a></li><li><a href="../manual/platform/linux/gtk-theme.html">GTK 佈景主題不正確</a></li><li><a href="../manual/platform/linux/wayland.html">Wayland</a></li><li><a href="../manual/platform/linux/input-methods.html">輸入法</a></li></ul></details></li></ul></details></li><li><a href="../manual/getting-help.html">取得協助</a></li><li><a href="../manual/studying.html">學習</a></li><li><a href="../manual/editing.html">新增/編輯</a></li><li class="group"><details><summary>卡片模板</summary><ul><li><a href="../manual/templates/intro.html">卡片模板</a></li><li><a href="../manual/templates/fields.html">欄位取代</a></li><li><a href="../manual/templates/generation.html">產生卡片</a></li><li><a href="../manual/templates/styling.html">樣式與 HTML</a></li><li><a href="../manual/templates/errors.html">檢查與錯誤</a></li></ul></details></li><li><a href="../manual/preferences.html">偏好設定</a></li><li><a href="../manual/deck-options.html">牌組選項</a></li><li><a href="../manual/syncing.html">與 AnkiWeb 同步</a></li><li><a href="../manual/profiles.html">設定檔</a></li><li><a href="../manual/browsing.html">瀏覽</a></li><li><a href="../manual/filtered-decks.html">篩選牌組</a></li><li><a href="../manual/searching.html">搜尋</a></li><li class="group"><details><summary>匯入</summary><ul><li><a href="../manual/importing/intro.html">匯入</a></li><li><a href="../manual/importing/text-files.html">文字檔</a></li><li><a href="../manual/importing/packaged-decks.html">封裝牌組</a></li></ul></details></li><li><a href="../manual/exporting.html">匯出</a></li><li><a href="../manual/backups.html">備份</a></li><li><a href="../manual/files.html">管理檔案</a></li><li><a href="../manual/stats.html">統計資料</a></li><li><a href="../manual/media.html">媒體</a></li><li><a href="../manual/math.html">數學與符號</a></li><li><a href="../manual/leeches.html">低效卡</a></li><li><a href="../manual/addons.html">附加元件</a></li><li><a href="../manual/troubleshooting.html">疑難排解</a></li><li><a href="../manual/sync-server.html">同步伺服器</a></li><li><a href="../manual/misc.html">其他</a></li><li><a href="../manual/contrib.html">參與貢獻</a></li><li><a href="../manual/resources.html">資源</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">簡介</a></li><li><a href="../ankimobile/support.html">技術支援</a></li><li><a href="../ankimobile/interface-language.html">使用者介面語言</a></li><li><a href="../ankimobile/syncing.html">雲端同步</a></li><li><a href="../ankimobile/shared-decks.html">共享牌組</a></li><li><a href="../ankimobile/deck-list.html">牌組清單</a></li><li><a href="../ankimobile/study-screen.html">學習畫面</a></li><li><a href="../ankimobile/study-tools.html">學習工具</a></li><li><a href="../ankimobile/editing.html">新增與編輯</a></li><li><a href="../ankimobile/preferences.html">偏好設定</a></li><li><a href="../ankimobile/collection-transfer.html">集合傳輸</a></li><li><a href="../ankimobile/tts.html">文字轉語音</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">自訂字型</a></li><li><a href="../ankimobile/night-mode.html">夜間模式樣式</a></li><li><a href="../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../ankimobile/reinstalling.html">在多部裝置上安裝 AnkiMobile</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile Beta 測試</a></li><li><a href="../ankimobile/more.html">更多功能</a></li></ul></details><details class="tab" open><summary class="tab-title">常見問題</summary><ul><li><a href="intro.html">簡介</a></li><li><a href="restoring-an-automatic-backup-recovering-from-data-loss.html">回復自動備份（救回遺失的資料）</a></li><li class="group"><details><summary>卡片與筆記</summary><ul><li><a href="linking-cards-together.html">可以把卡片連結在一起嗎？</a></li><li><a href="can-i-reveal-parts-of-a-card-one-at-a-time.html">可以逐一顯示卡片的各個部分嗎？</a></li><li><a href="card-template-has-a-problem.html">卡片模板有問題</a></li><li><a href="cards-are-reversed-appearing-twice.html">卡片正反顛倒／出現兩次</a></li><li><a href="characters-are-cut-off.html">字元顯示不完整</a></li><li><a href="customizing-mathjax.html">自訂 MathJax</a></li><li><a href="errors-when-recording.html">錄音時發生錯誤</a></li><li><a href="extra-characters-appearing-on-cards.html">卡片上出現多餘的字元</a></li><li><a href="multiple-choice-questions.html">選擇題</a></li><li><a href="no-cloze-found-on-card.html">卡片上找不到克漏字</a></li><li><a href="printing-cards-in-your-collection.html">列印集合中的卡片</a></li><li><a href="removing-duplicate-note-types.html">移除重複的筆記類型</a></li><li><a href="some-updates-were-ignored-because-the-note-type-has-changed.html">「由於首次匯入筆記後修改過筆記類型，且未啟用『合併筆記類型』，因此筆記未被更新」</a></li><li><a href="sounds-or-images-have-gone-missing.html">音訊/影像媒體檔不見了！</a></li><li><a href="splitting-a-field-into-multiple-fields.html">將一個欄位拆分成多個欄位</a></li><li><a href="text-to-speech-support.html">文字轉語音支援</a></li><li><a href="sticky-fields.html">新增卡片時，有些欄位沒有清空！</a></li></ul></details></li><li class="group"><details><summary>牌組</summary><ul><li><a href="a-deck-i-want-has-disappeared-from-ankiweb.html">我想要的牌組從 AnkiWeb 上消失了</a></li><li><a href="a-shared-deck-is-not-showing-images-or-playing-audio.html">共享牌組沒有顯示影像或播放音訊</a></li><li><a href="cards-are-being-placed-in-the-default-deck.html">卡片被放進「預設」牌組</a></li><li><a href="hiding-decks.html">隱藏牌組</a></li><li><a href="how-can-i-work-with-someone-else-to-create-a-deck.html">如何與他人合作製作牌組？</a></li><li><a href="how-do-i-move-cards-between-decks.html">如何在牌組之間移動卡片？</a></li><li><a href="merging-or-combining-two-decks.html">合併/整合兩個牌組</a></li><li><a href="shared-decks-with-broken-javascript.html">Javascript 無法正常運作的共享牌組</a></li><li><a href="timestamps-in-the-future.html">匯入/匯出因未來的時間戳記而失敗</a></li></ul></details></li><li class="group"><details open><summary>排程</summary><ul><li><a href="anki-is-not-showing-me-all-my-cards.html">Anki 沒有顯示我所有的卡片！</a></li><li><a href="study-in-a-particular-order.html">可以依照特定順序學習卡片嗎？</a></li><li><a href="due-times-after-a-break.html">中斷學習後的到期時間</a></li><li><a href="extra-copies-of-a-card-are-coming-up.html">同一張卡片出現了多餘的副本</a></li><li><a href="hard-good-interval-longer-than-good-easy.html">「困難」/「良好」的間隔比「良好」/「簡單」更長</a></li><li><a href="i-am-going-on-vacation-can-i-pause-the-scheduler.html">我要去度假了，可以暫停排程器嗎？</a></li><li><a href="learning-steps-skipped-or-repeated.html">學習階段被略過或重複</a></li><li><a href="resetting-progress-in-a-deck.html">重置牌組的學習進度</a></li><li><a href="settings-for-using-anki-to-prepare-for-a-large-exam.html">使用 Anki 準備大型考試的設定</a></li><li><a href="the-anki-2.1-scheduler.html">Anki 2.1 排程器</a></li><li><a href="the-2021-scheduler.html">Anki V3 排程器</a></li><li><a href="timezone-handling-changes.html">時區處理方式的變更</a></li><li><a href="what-spaced-repetition-algorithm.html" aria-current="page" class="current">Anki 使用哪種間隔重複演算法？</a></li><li><a href="frequently-asked-questions-about-fsrs.html">FSRS 常見問題</a></li></ul></details></li><li class="group"><details><summary>同步與 AnkiWeb</summary><ul><li><a href="ankiweb-account-removal.html">AnkiWeb 帳號刪除</a></li><li><a href="are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb 對檔案大小有上限嗎？</a></li><li><a href="can-i-sync-only-some-of-my-decks.html">可以只同步部分牌組嗎？</a></li><li><a href="email-verification.html">電子郵件驗證</a></li><li><a href="emails-not-being-received.html">收不到電子郵件</a></li><li><a href="error-establishing-a-secure-connection-when-syncing.html">同步時出現「發生網路錯誤。」</a></li><li><a href="media-files-may-take-time-to-sync.html">媒體檔可能需要一段時間才能同步完成</a></li><li><a href="outlook-silently-discards-email.html">Outlook.com 會悄悄丟棄電子郵件</a></li><li><a href="synchronizing-multiple-profiles.html">同步多個設定檔</a></li><li><a href="syncing-failed-connection-timed-out-errors-when-syncing.html">同步時出現「連線逾時。」錯誤</a></li><li><a href="sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">音訊/影像無法在 AnkiWeb 或行動版應用程式上顯示</a></li></ul></details></li><li class="group"><details><summary>Anki 電腦版</summary><ul><li><a href="shortcut-not-working.html">快速鍵沒有作用</a></li><li><a href="anki-must-be-able-to-connect-to-a-local-port.html">Anki 必須能連線到本機連接埠</a></li><li><a href="anki-says-my-clock-is-wrong.html">Anki 顯示我的時鐘有誤</a></li><li><a href="changing-the-font.html">更改字型</a></li><li><a href="changing-the-interface-language.html">更改介面語言</a></li><li><a href="my-antivirus-program-says-anki-is-infected.html">防毒軟體說 Anki 感染了病毒！</a></li><li><a href="running-from-python.html">從 Python 執行 Anki</a></li><li><a href="screenshots-large-and-blurry-on-retina-displays.html">Retina 顯示器上的螢幕截圖又大又模糊</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="requesting-a-refund-for-ankimobile.html">申請 AnkiMobile 退款</a></li><li><a href="retrieving-ankimobile-crash-logs.html">取得 AnkiMobile 的當機記錄</a></li></ul></details></li><li class="group"><details><summary>其他應用程式</summary><ul><li><a href="ankidroid-has-a-separate-support-site.html">AnkiDroid 有獨立的支援網站</a></li><li><a href="anki-knockoffs.html">Anki 仿冒應用程式</a></li><li><a href="ankiuniversal-is-not-supported-here.html">這裡不提供 AnkiUniversal 的支援</a></li><li><a href="we-do-not-make-robots.html">我們不製造機器人</a></li></ul></details></li><li class="group"><details><summary>其他問題</summary><ul><li><a href="anki-2.0-support-has-ended.html">Anki 2.0 已停止支援</a></li><li><a href="anki-2.0-add-ons.html">Anki 2.0 附加元件</a></li><li><a href="can-i-use-anki-in-a-company-or-school.html">可以在公司或學校中使用 Anki 嗎？</a></li><li><a href="how-can-i-donate.html">如何捐款？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">關於本站翻譯</a></div></nav>
+<main>
+<article>
+<h1>Anki 使用哪種間隔重複演算法？</h1>
+
+<div class="callout callout-info" role="note"><p>本頁是非官方的 AI 翻譯，由 Claude 根據 Anki 說明文件的<a href="https://docs.ankiweb.net/faqs/what-spaced-repetition-algorithm" rel="noopener">英文原始頁面</a>（英文版本 db1458ced9）製作而成，與 Ankitects 沒有隸屬關係。授權條款：<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../about.html">關於本站翻譯及錯誤回報</a>。</p>
+</div>
+<h2 id="sm-2">SM-2<a class="anchor" href="#sm-2" aria-hidden="true">#</a></h2>
+<p>從 23.10 版起，Anki 提供兩種演算法。第一種以 <a href="http://www.supermemo.com/english/ol/sm2.htm" rel="noopener">SuperMemo 2 演算法</a>（英文）為基礎，第二種則名為 <a href="https://github.com/open-spaced-repetition" rel="noopener">FSRS</a>（英文）。</p>
+<p>Anki 的演算法在某些方面與 SM-2 不同，其中值得注意的有：</p>
+<ul>
+<li>SM-2 規定的初始間隔是 1 天，接著是 6 天。在 Anki 中，初始學習階段的長度完全由你掌控。Anki 的設計考慮到，一張新卡片可能要看好幾次才記得住；而這些最初的「失敗」，並不代表你就該受到懲罰，在接下來幾天內一再看到答錯的卡片。學習階段的表現，並不能反映記憶保持階段的表現。</li>
+<li>Anki 為複習卡提供 4 個回答選項，而不是 6 個。<em>答錯</em>的選項只有一個，而不是 3 個。原因是答錯只占全部複習的一小部分，因此只要在答對時選擇不同的選項，就足以調整卡片的輕鬆度。</li>
+<li>如果比排定時間更晚回答卡片，計算下一個間隔時會將這一點納入考量，因此回答得晚、但仍然記得的卡片，間隔會額外拉長。</li>
+<li>與 SM-2 一樣，Anki 的答錯按鈕預設會重置卡片的間隔。不過，使用者可以選擇只縮短卡片的間隔，而不是完全重置。此外，也可以選擇讓答錯的熟練卡片改到其他日子再複習，而不是在當天複習。</li>
+<li><em>輕鬆想起來</em>不只會提高輕鬆度，還會在計算目前間隔時再多加一些。因此，回答<em>輕鬆想起來</em>比標準 SM-2 演算法稍微激進一點。</li>
+<li>卡片還在學習中時，連續答錯並不會讓卡片的輕鬆度進一步降低。標準 SM-2 演算法常被抱怨的一點是，反覆答錯一張卡片，會讓卡片陷入「低間隔地獄」。在 Anki 中，最初的學習過程不會影響卡片的輕鬆度。</li>
+</ul>
+<h2 id="fsrs">FSRS<a class="anchor" href="#fsrs" aria-hidden="true">#</a></h2>
+<p>FSRS 的目標是了解你的記憶模式，並以比 SM-2 更有效率的方式排定複習。</p>
+<p>FSRS 以「記憶三要素模型」（Three Component Model of Memory）為基礎。這個模型認為，三個變數就足以描述人腦中單一記憶的狀態。這三個變數是：</p>
+<ul>
+<li>留存機率（R）：在特定時刻，一個人能成功回想起某項資訊的機率。留存機率取決於距離上次複習經過的時間，以及記憶的穩固期（S）。</li>
+<li>穩固期（S）：R 從 100% 降到 90% 所需的時間，以天為單位。例如，S = 365 表示要經過整整一年，回想起某張卡片的機率才會降到 90%。</li>
+<li>難度（D）：某項資訊本身的複雜程度。難度代表複習後要提高記憶穩固期有多困難。</li>
+</ul>
+<p>在 FSRS 中，這三個值合稱為「記憶狀態」。R 的值每天都會改變，而 D 和 S 只有在卡片複習後才會改變。每張卡片都有各自的 DSR 值，換句話說，每張卡片都有各自的記憶狀態。為了準確估計 DSR 值，FSRS 會分析使用者的複習歷程，並透過機器學習找出最符合複習歷程的參數。</p>
+<p>請注意，使用者不應手動微調參數。如果想調整排程，只需要選擇適當的期望留存比率即可。使用 FSRS 時，使用者可以把特定的留存比率設為目標，在記住多少內容和需要做多少複習之間取得平衡。留存比率越高，每天的複習量就越多。</p>
+<p>除了讓使用者能輕鬆控制留存比率之外，與 Anki 的預設演算法相比，FSRS 還有其他一些優點。使用 FSRS 時，要達到相同的留存比率，需要做的複習比預設演算法少。對於延遲複習的卡片，例如使用者暫停使用 Anki 幾週或幾個月的情況，FSRS 的排程也好得多。</p>
+<p>排程程式碼位於 <code>rslib/src/scheduler/states</code>。以下是摘要（以<em>斜體</em>標示的選項，請參閱使用手冊的<a href="../manual/deck-options.html">牌組選項</a>一節）：</p>
+<h2 id="learningrelearning-cards">學習中/重新學習中的卡片<a class="anchor" href="#learningrelearning-cards" aria-hidden="true">#</a></h2>
+<p>如果按下……</p>
+<ul>
+<li>重來<br>
+將卡片移回<a href="../manual/deck-options.html#learning-steps">學習階段/重新學習階段</a>中設定的第一個階段。</li>
+<li>困難<br>
+在第一個階段時，延遲為「重來」和「良好」的平均值；第一個階段之後，則會重複目前的階段。</li>
+<li>良好<br>
+將卡片移到<a href="../manual/deck-options.html#learning-steps">下一個階段</a>。如果卡片已在最後一個階段，就會轉為複習卡（也就是「畢業」）。</li>
+<li>簡單：立即將卡片轉為複習卡。</li>
+</ul>
+<p>新卡片沒有輕鬆度，因此無論按下多少次「重來」或「困難」，都不會影響卡片日後的輕鬆度。重新學習中的卡片也是如此：按下「重來」或「困難」，不會對卡片的輕鬆度產生任何影響。</p>
+<h2 id="review-cards">複習卡<a class="anchor" href="#review-cards" aria-hidden="true">#</a></h2>
+<p>在 SM-2 中，卡片一畢業就會有輕鬆度。預設為 2.5，但你可以透過<a href="../manual/deck-options.html#starting-ease">牌組選項</a>設定其他值。</p>
+<p>如果按下……</p>
+<ul>
+<li>重來<br>
+卡片會進入重新學習模式，輕鬆度降低 20 個百分點（也就是以百分點表示的<em>輕鬆度</em>值減 20），目前間隔則會乘以<em>新間隔</em>的值（卡片結束重新學習模式時，會使用這個間隔）。</li>
+<li>困難<br>
+卡片的輕鬆度降低 15 個百分點，目前間隔則會乘以 <em>「困難」間隔</em>的值（預設為 1.2）</li>
+<li>良好<br>
+目前間隔會乘以目前的輕鬆度。輕鬆度不變。</li>
+<li>簡單<br>
+目前間隔會乘以目前的輕鬆度，再乘以 <em>「簡單」倍率</em>，輕鬆度則提高 15 個百分點。</li>
+</ul>
+<p>對於「困難」、「良好」和「簡單」，下一個間隔還會再乘以<em>間隔調節器</em>。如果卡片複習得晚，目前間隔還會再加上額外的天數，詳見<a href="due-times-after-a-break.html">先前的常見問題</a>。</p>
+<p>在 FSRS 中，卡片只要至少複習過一次，就會獲得 DSR 值。</p>
+<p>如果按下……</p>
+<ul>
+<li>重來<br>
+卡片會進入重新學習模式，穩固期大幅縮短，難度大幅提高。</li>
+<li>困難<br>
+卡片的穩固期會增長或維持不變，難度則會適度提高。</li>
+<li>良好<br>
+卡片的穩固期會增長，難度則可能非常輕微地提高或降低。</li>
+<li>簡單<br>
+卡片的穩固期會大幅增長，難度則會適度降低。</li>
+</ul>
+<h2 id="limitations">限制<a class="anchor" href="#limitations" aria-hidden="true">#</a></h2>
+<p>使用 SM-2 時，卡片可採用的排程值有一些限制。輕鬆度絕不會降到 130% 以下；SuperMemo 的研究顯示，輕鬆度低於 130% 時，卡片往往會過於頻繁地到期，不但沒有幫助，還會讓使用者厭煩。間隔絕不會增加到超過<em>最長間隔</em>的值。最後，所有新的間隔（「重來」除外）一定會比前一個間隔至少多一天。</p>
+<h2 id="why-doesnt-anki-use-supermemos-latest-algorithm">為什麼 Anki 不使用 SuperMemo 最新的演算法？<a class="anchor" href="#why-doesnt-anki-use-supermemos-latest-algorithm" aria-hidden="true">#</a></h2>
+<p>簡單來說，SuperMemo 最新的演算法是專有的，需要授權。由於 Anki 是開放原始碼的應用程式，只能使用像 FSRS 這樣免費公開的演算法。<a href="https://github.com/open-spaced-repetition/fsrs-vs-sm17" rel="noopener">初步測試</a>（英文）似乎顯示，FSRS 與 SM-17 大致不相上下。</p>
+
+</article>
+<div class="pager"><a class="prev" href="timezone-handling-changes.html">← 時區處理方式的變更</a><a class="next" href="frequently-asked-questions-about-fsrs.html">FSRS 常見問題 →</a></div>
+</main>
+<nav class="toc" aria-label="本頁內容"><div class="toc-title">本頁內容</div><ul><li class="d2"><a href="#sm-2">SM-2</a></li><li class="d2"><a href="#fsrs">FSRS</a></li><li class="d2"><a href="#learningrelearning-cards">學習中/重新學習中的卡片</a></li><li class="d2"><a href="#review-cards">複習卡</a></li><li class="d2"><a href="#limitations">限制</a></li><li class="d2"><a href="#why-doesnt-anki-use-supermemos-latest-algorithm">為什麼 Anki 不使用 SuperMemo 最新的演算法？</a></li></ul></nav>
+</div>
+</body>
+</html>

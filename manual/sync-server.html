@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Self-Hosted Sync Server · Unofficial AI-translated Anki Docs</title>
+<meta name="description" content="Sync Server">
+<link rel="canonical" href="https://docs.ankiweb.net/manual/sync-server">
+<link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="en" data-root="../" data-noresults="No results" data-unmark="Search words. Click one, or press Esc, to clear the highlighting">
+<header class="top">
+<button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menu">☰</a></noscript>
+<a class="brand" href="../index.html">Unofficial AI-translated Anki Docs</a>
+<div class="search"><input type="search" placeholder="Search" aria-label="Search" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Language" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="sync-server.html" data-lang="en" data-same selected>English</option><option value="../ja/manual/sync-server.html" data-lang="ja" data-same>日本語</option><option value="../pt-BR/manual/sync-server.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../ru/manual/sync-server.html" data-lang="ru" data-same>Русский</option><option value="../zh-Hans/manual/sync-server.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../id/manual/sync-server.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../de/manual/sync-server.html" data-lang="de" data-same>Deutsch</option><option value="../es/manual/sync-server.html" data-lang="es" data-same>Español</option><option value="../fr/manual/sync-server.html" data-lang="fr" data-same>Français</option><option value="../uk/manual/sync-server.html" data-lang="uk" data-same>Українська</option><option value="../it/manual/sync-server.html" data-lang="it" data-same>Italiano</option><option value="../pl/manual/sync-server.html" data-lang="pl" data-same>Polski</option><option value="../zh-Hant/manual/sync-server.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Language">English</summary><ul><li><a href="sync-server.html" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="../ja/manual/sync-server.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../pt-BR/manual/sync-server.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../ru/manual/sync-server.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../zh-Hans/manual/sync-server.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../id/manual/sync-server.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../de/manual/sync-server.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../es/manual/sync-server.html" hreflang="es" lang="es">Español</a></li><li><a href="../fr/manual/sync-server.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../uk/manual/sync-server.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../it/manual/sync-server.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../pl/manual/sync-server.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../zh-Hant/manual/sync-server.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Official Anki docs (English)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menu"><details class="tab" open><summary class="tab-title">Desktop Manual</summary><ul><li><a href="intro.html">Introduction</a></li><li><a href="getting-started.html">Getting Started</a></li><li><a href="background.html">Background</a></li><li class="group"><details><summary>Platform Notes</summary><ul><li><a href="platform/intro.html">Platform Notes</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Install &amp; Upgrade</a></li><li><a href="platform/windows/installation-issues.html">Installation Issues</a></li><li><a href="platform/windows/startup-issues.html">Startup Issues</a></li><li><a href="platform/windows/display-issues.html">Display Issues</a></li><li><a href="platform/windows/copy-and-paste.html">Copy and paste issues</a></li><li><a href="platform/windows/text-size.html">Text Size</a></li><li><a href="platform/windows/permission-problems.html">Permission Problems</a></li></ul></details></li><li class="group"><details><summary>MacOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Install &amp; Upgrade</a></li><li><a href="platform/mac/display-issues.html">Display Issues</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Install &amp; Upgrade</a></li><li><a href="platform/linux/missing-libraries.html">Missing Libraries</a></li><li><a href="platform/linux/display-issues.html">Display Issues</a></li><li><a href="platform/linux/blank-window.html">Blank Main Window</a></li><li><a href="platform/linux/distro-packages.html">Linux Distro Packages</a></li><li><a href="platform/linux/gtk-theme.html">Incorrect GTK Theme</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Input Methods</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Getting help</a></li><li><a href="studying.html">Studying</a></li><li><a href="editing.html">Adding/Editing</a></li><li class="group"><details><summary>Card Templates</summary><ul><li><a href="templates/intro.html">Card Templates</a></li><li><a href="templates/fields.html">Field Replacements</a></li><li><a href="templates/generation.html">Card Generation</a></li><li><a href="templates/styling.html">Styling &amp; HTML</a></li><li><a href="templates/errors.html">Checks and Errors</a></li></ul></details></li><li><a href="preferences.html">Preferences</a></li><li><a href="deck-options.html">Deck Options</a></li><li><a href="syncing.html">Syncing with AnkiWeb</a></li><li><a href="profiles.html">Profiles</a></li><li><a href="browsing.html">Browsing</a></li><li><a href="filtered-decks.html">Filtered Decks</a></li><li><a href="searching.html">Searching</a></li><li class="group"><details><summary>Importing</summary><ul><li><a href="importing/intro.html">Importing</a></li><li><a href="importing/text-files.html">Text Files</a></li><li><a href="importing/packaged-decks.html">Packaged Decks</a></li></ul></details></li><li><a href="exporting.html">Exporting</a></li><li><a href="backups.html">Backups</a></li><li><a href="files.html">Managing Files</a></li><li><a href="stats.html">Statistics</a></li><li><a href="media.html">Media</a></li><li><a href="math.html">Math &amp; Symbols</a></li><li><a href="leeches.html">Leeches</a></li><li><a href="addons.html">Add-ons</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li><li><a href="sync-server.html" aria-current="page" class="current">Sync Server</a></li><li><a href="misc.html">Miscellaneous</a></li><li><a href="contrib.html">Contributing</a></li><li><a href="resources.html">Resources</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Introduction</a></li><li><a href="../ankimobile/support.html">Support</a></li><li><a href="../ankimobile/interface-language.html">User Interface Language</a></li><li><a href="../ankimobile/syncing.html">Cloud Sync</a></li><li><a href="../ankimobile/shared-decks.html">Shared Decks</a></li><li><a href="../ankimobile/deck-list.html">The Deck List</a></li><li><a href="../ankimobile/study-screen.html">The Study Screen</a></li><li><a href="../ankimobile/study-tools.html">Study Tools</a></li><li><a href="../ankimobile/editing.html">Adding &amp; Editing</a></li><li><a href="../ankimobile/preferences.html">Preferences</a></li><li><a href="../ankimobile/collection-transfer.html">Collection Transfer</a></li><li><a href="../ankimobile/tts.html">Text to Speech</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Custom Fonts</a></li><li><a href="../ankimobile/night-mode.html">Night Mode Styling</a></li><li><a href="../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../ankimobile/reinstalling.html">Installing AnkiMobile on multiple devices</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile beta testing</a></li><li><a href="../ankimobile/more.html">More Features</a></li></ul></details><details class="tab"><summary class="tab-title">FAQs</summary><ul><li><a href="../faqs/intro.html">Introduction</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Restoring an Automatic Backup (Recovering from Data Loss)</a></li><li class="group"><details><summary>Cards and Notes</summary><ul><li><a href="../faqs/linking-cards-together.html">Can I link cards together?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Can I reveal parts of a card one at a time?</a></li><li><a href="../faqs/card-template-has-a-problem.html">Card template has a problem</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Cards are reversed / appearing twice</a></li><li><a href="../faqs/characters-are-cut-off.html">Characters are cut off</a></li><li><a href="../faqs/customizing-mathjax.html">Customizing MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Errors when recording</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Extra characters appearing on cards</a></li><li><a href="../faqs/multiple-choice-questions.html">Multiple choice questions</a></li><li><a href="../faqs/no-cloze-found-on-card.html">No cloze found on card</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Printing cards in your collection</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Removing duplicate note types</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">&quot;Some updates were ignored because note type has changed&quot;</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Sound/image media files have gone missing!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Splitting a field into multiple fields</a></li><li><a href="../faqs/text-to-speech-support.html">Text to speech support</a></li><li><a href="../faqs/sticky-fields.html">When adding a new card, some fields do not reset!</a></li></ul></details></li><li class="group"><details><summary>Decks</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">A deck I want has disappeared from AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">A shared deck is not showing images/playing audio</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Cards are being placed in the &quot;Default&quot; deck</a></li><li><a href="../faqs/hiding-decks.html">Hiding Decks</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">How can I work with someone else to create a deck?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">How do I move cards between decks?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Merging/combining two decks</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Shared decks with broken Javascript</a></li><li><a href="../faqs/timestamps-in-the-future.html">Importing/exporting fails due to timestamps in the future</a></li></ul></details></li><li class="group"><details><summary>Scheduling</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki's not showing me all my cards!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Can I study my cards in a particular order?</a></li><li><a href="../faqs/due-times-after-a-break.html">Due times after a break</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Extra copies of a card are coming up</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">Hard/good interval is longer than good/easy</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">I'm going on vacation. Can I pause the scheduler?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Learning steps are skipped or repeated</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Resetting progress in a deck</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Settings for using Anki to prepare for a large exam</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">The Anki 2.1 scheduler</a></li><li><a href="../faqs/the-2021-scheduler.html">The Anki v3 Scheduler</a></li><li><a href="../faqs/timezone-handling-changes.html">Timezone handling changes</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">What spaced repetition algorithm does Anki use?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Frequently asked questions about FSRS</a></li></ul></details></li><li class="group"><details><summary>Synchronising and Ankiweb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb account removal</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Are there limits on file sizes on AnkiWeb?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Can I sync only some of my decks?</a></li><li><a href="../faqs/email-verification.html">Email verification</a></li><li><a href="../faqs/emails-not-being-received.html">Emails not being received</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">&quot;Error establishing a secure connection.&quot; when syncing</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Media files may take time to sync</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com silently discards email</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Synchronizing multiple profiles</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">'Syncing failed: Connection timed out' errors when syncing</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Sounds/images are not appearing on AnkiWeb or the mobile clients</a></li></ul></details></li><li class="group"><details><summary>Anki Desktop</summary><ul><li><a href="../faqs/shortcut-not-working.html">A shortcut key is not working</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki must be able to connect to a local port</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki says my clock is wrong</a></li><li><a href="../faqs/changing-the-font.html">Changing the font</a></li><li><a href="../faqs/changing-the-interface-language.html">Changing the interface language</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">My antivirus program says Anki is infected!</a></li><li><a href="../faqs/running-from-python.html">Running from Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Screenshots large and blurry on retina displays</a></li></ul></details></li><li class="group"><details><summary>Anki Mobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Requesting a refund for AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Retrieving AnkiMobile crash logs</a></li></ul></details></li><li class="group"><details><summary>Other Apps</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid has a separate support site</a></li><li><a href="../faqs/anki-knockoffs.html">Anki knockoffs</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal is not supported here</a></li><li><a href="../faqs/we-do-not-make-robots.html">We do not make robots</a></li></ul></details></li><li class="group"><details><summary>Misc</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 support has ended</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 add-ons</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Can I use Anki in a company or school?</a></li><li><a href="../faqs/how-can-i-donate.html">How can I donate?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">About these translations</a></div></nav>
+<main>
+<article>
+<h1>Self-Hosted Sync Server</h1>
+<p class="lead">Sync Server</p>
+<div class="callout callout-note" role="note"><p>This is a copy of the official Anki documentation page, kept here so you can switch languages. The official page is <a href="https://docs.ankiweb.net/manual/sync-server" rel="noopener">https://docs.ankiweb.net/manual/sync-server</a>.</p>
+</div>
+<p>Advanced users who cannot or do not wish to use AnkiWeb can use a self-hosted
+sync server instead.</p>
+<p>Things to be aware of:</p>
+<ul>
+<li>This is an advanced feature, targeted at users who are comfortable with
+networking and the command line. If you use this, the expectation is you
+can resolve any setup/network/firewall issues you run into yourself, and
+use of this is entirely at your own risk.</li>
+<li>Newer clients may depend on changes to the sync protocol, so syncing may
+stop working if you update your Anki clients without also updating the server.</li>
+<li>Third-party sync servers also exist. No testing is done against them, and
+they tend to take time to catch up when the sync protocol changes, so they
+are not recommended.</li>
+<li>The messages inside Anki will use the term &quot;AnkiWeb&quot; even if a custom server
+has been configured, (e.g. &quot;Cannot connect to AnkiWeb&quot; when your server is down).</li>
+</ul>
+<h2 id="installingrunning">Installing/Running<a class="anchor" href="#installingrunning" aria-hidden="true">#</a></h2>
+<p>There are various ways you can install and run the server. You can use either:</p>
+<ul>
+<li>the sync server bundled with the desktop version of Anki</li>
+<li>a separate minimal sync server that doesn't include Anki's GUI dependencies. Python and Rust implementations are available.</li>
+</ul>
+<h3 id="from-a-packaged-build">From a Packaged Build<a class="anchor" href="#from-a-packaged-build" aria-hidden="true">#</a></h3>
+<p>This uses the sync server built into the desktop version of Anki as of version 2.1.57+.</p>
+<p>On Windows in a cmd.exe session:</p>
+<pre><code>set SYNC_USER1=user:pass
+&quot;\Program Files\anki\anki-console&quot; --syncserver</code></pre>
+<p>Or MacOS, in Terminal.app:</p>
+<pre><code>SYNC_USER1=user:pass /Applications/Anki.app/Contents/MacOS/anki --syncserver</code></pre>
+<p><div class="callout callout-note" role="note">Replace 'anki' with 'launcher' for versions 25.07 to 25.09.4.</div>
+</p>
+<p>Or Linux:</p>
+<pre><code>SYNC_USER1=user:pass anki --syncserver</code></pre>
+<h3 id="with-pip">With Pip<a class="anchor" href="#with-pip" aria-hidden="true">#</a></h3>
+<p>To avoid downloading desktop Anki's GUI dependencies, you can run a standalone Anki sync server using a Python package downloaded from PyPI instead.
+Make sure you have Python 3.9+ installed.</p>
+<pre><code>python3 -m venv ~/syncserver
+~/syncserver/bin/pip install anki
+SYNC_USER1=user:pass ~/syncserver/bin/python -m anki.syncserver</code></pre>
+<h3 id="with-cargo">With Cargo<a class="anchor" href="#with-cargo" aria-hidden="true">#</a></h3>
+<p>From Anki 2.1.66+, you can alternatively build a Rust implementation of the standalone sync server using the below command.
+Make sure you have Rustup installed.</p>
+<pre><code>cargo install --locked --git https://github.com/ankitects/anki.git --tag 25.02.5 anki-sync-server</code></pre>
+<p>Replace 25.02.5 with whatever the latest Anki version is.</p>
+<p>Protobuf (protoc) will need to be installed.</p>
+<p>After building, you can run it with:</p>
+<pre><code>SYNC_USER1=user:pass anki-sync-server</code></pre>
+<h3 id="from-a-source-checkout">From a source checkout<a class="anchor" href="#from-a-source-checkout" aria-hidden="true">#</a></h3>
+<p>If you've cloned the Anki repo from GitHub, you can install from there:</p>
+<pre><code>./ninja extract:protoc ftl_repo
+cargo install --path rslib/sync</code></pre>
+<h3 id="with-docker">With Docker<a class="anchor" href="#with-docker" aria-hidden="true">#</a></h3>
+<p>You can find a user-contributed Dockerfile and some instructions
+<a href="https://github.com/ankitects/anki/tree/main/docs/syncserver" rel="noopener">here</a>.</p>
+<h2 id="multiple-users">Multiple Users<a class="anchor" href="#multiple-users" aria-hidden="true">#</a></h2>
+<p><code>SYNC_USER1</code> declares the first user and password, and must be set.
+You can optionally declare <code>SYNC_USER2</code>, <code>SYNC_USER3</code> and so on, if you
+wish to set up multiple accounts.</p>
+<h2 id="hashed-passwords">Hashed Passwords<a class="anchor" href="#hashed-passwords" aria-hidden="true">#</a></h2>
+<p>Advanced users may wish to use hashed passwords instead of plain text
+passwords. If you wish to do this, you'll need to use a separate tool (such as
+<a href="https://git.sr.ht/~laalsaas/pbkdf2-password-hash" rel="noopener">this one</a>) to generate a
+password hash. You can then tell the server to expect hashed passwords by
+setting the env var PASSWORDS_HASHED to 1 (or any other value).</p>
+<p>When hashed passwords are used, SYNC_USER variables are expected to be in
+username:password_hash format, where password_hash is a hash of the password in
+the PHC Format.</p>
+<h2 id="storage-location">Storage Location<a class="anchor" href="#storage-location" aria-hidden="true">#</a></h2>
+<p>The server needs to store a copy of your collection and media in a folder.
+By default it is ~/.syncserver; you can change this by defining
+a <code>SYNC_BASE</code> environment variable.</p>
+<ul>
+<li>This must not be the same location as your normal Anki data folder, as the
+server and client must store separate copies.</li>
+<li>You must sync your data to the server, not manually copy files into the
+server folder.</li>
+</ul>
+<h2 id="public-access">Public Access<a class="anchor" href="#public-access" aria-hidden="true">#</a></h2>
+<p>The server listens on an unencrypted HTTP connection, so it's not a good
+idea to expose it directly to the internet. You'll want to either restrict
+usage to your local network, or place some form of encryption in front of
+the server, such as a VPN (Tailscale is apparently easy), or a HTTPS
+reverse proxy.</p>
+<p>You can define <code>SYNC_HOST</code> and <code>SYNC_PORT</code> to change the host and port
+that the server binds to.</p>
+<h2 id="client-setup">Client Setup<a class="anchor" href="#client-setup" aria-hidden="true">#</a></h2>
+<h3 id="server-url">Server URL<a class="anchor" href="#server-url" aria-hidden="true">#</a></h3>
+<p>You'll need to determine your computer's network IP address, and then
+point each of your Anki clients to the address, e.g something like
+<code>http://192.168.1.200:8080/</code>. The URL can be configured in the preferences.</p>
+<p>If you're using AnkiMobile and are unable to connect to a server on your local
+network, please go into the iOS settings, locate Anki near the bottom, and
+toggle &quot;Allow Anki to access local network&quot; off and then on again.</p>
+<p>Older desktop clients required you to define <code>SYNC_ENDPOINT</code> and
+<code>SYNC_ENDPOINT_MEDIA</code>. If using an older client, you'd put it as e.g.
+<code>http://192.168.1.200:8080/sync/</code> and <code>http://192.168.1.200:8080/msync/</code>
+respectively. AnkiDroid clients before 2.16 require separate configuration for
+the two endpoints.</p>
+<h3 id="credentials">Credentials<a class="anchor" href="#credentials" aria-hidden="true">#</a></h3>
+<p>To be able to synchronize, put your user credential (<code>SYNC_USER1</code> for example)
+in the <strong>AnkiWeb account</strong> section of the preferences.</p>
+<h2 id="reverse-proxies">Reverse Proxies<a class="anchor" href="#reverse-proxies" aria-hidden="true">#</a></h2>
+<p>If using a reverse proxy to provide HTTPS access (e.g. nginx), and binding to a subpath
+(e.g. <code>http://example.com/custom/</code> -&gt; <code>http://localhost:8080/</code>), you must make sure to
+include a trailing slash when configuring Anki. If you put <code>http://example.com/custom</code>
+instead, it will not work.</p>
+<p>If you are using a caddy, increase
+<a href="https://caddyserver.com/docs/caddyfile/directives/reverse_proxy#read_buffer" rel="noopener">the http read buffer size</a>
+to avoid connection problems when downloading media files.</p>
+<pre><code class="language-caddyfile">reverse_proxy http://127.0.0.1:8080 {
+	transport http {
+		read_buffer 512k
+	}
+}</code></pre>
+<p>On iOS, TLS 1.3 is not supported, so your reverse proxy will need to have TLS 1.2
+enabled, or you'll get an &quot;error code -9836&quot;.</p>
+<h2 id="large-requests">Large Requests<a class="anchor" href="#large-requests" aria-hidden="true">#</a></h2>
+<p>The standard AnkiWeb limit on uploads is applied by default. You can optionally
+set <code>MAX_SYNC_PAYLOAD_MEGS</code> to something greater than 100 if you wish to
+increase the limit. Bear in mind that if you're using a reverse proxy, you may
+need to adjust the limit there as well.</p>
+<h2 id="contributing-changes">Contributing Changes<a class="anchor" href="#contributing-changes" aria-hidden="true">#</a></h2>
+<p>Because this server is bundled with Anki, simplicity is a design goal - it is
+targeted at individual/family use, and PRs that add things like a REST API or
+external databases are unlikely to be accepted at this time. If in doubt, please
+reach out before starting work on a PR.</p>
+<p>If you're looking for an existing API solution, the AnkiConnect add-on may
+meet your needs.</p>
+
+</article>
+<div class="pager"><a class="prev" href="troubleshooting.html">← Troubleshooting</a><a class="next" href="misc.html">Miscellaneous →</a></div>
+</main>
+<nav class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="d2"><a href="#installingrunning">Installing/Running</a></li><li class="d3"><a href="#from-a-packaged-build">From a Packaged Build</a></li><li class="d3"><a href="#with-pip">With Pip</a></li><li class="d3"><a href="#with-cargo">With Cargo</a></li><li class="d3"><a href="#from-a-source-checkout">From a source checkout</a></li><li class="d3"><a href="#with-docker">With Docker</a></li><li class="d2"><a href="#multiple-users">Multiple Users</a></li><li class="d2"><a href="#hashed-passwords">Hashed Passwords</a></li><li class="d2"><a href="#storage-location">Storage Location</a></li><li class="d2"><a href="#public-access">Public Access</a></li><li class="d2"><a href="#client-setup">Client Setup</a></li><li class="d3"><a href="#server-url">Server URL</a></li><li class="d3"><a href="#credentials">Credentials</a></li><li class="d2"><a href="#reverse-proxies">Reverse Proxies</a></li><li class="d2"><a href="#large-requests">Large Requests</a></li><li class="d2"><a href="#contributing-changes">Contributing Changes</a></li></ul></nav>
+</div>
+</body>
+</html>

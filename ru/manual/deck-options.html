@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Параметры колоды · Неофициальная документация Anki в переводе ИИ</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/deck-options.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/deck-options">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/deck-options.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/deck-options.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/deck-options.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/deck-options.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/deck-options.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/deck-options.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/deck-options.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/deck-options.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/deck-options.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/deck-options.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/deck-options.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/deck-options.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/deck-options">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ru" data-stem="1" data-root="../../" data-noresults="Ничего не найдено" data-unmark="Искомые слова. Щёлкните по любому из них или нажмите Esc, чтобы убрать выделение">
+<header class="top">
+<button class="menu" aria-label="Меню" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Меню">☰</a></noscript>
+<a class="brand" href="../index.html">Неофициальная документация Anki в переводе ИИ</a>
+<div class="search"><input type="search" placeholder="Поиск" aria-label="Поиск" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Язык" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/deck-options.html" data-lang="en" data-same>English</option><option value="../../ja/manual/deck-options.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/deck-options.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="deck-options.html" data-lang="ru" data-same selected>Русский</option><option value="../../zh-Hans/manual/deck-options.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/deck-options.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/deck-options.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/deck-options.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/deck-options.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/deck-options.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/deck-options.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/deck-options.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/deck-options.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Язык">Русский</summary><ul><li><a href="../../manual/deck-options.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/deck-options.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/deck-options.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="deck-options.html" hreflang="ru" lang="ru" aria-current="true">Русский</a></li><li><a href="../../zh-Hans/manual/deck-options.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/deck-options.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/deck-options.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/deck-options.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/deck-options.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/deck-options.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/deck-options.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/deck-options.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/deck-options.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Официальная документация Anki (англ.)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Меню"><details class="tab" open><summary class="tab-title">Руководство по Anki для компьютера</summary><ul><li><a href="intro.html">Введение</a></li><li><a href="getting-started.html">Начало работы</a></li><li><a href="background.html">Теоретические основы</a></li><li class="group"><details><summary>Особенности платформ</summary><ul><li><a href="platform/intro.html">Особенности платформ</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Установка и обновление</a></li><li><a href="platform/windows/installation-issues.html">Проблемы при установке</a></li><li><a href="platform/windows/startup-issues.html">Проблемы при запуске</a></li><li><a href="platform/windows/display-issues.html">Проблемы с отображением</a></li><li><a href="platform/windows/copy-and-paste.html">Проблемы с копированием и вставкой</a></li><li><a href="platform/windows/text-size.html">Размер текста</a></li><li><a href="platform/windows/permission-problems.html">Проблемы с правами доступа</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Установка и обновление</a></li><li><a href="platform/mac/display-issues.html">Проблемы с отображением</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Установка и обновление</a></li><li><a href="platform/linux/missing-libraries.html">Отсутствующие библиотеки</a></li><li><a href="platform/linux/display-issues.html">Проблемы с отображением</a></li><li><a href="platform/linux/blank-window.html">Пустое главное окно</a></li><li><a href="platform/linux/distro-packages.html">Пакеты дистрибутивов Linux</a></li><li><a href="platform/linux/gtk-theme.html">Неправильная тема GTK</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Способы ввода</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Получение помощи</a></li><li><a href="studying.html">Изучение</a></li><li><a href="editing.html">Добавление и редактирование</a></li><li class="group"><details><summary>Шаблоны карточек</summary><ul><li><a href="templates/intro.html">Шаблоны карточек</a></li><li><a href="templates/fields.html">Замена полей</a></li><li><a href="templates/generation.html">Создание карточек</a></li><li><a href="templates/styling.html">Стили и HTML</a></li><li><a href="templates/errors.html">Проверки и ошибки</a></li></ul></details></li><li><a href="preferences.html">Настройки</a></li><li><a href="deck-options.html" aria-current="page" class="current">Параметры колоды</a></li><li><a href="syncing.html">Синхронизация с AnkiWeb</a></li><li><a href="profiles.html">Профили</a></li><li><a href="browsing.html">Просмотр</a></li><li><a href="filtered-decks.html">Фильтрованные колоды</a></li><li><a href="searching.html">Поиск</a></li><li class="group"><details><summary>Импорт</summary><ul><li><a href="importing/intro.html">Импорт</a></li><li><a href="importing/text-files.html">Текстовые файлы</a></li><li><a href="importing/packaged-decks.html">Упакованные колоды</a></li></ul></details></li><li><a href="exporting.html">Экспорт</a></li><li><a href="backups.html">Резервные копии</a></li><li><a href="files.html">Управление файлами</a></li><li><a href="stats.html">Статистика</a></li><li><a href="media.html">Медиафайлы</a></li><li><a href="math.html">Математика и символы</a></li><li><a href="leeches.html">Приставучие карточки</a></li><li><a href="addons.html">Дополнения</a></li><li><a href="troubleshooting.html">Устранение неполадок</a></li><li><a href="sync-server.html">Сервер синхронизации</a></li><li><a href="misc.html">Разное</a></li><li><a href="contrib.html">Участие в проекте</a></li><li><a href="resources.html">Ресурсы</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Введение</a></li><li><a href="../ankimobile/support.html">Поддержка</a></li><li><a href="../ankimobile/interface-language.html">Язык интерфейса</a></li><li><a href="../ankimobile/syncing.html">Облачная синхронизация</a></li><li><a href="../ankimobile/shared-decks.html">Общие колоды</a></li><li><a href="../ankimobile/deck-list.html">Список колод</a></li><li><a href="../ankimobile/study-screen.html">Экран изучения</a></li><li><a href="../ankimobile/study-tools.html">Инструменты для изучения</a></li><li><a href="../ankimobile/editing.html">Добавление и редактирование</a></li><li><a href="../ankimobile/preferences.html">Настройки</a></li><li><a href="../ankimobile/collection-transfer.html">Перенос коллекции</a></li><li><a href="../ankimobile/tts.html">Озвучивание текста</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Свои шрифты</a></li><li><a href="../ankimobile/night-mode.html">Стили для тёмного режима</a></li><li><a href="../ankimobile/url-schemes.html">URL-схемы</a></li><li><a href="../ankimobile/reinstalling.html">Установка AnkiMobile на несколько устройств</a></li><li><a href="../ankimobile/beta-testing.html">Бета-тестирование AnkiMobile</a></li><li><a href="../ankimobile/more.html">Другие возможности</a></li></ul></details><details class="tab"><summary class="tab-title">Частые вопросы</summary><ul><li><a href="../faqs/intro.html">Введение</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Восстановление из автоматической резервной копии (после потери данных)</a></li><li class="group"><details><summary>Карточки и записи</summary><ul><li><a href="../faqs/linking-cards-together.html">Можно ли связывать карточки между собой?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Можно ли открывать части карточки по одной?</a></li><li><a href="../faqs/card-template-has-a-problem.html">Проблема с шаблоном карточки</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Карточки показываются в обратном направлении или появляются дважды</a></li><li><a href="../faqs/characters-are-cut-off.html">Символы обрезаются</a></li><li><a href="../faqs/customizing-mathjax.html">Настройка MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Ошибки при записи звука</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">На карточках появляются лишние символы</a></li><li><a href="../faqs/multiple-choice-questions.html">Вопросы с выбором ответа</a></li><li><a href="../faqs/no-cloze-found-on-card.html">Задание с пропусками не найдено в карточке</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Печать карточек из коллекции</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Удаление дубликатов типов записей</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">«Запись не обновлена, так как тип записи был изменен с момента первого импорта этой записи, а „Объединить типы записей“ не был включен»</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Пропали медиафайлы: звуки или изображения!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Разделение поля на несколько полей</a></li><li><a href="../faqs/text-to-speech-support.html">Поддержка озвучивания текста</a></li><li><a href="../faqs/sticky-fields.html">При добавлении новой карточки некоторые поля не очищаются!</a></li></ul></details></li><li class="group"><details><summary>Колоды</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Нужная мне колода исчезла с AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">В общей колоде не показываются изображения или не воспроизводится звук</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Карточки попадают в колоду «По умолчанию»</a></li><li><a href="../faqs/hiding-decks.html">Скрытие колод</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Как создавать колоду вместе с кем-то ещё?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">Как перемещать карточки между колодами?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Слияние/объединение двух колод</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Общие колоды с неработающим Javascript</a></li><li><a href="../faqs/timestamps-in-the-future.html">Импорт или экспорт не удаётся из-за отметок времени в будущем</a></li></ul></details></li><li class="group"><details><summary>Расписание</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki показывает мне не все карточки!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Можно ли изучать карточки в определённом порядке?</a></li><li><a href="../faqs/due-times-after-a-break.html">Сроки повторения после перерыва</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Появляются лишние копии карточки</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">Интервал «Трудно»/«Хорошо» длиннее, чем «Хорошо»/«Легко»</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Я уезжаю в отпуск. Можно ли приостановить планировщик?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Шаги изучаемых пропускаются или повторяются</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Сброс прогресса в колоде</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Настройки Anki для подготовки к большому экзамену</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Планировщик Anki 2.1</a></li><li><a href="../faqs/the-2021-scheduler.html">Планировщик V3 в Anki</a></li><li><a href="../faqs/timezone-handling-changes.html">Изменения в обработке часовых поясов</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Какой алгоритм интервального повторения использует Anki?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Частые вопросы о FSRS</a></li></ul></details></li><li class="group"><details><summary>Синхронизация и AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">Удаление учётной записи AnkiWeb</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Есть ли на AnkiWeb ограничения на размер файлов?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Можно ли синхронизировать только некоторые колоды?</a></li><li><a href="../faqs/email-verification.html">Подтверждение адреса электронной почты</a></li><li><a href="../faqs/emails-not-being-received.html">Письма не приходят</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">«Произошла сетевая ошибка.» при синхронизации</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Синхронизация медиафайлов может занять время</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com молча удаляет письма</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Синхронизация нескольких профилей</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Ошибки «Время ожидания подключения истекло.» при синхронизации</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Звуки и изображения не отображаются на AnkiWeb или в мобильных приложениях</a></li></ul></details></li><li class="group"><details><summary>Anki для компьютера</summary><ul><li><a href="../faqs/shortcut-not-working.html">Не работает сочетание клавиш</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki нужен доступ к локальному порту</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki пишет, что часы установлены неправильно</a></li><li><a href="../faqs/changing-the-font.html">Изменение шрифта</a></li><li><a href="../faqs/changing-the-interface-language.html">Изменение языка интерфейса</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">Антивирус сообщает, что Anki заражена!</a></li><li><a href="../faqs/running-from-python.html">Запуск из Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Скриншоты на дисплеях Retina слишком большие и размытые</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Запрос возврата денег за AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Получение журналов сбоев AnkiMobile</a></li></ul></details></li><li class="group"><details><summary>Другие приложения</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">У AnkiDroid есть отдельный сайт поддержки</a></li><li><a href="../faqs/anki-knockoffs.html">Подделки под Anki</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal здесь не поддерживается</a></li><li><a href="../faqs/we-do-not-make-robots.html">Мы не делаем роботов</a></li></ul></details></li><li class="group"><details><summary>Разное</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Поддержка Anki 2.0 прекращена</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Дополнения для Anki 2.0</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Можно ли использовать Anki в компании или учебном заведении?</a></li><li><a href="../faqs/how-can-i-donate.html">Как сделать пожертвование?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">О переводах</a></div></nav>
+<main>
+<article>
+<h1>Параметры колоды</h1>
+
+<div class="callout callout-info" role="note"><p>Эта страница — неофициальный перевод <a href="https://docs.ankiweb.net/manual/deck-options" rel="noopener">английской страницы</a> документации Anki (версия db1458ced9), выполненный ИИ Claude. Перевод не связан с Ankitects. Лицензия: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Об этих переводах и о том, как сообщить об ошибке</a>.</p>
+</div>
+<p>Параметры колоды в первую очередь определяют, как Anki планирует показ карточек. Сначала стоит несколько недель позаниматься с настройками по умолчанию, чтобы понять, как работает Anki. Менять параметры начинайте, только когда разберётесь в них: ошибки могут снизить эффективность Anki.</p>
+<p>Открыть параметры колоды на компьютере можно несколькими способами:</p>
+<ul>
+<li>Нажмите на значок шестерёнки на экране колод.</li>
+<li>Выберите колоду на экране колод и нажмите <strong>Параметры</strong> внизу экрана.</li>
+<li>В режиме повторения нажмите <strong>Ещё &gt; Параметры</strong>.</li>
+<li>В режиме повторения нажмите <kbd>O</kbd>.</li>
+</ul>
+<p>Участники сообщества уже писали о параметрах колоды — вот несколько публикаций:</p>
+<ul>
+<li><a href="https://forums.ankiweb.net/t/deck-options-explained/213" rel="noopener">Параметры колоды: объяснение (на английском)</a> (на английском)</li>
+<li><a href="https://forums.ankiweb.net/t/deck-options-in-a-mental-map/15757" rel="noopener">Параметры колоды в виде ментальной карты (на английском)</a> (на английском)</li>
+</ul>
+<h2 id="presets">Конфигурации<a class="anchor" href="#presets" aria-hidden="true">#</a></h2>
+<p>Одни и те же параметры можно использовать в нескольких колодах — так их проще менять сразу во всех. Для этого параметры объединяются в наборы — <em>конфигурации</em>. Если изменить параметр в конфигурации, это затронет все колоды с этой конфигурацией. Новые колоды создаются с конфигурацией «По умолчанию».</p>
+<p>Чтобы изменить параметры только одной колоды, не затрагивая другие, нажмите на значок стрелки в правом верхнем углу окна «Параметры колоды». Доступны следующие действия:</p>
+<ul>
+<li><strong>Сохранить</strong>: сохранить все изменения, сделанные в параметрах колоды.</li>
+<li><strong>Добавить конфигурацию</strong>: добавить для этой колоды новую конфигурацию с параметрами по умолчанию.</li>
+<li><strong>Клонировать конфигурацию</strong>: клонировать текущую конфигурацию. Это удобно, если вы хотите изменить часть параметров, а остальные оставить как есть.</li>
+<li><strong>Переименовать конфигурацию</strong>: изменить название текущей конфигурации.</li>
+<li><strong>Удалить конфигурацию</strong>: удалить текущую конфигурацию. Из-за этого следующая синхронизация будет <a href="syncing.html#conflicts">односторонней</a>.</li>
+<li><strong>Сохранить во все подколоды</strong>: то же, что <strong>Сохранить</strong>, но вдобавок назначить выбранную конфигурацию всем подколодам текущей колоды.</li>
+</ul>
+<p>Параметры колоды не действуют задним числом. Например, если поменять задержку после неверного ответа, карточки, на которых вы ошиблись до этого, сохранят старую задержку.</p>
+<h2 id="subdecks">Подколоды<a class="anchor" href="#subdecks" aria-hidden="true">#</a></h2>
+<p>Если у колоды есть подколоды и вы хотите, чтобы некоторые из них были настроены иначе, чем материнская колода, назначьте этим подколодам отдельные конфигурации. Показывая карточку, Anki проверяет, в какой подколоде она находится, и использует параметры этой колоды. Есть два исключения:</p>
+<ul>
+<li><a href="deck-options.html#daily-limits">Лимиты</a> подколоды (<strong>Новых карточек в день</strong> и <strong>Максимум повторяемых в день</strong>) ограничивают, сколько карточек можно взять из неё. Но сколько всего карточек вы увидите за занятие, определяют лимиты колоды, которую вы выбрали.</li>
+<li>Параметры раздела <a href="deck-options.html#display-order">Порядок показа</a> берутся из колоды, которую вы выбрали для занятий, а не из колоды текущей карточки.</li>
+</ul>
+<p>Например, пусть у вас такая коллекция:</p>
+<pre><code class="language-text">    - Колода А (Конфигурация 1)
+      - Колода А::Подколода Б (Конфигурация 2)</code></pre>
+<p>Конфигурация 1 и Конфигурация 2 одинаковы, за двумя исключениями:</p>
+<ul>
+<li>Конфигурация 1:<ul>
+<li><strong>Шаги изучаемых</strong>: <code>1m 10m</code></li>
+<li><strong>Порядок новых (к повторяемым)</strong>: <code>Mix with reviews</code> (Перемешать с повторяемыми)</li>
+</ul>
+</li>
+<li>Конфигурация 2:<ul>
+<li><strong>Шаги изучаемых</strong>: <code>20m 2h</code></li>
+<li><strong>Порядок новых (к повторяемым)</strong>: <code>Show after reviews</code> (Показывать после повторяемых)</li>
+</ul>
+</li>
+</ul>
+<p>Если вы решите заниматься Подколодой Б:</p>
+<ul>
+<li>Шаги изучаемых для всех новых карточек будут <code>20m 2h</code> (действует Конфигурация 2).</li>
+<li>Все новые карточки будут показаны после повторяемых (действует Конфигурация 2).</li>
+</ul>
+<p>Если вы решите заниматься Колодой А:</p>
+<ul>
+<li>Шаги изучаемых для новых карточек в Колоде А будут <code>1m 10m</code> (действует Конфигурация 1).</li>
+<li>Шаги изучаемых для новых карточек в Подколоде Б будут <code>20m 2h</code> (действует Конфигурация 2).</li>
+<li>Все новые карточки будут перемешаны с повторяемыми (действует Конфигурация 1).</li>
+</ul>
+<h2 id="daily-limits">Ежедневный лимит<a class="anchor" href="#daily-limits" aria-hidden="true">#</a></h2>
+<h3 id="new-cardsday">Новых карточек в день<a class="anchor" href="#new-cardsday" aria-hidden="true">#</a></h3>
+<p>Этот параметр задаёт, сколько новых карточек может появляться каждый день, когда вы открываете программу. Если вы изучите меньше лимита или пропустите день, на следующий день счётчики вернутся к исходному значению: больше карточек, чем позволяет лимит, вам не дадут.</p>
+<p>Когда вы учите колоду с подколодами, лимиты каждой подколоды определяют, сколько карточек самое большее будет взято из неё, а лимиты выбранной колоды — сколько карточек будет показано всего.</p>
+<p>О более ранних версиях см. <a href="../faqs/the-anki-2.1-scheduler.html">эту страницу частых вопросов</a>.</p>
+<p>Новые карточки на время увеличивают число ежедневных повторений: новый материал нужно повторить несколько раз, прежде чем промежутки между повторениями заметно вырастут. Если вы постоянно учите по 20 новых карточек в день, можно ожидать, что каждый день придётся повторять примерно 200 карточек. Число необходимых повторений можно уменьшить: начинайте изучать меньше новых карточек в день, пока нагрузка повторений не снизится. Не один пользователь Anki в первые дни с энтузиазмом изучал сотни новых карточек, а потом не справлялся с повторениями.</p>
+<h3 id="maximum-reviewsday">Максимум повторяемых в день<a class="anchor" href="#maximum-reviewsday" aria-hidden="true">#</a></h3>
+<p>Задаёт, сколько повторяемых карточек Anki покажет за день самое большее. Когда лимит достигнут, Anki в этот день больше не будет показывать повторяемые карточки, даже если их ждёт ещё больше. Если вы занимаетесь регулярно, этот параметр поможет сгладить случайные пики числа карточек к повторению и не попасть под лавину повторений, когда вы вернётесь к Anki после недельного перерыва. Когда из-за этого лимита часть повторений скрыта, на экране поздравления появляется сообщение: если у вас есть время, лимит можно увеличить.</p>
+<p>Когда вы учите колоду с подколодами, лимит повторений работает так же, как лимит новых карточек.</p>
+<p>Anki учитывает в числе повторений все изучаемые карточки, которые <a href="preferences.html#scheduler">перешли границу дня</a> (изучаемые карточки, перенесённые на следующий день), поэтому на них распространяется лимит повторений.</p>
+<h3 id="per-deck-daily-limits">Ежедневный лимит для отдельных колод<a class="anchor" href="#per-deck-daily-limits" aria-hidden="true">#</a></h3>
+<p>Одну и ту же конфигурацию можно использовать для разных колод, задав для каждой из них свои лимиты. Так не нужно создавать клоны конфигурации только ради этого, и проще задавать отдельные лимиты для подколод.</p>
+<p>Для ежедневных лимитов в Anki есть три варианта:</p>
+<ul>
+<li><strong>Конфигурация</strong>: применяется ко всем колодам, которые используют конфигурацию.</li>
+<li><strong>Эта колода</strong>: относится к конкретной колоде.</li>
+<li><strong>Только сегодня</strong>: относится к конкретной колоде и действует временно.</li>
+</ul>
+<h3 id="new-cards-ignore-review-limit">Лимит повторений не влияет на новые<a class="anchor" href="#new-cards-ignore-review-limit" aria-hidden="true">#</a></h3>
+<p>По умолчанию лимит повторений распространяется и на новые карточки: когда он исчерпан, новых карточек тоже не будет. Если включить этот параметр, новые карточки будут показываться независимо от лимита повторений.</p>
+<p>Если у вас накопились просроченные повторяемые карточки, лучше не начинать изучать новые, пока не наверстаете упущенное: иначе отставание может стать ещё больше.</p>
+<h3 id="limits-start-from-top">Лимиты начинаются сверху<a class="anchor" href="#limits-start-from-top" aria-hidden="true">#</a></h3>
+<p>По умолчанию ежедневные лимиты колоды более высокого уровня не применяются, если вы выбираете одну из её подколод. У материнской колоды может быть лимит 10 новых карточек в день, а у её подколод — 20 новых карточек в день. Лимиты, заданные для материнской колоды, не влияют на число новых карточек, которые можно изучить из её подколоды.</p>
+<p>Если включить этот параметр, то при выборе подколоды к ней применяются и лимиты колод более высокого уровня. В предыдущем примере из подколод можно будет изучить только 10 новых карточек вместо 20.</p>
+<p>Этот параметр может пригодиться, если вы хотите заниматься отдельными подколодами, но не выходить за их общий лимит.</p>
+<h2 id="new-cards">Новые карточки<a class="anchor" href="#new-cards" aria-hidden="true">#</a></h2>
+<p>Параметры в этом разделе влияют только на новые и <a href="getting-started.html#card-states">изучаемые карточки</a>. Когда карточка переведена (то есть прошла все шаги изучаемых), параметры этого раздела к ней больше не применяются.</p>
+<h3 id="learning-steps">Шаги изучаемых<a class="anchor" href="#learning-steps" aria-hidden="true">#</a></h3>
+<p>Задаёт число повторений при изучении и промежутки между ними. Нужно ввести одну или несколько задержек через пробел. Каждый раз, когда вы нажимаете <strong>Хорошо</strong> при повторении, карточка переходит к следующему шагу. Каждый раз, когда вы нажимаете <strong>Снова</strong>, карточка возвращается к первому шагу.</p>
+<p>Например, пусть ваши шаги изучаемых — <code>1m 10m 1d</code>.</p>
+<ul>
+<li>Когда вы нажимаете <strong>Снова</strong>, карточка попадает на первый шаг и снова показывается через 1 минуту.</li>
+<li>Когда вы нажимаете <strong>Хорошо</strong> на новой карточке или после шага в 1 минуту, она переходит к следующему шагу и снова показывается через 10 минут.</li>
+<li>Когда вы нажимаете <strong>Хорошо</strong> на карточке после шага в 10 минут, она переносится на следующий день.</li>
+<li>Когда на следующий день вы нажимаете <strong>Хорошо</strong> на этой карточке, она переводится и становится повторяемой. Карточка снова показывается после задержки, заданной параметром <em>Интервал перевода</em>.</li>
+</ul>
+<p>Кнопка <strong>Трудно</strong> работает по-разному в зависимости от того, на каком шаге находится карточка.</p>
+<ul>
+<li>На первом шаге кнопка <strong>Трудно</strong> показывает задержку <code>6m</code>. Эти <code>6m</code> — среднее между первыми двумя шагами, <code>1m</code> и <code>10m</code>.<ul>
+<li>Исключение: если задан только один шаг изучаемых, кнопка <strong>Трудно</strong> показывает задержку в 1,5 раза длиннее этого шага. Такая задержка превышает шаг не более чем на 1 день.</li>
+</ul>
+</li>
+<li>На любом другом шаге кнопка <strong>Трудно</strong> повторяет текущий шаг.</li>
+</ul>
+<p>Если больше нечего изучать, Anki по умолчанию показывает изучаемые карточки раньше срока, но не более чем на 20 минут. Чтобы отключить это или изменить время, на которое Anki заглядывает вперёд, см. <a href="preferences.html">Настройки</a>.</p>
+<h4 id="day-boundaries">Границы дня<a class="anchor" href="#day-boundaries" aria-hidden="true">#</a></h4>
+<p>Anki по-разному обрабатывает короткие шаги и шаги, которые <a href="preferences.html#review">переходят границу дня</a>. При коротких шагах карточка появляется, как только истечёт задержка, ещё до повторяемых и новых карточек. Так вы можете ответить на карточку как можно ближе к заданной задержке. Если же шаг переходит границу дня, задержка автоматически переводится в дни. Например, если следующий день начинается через 5 часов, а задержка — 6 часов, Anki превращает её в 1 день.</p>
+<h3 id="graduating-interval">Интервал перевода<a class="anchor" href="#graduating-interval" aria-hidden="true">#</a></h3>
+<p>Задаёт, через сколько дней карточка появится снова, если на последнем шаге изучения нажать кнопку «Хорошо». То есть это первый интервал после перевода изучаемой карточки. См. пример <a href="deck-options.html#learning-steps">выше в этом разделе</a>.</p>
+<h3 id="easy-interval">Интервал лёгких<a class="anchor" href="#easy-interval" aria-hidden="true">#</a></h3>
+<p>Задаёт, через сколько дней карточка появится снова, если нажать на ней кнопку «Легко».</p>
+<p>Кнопка <strong>Легко</strong> делает изучаемые карточки повторяемыми, на каком бы шаге они ни были, и назначает им задержку, заданную в этом параметре. Интервал лёгких всегда должен быть не меньше интервала перевода и обычно на несколько дней длиннее.</p>
+<h3 id="insertion-order">Порядок добавления<a class="anchor" href="#insertion-order" aria-hidden="true">#</a></h3>
+<p>Определяет, добавляет ли Anki новые карточки в колоду в случайном порядке или по очереди. Когда вы меняете этот параметр, Anki заново упорядочивает карточки в колодах с текущей конфигурацией.</p>
+<p>В последних версиях Anki этот параметр следует оставить в значении <code>Sequential</code> (Последовательный), а вместо него настраивать <a href="deck-options.html#display-order">порядок показа</a>.</p>
+<h2 id="lapses">Забытые<a class="anchor" href="#lapses" aria-hidden="true">#</a></h2>
+<p>Когда вы нажимаете <strong>Снова</strong> на повторяемой карточке, это называется <em>забыванием</em>. Параметры этого раздела относятся к таким забытым карточкам.</p>
+<h3 id="relearning-steps">Шаги переучиваемых<a class="anchor" href="#relearning-steps" aria-hidden="true">#</a></h3>
+<p>То же, что шаги изучаемых, но для забытых карточек. Когда вы ошибаетесь на повторяемой карточке (нажимаете <strong>Снова</strong>), карточка проходит <em>Шаги переучиваемых</em>, прежде чем снова стать повторяемой.</p>
+<p>Если оставить шаги пустыми, карточка пропустит переучивание, и по умолчанию ей будет назначен новый интервал в 1 день.</p>
+<h3 id="minimum-interval">Минимальный интервал<a class="anchor" href="#minimum-interval" aria-hidden="true">#</a></h3>
+<p>Задаёт, сколько дней как минимум должно пройти после переучивания, прежде чем карточка появится снова. По умолчанию — один день, то есть карточка вернётся на следующий день.</p>
+<h3 id="leeches">Приставучие карточки<a class="anchor" href="#leeches" aria-hidden="true">#</a></h3>
+<p>Определяет, как Anki обращается с приставучими карточками. Подробнее см. раздел <a href="leeches.html">Приставучие карточки</a>.</p>
+<h2 id="display-order">Порядок показа<a class="anchor" href="#display-order" aria-hidden="true">#</a></h2>
+<p>Параметры этого раздела берутся из колоды, которую вы выбрали для занятий, а не из колоды показываемой сейчас карточки.</p>
+<p>Дополнительные сведения о порядке показа есть в <a href="studying.html#display-order">разделе об изучении</a>.</p>
+<h3 id="new-card-gather-order">Порядок отбора новых<a class="anchor" href="#new-card-gather-order" aria-hidden="true">#</a></h3>
+<p>Определяет, как Anki отбирает новые карточки из колоды. Варианты:</p>
+<ul>
+<li><p><strong>По колоде</strong>: отбирает карточки из подколод по порядку, начиная сверху, а внутри каждой подколоды — по возрастанию позиции. Если достигнут дневной лимит выбранной колоды, отбор может остановиться раньше, чем будут проверены все подколоды. Этот порядок самый быстрый в больших коллекциях, и при нём первыми идут подколоды, стоящие выше в списке.</p>
+<p>Колоды и подколоды всегда упорядочены по алфавиту, поэтому, чтобы управлять порядком, можно добавить к названию числовой префикс, например 001. Можно также использовать <code>_</code> и <code>~</code> в качестве префикса, чтобы поместить элемент в самый верх или в самый низ.</p>
+<p>Хотя порядок позиций изначально зависит от параметра «Порядок добавления», карточки можно вручную <a href="browsing.html#cards">переместить</a> разными способами.</p>
+</li>
+<li><strong>По колоде, потом случайный</strong>: отбирает карточки из каждой подколоды по порядку, начиная сверху. Карточки из каждой подколоды отбираются из случайно выбранных записей.</li>
+<li><strong>По возрастанию № позиции</strong>: отбирает карточки по возрастанию позиции (№ срока); обычно сначала идут добавленные раньше всего.</li>
+<li><strong>По убыванию № позиции</strong>: отбирает карточки по убыванию позиции (№ срока); обычно сначала идут добавленные последними.</li>
+<li><strong>Случайные записи</strong>: отбирает карточки из случайно выбранных записей.</li>
+<li><strong>Случайные карточки</strong>: отбирает карточки в случайном порядке.</li>
+</ul>
+<h3 id="new-card-sort-order">Порядок новых<a class="anchor" href="#new-card-sort-order" aria-hidden="true">#</a></h3>
+<p>Определяет, как сортируются новые карточки после отбора. Варианты:</p>
+<ul>
+<li><strong>По типу карточки</strong>: показывает карточки по порядку номера типа карточки. Карточки с одинаковым номером типа показываются в том порядке, в котором были отобраны. Если откладывание связанных карточек отключено, при таком порядке все карточки «лицо→оборот» будут показаны раньше любых карточек «оборот→лицо». Подходит, если вы не хотите, чтобы связанные карточки шли слишком близко друг к другу.</li>
+<li><strong>По порядку отбора</strong>: показывает карточки точно в том порядке, в котором они были отобраны. Если откладывание связанных карточек отключено, обычно все связанные карточки идут одна за другой.</li>
+<li><strong>По типу карточки, потом случайный</strong>: показывает карточки по порядку номера типа карточки, но перемешивает карточки с одинаковым номером типа. Подходит, если вы не хотите, чтобы связанные карточки шли слишком близко друг к другу, но порядок всё же нужен случайный.</li>
+<li><strong>Случайная запись, затем тип карточки</strong>: выбирает записи случайно, затем показывает все их связанные карточки по порядку.</li>
+<li><strong>Случайный</strong>: полностью перемешивает отобранные карточки.</li>
+</ul>
+<h3 id="newreview-order">Порядок новых (к повторяемым)<a class="anchor" href="#newreview-order" aria-hidden="true">#</a></h3>
+<p>Определяет, нужно ли перемешивать новые карточки с повторяемыми, показывать их до повторяемых или после.</p>
+<h3 id="interday-learningreview-order">Порядок перенесённых<a class="anchor" href="#interday-learningreview-order" aria-hidden="true">#</a></h3>
+<p>Определяет, как показывать изучаемые и переучиваемые карточки, переходящие границу дня: вперемешку с повторяемыми, до них или после. Поскольку изучаемые карточки обычно сложнее повторяемых, некоторые предпочитают видеть их в конце (сначала сделав лёгкое) или в начале (чтобы было больше времени на повторение забытого).</p>
+<h3 id="review-sort-order">Порядок повторяемых<a class="anchor" href="#review-sort-order" aria-hidden="true">#</a></h3>
+<p>Определяет, как сортируются повторяемые карточки. Варианты:</p>
+<ul>
+<li><strong>По сроку, потом случайный</strong>: используется по умолчанию. Первыми идут карточки, которые ждут дольше других. Рекомендуется, если вы ничего не пропускали или отставание небольшое. Если вы сделали длительный перерыв или отстали с повторениями, возможно, стоит временно сменить порядок сортировки.</li>
+<li><strong>По сроку, потом по колоде</strong>: тоже отдаёт приоритет карточкам, которые ждут дольше, а затем показывает повторяемые карточки каждой подколоды по очереди.</li>
+<li><strong>По колоде, потом по сроку</strong>: показывает повторяемые карточки каждой подколоды по очереди. Обычно такой вариант не рекомендуется: если материал всегда идёт в одной и той же последовательности, ответ легче угадать по контексту, а сам материал запоминается хуже.</li>
+<li><strong>По возрастанию интервалов</strong>: сначала показывает карточки с более короткими интервалами.</li>
+<li><strong>По убыванию интервалов</strong>: сначала показывает карточки с более длинными интервалами.</li>
+<li><strong>По возрастанию лёгкости</strong>: сначала показывает более трудные карточки.</li>
+<li><strong>По убыванию лёгкости</strong>: сначала показывает менее трудные карточки.</li>
+<li><p><strong>Относительная просроченность</strong>: сначала показывает карточки, которые вы с большей вероятностью забыли. Обычно рекомендуется, если отставание большое и разбирать его придётся какое-то время, а вы хотите снизить риск забыть ещё больше карточек.</p>
+<p>С алгоритмом SM-2 Anki определяет просроченность, сопоставляя, насколько карточка просрочена и какой длины у неё интервал. Например, карточка с текущим интервалом 5 дней, просроченная на 2 дня, будет показана раньше карточки с текущим интервалом 10 дней, просроченной на 3 дня.</p>
+<p>Когда включён FSRS, этого порядка сортировки нет; в FSRS его заменяет <strong>По возрастанию вспоминаемости</strong>: этот порядок опирается на вспоминаемость каждой карточки (вероятность вспоминания) и на желаемое усвоение, заданное в конфигурации.</p>
+</li>
+</ul>
+<h2 id="burying">Откладывание<a class="anchor" href="#burying" aria-hidden="true">#</a></h2>
+<p>Anki отбирает карточки в таком порядке: сначала изучаемые на текущий день, затем изучаемые карточки, перенесённые на следующий день, затем повторяемые и, наконец, новые карточки. Это влияет на то, как работает откладывание:</p>
+<ul>
+<li>Если у вас включены все параметры откладывания, будет показана связанная карточка, которая идёт в этом списке раньше. Например, будет показана повторяемая карточка, а не новая.</li>
+<li>Связанные карточки, которые идут в списке позже, не могут отложить карточки более ранних типов. Например, если вы отключите откладывание новых карточек и изучите новую карточку, она не отложит ни перенесённые изучаемые, ни повторяемые карточки, и за одно занятие вы можете увидеть и связанную повторяемую, и связанную новую.</li>
+</ul>
+<p>Варианты:</p>
+<ul>
+<li><strong>Откладывать новые связанные до завтра</strong>: откладывать ли до следующего дня другие новые карточки той же записи (например, обратные карточки или соседние пропуски).</li>
+<li><strong>Откладывать повторяемые связанные до завтра</strong>: откладывать ли до следующего дня другие повторяемые карточки той же записи.</li>
+<li><strong>Откладывать связанные изучаемые, которые переносятся</strong>: откладывать ли до следующего дня другие изучаемые карточки той же записи, перешедшие границу дня.</li>
+</ul>
+<p>Подробнее об откладывании карточек см. <a href="studying.html#siblings-and-burying">этот раздел</a> руководства.</p>
+<h2 id="audio">Звук<a class="anchor" href="#audio" aria-hidden="true">#</a></h2>
+<ul>
+<li><strong>Не воспроизводить звук автоматически</strong>: по умолчанию Anki автоматически воспроизводит весь звук на карточках. Если включить этот параметр, Anki не будет воспроизводить звук, пока вы не нажмёте клавишу «Воспроизвести снова», <kbd>R</kbd> или <kbd>F5</kbd>.</li>
+<li><strong>Пропускать вопрос при воспроизведении ответа</strong>: определяет, звучит ли аудио со стороны вопроса, когда вы повторно включаете звук на стороне ответа. Обратите внимание, что Anki <a href="templates/fields.html#special-fields">не воспроизводит автоматически</a> звук из поля <code>{{FrontSide}}</code>. Этот параметр не влияет на автоматическое воспроизведение.</li>
+</ul>
+<h2 id="timers">Таймер<a class="anchor" href="#timers" aria-hidden="true">#</a></h2>
+<a id="timer"></a><p>Anki засекает, сколько времени вы отвечаете на каждую карточку, чтобы показывать, как долго вы занимались в каждый из дней. На расписание это время не влияет.</p>
+<h3 id="internal-timer">Внутренний таймер<a class="anchor" href="#internal-timer" aria-hidden="true">#</a></h3>
+<ul>
+<li>Максимум секунд для ответа: лимит по умолчанию — 60 секунд. Если вы думаете дольше, Anki считает, что вы отошли от компьютера или отвлеклись, и ограничивает записанное время 60 секундами, чтобы статистика не получилась неточной.</li>
+<li>Этот внутренний таймер идёт с момента показа вопроса до нажатия кнопки оценки ответа. Если вы постоянно тратите на карточку больше 60 секунд, имеет смысл увеличить этот лимит, а ещё лучше — упростить карточки.</li>
+</ul>
+<h3 id="on-screen-timer">Таймер на экране<a class="anchor" href="#on-screen-timer" aria-hidden="true">#</a></h3>
+<ul>
+<li>Показывать время ответа: на экране изучения показывается таймер, который отсчитывает время, затрачиваемое на каждую карточку. (Этот таймер останавливается, когда доходит до значения «Максимум секунд для ответа», заданного для внутреннего таймера.)</li>
+<li>Остановить таймер при ответе: определяет, остановится ли таймер на экране при показе ответа или продолжит идти до нажатия кнопки оценки. Этот параметр не влияет на время, записываемое в статистику.</li>
+</ul>
+<h2 id="auto-advance">Автопросмотр<a class="anchor" href="#auto-advance" aria-hidden="true">#</a></h2>
+<p>Требуется Anki 23.12 или новее. Автопросмотр сам выполняет некоторые действия через определённое время. Чтобы его использовать, сначала нужно задать ненулевое значение в параметре <strong>Время отображения вопроса (секунды)</strong> и/или <strong>Время отображения ответа (секунды)</strong>. Затем на экране изучения запустите автопросмотр, выбрав «Автопросмотр» в меню кнопки <strong>Ещё</strong>.</p>
+<h2 id="easy-days">Лёгкие Дни<a class="anchor" href="#easy-days" aria-hidden="true">#</a></h2>
+<p>Если вы хотите тратить на Anki меньше времени в некоторые дни недели, например по воскресеньям, вам поможет эта функция. Anki рассчитывает интервал, а затем немного сдвигает его, чтобы срок выпал на другой день. Обратите внимание: если для всех дней выбрать «Сниженный» или «Минимальный», нагрузка будет такой же, как если для всех дней выбрать «Обычный». Эта функция работает и с FSRS, и со старым алгоритмом SM-2. Если поменять настройки «Лёгкие Дни», уже назначенные интервалы останутся прежними: новые настройки затронут только будущие. Проще говоря, число карточек к повторению сразу не изменится.</p>
+<h2 id="fsrs">FSRS<a class="anchor" href="#fsrs" aria-hidden="true">#</a></h2>
+<p><a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki/ABC-of-FSRS" rel="noopener">Free Spaced Repetition Scheduler (FSRS)</a> (на английском) — альтернатива старому алгоритму Anki, SuperMemo 2 (SM-2). FSRS точнее определяет, сколько информации вы, скорее всего, забудете, и поэтому может помочь вам запоминать больше материала за то же время.</p>
+<p>Когда вы включаете FSRS, становятся доступны некоторые новые параметры, а те, что относятся только к SM-2 (<strong>Интервал перевода</strong>, <strong>Множитель для «Легко»</strong> и т. д.), скрываются. Переключатель FSRS общий для всех конфигураций.</p>
+<p><strong>Перед включением</strong></p>
+<ul>
+<li>Убедитесь, что все ваши клиенты Anki поддерживают FSRS. Он есть в Anki 23.10, AnkiMobile 23.10 и AnkiWeb, а в AnkiDroid — начиная с версии 2.17. Если хотя бы один клиент не поддерживает FSRS, всё будет работать неправильно.</li>
+<li>Если раньше вы использовали версию FSRS для раздела «Особое планирование», перед включением FSRS обязательно очистите этот раздел.</li>
+</ul>
+<h3 id="a-short-guide">Краткое руководство<a class="anchor" href="#a-short-guide" aria-hidden="true">#</a></h3>
+<ul>
+<li>Включите FSRS в разделе «FSRS» внизу страницы параметров колоды. FSRS можно включить только глобально; нельзя включить его для одних конфигураций и отключить для других.</li>
+<li>Убедитесь, что все шаги изучаемых и переучиваемых короче 1d и их можно пройти в тот же день. 23h не рекомендуется, хотя это меньше одного дня: вы не сможете пройти этот шаг в тот же день, что и первое повторение. Хорошие шаги — например, 10m или 30m.</li>
+<li>Нажмите кнопку «Оптимизировать» под полем «Параметры FSRS». Если появится сообщение о том, что параметры FSRS, похоже, уже оптимальны, — ничего страшного.</li>
+<li>Выберите значение желаемого усвоения: долю карточек, которые вы успешно вспоминаете, когда подходит их срок. <strong>Это самая важная настройка FSRS. Чем выше усвоение, тем короче интервалы и тем больше повторений в день.</strong> По умолчанию — 90%, это хороший баланс усвоения и нагрузки. Выше 90% нагрузка растёт очень быстро, а выше 97% она может стать непосильной. Чтобы выбрать значение желаемого усвоения, можно воспользоваться функцией <a href="deck-options.html#compute-minimum-recommended-retention">«Вычислить минимальное рекомендуемое усвоение»</a>.</li>
+</ul>
+<p>Параметры и желаемое усвоение задаются для каждой конфигурации, поэтому можно создать несколько конфигураций с разными настройками.</p>
+<p>FSRS может приспособиться почти к любой привычке, кроме одной: нажимать «Трудно» вместо «Снова», когда вы не вспомнили ответ. Когда вы нажимаете «Трудно», FSRS считает, что вы правильно вспомнили ответ (хотя и с колебаниями и большим умственным усилием). Если нажимать «Трудно», когда вспомнить не удалось, все интервалы станут неоправданно большими. Поэтому, если у вас есть такая привычка, избавьтесь от неё и нажимайте «Снова», когда не вспомнили.</p>
+<p>Что касается совместимости с дополнениями, общее правило такое: если дополнение как-либо влияет на интервалы и расписание, его не следует использовать с FSRS.</p>
+<h3 id="desired-retention">Желаемое усвоение<a class="anchor" href="#desired-retention" aria-hidden="true">#</a></h3>
+<p>Желаемое усвоение определяет, с какой вероятностью вы будете помнить карточки, когда им подходит срок повторения. При значении по умолчанию 90% карточки планируются так, чтобы вы с вероятностью 90% помнили их, когда они снова придут на повторение. Обычно это означает, что при повторении вы будете помнить около 90% карточек и ошибаться примерно в 10%.</p>
+<p>Вот график, который показывает, как изменение желаемого усвоения повлияет на вашу нагрузку:</p>
+<p><img src="../../media/FSRS_retention.webp" alt="График: нагрузка растёт экспоненциально по мере приближения желаемого усвоения к единице." loading="lazy"></p>
+<p>Точная форма графика у каждого своя, но в общих чертах он у всех похож. В целом при более низком желаемом усвоении вам придётся делать значительно меньше повторений в день, но и забывать вы будете больше карточек. Когда желаемое усвоение приближается к 100%, нагрузка резко возрастает. Поэтому мы советуем менять это число осторожно и держать его ниже 97%.</p>
+<p>В последней версии Anki можно задавать разные значения желаемого усвоения для разных колод в одной конфигурации.</p>
+<h3 id="help-me-decide">Помощь в принятии решения<a class="anchor" href="#help-me-decide" aria-hidden="true">#</a></h3>
+<p><strong>Помощь в принятии решения (экспериментальный)</strong> позволяет смоделировать нагрузку при разных уровнях усвоения. Иными словами, вы можете увидеть свой собственный график «усвоение — нагрузка». Это поможет выбрать значение желаемого усвоения, которое подходит вам лучше всего.</p>
+<p>Если вы не знаете, что делать с этой информацией, спросите себя: «Сколько повторений в день я реально могу делать?» или «Сколько минут в день я реально могу тратить на повторения?» — и посмотрите на соответствующий график нагрузки, чтобы понять, какое значение желаемого усвоения даёт приемлемую нагрузку.</p>
+<p>Или же посмотрите число повторений в день (или время в день) при <em>текущем</em> желаемом усвоении, затем проверьте, как оно изменится при другом значении желаемого усвоения, и спросите себя: «Готов ли я заниматься на столько-то больше, чтобы помнить на столько-то больше?» или «Согласен ли я заниматься на столько-то меньше, если буду помнить на столько-то меньше?».</p>
+<p>Подробнее о симуляторе читайте в <a href="deck-options.html#the-simulator">этом разделе</a>.</p>
+<h3 id="fsrs-parameters">Параметры FSRS<a class="anchor" href="#fsrs-parameters" aria-hidden="true">#</a></h3>
+<p>Параметры FSRS влияют на то, как планируются карточки. Не меняйте параметры вручную и не копируйте их у других.</p>
+<p><strong>Оптимизировать параметры FSRS</strong></p>
+<p>Оптимизатор FSRS с помощью машинного обучения изучает закономерности вашей памяти и находит параметры, которые лучше всего соответствуют вашей истории повторений. Чтобы точно подобрать параметры, оптимизатору нужно некоторое количество повторений.</p>
+<p>Когда вы нажимаете кнопку <strong>Оптимизировать</strong>, FSRS анализирует вашу историю повторений и создаёт параметры, оптимальные для вашей памяти и изучаемого материала. Если у вас есть колоды, сильно различающиеся по субъективной сложности, рекомендуется назначить им отдельные конфигурации: параметры для более лёгких колод будут отличаться от параметров для более трудных. Часто оптимизировать параметры не нужно: достаточно раза в месяц.</p>
+<p>По умолчанию параметры рассчитываются по истории повторений всех колод, использующих текущую конфигурацию. Чтобы оптимизировать параметры по другому набору карточек, сначала <a href="searching.html">измените поисковый запрос</a>.</p>
+<p>Можно также оптимизировать параметры сразу для всех конфигураций, нажав <strong>Оптимизировать все конфигурации</strong>.</p>
+<p><strong>Проверка работоспособности</strong></p>
+<p>Можно включить параметр <strong>Проверка работоспособности при оптимизации (медленно)</strong>, чтобы узнать, насколько хорошо FSRS может приспособиться к вашей истории повторений. Частые причины, по которым FSRS может работать плохо:</p>
+<ul>
+<li>Мало повторений (меньше нескольких сотен). FSRS — алгоритм машинного обучения, и ему нужны данные, на которых можно учиться.</li>
+<li><a href="studying.html#answer-buttons">Неправильное использование «Трудно»</a>. «Трудно» <strong>не</strong> следует нажимать, когда вы забыли ответ: это засчитывается как успешный ответ, а не как ошибка.</li>
+<li>Не нажимать «Снова», когда вы забыли ответ. Anki исходит из того, что если вы забыли ответ, вы нажмёте «Снова», а если вспомнили — «Трудно», «Хорошо» или «Легко».</li>
+</ul>
+<h3 id="reschedule-cards-on-change">Перепланировать карточки при изменениях<a class="anchor" href="#reschedule-cards-on-change" aria-hidden="true">#</a></h3>
+<p>Этот параметр определяет, будут ли сдвигаться сроки карточек, когда вы включаете FSRS или меняете желаемое усвоение либо параметры. По умолчанию карточки не перепланируются: новое расписание вступит в силу с будущих повторений, и нагрузка сразу не изменится. Если перепланирование включено, сроки карточек изменятся. В зависимости от желаемого усвоения это часто приводит к тому, что срок подходит у большого числа карточек, поэтому при первом переходе с SM-2 <strong>этот параметр не рекомендуется</strong>.</p>
+<p>Не злоупотребляйте этим параметром: он добавляет запись о повторении к каждой карточке и увеличивает размер коллекции.</p>
+<p>Если вы впервые переходите с SM-2 и всё же хотите использовать этот параметр, рекомендуем сначала создать резервную копию, включить FSRS с перепланированием, а затем при необходимости отменить изменения или восстановить данные из резервной копии.</p>
+<h3 id="compute-minimum-recommended-retention">Вычислить минимальное рекомендуемое усвоение (&lt;25.07)<a class="anchor" href="#compute-minimum-recommended-retention" aria-hidden="true">#</a></h3>
+<div class="callout callout-warning" role="note"><p><em><strong>Функция удалена</strong></em></p>
+<p>Начиная с Anki 25.07 этой функции нет.</p>
+</div>
+<p>Функция «Вычислить минимальное рекомендуемое усвоение» (CMRR) пытается найти значение желаемого усвоения, при котором за наименьшее время усваивается больше всего материала. Полученное число может служить ориентиром при выборе желаемого усвоения. Если вы готовы заниматься дольше ради более высокого усвоения, можно поставить значение повыше. Однако ставить желаемое усвоение ниже минимума не рекомендуется: из-за более частого забывания вы будете тратить на занятия больше времени, чем нужно.</p>
+<h3 id="the-simulator">Симулятор<a class="anchor" href="#the-simulator" aria-hidden="true">#</a></h3>
+<p>С помощью симулятора можно оценить нагрузку — в повторениях в день или в минутах занятий в день.</p>
+<ul>
+<li><strong>Число дней для симуляции</strong> задаёт продолжительность моделируемой истории занятий.</li>
+<li>Параметр <strong>Дополнительные новые карточки для тестирования</strong> задаёт, сколько карточек симулятор добавит к тем, что уже есть в этой конфигурации. Например, если сейчас в этой конфигурации 100 карточек, а вы указали для параметра <strong>Дополнительные новые карточки для тестирования</strong> значение 50, симулятор смоделирует всего 150 карточек. Это пригодится, если вы собираетесь добавить ещё карточки.</li>
+<li><strong>Новых карточек в день</strong> и <strong>Максимум повторяемых в день</strong> задают, сколько новых карточек изучать в день и сколько повторений делать в день самое большее.</li>
+<li><strong>Максимальный интервал</strong> задаёт максимальную длину интервала (в днях).</li>
+</ul>
+<p>Чтобы моделирование было как можно реалистичнее, симулятор учитывает фактическое состояние памяти по каждой карточке (сложность, стабильность, вспоминаемость). Он также использует ваши параметры FSRS и значение желаемого усвоения, поэтому их изменение повлияет на результат моделирования.</p>
+<h4 id="learning-and-relearning-steps">Шаги изучаемых и Шаги переучиваемых<a class="anchor" href="#learning-and-relearning-steps" aria-hidden="true">#</a></h4>
+<p>При использовании FSRS шаги изучения и переучивания длиной 1 день и больше не рекомендуются. Со старым алгоритмом SM-2 они были популярны главным образом потому, что если после перевода из изучаемых на карточке много раз ошибиться, её лёгкость могла сильно упасть — отсюда то, что некоторые называли «адом лёгкости» (ease hell). У FSRS такой проблемы нет. Если шаги изучения короче суток, FSRS сможет планировать карточки на то время, которое по его расчётам оптимально для вашего материала и памяти. Ещё одна причина не использовать длинные шаги изучения: FSRS может назначить первое повторение на более короткий срок, чем ваш последний шаг изучения, и тогда кнопка <strong>Трудно</strong> покажет большее время, чем <strong>Хорошо</strong>.</p>
+<p>Мы также рекомендуем свести число шагов изучения к минимуму. Данные показывают, что многократное повторение карточки в течение одного дня почти не помогает долговременной памяти, поэтому это время лучше потратить на другие карточки или просто закончить занятие раньше.</p>
+<p>В последней версии Anki можно доверить FSRS краткосрочное планирование, оставив поле шагов изучения и переучивания пустым. Это экспериментальная функция. Учтите: то, что FSRS-5 <em>может</em> давать интервалы короче суток, ещё не значит, что он <em>будет</em> это делать. Интервал для <strong>Снова</strong> может быть равен одному дню или даже больше.</p>
+<h4 id="add-on-compatibility">Совместимость с дополнениями<a class="anchor" href="#add-on-compatibility" aria-hidden="true">#</a></h4>
+<p>Некоторые дополнения могут конфликтовать с FSRS. Общее правило: если дополнение влияет на интервалы карточки, его не следует использовать с FSRS. Популярные дополнения и их совместимость с FSRS перечислены на странице <a href="https://github.com/open-spaced-repetition/fsrs4anki#add-on-compatibility" rel="noopener">Add-on Compatibility (на английском)</a> (на английском).</p>
+<h4 id="more">Дополнительные материалы<a class="anchor" href="#more" aria-hidden="true">#</a></h4>
+<p>Ответы на ряд распространённых вопросов о FSRS — на странице <a href="../faqs/frequently-asked-questions-about-fsrs.html">Частые вопросы о FSRS</a>.</p>
+<p>Подробнее о FSRS:</p>
+<ul>
+<li><a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki" rel="noopener">Вики FSRS4Anki (на английском)</a> (на английском)</li>
+<li><a href="https://github.com/open-spaced-repetition/fsrs4anki" rel="noopener">FSRS4Anki на GitHub (на английском)</a> (на английском)</li>
+</ul>
+<h2 id="advanced">Дополнительные<a class="anchor" href="#advanced" aria-hidden="true">#</a></h2>
+<h3 id="maximum-interval">Максимальный интервал<a class="anchor" href="#maximum-interval" aria-hidden="true">#</a></h3>
+<p>Максимальное число дней, которое повторяемая карточка будет ждать, прежде чем снова появиться. Когда интервал доходит до этого предела, <strong>Трудно</strong>, <strong>Хорошо</strong> и <strong>Легко</strong> дают одинаковую задержку. Чем меньше это значение, тем больше будет нагрузка. По умолчанию — 100 лет; можно уменьшить это число, если вы готовы тратить больше времени на занятия ради более высокого усвоения.</p>
+<h3 id="historical-retention">Историческое усвоение<a class="anchor" href="#historical-retention" aria-hidden="true">#</a></h3>
+<p>Этот параметр скрыт, пока не включён FSRS.</p>
+<p>Когда часть истории повторений отсутствует, FSRS приходится заполнять пробелы. По умолчанию он считает, что во время тех старых повторений вы помнили 90% материала. Если ваше прежнее усвоение было заметно выше или ниже 90%, можно указать его в этом параметре, и FSRS точнее восстановит недостающие повторения.</p>
+<p>Ваша история повторений может быть неполной по двум причинам:</p>
+<ul>
+<li>Вы используете параметр <strong>Игнорировать карточки, повторенные до</strong>.</li>
+<li>Раньше вы удалили журнал повторений, чтобы освободить место, или импортировали материал из другой программы интервальных повторений.</li>
+</ul>
+<p>Второе случается довольно редко, так что если вы не пользуетесь упомянутым параметром, эту настройку, скорее всего, менять не нужно.</p>
+<h3 id="ignore-cards-reviewed-before">Игнорировать карточки, повторенные до<a class="anchor" href="#ignore-cards-reviewed-before" aria-hidden="true">#</a></h3>
+<p>Если указать дату, карточки, повторенные до неё, не будут учитываться при оптимизации параметров FSRS. Это может пригодиться, если вы импортировали чужие данные расписания или стали иначе пользоваться кнопками ответа.</p>
+<h3 id="starting-ease">Начальная лёгкость<a class="anchor" href="#starting-ease" aria-hidden="true">#</a></h3>
+<p>Задаёт начальную лёгкость карточек. Она устанавливается, когда карточка впервые переводится из изучаемых. По умолчанию — 2,50: когда карточка изучена, каждый ответ <strong>Хорошо</strong> на следующих повторениях увеличивает задержку примерно в 2,5 раза (например, если последняя задержка была 10 дней, следующая будет около 25 дней). В зависимости от того, как вы будете оценивать карточку дальше, лёгкость может расти или уменьшаться относительно начального значения.</p>
+<h3 id="easy-bonus">Множитель для «Легко»<a class="anchor" href="#easy-bonus" aria-hidden="true">#</a></h3>
+<p>Дополнительный множитель, применяемый к интервалу, когда на повторяемую карточку отвечают <strong>Легко</strong>. При значении по умолчанию 1,30 <strong>Легко</strong> даст интервал в 1,3 раза больше интервала для «Хорошо» (например, если интервал для «Хорошо» был 10 дней, интервал для «Легко» будет около 13 дней).</p>
+<h3 id="interval-modifier">Модификатор интервала<a class="anchor" href="#interval-modifier" aria-hidden="true">#</a></h3>
+<p>Дополнительный множитель, применяемый ко всем повторениям. При значении по умолчанию 1,00 он ничего не меняет. Если установить 0,80, интервалы будут составлять 80% от обычной длины (так интервал в 10 дней станет 8 днями). Этим множителем можно сделать повторения реже или чаще.</p>
+<p>На материале средней сложности обычный пользователь, как правило, помнит примерно 90% закреплённых карточек, когда они приходят на повторение. Узнать свои результаты можно, открыв графики/статистику колоды и посмотрев на график «Кнопки ответа»: усвоение закреплённых карточек — это процент правильных ответов в правой части графика. Если вы занимаетесь недавно, закреплённых карточек у вас может ещё не быть. Результаты по новым и свежим карточкам могут сильно различаться, поэтому выводы о своём уровне усвоения лучше делать, когда накопится достаточно повторений закреплённых карточек.</p>
+<p>На сайте SuperMemo предлагают способ подобрать подходящий множитель для желаемого уровня усвоения. Их формула сводится к следующему:</p>
+<pre><code class="language-text">    log(желаемый % усвоения) / log(текущий % усвоения)</code></pre>
+<p>Представим, что текущий уровень усвоения — 85%, а мы хотим поднять его до 90%. Модификатор вычисляется так:</p>
+<pre><code class="language-text">    log(90%) / log(85%) = 0.65</code></pre>
+<p>Для этого вычисления подойдёт любая <a href="https://duckduckgo.com/?q=log(0.90)+%2F+log(0.85)" rel="noopener">поисковая система</a>.</p>
+<p>Если ввести полученные 65% в модификатор интервала, со временем ваше усвоение должно приблизиться к желаемому.</p>
+<p>Однако важно помнить, что соотношение между временем занятий и усвоением нелинейно: как видно, чтобы повысить усвоение на 5 процентных пунктов, пришлось бы заниматься на 35% чаще. Если изучаемый материал очень важен, дополнительные усилия могут того стоить — решать, конечно, вам. Если же вы просто боитесь, что забываете слишком много, возможно, вы добьётесь большего с меньшими усилиями, уделив больше времени первому знакомству с материалом или воспользовавшись мнемотехникой.</p>
+<p>И последнее: Anki делает новый интервал хотя бы на 1 день длиннее предыдущего, чтобы вы не застряли, вечно повторяя с одним и тем же интервалом. Если вы хотите повторять карточку раз в день в течение нескольких дней, добавьте больше шагов изучения, а не меняйте этот модификатор.</p>
+<h3 id="hard-interval">Интервал для «Трудно»<a class="anchor" href="#hard-interval" aria-hidden="true">#</a></h3>
+<p>Множитель, применяемый, когда вы нажимаете кнопку <strong>Трудно</strong>. Процент считается от предыдущего интервала: например, при значении по умолчанию 1,20 карточка с интервалом 10 дней получит 12 дней.</p>
+<h3 id="new-interval">Новый интервал<a class="anchor" href="#new-interval" aria-hidden="true">#</a></h3>
+<p>Множитель, применяемый, когда вы нажимаете кнопку <strong>Снова</strong> на повторяемой карточке. Значение по умолчанию 0,00 означает, что задержка повторяемой карточки сбрасывается до нуля, когда вы её забываете (а затем параметр <a href="deck-options.html#minimum-interval">Минимальный интервал</a> поднимает её до 1 дня).</p>
+<p>Если изменить значение по умолчанию, забытые карточки смогут сохранять часть прежней задержки. Например, если у карточки был интервал 100 дней, а вы задали <strong>Новый интервал</strong> равным 0,20, новый интервал будет 20 дней.</p>
+<p>Сохранять часть интервала может показаться разумным, но в SuperMemo обнаружили, что на деле это может <a href="https://supermemo.guru/wiki/Post-lapse_stability" rel="noopener">приносить вред (на английском)</a> (на английском). Поэтому мы рекомендуем оставить значение по умолчанию.</p>
+<h3 id="custom-scheduling">Особое планирование<a class="anchor" href="#custom-scheduling" aria-hidden="true">#</a></h3>
+<p>Чтобы точнее управлять тем, как Anki планирует карточки, можно вписать собственный код JavaScript в поле особого планирования. Это глобальный параметр, поэтому введённый здесь код применяется ко всем конфигурациям.</p>
+<p>Вот пример скрипта особого планирования. Обратите внимание: для версий Anki на Qt5 код нужно транспилировать.</p>
+<pre><code class="language-javascript">// вывести текущие состояния
+console.log(JSON.stringify(states, null, 4));
+
+// запустить отладчик, если открыт веб-инспектор
+debugger;
+
+// если кнопка «Трудно» ведёт на один из шагов изучаемых, сделать
+// задержку 123 минуты
+if (states.hard.normal?.learning) {
+    states.hard.normal.learning.scheduledSecs = 123 * 60;
+}
+
+// то же самое в фильтрованной колоде с перепланированием
+if (states.hard.filtered?.rescheduling?.originalState?.learning) {
+    states.hard.filtered.rescheduling.originalState.learning.scheduledSecs = 123 * 60;
+}
+
+// увеличить коэффициент лёгкости на 0.2 при ответе «Легко» на повторении
+if (states.good.normal?.review) {
+    states.easy.normal.review.easeFactor = states.good.normal.review.easeFactor + 0.2;
+}</code></pre>
+<p>В качестве примера можно также посмотреть <a href="https://github.com/open-spaced-repetition/fsrs4anki/blob/main/fsrs4anki_scheduler.js" rel="noopener">код особого планирования для FSRS (на английском)</a> (на английском).</p>
+<p>Различные состояния планирования карточек описаны в <a href="https://github.com/ankitects/anki/blob/main/proto/anki/scheduler.proto" rel="noopener">SchedulingStates</a> (на английском).</p>
+
+</article>
+<div class="pager"><a class="prev" href="preferences.html">← Настройки</a><a class="next" href="syncing.html">Синхронизация с AnkiWeb →</a></div>
+</main>
+<nav class="toc" aria-label="На этой странице"><div class="toc-title">На этой странице</div><ul><li class="d2"><a href="#presets">Конфигурации</a></li><li class="d2"><a href="#subdecks">Подколоды</a></li><li class="d2"><a href="#daily-limits">Ежедневный лимит</a></li><li class="d3"><a href="#new-cardsday">Новых карточек в день</a></li><li class="d3"><a href="#maximum-reviewsday">Максимум повторяемых в день</a></li><li class="d3"><a href="#per-deck-daily-limits">Ежедневный лимит для отдельных колод</a></li><li class="d3"><a href="#new-cards-ignore-review-limit">Лимит повторений не влияет на новые</a></li><li class="d3"><a href="#limits-start-from-top">Лимиты начинаются сверху</a></li><li class="d2"><a href="#new-cards">Новые карточки</a></li><li class="d3"><a href="#learning-steps">Шаги изучаемых</a></li><li class="d3"><a href="#graduating-interval">Интервал перевода</a></li><li class="d3"><a href="#easy-interval">Интервал лёгких</a></li><li class="d3"><a href="#insertion-order">Порядок добавления</a></li><li class="d2"><a href="#lapses">Забытые</a></li><li class="d3"><a href="#relearning-steps">Шаги переучиваемых</a></li><li class="d3"><a href="#minimum-interval">Минимальный интервал</a></li><li class="d3"><a href="#leeches">Приставучие карточки</a></li><li class="d2"><a href="#display-order">Порядок показа</a></li><li class="d3"><a href="#new-card-gather-order">Порядок отбора новых</a></li><li class="d3"><a href="#new-card-sort-order">Порядок новых</a></li><li class="d3"><a href="#newreview-order">Порядок новых (к повторяемым)</a></li><li class="d3"><a href="#interday-learningreview-order">Порядок перенесённых</a></li><li class="d3"><a href="#review-sort-order">Порядок повторяемых</a></li><li class="d2"><a href="#burying">Откладывание</a></li><li class="d2"><a href="#audio">Звук</a></li><li class="d2"><a href="#timers">Таймер</a></li><li class="d3"><a href="#internal-timer">Внутренний таймер</a></li><li class="d3"><a href="#on-screen-timer">Таймер на экране</a></li><li class="d2"><a href="#auto-advance">Автопросмотр</a></li><li class="d2"><a href="#easy-days">Лёгкие Дни</a></li><li class="d2"><a href="#fsrs">FSRS</a></li><li class="d3"><a href="#a-short-guide">Краткое руководство</a></li><li class="d3"><a href="#desired-retention">Желаемое усвоение</a></li><li class="d3"><a href="#help-me-decide">Помощь в принятии решения</a></li><li class="d3"><a href="#fsrs-parameters">Параметры FSRS</a></li><li class="d3"><a href="#reschedule-cards-on-change">Перепланировать карточки при изменениях</a></li><li class="d3"><a href="#compute-minimum-recommended-retention">Вычислить минимальное рекомендуемое усвоение (&lt;25.07)</a></li><li class="d3"><a href="#the-simulator">Симулятор</a></li><li class="d2"><a href="#advanced">Дополнительные</a></li><li class="d3"><a href="#maximum-interval">Максимальный интервал</a></li><li class="d3"><a href="#historical-retention">Историческое усвоение</a></li><li class="d3"><a href="#ignore-cards-reviewed-before">Игнорировать карточки, повторенные до</a></li><li class="d3"><a href="#starting-ease">Начальная лёгкость</a></li><li class="d3"><a href="#easy-bonus">Множитель для «Легко»</a></li><li class="d3"><a href="#interval-modifier">Модификатор интервала</a></li><li class="d3"><a href="#hard-interval">Интервал для «Трудно»</a></li><li class="d3"><a href="#new-interval">Новый интервал</a></li><li class="d3"><a href="#custom-scheduling">Особое планирование</a></li></ul></nav>
+</div>
+</body>
+</html>

@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opciones del mazo · Documentación no oficial de Anki traducida por IA</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/deck-options.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/deck-options">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/deck-options.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/deck-options.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/deck-options.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/deck-options.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/deck-options.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/deck-options.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/deck-options.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/deck-options.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/deck-options.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/deck-options.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/deck-options.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/deck-options.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/deck-options">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="es" data-stem="1" data-root="../../" data-noresults="No hay resultados" data-unmark="Palabras buscadas. Haz clic en una de ellas o pulsa Esc para quitar el resaltado">
+<header class="top">
+<button class="menu" aria-label="Menú" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menú">☰</a></noscript>
+<a class="brand" href="../index.html">Documentación no oficial de Anki traducida por IA</a>
+<div class="search"><input type="search" placeholder="Buscar" aria-label="Buscar" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Idioma" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/deck-options.html" data-lang="en" data-same>English</option><option value="../../ja/manual/deck-options.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/deck-options.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/deck-options.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/deck-options.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/deck-options.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/deck-options.html" data-lang="de" data-same>Deutsch</option><option value="deck-options.html" data-lang="es" data-same selected>Español</option><option value="../../fr/manual/deck-options.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/deck-options.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/deck-options.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/deck-options.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/deck-options.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Idioma">Español</summary><ul><li><a href="../../manual/deck-options.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/deck-options.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/deck-options.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/deck-options.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/deck-options.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/deck-options.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/deck-options.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="deck-options.html" hreflang="es" lang="es" aria-current="true">Español</a></li><li><a href="../../fr/manual/deck-options.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/deck-options.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/deck-options.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/deck-options.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/deck-options.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Documentación oficial de Anki (en inglés)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menú"><details class="tab" open><summary class="tab-title">Manual de Anki de escritorio</summary><ul><li><a href="intro.html">Introducción</a></li><li><a href="getting-started.html">Primeros pasos</a></li><li><a href="background.html">Fundamentos</a></li><li class="group"><details><summary>Observaciones por plataforma</summary><ul><li><a href="platform/intro.html">Observaciones por plataforma</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Instalación y actualización</a></li><li><a href="platform/windows/installation-issues.html">Problemas de instalación</a></li><li><a href="platform/windows/startup-issues.html">Problemas de inicio</a></li><li><a href="platform/windows/display-issues.html">Problemas de visualización</a></li><li><a href="platform/windows/copy-and-paste.html">Problemas al copiar y pegar</a></li><li><a href="platform/windows/text-size.html">Tamaño del texto</a></li><li><a href="platform/windows/permission-problems.html">Problemas de permisos</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Instalación y actualización</a></li><li><a href="platform/mac/display-issues.html">Problemas de visualización</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Instalación y actualización</a></li><li><a href="platform/linux/missing-libraries.html">Bibliotecas que faltan</a></li><li><a href="platform/linux/display-issues.html">Problemas de visualización</a></li><li><a href="platform/linux/blank-window.html">Ventana principal en blanco</a></li><li><a href="platform/linux/distro-packages.html">Paquetes de las distribuciones de Linux</a></li><li><a href="platform/linux/gtk-theme.html">Tema GTK incorrecto</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Métodos de entrada</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Cómo obtener ayuda</a></li><li><a href="studying.html">Estudio</a></li><li><a href="editing.html">Añadir/editar</a></li><li class="group"><details><summary>Plantillas de tarjetas</summary><ul><li><a href="templates/intro.html">Plantillas de tarjetas</a></li><li><a href="templates/fields.html">Reemplazos de campo</a></li><li><a href="templates/generation.html">Generación de tarjetas</a></li><li><a href="templates/styling.html">Estilo y HTML</a></li><li><a href="templates/errors.html">Comprobaciones y errores</a></li></ul></details></li><li><a href="preferences.html">Preferencias</a></li><li><a href="deck-options.html" aria-current="page" class="current">Opciones del mazo</a></li><li><a href="syncing.html">Sincronizar con AnkiWeb</a></li><li><a href="profiles.html">Perfiles</a></li><li><a href="browsing.html">Explorar</a></li><li><a href="filtered-decks.html">Mazos filtrados</a></li><li><a href="searching.html">Búsquedas</a></li><li class="group"><details><summary>Importación</summary><ul><li><a href="importing/intro.html">Importación</a></li><li><a href="importing/text-files.html">Archivos de texto</a></li><li><a href="importing/packaged-decks.html">Mazos empaquetados</a></li></ul></details></li><li><a href="exporting.html">Exportación</a></li><li><a href="backups.html">Copias de seguridad</a></li><li><a href="files.html">Administrar archivos</a></li><li><a href="stats.html">Estadísticas</a></li><li><a href="media.html">Multimedia</a></li><li><a href="math.html">Matemáticas y símbolos</a></li><li><a href="leeches.html">Sanguijuelas</a></li><li><a href="addons.html">Complementos</a></li><li><a href="troubleshooting.html">Solución de problemas</a></li><li><a href="sync-server.html">Servidor de sincronización</a></li><li><a href="misc.html">Varios</a></li><li><a href="contrib.html">Cómo colaborar</a></li><li><a href="resources.html">Recursos</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Introducción</a></li><li><a href="../ankimobile/support.html">Asistencia</a></li><li><a href="../ankimobile/interface-language.html">Idioma de la interfaz de usuario</a></li><li><a href="../ankimobile/syncing.html">Sincronización en la nube</a></li><li><a href="../ankimobile/shared-decks.html">Mazos compartidos</a></li><li><a href="../ankimobile/deck-list.html">La lista de mazos</a></li><li><a href="../ankimobile/study-screen.html">La pantalla de estudio</a></li><li><a href="../ankimobile/study-tools.html">Herramientas de estudio</a></li><li><a href="../ankimobile/editing.html">Añadir y editar</a></li><li><a href="../ankimobile/preferences.html">Preferencias</a></li><li><a href="../ankimobile/collection-transfer.html">Transferencia de la colección</a></li><li><a href="../ankimobile/tts.html">Texto a voz</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Fuentes personalizadas</a></li><li><a href="../ankimobile/night-mode.html">Estilo para el modo nocturno</a></li><li><a href="../ankimobile/url-schemes.html">Esquemas URL</a></li><li><a href="../ankimobile/reinstalling.html">Instalar AnkiMobile en varios dispositivos</a></li><li><a href="../ankimobile/beta-testing.html">Pruebas beta de AnkiMobile</a></li><li><a href="../ankimobile/more.html">Más funciones</a></li></ul></details><details class="tab"><summary class="tab-title">Preguntas frecuentes</summary><ul><li><a href="../faqs/intro.html">Introducción</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Restaurar una copia de seguridad automática (recuperar datos perdidos)</a></li><li class="group"><details><summary>Tarjetas y notas</summary><ul><li><a href="../faqs/linking-cards-together.html">¿Puedo vincular tarjetas entre sí?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">¿Puedo mostrar las partes de una tarjeta de una en una?</a></li><li><a href="../faqs/card-template-has-a-problem.html">La plantilla de tarjeta tiene un problema</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Las tarjetas aparecen invertidas o dos veces</a></li><li><a href="../faqs/characters-are-cut-off.html">Los caracteres aparecen cortados</a></li><li><a href="../faqs/customizing-mathjax.html">Personalizar MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Errores al grabar</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Aparecen caracteres de más en las tarjetas</a></li><li><a href="../faqs/multiple-choice-questions.html">Preguntas de opción múltiple</a></li><li><a href="../faqs/no-cloze-found-on-card.html">No se ha encontrado ninguna respuesta anidada en la tarjeta</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Imprimir las tarjetas de tu colección</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Eliminar tipos de nota duplicados</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">“Nota no actualizada, porque el tipo de nota ha sido modificado desde que importaste la nota por primera vez, y ‘Combinar tipos de nota’ no estaba activado”</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">¡Han desaparecido archivos de sonido o de imagen!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Dividir un campo en varios campos</a></li><li><a href="../faqs/text-to-speech-support.html">Compatibilidad con texto a voz</a></li><li><a href="../faqs/sticky-fields.html">¡Algunos campos no se vacían al añadir una tarjeta nueva!</a></li></ul></details></li><li class="group"><details><summary>Mazos</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Un mazo que quiero ha desaparecido de AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">Un mazo compartido no muestra imágenes o no reproduce audio</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Las tarjetas se colocan en el mazo “Predeterminado”</a></li><li><a href="../faqs/hiding-decks.html">Ocultar mazos</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">¿Cómo puedo crear un mazo junto con otra persona?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">¿Cómo muevo tarjetas de un mazo a otro?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Fusionar o combinar dos mazos</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Mazos compartidos con Javascript que no funciona</a></li><li><a href="../faqs/timestamps-in-the-future.html">Falla la importación/exportación por marcas de tiempo en el futuro</a></li></ul></details></li><li class="group"><details><summary>Programación</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">¡Anki no me muestra todas mis tarjetas!</a></li><li><a href="../faqs/study-in-a-particular-order.html">¿Puedo estudiar mis tarjetas en un orden concreto?</a></li><li><a href="../faqs/due-times-after-a-break.html">Fechas de vencimiento después de un descanso</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Aparecen copias adicionales de una tarjeta</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">El intervalo de Difícil/Bien es más largo que el de Bien/Fácil</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Me voy de vacaciones. ¿Puedo pausar el planificador?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Se omiten o se repiten pasos en la etapa de aprendizaje</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Reiniciar el progreso de un mazo</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Ajustes para usar Anki al preparar un examen importante</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">El planificador de Anki 2.1</a></li><li><a href="../faqs/the-2021-scheduler.html">El planificador v3 de Anki</a></li><li><a href="../faqs/timezone-handling-changes.html">Cambios en la gestión de las zonas horarias</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">¿Qué algoritmo de repetición espaciada usa Anki?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Preguntas frecuentes sobre FSRS</a></li></ul></details></li><li class="group"><details><summary>Sincronización y AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">Eliminación de la cuenta de AnkiWeb</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">¿Hay límites de tamaño de archivo en AnkiWeb?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">¿Puedo sincronizar solo algunos de mis mazos?</a></li><li><a href="../faqs/email-verification.html">Verificación del correo electrónico</a></li><li><a href="../faqs/emails-not-being-received.html">Los correos no llegan</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">“Se ha producido un error de conexión.” al sincronizar</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Los archivos multimedia pueden tardar en sincronizarse</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com descarta correos sin avisar</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Sincronizar varios perfiles</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Errores “Tiempo de conexión agotado.” al sincronizar</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Los sonidos o las imágenes no aparecen en AnkiWeb ni en las aplicaciones móviles</a></li></ul></details></li><li class="group"><details><summary>Anki de escritorio</summary><ul><li><a href="../faqs/shortcut-not-working.html">Un atajo de teclado no funciona</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki tiene que poder conectarse a un puerto local</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki dice que mi reloj está mal</a></li><li><a href="../faqs/changing-the-font.html">Cambiar la fuente</a></li><li><a href="../faqs/changing-the-interface-language.html">Cambiar el idioma de la interfaz</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">¡Mi antivirus dice que Anki está infectado!</a></li><li><a href="../faqs/running-from-python.html">Ejecutar Anki desde Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Capturas demasiado grandes y borrosas en pantallas Retina</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Solicitar un reembolso de AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Obtener los registros de fallos de AnkiMobile</a></li></ul></details></li><li class="group"><details><summary>Otras aplicaciones</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid tiene un sitio de soporte aparte</a></li><li><a href="../faqs/anki-knockoffs.html">Imitaciones de Anki</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">Aquí no damos soporte a AnkiUniversal</a></li><li><a href="../faqs/we-do-not-make-robots.html">No fabricamos robots</a></li></ul></details></li><li class="group"><details><summary>Varios</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">El soporte de Anki 2.0 ha terminado</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Complementos de Anki 2.0</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">¿Puedo usar Anki en una empresa o en un centro educativo?</a></li><li><a href="../faqs/how-can-i-donate.html">¿Cómo puedo donar?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">Acerca de estas traducciones</a></div></nav>
+<main>
+<article>
+<h1>Opciones del mazo</h1>
+
+<div class="callout callout-info" role="note"><p>Esta página es una traducción no oficial hecha por la IA Claude a partir de la <a href="https://docs.ankiweb.net/manual/deck-options" rel="noopener">página original en inglés</a> de la documentación de Anki (versión db1458ced9 del original). No está afiliada a Ankitects. Licencia: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Acerca de estas traducciones y de cómo informar de errores</a>.</p>
+</div>
+<div class="callout callout-note" role="note"><p>Los nombres marcados con <abbr class="en-tag" title="Nombre que se mantiene en inglés">EN</abbr> se dejan tal como los muestra la versión en inglés, porque no se ha podido confirmar su traducción oficial al español (los textos de la interfaz de AnkiMobile, por ejemplo, no son públicos) o porque la propia aplicación los muestra en inglés. Donde resulta útil, se añade una traducción entre paréntesis. Tu aplicación puede mostrarlos con otras palabras.</p>
+</div>
+<p>Las opciones del mazo controlan sobre todo cómo programa Anki las tarjetas. Conviene que pases unas semanas con los valores predeterminados para familiarizarte con el funcionamiento de Anki antes de empezar a ajustar las opciones. Asegúrate de entender cada opción antes de cambiarla, ya que un error puede restar eficacia a Anki.</p>
+<p>Para abrir las opciones del mazo en el ordenador, haz una de estas cosas:</p>
+<ul>
+<li>Haz clic en el icono del engranaje de la pantalla de mazos.</li>
+<li>Selecciona un mazo en la pantalla de mazos y luego haz clic en <strong>Opciones</strong>, en la parte inferior.</li>
+<li>Mientras repasas, haz clic en <strong>Más &gt; Opciones</strong>.</li>
+<li>Mientras repasas, pulsa <kbd>O</kbd>.</li>
+</ul>
+<p>Aquí tienes algunas publicaciones que la comunidad ha aportado sobre las opciones del mazo:</p>
+<ul>
+<li><a href="https://forums.ankiweb.net/t/deck-options-explained/213" rel="noopener">Explicación de las opciones del mazo</a> (en inglés)</li>
+<li><a href="https://forums.ankiweb.net/t/deck-options-in-a-mental-map/15757" rel="noopener">Las opciones del mazo en un mapa mental</a> (en inglés)</li>
+</ul>
+<h2 id="presets">Configuraciones<a class="anchor" href="#presets" aria-hidden="true">#</a></h2>
+<p>En Anki puedes compartir opciones entre mazos distintos, para que sea más fácil actualizarlas en muchos mazos a la vez. Para ello, las opciones se agrupan en <em>configuraciones</em>. Si cambias una opción de una configuración, el cambio se aplica a todos los mazos que usan esa configuración. Todos los mazos recién creados usan la configuración “Predeterminado”.</p>
+<p>Para cambiar las opciones de un mazo sin tocar las de los demás, haz clic en la flecha que aparece arriba a la derecha en la ventana Opciones del mazo. Puedes hacer lo siguiente:</p>
+<ul>
+<li><strong>Guardar</strong>: guarda todos los cambios que hayas hecho en las opciones del mazo.</li>
+<li><strong>Agregar configuración</strong>: añade a este mazo una configuración nueva con las opciones predeterminadas.</li>
+<li><strong>Clonar configuración</strong>: crea una copia de la configuración actual. Sirve cuando quieres cambiar algunas opciones y dejar el resto como está.</li>
+<li><strong>Renombrar configuración</strong>: cambia el nombre de la configuración actual.</li>
+<li><strong>Remover configuración</strong>: elimina la configuración actual. Con ello, la próxima vez que sincronices se hará una <a href="syncing.html#conflicts">sincronización unidireccional</a>.</li>
+<li><strong>Guardar para todos los submazos</strong>: como <strong>Guardar</strong>, pero además asigna la configuración elegida a todos los submazos del mazo seleccionado.</li>
+</ul>
+<p>Las opciones del mazo no son retroactivas. Por ejemplo, si cambias una opción que controla el tiempo de espera después de fallar una tarjeta, las tarjetas que fallaste antes del cambio seguirán con el tiempo de espera antiguo, no con el nuevo.</p>
+<h2 id="subdecks">Submazos<a class="anchor" href="#subdecks" aria-hidden="true">#</a></h2>
+<p>Si tu mazo tiene submazos y quieres que uno o varios de ellos tengan ajustes distintos de los del mazo principal, puedes asignar a esos submazos configuraciones diferentes. Cuando Anki muestra una tarjeta, comprueba en qué submazo está y usa las opciones de ese mazo. Hay dos excepciones:</p>
+<ul>
+<li>Los <a href="deck-options.html#daily-limits">límites</a> <strong>Tarjetas nuevas/día</strong> y <strong>Repasos máximos/día</strong> de un submazo afectan al número de tarjetas que se pueden recolectar de ese submazo. Pero el número total de tarjetas que ves durante tu sesión de estudio lo controlan los límites del mazo que seleccionas para estudiar.</li>
+<li>Las opciones de <a href="deck-options.html#display-order">orden de visualización</a> se toman del mazo que seleccionas para estudiar, no del mazo de la tarjeta actual.</li>
+</ul>
+<p>Por ejemplo, supongamos que tienes esta colección:</p>
+<pre><code class="language-text">    - Mazo A (Configuración 1)
+      - Mazo A::Submazo B (Configuración 2)</code></pre>
+<p>La Configuración 1 y la Configuración 2 son idénticas, con dos excepciones:</p>
+<ul>
+<li>Configuración 1:<ul>
+<li><strong>Pasos en la etapa de aprendizaje</strong>: <code>1m 10m</code></li>
+<li><strong>Nuevos/revisiones (orden de estudio)</strong>: <code>Mix with reviews</code> (Mezclar con las tarjetas para revisar)</li>
+</ul>
+</li>
+<li>Configuración 2:<ul>
+<li><strong>Pasos en la etapa de aprendizaje</strong>: <code>20m 2h</code></li>
+<li><strong>Nuevos/revisiones (orden de estudio)</strong>: <code>Show after reviews</code> (Mostrar después de las tarjetas para revisar)</li>
+</ul>
+</li>
+</ul>
+<p>Si eliges estudiar el Submazo B:</p>
+<ul>
+<li>Los pasos en la etapa de aprendizaje de todas las tarjetas nuevas serán <code>20m 2h</code> (se aplica la Configuración 2).</li>
+<li>Todas las tarjetas nuevas se mostrarán después de los repasos (se aplica la Configuración 2).</li>
+</ul>
+<p>Si eliges estudiar el Mazo A:</p>
+<ul>
+<li>Los pasos en la etapa de aprendizaje de las tarjetas nuevas del Mazo A serán <code>1m 10m</code> (se aplica la Configuración 1).</li>
+<li>Los pasos en la etapa de aprendizaje de las tarjetas nuevas del Submazo B serán <code>20m 2h</code> (se aplica la Configuración 2).</li>
+<li>Todas las tarjetas nuevas se mezclarán con los repasos (se aplica la Configuración 1).</li>
+</ul>
+<h2 id="daily-limits">Límites diarios<a class="anchor" href="#daily-limits" aria-hidden="true">#</a></h2>
+<h3 id="new-cardsday">Tarjetas nuevas/día<a class="anchor" href="#new-cardsday" aria-hidden="true">#</a></h3>
+<p>Esta opción controla cuántas tarjetas nuevas se pueden mostrar cada día que abres el programa. Si estudias menos tarjetas que el límite, o te saltas un día, al día siguiente los contadores vuelven a su valor original: no recibirás más tarjetas de las que permite tu límite.</p>
+<p>Cuando estudias un mazo que contiene submazos, los límites establecidos en cada submazo controlan el número máximo de tarjetas que se obtienen de ese mazo en particular. Los límites del mazo seleccionado controlan el número total de tarjetas que se mostrarán.</p>
+<p>Para versiones anteriores, consulta <a href="../faqs/the-anki-2.1-scheduler.html">esta página de las preguntas frecuentes</a>.</p>
+<p>Estudiar tarjetas nuevas aumenta temporalmente el número de repasos que tienes que hacer cada día, porque el material recién aprendido debe repetirse varias veces antes de que el tiempo entre repeticiones pueda crecer de forma apreciable. Si aprendes 20 tarjetas nuevas al día de forma constante, es de esperar que tus repasos ronden las 200 tarjetas al día. Para tener menos repasos, puedes estudiar menos tarjetas nuevas cada día hasta que se aligere la carga. Más de un usuario de Anki ha estudiado con entusiasmo cientos de tarjetas nuevas en sus primeros días con el programa y luego se ha visto desbordado por los repasos.</p>
+<h3 id="maximum-reviewsday">Repasos máximos/día<a class="anchor" href="#maximum-reviewsday" aria-hidden="true">#</a></h3>
+<p>Con esta opción puedes fijar un límite superior para el número de tarjetas de revisión que se muestran cada día. Cuando se alcanza este límite, Anki no muestra más tarjetas de revisión ese día, aunque haya más esperando. Si estudias con regularidad, este ajuste puede ayudarte a suavizar los picos ocasionales de tarjetas pendientes, y puede ahorrarte un infarto cuando vuelvas a Anki después de una semana de descanso. Si por este límite quedan repasos sin mostrar, en la pantalla de felicitaciones aparece un mensaje que te sugiere aumentarlo si tienes tiempo.</p>
+<p>Cuando estudias un mazo que contiene submazos, el límite de revisión funciona de forma parecida al límite de tarjetas nuevas.</p>
+<p>Anki incluye en el recuento de repasos las tarjetas en aprendizaje que han <a href="preferences.html#scheduler">cruzado el cambio de día</a> (tarjetas en aprendizaje entre días), por lo que esas tarjetas están sujetas al límite de revisión.</p>
+<h3 id="per-deck-daily-limits">Límites diarios por mazo<a class="anchor" href="#per-deck-daily-limits" aria-hidden="true">#</a></h3>
+<p>Se puede usar la misma configuración en varios mazos, con límites personalizados para cada uno. Así no hace falta clonar configuraciones solo para eso, y resulta más fácil poner límites propios a los submazos.</p>
+<p>Anki ofrece tres opciones para los límites diarios:</p>
+<ul>
+<li><strong>Configuración</strong>: se aplica a todos los mazos que usan la misma configuración.</li>
+<li><strong>Este mazo</strong>: propio de un mazo concreto.</li>
+<li><strong>Solo hoy</strong>: propio de un mazo concreto, y además temporal.</li>
+</ul>
+<h3 id="new-cards-ignore-review-limit">Las tarjetas nuevas ignoran el límite de revisión<a class="anchor" href="#new-cards-ignore-review-limit" aria-hidden="true">#</a></h3>
+<p>De forma predeterminada, el límite de revisión también se aplica a las tarjetas nuevas: cuando se alcanza, no se muestra ninguna tarjeta nueva más. Si esta opción está activada, las tarjetas nuevas se mostrarán sin tener en cuenta el límite de revisión.</p>
+<p>Si tienes una acumulación de tarjetas de revisión atrasadas, conviene que dejes de estudiar tarjetas nuevas hasta que te pongas al día. Si sigues estudiando tarjetas nuevas cuando ya vas con retraso, la acumulación puede empeorar.</p>
+<h3 id="limits-start-from-top">Límites empiezan desde arriba<a class="anchor" href="#limits-start-from-top" aria-hidden="true">#</a></h3>
+<p>De forma predeterminada, los límites diarios de un mazo superior no se aplican si seleccionas uno de sus submazos. Por ejemplo, un mazo principal puede tener un límite de 10 tarjetas nuevas al día y sus submazos, uno de 20. Los límites del mazo principal no afectan al número de tarjetas nuevas que puedes estudiar de sus submazos.</p>
+<p>Con esta opción activada, los límites de los mazos superiores también se aplican cuando seleccionas uno de sus submazos. En el ejemplo anterior, podrás estudiar solo 10 tarjetas nuevas de los submazos, en lugar de 20.</p>
+<p>Esta opción sirve cuando quieres estudiar submazos por separado sin dejar de aplicar un límite total de tarjetas a todos ellos.</p>
+<h2 id="new-cards">Tarjetas nuevas<a class="anchor" href="#new-cards" aria-hidden="true">#</a></h2>
+<p>Las opciones de esta sección solo afectan a las tarjetas nuevas y a las <a href="getting-started.html#card-states">tarjetas en aprendizaje</a>. Cuando una tarjeta se gradúa (es decir, cuando ha pasado por todos los pasos en la etapa de aprendizaje), estas opciones dejan de aplicarse a ella.</p>
+<h3 id="learning-steps">Pasos en la etapa de aprendizaje<a class="anchor" href="#learning-steps" aria-hidden="true">#</a></h3>
+<p>Controla el número de repeticiones de aprendizaje y el tiempo de espera entre ellas. Debes introducir uno o más tiempos de espera, separados por espacios. Cada vez que haces clic en <strong>Bien</strong> durante el repaso, la tarjeta pasa al paso siguiente. Cada vez que haces clic en <strong>Otra vez</strong>, la tarjeta vuelve al primer paso.</p>
+<p>Por ejemplo, supongamos que tus pasos en la etapa de aprendizaje son <code>1m 10m 1d</code>.</p>
+<ul>
+<li>Cuando haces clic en <strong>Otra vez</strong>, la tarjeta pasa al primer paso y vuelve a mostrarse 1 minuto después.</li>
+<li>Cuando haces clic en <strong>Bien</strong> en una tarjeta nueva o tras el paso de 1 minuto, la tarjeta pasa al paso siguiente y vuelve a mostrarse al cabo de 10 minutos.</li>
+<li>Cuando haces clic en <strong>Bien</strong> en una tarjeta tras el paso de 10 minutos, se pospone hasta el día siguiente.</li>
+<li>Cuando al día siguiente haces clic en <strong>Bien</strong> en esa tarjeta, se gradúa y se convierte en una tarjeta de revisión. La tarjeta vuelve a mostrarse tras el tiempo de espera configurado en la opción <em>Intervalo de graduación</em>.</li>
+</ul>
+<p>El botón <strong>Difícil</strong> funciona de forma distinta según el paso en el que estés.</p>
+<ul>
+<li>Cuando estás en el primer paso, el botón <strong>Difícil</strong> muestra una espera de <code>6m</code>. Estos <code>6m</code> son el promedio de los dos primeros pasos: <code>1m</code> y <code>10m</code>.<ul>
+<li>Excepción: cuando solo hay un paso en la etapa de aprendizaje, el botón <strong>Difícil</strong> muestra una espera de 1,5 veces ese paso. Esta espera dura como máximo 1 día más que el paso.</li>
+</ul>
+</li>
+<li>En cualquier otro paso, el botón <strong>Difícil</strong> repite ese paso.</li>
+</ul>
+<p>Si no hay nada más que estudiar, Anki muestra de forma predeterminada las tarjetas en aprendizaje hasta 20 minutos antes de tiempo. Para desactivarlo o cambiar cuánto tiempo se adelanta, consulta <a href="preferences.html">Preferencias</a>.</p>
+<h4 id="day-boundaries">Cambio de día<a class="anchor" href="#day-boundaries" aria-hidden="true">#</a></h4>
+<p>Anki trata de forma distinta los pasos cortos y los pasos que <a href="preferences.html#review">cruzan el cambio de día</a>. Con los pasos cortos, las tarjetas se muestran en cuanto ha pasado la espera, con prioridad sobre las tarjetas de revisión y las nuevas. Así puedes responder a la tarjeta en el momento más cercano posible al final de la espera que configuraste. En cambio, si el paso cruza el cambio de día, la espera se convierte automáticamente en días. Por ejemplo, si el día siguiente empieza dentro de 5 horas y la espera es de 6 horas, Anki convierte la espera en 1 día.</p>
+<h3 id="graduating-interval">Intervalo de graduación<a class="anchor" href="#graduating-interval" aria-hidden="true">#</a></h3>
+<p>El número de días que hay que esperar antes de volver a mostrar una tarjeta después de usar el botón Bien en el último paso de la etapa de aprendizaje. Es decir, es el primer intervalo después de que la tarjeta en aprendizaje se gradúe. Consulta el ejemplo de <a href="deck-options.html#learning-steps">más arriba en esta sección</a>.</p>
+<h3 id="easy-interval">Intervalo para fácil<a class="anchor" href="#easy-interval" aria-hidden="true">#</a></h3>
+<p>El número de días que hay que esperar antes de volver a mostrar una tarjeta después de usar en ella el botón Fácil.</p>
+<p>El botón <strong>Fácil</strong> convierte las tarjetas en aprendizaje en tarjetas de revisión, sea cual sea el paso en el que estés, y les asigna la espera que hayas configurado en esta opción. El intervalo para fácil siempre debe ser al menos tan largo como el intervalo de graduación, y normalmente unos días más largo.</p>
+<h3 id="insertion-order">Orden de inserción<a class="anchor" href="#insertion-order" aria-hidden="true">#</a></h3>
+<p>Controla si Anki añade las tarjetas nuevas al mazo en orden aleatorio o secuencial. Cuando cambias esta opción, Anki vuelve a ordenar las tarjetas nuevas de los mazos que usan la configuración actual.</p>
+<p>En las versiones recientes de Anki, deberías dejar esta opción en <code>Sequential</code> (Secuencial) y ajustar en su lugar el <a href="deck-options.html#display-order">orden de visualización</a>.</p>
+<h2 id="lapses">Olvidos<a class="anchor" href="#lapses" aria-hidden="true">#</a></h2>
+<p>Cuando haces clic en <strong>Otra vez</strong> en una tarjeta de revisión, se produce lo que se llama un <em>olvido</em>. Las opciones que se describen aquí afectan a esas tarjetas olvidadas.</p>
+<h3 id="relearning-steps">Pasos de reaprendizaje<a class="anchor" href="#relearning-steps" aria-hidden="true">#</a></h3>
+<p>Igual que los pasos en la etapa de aprendizaje, pero para las tarjetas olvidadas. Cuando fallas una tarjeta de revisión (pulsas <strong>Otra vez</strong>), la tarjeta pasa por los <em>pasos de reaprendizaje</em> antes de volver a ser una tarjeta de revisión.</p>
+<p>Si dejas los pasos en blanco, la tarjeta se salta el reaprendizaje y, de forma predeterminada, se le asigna un nuevo intervalo de 1 día.</p>
+<h3 id="minimum-interval">Intervalo mínimo<a class="anchor" href="#minimum-interval" aria-hidden="true">#</a></h3>
+<p>Indica el número mínimo de días que debe esperar una tarjeta después del reaprendizaje. El valor predeterminado es un día: una vez terminado el reaprendizaje, la tarjeta vuelve a mostrarse al día siguiente.</p>
+<h3 id="leeches">Sanguijuelas<a class="anchor" href="#leeches" aria-hidden="true">#</a></h3>
+<p>Estas opciones controlan cómo trata Anki las sanguijuelas. Para más detalles, consulta la sección <a href="leeches.html">Sanguijuelas</a>.</p>
+<h2 id="display-order">Orden de visualización<a class="anchor" href="#display-order" aria-hidden="true">#</a></h2>
+<p>Las opciones de esta sección se toman del mazo que seleccionas para estudiar, no del mazo de la tarjeta que se muestra en ese momento.</p>
+<p>En la sección <a href="studying.html#display-order">Estudio</a> encontrarás más información sobre el orden de visualización.</p>
+<h3 id="new-card-gather-order">Nuevo orden de recolección de tarjetas<a class="anchor" href="#new-card-gather-order" aria-hidden="true">#</a></h3>
+<p>Controla cómo recolecta Anki las tarjetas nuevas de un mazo. Las opciones son:</p>
+<ul>
+<li><p><strong>Mazo</strong>: recolecta las tarjetas de cada submazo por orden, empezando por arriba. Las tarjetas de cada submazo se recolectan por posición ascendente. Si se alcanza el límite diario del mazo seleccionado, la recolección puede detenerse antes de haber pasado por todos los submazos. Este orden es el más rápido en colecciones grandes, y con él puedes dar prioridad a los submazos situados más arriba.</p>
+<p>Los mazos y submazos siempre se ordenan alfabéticamente, así que puedes ponerles un prefijo numérico como 001 para controlar el orden en que aparecen. También puedes usar <code>_</code> y <code>~</code> como prefijo para colocar elementos al principio o al final.</p>
+<p>Aunque en un principio el orden por posición depende de la opción Orden de inserción, puedes <a href="browsing.html#cards">reposicionar</a> las tarjetas manualmente de varias formas.</p>
+</li>
+<li><strong>Mazo, luego notas aleatorias</strong>: recolecta las tarjetas de cada submazo por orden, empezando por arriba. Las tarjetas de cada submazo se recolectan de notas elegidas al azar.</li>
+<li><strong>Posición ascendente</strong>: recolecta las tarjetas por posición ascendente (el número de orden de cada tarjeta nueva), por lo que normalmente salen primero las añadidas hace más tiempo.</li>
+<li><strong>Posición descendente</strong>: recolecta las tarjetas por posición descendente (el número de orden de cada tarjeta nueva), por lo que normalmente salen primero las añadidas más recientemente.</li>
+<li><strong>Notas aleatorias</strong>: recolecta tarjetas de notas elegidas al azar.</li>
+<li><strong>Tarjeta aleatoria</strong>: recolecta las tarjetas en orden aleatorio.</li>
+</ul>
+<h3 id="new-card-sort-order">Nuevo orden de clasificación de tarjetas<a class="anchor" href="#new-card-sort-order" aria-hidden="true">#</a></h3>
+<p>Controla cómo se ordenan las tarjetas nuevas una vez recolectadas. Las opciones son:</p>
+<ul>
+<li><strong>Plantilla de tarjeta</strong>: muestra las tarjetas por orden del número de tipo de tarjeta. Las tarjetas con el mismo número de tipo de tarjeta se muestran en el orden en que se recolectaron. Si tienes desactivadas las opciones para enterrar tarjetas hermanas, esto garantiza que todas las tarjetas anverso→reverso se vean antes que cualquier tarjeta reverso→anverso. Este orden sirve si no quieres que las tarjetas hermanas aparezcan demasiado cerca unas de otras.</li>
+<li><strong>Orden de recolección</strong>: muestra las tarjetas exactamente en el orden en que se recolectaron. Si están desactivadas las opciones para enterrar tarjetas hermanas, lo normal es que todas las tarjetas hermanas aparezcan una detrás de otra.</li>
+<li><strong>Plantilla de tarjeta, luego aleatoria</strong>: muestra las tarjetas por orden del número de tipo de tarjeta, pero mezcla entre sí las que comparten número. Este orden sirve si no quieres que las tarjetas hermanas aparezcan demasiado cerca unas de otras, pero aun así quieres un orden aleatorio.</li>
+<li><strong>Nota aleatoria, luego plantilla de tarjeta</strong>: elige notas al azar y luego muestra por orden todas sus tarjetas hermanas.</li>
+<li><strong>Aleatorio</strong>: mezcla por completo las tarjetas recolectadas.</li>
+</ul>
+<h3 id="newreview-order">Nuevos/revisiones (orden de estudio)<a class="anchor" href="#newreview-order" aria-hidden="true">#</a></h3>
+<p>Determina si las tarjetas nuevas se mezclan con las tarjetas de revisión o se muestran antes o después de ellas.</p>
+<h3 id="interday-learningreview-order">Aprendizaje entre días/revisiones (orden de estudio)<a class="anchor" href="#interday-learningreview-order" aria-hidden="true">#</a></h3>
+<p>Determina si las tarjetas en (re)aprendizaje que cruzan el cambio de día se mezclan con las tarjetas de revisión o se muestran antes o después de ellas. Como las tarjetas en aprendizaje suelen ser más difíciles que las de revisión, algunos usuarios prefieren verlas al final (para quitarse primero de encima lo fácil) o al principio (para tener más tiempo de repasar las olvidadas).</p>
+<h3 id="review-sort-order">Revisar orden de clasificación<a class="anchor" href="#review-sort-order" aria-hidden="true">#</a></h3>
+<p>Controla cómo se ordenan las tarjetas de revisión. Las opciones son:</p>
+<ul>
+<li><strong>Fecha de revisión, luego aleatorio</strong>: es el orden predeterminado; da prioridad a las tarjetas que llevan más tiempo esperando y es el recomendado cuando estás al día o solo tienes una acumulación pequeña. Si te has tomado un descanso largo o te has retrasado con los repasos, quizá te convenga cambiar temporalmente el orden de clasificación.</li>
+<li><strong>Fecha de revisión, luego mazo</strong>: también da prioridad a las tarjetas que llevan más tiempo esperando, y luego muestra las tarjetas de revisión submazo por submazo.</li>
+<li><strong>Mazo, luego fecha de revisión</strong>: muestra las tarjetas de revisión submazo por submazo. Como ver el material siempre en el mismo orden facilita adivinar la respuesta por el contexto y deja recuerdos más débiles, por lo general se desaconseja este orden.</li>
+<li><strong>Intervalos ascendentes</strong>: muestra primero las tarjetas con intervalos más cortos.</li>
+<li><strong>Intervalos descendentes</strong>: muestra primero las tarjetas con intervalos más largos.</li>
+<li><strong>Facilidad ascendente</strong>: muestra primero las tarjetas más difíciles.</li>
+<li><strong>Facilidad descendente</strong>: muestra primero las tarjetas menos difíciles.</li>
+<li><p><strong>Atraso relativo</strong>: muestra primero las tarjetas que es más probable que hayas olvidado. Suele recomendarse si tienes una acumulación grande que quizá tardes un tiempo en superar y quieres reducir las probabilidades de olvidar más tarjetas.</p>
+<p>Con el algoritmo SM-2, el atraso se determina comparando cuánto lleva atrasada cada tarjeta con la duración de su intervalo. Por ejemplo, una tarjeta con un intervalo actual de 5 días que lleva 2 días de atraso se mostrará antes que una tarjeta con un intervalo actual de 10 días que lleva 3 días de atraso.</p>
+<p>Cuando FSRS está activado, este orden de clasificación desaparece; su equivalente en FSRS es <strong>Recordabilidad ascendente</strong>, que se calcula a partir de la recordabilidad de cada tarjeta (probabilidad de recordar) y de la retención deseada de la configuración.</p>
+</li>
+</ul>
+<h2 id="burying">Enterrar<a class="anchor" href="#burying" aria-hidden="true">#</a></h2>
+<p>Cuando Anki recolecta tarjetas, toma primero las tarjetas en aprendizaje intradía, después las tarjetas en aprendizaje entre días, después las tarjetas de revisión y, por último, las tarjetas nuevas. Esto influye en cómo se entierran las tarjetas:</p>
+<ul>
+<li>Si tienes activadas todas las opciones para enterrar tarjetas hermanas, se mostrará la que aparezca antes en esa lista. Por ejemplo, una tarjeta de revisión se mostrará con prioridad sobre una tarjeta nueva.</li>
+<li>Las tarjetas hermanas que van más abajo en la lista no pueden enterrar a las que van antes. Por ejemplo, si desactivas la opción para enterrar tarjetas hermanas nuevas y estudias una tarjeta nueva, esta no enterrará ninguna tarjeta en aprendizaje entre días ni de revisión, y puede que veas en la misma sesión una tarjeta hermana de revisión y otra nueva.</li>
+</ul>
+<p>Las opciones son:</p>
+<ul>
+<li><strong>Enterrar tarjetas hermanas nuevas (de la nota) hasta el día siguiente</strong>: determina si las demás tarjetas nuevas de la misma nota (por ejemplo, tarjetas invertidas o respuestas anidadas contiguas) se pospondrán hasta el día siguiente.</li>
+<li><strong>Enterrar tarjetas hermanas (de la nota)</strong>: determina si las demás tarjetas de revisión de la misma nota se pospondrán hasta el día siguiente.</li>
+<li><strong>Enterrar a las tarjetas hermanas (de la nota) de aprendizaje entre días</strong>: determina si las demás tarjetas en aprendizaje de la misma nota que han cruzado el cambio de día se pospondrán hasta el día siguiente.</li>
+</ul>
+<p>Para más información sobre cómo enterrar tarjetas, consulta <a href="studying.html#siblings-and-burying">esta sección</a> del manual.</p>
+<h2 id="audio">Audio<a class="anchor" href="#audio" aria-hidden="true">#</a></h2>
+<ul>
+<li><strong>No reproducir audio automáticamente</strong>: de forma predeterminada, Anki reproduce automáticamente el audio que tengan las tarjetas. Si activas esta opción, Anki no lo reproducirá hasta que pulses la tecla de Reproducir sonido, <kbd>R</kbd> o <kbd>F5</kbd>.</li>
+<li><strong>Saltar la pregunta al repetir la respuesta</strong>: controla si, cuando repites el audio en el lado de la respuesta, también se reproduce el de la pregunta. Ten en cuenta que Anki <a href="templates/fields.html#special-fields">no reproduce automáticamente</a> el audio del campo <code>{{FrontSide}}</code>. Esta opción no influye en la reproducción automática.</li>
+</ul>
+<h2 id="timers">Temporizador<a class="anchor" href="#timers" aria-hidden="true">#</a></h2>
+<a id="timer"></a><p>Anki mide cuánto tardas en responder cada tarjeta para poder mostrarte cuánto tiempo has dedicado a estudiar cada día. El tiempo empleado no influye en la programación.</p>
+<h3 id="internal-timer">Temporizador interno<a class="anchor" href="#internal-timer" aria-hidden="true">#</a></h3>
+<ul>
+<li>Tiempo máximo de respuesta en segundos: el límite predeterminado es de 60 segundos. Si tardas más, Anki supone que te has alejado del ordenador o te has distraído, y limita el tiempo registrado a 60 segundos para que tus estadísticas no acaben siendo inexactas.</li>
+<li>Este temporizador interno cuenta desde que se muestra la pregunta hasta que pulsas un botón para calificar tu respuesta. Si sueles tardar más de 60 segundos en una tarjeta, conviene que subas este límite o, mejor aún, que simplifiques tus tarjetas.</li>
+</ul>
+<h3 id="on-screen-timer">Temporizador en pantalla<a class="anchor" href="#on-screen-timer" aria-hidden="true">#</a></h3>
+<ul>
+<li>Mostrar temporizador de respuesta: muestra en la pantalla de estudio un temporizador que cuenta el tiempo que tardas en estudiar cada tarjeta. (Este temporizador se detiene al llegar al Tiempo máximo de respuesta en segundos fijado para el temporizador interno.)</li>
+<li>Detener temporizador al responder: determina si el temporizador en pantalla sigue corriendo desde que muestras la respuesta hasta que pulsas un botón para calificarla. Esta opción no afecta al tiempo que se registra para tus estadísticas.</li>
+</ul>
+<h2 id="auto-advance">Avance automático<a class="anchor" href="#auto-advance" aria-hidden="true">#</a></h2>
+<p>Requiere Anki 23.12 o posterior. Avance automático realiza algunas acciones por sí solo cuando pasa cierto tiempo. Para usarlo, primero debes fijar un tiempo distinto de cero en <strong>La cantidad de segundos que se mostrará la pregunta</strong> y/o <strong>La cantidad de segundos que se mostrará la pregunta</strong> (en la aplicación, la segunda opción, la de la respuesta, tiene el mismo nombre que la primera). Después, en la pantalla de estudio, usa la acción Avance automático del botón <strong>Más</strong> para que empiece a avanzar.</p>
+<h2 id="easy-days">Días fáciles<a class="anchor" href="#easy-days" aria-hidden="true">#</a></h2>
+<p>Si quieres dedicar menos tiempo a Anki algunos días de la semana, como los domingos, esta función puede ayudarte a conseguirlo. Una vez calculado el intervalo, Anki lo ajusta ligeramente para cambiar la fecha de revisión. Ten en cuenta que poner todos los días en “Reducido” o “Mínimo” da la misma carga de trabajo que ponerlos todos en “Normal”. Esta función sirve tanto para FSRS como para el antiguo algoritmo SM-2. Cambiar tus ajustes de “Dias fáciles” no modifica retroactivamente los intervalos existentes: solo afecta a los intervalos futuros. Dicho de otro modo, no verás cambios inmediatos en el número de tarjetas pendientes.</p>
+<h2 id="fsrs">FSRS<a class="anchor" href="#fsrs" aria-hidden="true">#</a></h2>
+<p>El <a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki/ABC-of-FSRS" rel="noopener">Free Spaced Repetition Scheduler (FSRS)</a> (en inglés) es una alternativa al antiguo algoritmo SuperMemo 2 (SM-2) de Anki. Como calcula con más precisión cuánta información es probable que olvides, puede ayudarte a recordar más material en el mismo tiempo.</p>
+<p>Cuando activas FSRS, aparecen algunas opciones nuevas y se ocultan las opciones propias de SM-2, como <strong>Intervalo de graduación</strong>, <strong>Bonus para fácil</strong>, etc. Esta opción la comparten todas las configuraciones.</p>
+<p><strong>Antes de activarlo</strong></p>
+<ul>
+<li>Asegúrate de que todas las aplicaciones de Anki que usas sean compatibles con FSRS. Anki 23.10, AnkiMobile 23.10 y AnkiWeb lo son, y AnkiDroid a partir de la versión 2.17. Si alguna no lo es, habrá cosas que no funcionen bien.</li>
+<li>Si antes usabas la versión de FSRS con “Planificación personalizada”, asegúrate de vaciar la sección Planificación personalizada antes de activar FSRS.</li>
+</ul>
+<h3 id="a-short-guide">Guía breve<a class="anchor" href="#a-short-guide" aria-hidden="true">#</a></h3>
+<ul>
+<li>Activa FSRS en la sección “FSRS”, al final de la página de opciones del mazo. FSRS solo se puede activar de forma global: no puedes activarlo en algunas configuraciones y desactivarlo en otras.</li>
+<li>Asegúrate de que todos los pasos en la etapa de aprendizaje y los de reaprendizaje duren menos de 1d y puedan completarse el mismo día. Aunque 23h sea menos de un día, se desaconseja: no podrás terminar ese paso el mismo día de tu primer repaso. Pasos como 10m o 30m están bien.</li>
+<li>Haz clic en el botón “Optimizar” que hay debajo del campo “Parámetros FSRS”. Si ves un mensaje que dice “Parece que los parámetros FSRS son óptimos”, no pasa nada.</li>
+<li>Elige un valor de retención deseada: la proporción de tarjetas que se recuerdan correctamente cuando les toca repaso. <strong>Este es el ajuste más importante de FSRS. Una retención más alta lleva a intervalos más cortos y a más repasos al día.</strong> El valor predeterminado es del 90%, que ofrece un buen equilibrio entre retención y carga de trabajo. Por encima del 90%, la carga de trabajo aumenta muy rápido, y por encima del 97% puede ser abrumadora. Para elegir el valor de retención deseada, puedes usar <a href="deck-options.html#compute-minimum-recommended-retention">“Calcular la retención mínima recomendada”</a>.</li>
+</ul>
+<p>Los parámetros y la retención deseada son propios de cada configuración, así que puedes crear varias configuraciones con ajustes distintos.</p>
+<p>FSRS puede adaptarse a casi cualquier hábito, salvo a uno: pulsar “Difícil” en lugar de “Otra vez” cuando olvidas la información. Cuando pulsas “Difícil”, FSRS supone que has recordado la información correctamente (aunque con dudas y mucho esfuerzo mental). Si pulsas “Difícil” cuando no la has recordado, todos los intervalos serán desproporcionadamente largos. Así que, si tienes esta costumbre, cámbiala y usa “Otra vez” cuando olvides la información.</p>
+<p>En cuanto a la compatibilidad con complementos, como regla general, si un complemento afecta de algún modo a los intervalos y a la programación, no debería usarse con FSRS.</p>
+<h3 id="desired-retention">Retención deseada<a class="anchor" href="#desired-retention" aria-hidden="true">#</a></h3>
+<p>La retención deseada controla la probabilidad de que recuerdes las tarjetas cuando les toque repaso. Con el valor predeterminado del 90%, las tarjetas se programan para que tengas un 90% de probabilidades de recordarlas cuando te toque repasarlas. Normalmente, esto debería traducirse en recordar alrededor del 90% de las tarjetas al repasarlas y fallar solo alrededor del 10%.</p>
+<p>Este gráfico muestra cómo afecta a tu carga de trabajo ajustar la retención deseada:</p>
+<p><img src="../../media/FSRS_retention.webp" alt="gráfico que muestra un aumento exponencial de la carga de trabajo a medida que la retención deseada se acerca al 100%." loading="lazy"></p>
+<p>La forma exacta del gráfico varía de una persona a otra. Sin embargo, la forma general es más o menos la misma. Por lo general, con una retención deseada más baja tendrás que hacer bastantes menos repasos al día, pero también olvidarás más tarjetas. A medida que la retención deseada se acerca al 100%, la carga de trabajo aumenta de forma drástica. Por eso te sugerimos que seas prudente al ajustar este número y te recomendamos mantenerlo por debajo del 97%.</p>
+<p>En la última versión de Anki puedes fijar valores de retención deseada diferentes para cada mazo dentro de una misma configuración.</p>
+<h3 id="help-me-decide">Ayúdame a decidir<a class="anchor" href="#help-me-decide" aria-hidden="true">#</a></h3>
+<p>Con <strong>Ayúdame a decidir (Experimental)</strong> puedes simular la carga de trabajo con distintos niveles de retención. Es decir, puedes ver cómo es tu propio gráfico de retención frente a carga de trabajo. Esto puede ayudarte a elegir el valor de retención deseada que mejor se adapta a tus necesidades.</p>
+<p>Si no sabes muy bien qué hacer con esta información, puedes preguntarte “¿Cuántos repasos puedo hacer al día, siendo realista?” o “¿Cuántos minutos al día puedo dedicar a repasar, siendo realista?”, y consultar el gráfico de carga de trabajo correspondiente para ver qué valor de retención deseada te da una carga de trabajo llevadera.</p>
+<p>Otra opción es mirar la cantidad de repasos/día (o de tiempo/día) con tu retención deseada <em>actual</em>, luego ver cómo varía si modificas la retención deseada, y preguntarte “¿Me compensa estudiar esto de más a cambio de recordar esto de más?” o “¿Me compensa estudiar esto de menos si eso supone recordar esto de menos?”.</p>
+<p>Para más información sobre el simulador, lee <a href="deck-options.html#the-simulator">esta sección</a>.</p>
+<h3 id="fsrs-parameters">Parámetros FSRS<a class="anchor" href="#fsrs-parameters" aria-hidden="true">#</a></h3>
+<p>Los parámetros FSRS afectan a cómo se programan las tarjetas. No cambies los parámetros a mano ni los copies de otra persona.</p>
+<p><strong>Optimizar los parámetros FSRS</strong></p>
+<p>El optimizador de FSRS usa aprendizaje automático para conocer tus patrones de memoria y encontrar los parámetros que mejor se ajustan a tu historial de repasos. Para ello, necesita varios repasos con los que afinar los parámetros.</p>
+<p>Cuando haces clic en el botón <strong>Optimizar</strong>, FSRS analiza tu historial de repasos y genera los parámetros óptimos para tu memoria y para el contenido que estudias. Si tienes mazos de dificultad subjetiva muy diferente, conviene asignarles configuraciones separadas, ya que los parámetros de los mazos más fáciles no serán los mismos que los de los más difíciles. No hace falta optimizar los parámetros a menudo: basta con una vez al mes.</p>
+<p>De forma predeterminada, los parámetros se calculan a partir del historial de repasos de todos los mazos que usan la configuración actual. Si quieres cambiar qué tarjetas se usan para la optimización, puedes <a href="searching.html">ajustar la búsqueda</a> antes de optimizar los parámetros.</p>
+<p>También puedes optimizar a la vez los parámetros de todas tus configuraciones haciendo clic en <strong>Optimizar todos los preajustes</strong>.</p>
+<p><strong>Comprobación del estado</strong></p>
+<p>Puedes activar <strong>Check health when optimizing</strong> <abbr class="en-tag" title="Nombre que se mantiene en inglés">EN</abbr> (comprobar el estado al optimizar; es lento) para ver hasta qué punto FSRS se adapta a tu historial de repasos. Algunos motivos habituales por los que FSRS puede no funcionar bien:</p>
+<ul>
+<li>Pocos repasos (menos de unos cientos). Como algoritmo de aprendizaje automático, FSRS necesita datos de los que aprender.</li>
+<li><a href="studying.html#answer-buttons">Uso incorrecto de “Difícil”</a>. “Difícil” <strong>no</strong> debe usarse cuando has olvidado la respuesta: cuenta como acierto, no como fallo.</li>
+<li>No usar “Otra vez” cuando has olvidado la respuesta. Anki supone que, si olvidas la respuesta, pulsarás “Otra vez”, y que si la recuerdas, pulsarás Difícil/Bien/Fácil.</li>
+</ul>
+<h3 id="reschedule-cards-on-change">Reprogramar tarjetas tras el cambio<a class="anchor" href="#reschedule-cards-on-change" aria-hidden="true">#</a></h3>
+<p>Esta opción controla si las fechas de revisión de las tarjetas cambian cuando activas FSRS, modificas la retención deseada o los parámetros. De forma predeterminada, las tarjetas no se reprograman: los repasos futuros usarán la nueva programación, pero tu carga de trabajo no cambiará de inmediato. Si la reprogramación está activada, las fechas de revisión de las tarjetas cambiarán. Según tu retención deseada, a menudo eso hará que muchas tarjetas pasen a estar pendientes, así que <strong>no se recomienda esta opción</strong> cuando pasas de SM-2 a FSRS por primera vez.</p>
+<p>Usa esta opción con moderación, ya que añade una entrada de repaso a cada una de tus tarjetas y aumenta el tamaño de tu colección.</p>
+<p>Si estás pasando de SM-2 a FSRS por primera vez y aun así quieres usar esta opción, te recomendamos que primero hagas una copia de seguridad y que luego actives FSRS con la reprogramación; si hace falta, después podrás deshacer los cambios o restaurar la copia de seguridad.</p>
+<h3 id="compute-minimum-recommended-retention">Calcular la retención mínima recomendada (&lt;25.07)<a class="anchor" href="#compute-minimum-recommended-retention" aria-hidden="true">#</a></h3>
+<div class="callout callout-warning" role="note"><p><em><strong>Función eliminada</strong></em></p>
+<p>Esta función ya no existe desde la versión 25.07 de Anki</p>
+</div>
+<p>La función Calcular la retención mínima recomendada (CMRR) intenta encontrar el valor de retención deseada con el que se aprende más material en menos tiempo. El número calculado puede servirte de referencia para decidir qué retención deseada fijar. Si no te importa dedicar más tiempo de estudio a cambio de una tasa de retención mayor, puedes elegir una retención deseada más alta. Sin embargo, se desaconseja fijar la retención deseada por debajo del mínimo: como olvidarás más, dedicarás más tiempo del necesario a estudiar.</p>
+<h3 id="the-simulator">El simulador<a class="anchor" href="#the-simulator" aria-hidden="true">#</a></h3>
+<p>Puedes usar el simulador para obtener una estimación de tu carga de trabajo, ya sea en repasos al día o en minutos de estudio al día.</p>
+<ul>
+<li><strong>Días de simulación</strong> controla la duración del historial de estudio simulado.</li>
+<li><strong>Tarjetas adicionales a simular</strong> controla si se simulan más tarjetas de las que ya tiene esta configuración. Por ejemplo, si ahora tienes 100 tarjetas en esta configuración y pones <strong>Tarjetas adicionales a simular</strong> en 50, se simularán 150 tarjetas en total. Sirve si piensas crear más tarjetas nuevas en el futuro.</li>
+<li><strong>Tarjetas nuevas/día</strong> y <strong>Repasos máximos/día</strong> controlan cuántas tarjetas nuevas se aprenderán cada día y el número máximo de repasos al día.</li>
+<li><strong>Intervalo máximo</strong> controla la duración máxima del intervalo (en días).</li>
+</ul>
+<p>Para que la simulación sea lo más realista posible, el simulador tiene en cuenta los estados de memoria reales de tus tarjetas (dificultad, estabilidad, recordabilidad). También usa tus parámetros FSRS y el valor de retención deseada, así que, si los cambias, la simulación se verá afectada.</p>
+<h4 id="learning-and-relearning-steps">Pasos en la etapa de aprendizaje y pasos de reaprendizaje<a class="anchor" href="#learning-and-relearning-steps" aria-hidden="true">#</a></h4>
+<p>Con FSRS no se recomiendan pasos de (re)aprendizaje de 1 día o más. Eran populares con el antiguo algoritmo SM-2 sobre todo porque fallar repetidamente una tarjeta después de que se graduara de la fase de aprendizaje podía reducir mucho su facilidad y llevar a lo que algunos llamaban el “infierno de la facilidad”. FSRS no tiene este problema. Si mantienes tus pasos en la etapa de aprendizaje por debajo de un día, FSRS podrá programar las tarjetas en los momentos que ha calculado como óptimos para tu material y tu memoria. Otra razón para no usar pasos más largos es que FSRS puede acabar programando el primer repaso para un plazo más corto que tu último paso en la etapa de aprendizaje, con lo que el botón <strong>Difícil</strong> mostraría un tiempo más largo que <strong>Bien</strong>.</p>
+<p>También te recomendamos que reduzcas al mínimo el número de pasos en la etapa de aprendizaje. Los datos muestran que repetir una tarjeta varias veces en un mismo día no contribuye de forma significativa a la memoria a largo plazo, así que es mejor dedicar tu tiempo a otras tarjetas o a una sesión de estudio más corta.</p>
+<p>En la última versión de Anki puedes hacer que FSRS controle la programación a corto plazo si dejas vacío el campo de los pasos de (re)aprendizaje. Es una función experimental. Ten en cuenta que, aunque FSRS-5 <em>puede</em> darte intervalos de menos de un día, eso no significa necesariamente que <em>vaya</em> a hacerlo. Tu intervalo de <strong>Otra vez</strong> puede ser de un día o incluso más largo.</p>
+<h4 id="add-on-compatibility">Compatibilidad con complementos<a class="anchor" href="#add-on-compatibility" aria-hidden="true">#</a></h4>
+<p>Algunos complementos pueden causar conflictos con FSRS. Como regla general, si un complemento afecta a los intervalos de una tarjeta, no debería usarse con FSRS. Puedes consultar una lista de complementos de uso habitual y de su compatibilidad con FSRS en <a href="https://github.com/open-spaced-repetition/fsrs4anki#add-on-compatibility" rel="noopener">Compatibilidad con complementos</a> (en inglés).</p>
+<h4 id="more">Más información<a class="anchor" href="#more" aria-hidden="true">#</a></h4>
+<p>En las <a href="../faqs/frequently-asked-questions-about-fsrs.html">preguntas frecuentes sobre FSRS</a> encontrarás respuesta a varias dudas habituales.</p>
+<p>Para más información sobre FSRS, consulta:</p>
+<ul>
+<li><a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki" rel="noopener">Wiki de FSRS4Anki</a> (en inglés)</li>
+<li><a href="https://github.com/open-spaced-repetition/fsrs4anki" rel="noopener">FSRS4Anki en GitHub</a> (en inglés)</li>
+</ul>
+<h2 id="advanced">Avanzado<a class="anchor" href="#advanced" aria-hidden="true">#</a></h2>
+<h3 id="maximum-interval">Intervalo máximo<a class="anchor" href="#maximum-interval" aria-hidden="true">#</a></h3>
+<p>El número máximo de días que esperará una tarjeta de revisión antes de volver a mostrarse. Cuando el intervalo llega a este máximo, <strong>Difícil</strong>, <strong>Bien</strong> y <strong>Fácil</strong> dan todos la misma espera. Cuanto más corto lo fijes, mayor será tu carga de trabajo. El valor predeterminado es 100 años; puedes bajarlo si no te importa dedicar más tiempo de estudio a cambio de una retención más alta.</p>
+<h3 id="historical-retention">Retención histórica<a class="anchor" href="#historical-retention" aria-hidden="true">#</a></h3>
+<p>Este ajuste solo aparece si FSRS está activado.</p>
+<p>Cuando falta parte de tu historial de repasos, FSRS tiene que rellenar los huecos. De forma predeterminada, supone que en esos repasos antiguos recordaste el 90% del material. Si tu retención de entonces era bastante más alta o más baja que el 90%, puedes ajustar esta opción para que FSRS estime mejor los repasos que faltan.</p>
+<p>Tu historial de repasos puede estar incompleto por dos motivos:</p>
+<ul>
+<li>Porque usas la opción <strong>Ignorar tarjetas repasadas antes de</strong>.</li>
+<li>Porque en el pasado eliminaste registros de repasos para liberar espacio, o importaste material de otro programa SRS.</li>
+</ul>
+<p>Lo segundo es bastante raro, así que, a menos que estés usando esa opción, probablemente no tengas que cambiar este ajuste.</p>
+<h3 id="ignore-cards-reviewed-before">Ignorar tarjetas repasadas antes de<a class="anchor" href="#ignore-cards-reviewed-before" aria-hidden="true">#</a></h3>
+<p>Si fijas una fecha, las tarjetas repasadas antes de ella no se tendrán en cuenta al optimizar los parámetros FSRS. Sirve si has importado los datos de programación de otra persona o si has cambiado tu forma de usar los botones de respuesta.</p>
+<h3 id="starting-ease">Facilidad inicial<a class="anchor" href="#starting-ease" aria-hidden="true">#</a></h3>
+<p>Controla la facilidad inicial de las tarjetas. Se fija cuando una tarjeta se gradúa del aprendizaje por primera vez. Su valor predeterminado es 2,50, lo que significa que, una vez que has terminado de aprender una tarjeta, responder <strong>Bien</strong> en los repasos siguientes multiplicará la espera por 2,5 aproximadamente (p. ej., si la última espera fue de 10 días, la siguiente sería de unos 25 días). Según cómo califiques la tarjeta en los repasos siguientes, la facilidad puede subir o bajar respecto a su valor inicial.</p>
+<h3 id="easy-bonus">Bonus para fácil<a class="anchor" href="#easy-bonus" aria-hidden="true">#</a></h3>
+<p>Un multiplicador adicional que se aplica al intervalo cuando se responde <strong>Fácil</strong> a una tarjeta de revisión. Con el valor predeterminado de 1,30, <strong>Fácil</strong> dará un intervalo de 1,3 veces el de “Bien” (p. ej., si el intervalo de “Bien” fuera de 10 días, el de “Fácil” sería de unos 13 días).</p>
+<h3 id="interval-modifier">Modificador de intervalo<a class="anchor" href="#interval-modifier" aria-hidden="true">#</a></h3>
+<p>Un multiplicador adicional que se aplica a todos los repasos. Con su valor predeterminado de 1,00 no hace nada. Si lo pones en 0,80, los intervalos serán el 80% de lo normal (así, un intervalo de 10 días pasaría a ser de 8 días). Por tanto, puedes usar el multiplicador para que tus repasos sean menos o más frecuentes.</p>
+<p>Con material de dificultad moderada, el usuario medio debería recordar aproximadamente el 90% de las tarjetas maduras cuando les toca repaso. Para conocer tu propio rendimiento, abre los gráficos/estadísticas de un mazo y mira el gráfico Botones de respuesta: la retención de las tarjetas maduras es el porcentaje de aciertos que aparece a la derecha. Si no llevas mucho tiempo estudiando, puede que todavía no tengas tarjetas maduras. Como el rendimiento con las tarjetas nuevas y las más jóvenes puede variar mucho, conviene esperar a tener una cantidad razonable de repasos de tarjetas maduras antes de sacar conclusiones sobre tu tasa de retención.</p>
+<p>En el sitio web de SuperMemo sugieren que puedes encontrar un multiplicador adecuado para una tasa de retención deseada. Su fórmula se reduce a:</p>
+<pre><code class="language-text">    log(retención deseada%) / log(retención actual%)</code></pre>
+<p>Imagina que tenemos una tasa de retención actual del 85% y queremos subirla al 90%. Calcularíamos el modificador así:</p>
+<pre><code class="language-text">    log(90%) / log(85%) = 0.65</code></pre>
+<p>Puedes usar <a href="https://duckduckgo.com/?q=log(0.90)+%2F+log(0.85)" rel="noopener">cualquier buscador para calcularlo</a>.</p>
+<p>Si introduces el 65% resultante en el modificador de intervalo, con el tiempo deberías ver que tu retención se acerca a la deseada.</p>
+<p>Sin embargo, hay algo importante que tener en cuenta: la relación entre el tiempo de estudio y la retención no es lineal. Aquí vemos que, para aumentar nuestra retención en 5 puntos porcentuales, tendríamos que estudiar con un 35% más de frecuencia. Si el material que estás aprendiendo es muy importante, puede que merezca la pena el esfuerzo adicional; eso, por supuesto, es algo que tendrás que decidir tú. Si simplemente te preocupa estar olvidando demasiado, quizá saques más provecho, con menos esfuerzo, dedicando más tiempo a la fase inicial de aprendizaje o usando reglas mnemotécnicas.</p>
+<p>Una última cosa que hay que tener en cuenta: Anki obliga a que cada nuevo intervalo sea al menos 1 día más largo que el anterior, para que los repasos no se queden atascados en el mismo intervalo para siempre. Si tu objetivo es repetir una tarjeta una vez al día durante varios días, puedes conseguirlo añadiendo más pasos en la etapa de aprendizaje, en lugar de ajustar este modificador.</p>
+<h3 id="hard-interval">Intervalo para difícil<a class="anchor" href="#hard-interval" aria-hidden="true">#</a></h3>
+<p>El multiplicador que se aplica cuando usas el botón <strong>Difícil</strong>. El porcentaje es relativo al intervalo anterior; p. ej., con el valor predeterminado de 1,20, una tarjeta con un intervalo de 10 días recibirá 12 días.</p>
+<h3 id="new-interval">Intervalo para nuevas<a class="anchor" href="#new-interval" aria-hidden="true">#</a></h3>
+<p>El multiplicador que se aplica cuando usas el botón <strong>Otra vez</strong> en una tarjeta de revisión. El valor predeterminado de 0,00 significa que, cuando olvidas una tarjeta de revisión, su espera vuelve a cero (y pasa a ser de 1 día una vez aplicado el <a href="deck-options.html#minimum-interval">Intervalo mínimo</a>).</p>
+<p>Si se cambia el valor predeterminado, las tarjetas olvidadas pueden conservar parte de su espera anterior. Por ejemplo, si una tarjeta tenía un intervalo de 100 días y pones <strong>Intervalo para nuevas</strong> en 0,20, el nuevo intervalo será de 20 días.</p>
+<p>Aunque conservar parte del intervalo pueda parecer lógico, SuperMemo ha observado que mantener parte de la espera puede, de hecho, <a href="https://supermemo.guru/wiki/Post-lapse_stability" rel="noopener">ser contraproducente</a> (en inglés). Por eso te recomendamos dejarlo en el valor predeterminado.</p>
+<h3 id="custom-scheduling">Planificación personalizada<a class="anchor" href="#custom-scheduling" aria-hidden="true">#</a></h3>
+<p>Puedes controlar mejor cómo programa Anki las tarjetas si escribes tu propio código JavaScript en el campo de planificación personalizada. Es una opción global, así que el código que introduzcas aquí se aplica a todas las configuraciones.</p>
+<p>Este es un ejemplo de script de planificación personalizada. Ten en cuenta que, en las versiones de Anki con Qt5, hay que transpilar el código.</p>
+<pre><code class="language-javascript">// imprime los estados existentes
+console.log(JSON.stringify(states, null, 4));
+
+// carga el depurador si el inspector web está abierto
+debugger;
+
+// si el botón Difícil lleva a un paso de aprendizaje, haz que
+// sea una espera de 123 minutos
+if (states.hard.normal?.learning) {
+    states.hard.normal.learning.scheduledSecs = 123 * 60;
+}
+
+// aplica el mismo cambio en un mazo filtrado con reprogramación
+if (states.hard.filtered?.rescheduling?.originalState?.learning) {
+    states.hard.filtered.rescheduling.originalState.learning.scheduledSecs = 123 * 60;
+}
+
+// aumenta el factor de facilidad en 0.2 cuando se usa Fácil en un repaso
+if (states.good.normal?.review) {
+    states.easy.normal.review.easeFactor = states.good.normal.review.easeFactor + 0.2;
+}</code></pre>
+<p>También puedes ver como ejemplo el <a href="https://github.com/open-spaced-repetition/fsrs4anki/blob/main/fsrs4anki_scheduler.js" rel="noopener">código de planificación personalizada de FSRS</a> (en inglés).</p>
+<p>Los distintos estados de programación de las tarjetas se describen en <a href="https://github.com/ankitects/anki/blob/main/proto/anki/scheduler.proto" rel="noopener">SchedulingStates</a> (en inglés).</p>
+
+</article>
+<div class="pager"><a class="prev" href="preferences.html">← Preferencias</a><a class="next" href="syncing.html">Sincronizar con AnkiWeb →</a></div>
+</main>
+<nav class="toc" aria-label="En esta página"><div class="toc-title">En esta página</div><ul><li class="d2"><a href="#presets">Configuraciones</a></li><li class="d2"><a href="#subdecks">Submazos</a></li><li class="d2"><a href="#daily-limits">Límites diarios</a></li><li class="d3"><a href="#new-cardsday">Tarjetas nuevas/día</a></li><li class="d3"><a href="#maximum-reviewsday">Repasos máximos/día</a></li><li class="d3"><a href="#per-deck-daily-limits">Límites diarios por mazo</a></li><li class="d3"><a href="#new-cards-ignore-review-limit">Las tarjetas nuevas ignoran el límite de revisión</a></li><li class="d3"><a href="#limits-start-from-top">Límites empiezan desde arriba</a></li><li class="d2"><a href="#new-cards">Tarjetas nuevas</a></li><li class="d3"><a href="#learning-steps">Pasos en la etapa de aprendizaje</a></li><li class="d3"><a href="#graduating-interval">Intervalo de graduación</a></li><li class="d3"><a href="#easy-interval">Intervalo para fácil</a></li><li class="d3"><a href="#insertion-order">Orden de inserción</a></li><li class="d2"><a href="#lapses">Olvidos</a></li><li class="d3"><a href="#relearning-steps">Pasos de reaprendizaje</a></li><li class="d3"><a href="#minimum-interval">Intervalo mínimo</a></li><li class="d3"><a href="#leeches">Sanguijuelas</a></li><li class="d2"><a href="#display-order">Orden de visualización</a></li><li class="d3"><a href="#new-card-gather-order">Nuevo orden de recolección de tarjetas</a></li><li class="d3"><a href="#new-card-sort-order">Nuevo orden de clasificación de tarjetas</a></li><li class="d3"><a href="#newreview-order">Nuevos/revisiones (orden de estudio)</a></li><li class="d3"><a href="#interday-learningreview-order">Aprendizaje entre días/revisiones (orden de estudio)</a></li><li class="d3"><a href="#review-sort-order">Revisar orden de clasificación</a></li><li class="d2"><a href="#burying">Enterrar</a></li><li class="d2"><a href="#audio">Audio</a></li><li class="d2"><a href="#timers">Temporizador</a></li><li class="d3"><a href="#internal-timer">Temporizador interno</a></li><li class="d3"><a href="#on-screen-timer">Temporizador en pantalla</a></li><li class="d2"><a href="#auto-advance">Avance automático</a></li><li class="d2"><a href="#easy-days">Días fáciles</a></li><li class="d2"><a href="#fsrs">FSRS</a></li><li class="d3"><a href="#a-short-guide">Guía breve</a></li><li class="d3"><a href="#desired-retention">Retención deseada</a></li><li class="d3"><a href="#help-me-decide">Ayúdame a decidir</a></li><li class="d3"><a href="#fsrs-parameters">Parámetros FSRS</a></li><li class="d3"><a href="#reschedule-cards-on-change">Reprogramar tarjetas tras el cambio</a></li><li class="d3"><a href="#compute-minimum-recommended-retention">Calcular la retención mínima recomendada (&lt;25.07)</a></li><li class="d3"><a href="#the-simulator">El simulador</a></li><li class="d2"><a href="#advanced">Avanzado</a></li><li class="d3"><a href="#maximum-interval">Intervalo máximo</a></li><li class="d3"><a href="#historical-retention">Retención histórica</a></li><li class="d3"><a href="#ignore-cards-reviewed-before">Ignorar tarjetas repasadas antes de</a></li><li class="d3"><a href="#starting-ease">Facilidad inicial</a></li><li class="d3"><a href="#easy-bonus">Bonus para fácil</a></li><li class="d3"><a href="#interval-modifier">Modificador de intervalo</a></li><li class="d3"><a href="#hard-interval">Intervalo para difícil</a></li><li class="d3"><a href="#new-interval">Intervalo para nuevas</a></li><li class="d3"><a href="#custom-scheduling">Planificación personalizada</a></li></ul></nav>
+</div>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Podstawienia pól · Nieoficjalna dokumentacja Anki w tłumaczeniu AI</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/templates/fields.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/templates/fields">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/templates/fields.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/templates/fields.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/templates/fields.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/templates/fields.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/templates/fields.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/templates/fields.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/templates/fields.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/templates/fields.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/templates/fields.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/templates/fields.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/templates/fields.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/templates/fields.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/templates/fields">
+<link rel="icon" href="../../../favicon.svg">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="pl" data-stem="1" data-root="../../../" data-noresults="Brak wyników" data-unmark="Wyszukiwane słowa. Kliknij jedno z nich lub naciśnij Esc, aby usunąć podświetlenie">
+<header class="top">
+<button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menu">☰</a></noscript>
+<a class="brand" href="../../index.html">Nieoficjalna dokumentacja Anki w tłumaczeniu AI</a>
+<div class="search"><input type="search" placeholder="Szukaj" aria-label="Szukaj" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Język" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../../manual/templates/fields.html" data-lang="en" data-same>English</option><option value="../../../ja/manual/templates/fields.html" data-lang="ja" data-same>日本語</option><option value="../../../pt-BR/manual/templates/fields.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../../ru/manual/templates/fields.html" data-lang="ru" data-same>Русский</option><option value="../../../zh-Hans/manual/templates/fields.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../../id/manual/templates/fields.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../../de/manual/templates/fields.html" data-lang="de" data-same>Deutsch</option><option value="../../../es/manual/templates/fields.html" data-lang="es" data-same>Español</option><option value="../../../fr/manual/templates/fields.html" data-lang="fr" data-same>Français</option><option value="../../../uk/manual/templates/fields.html" data-lang="uk" data-same>Українська</option><option value="../../../it/manual/templates/fields.html" data-lang="it" data-same>Italiano</option><option value="fields.html" data-lang="pl" data-same selected>Polski</option><option value="../../../zh-Hant/manual/templates/fields.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Język">Polski</summary><ul><li><a href="../../../manual/templates/fields.html" hreflang="en" lang="en">English</a></li><li><a href="../../../ja/manual/templates/fields.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../../pt-BR/manual/templates/fields.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../../ru/manual/templates/fields.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../../zh-Hans/manual/templates/fields.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../id/manual/templates/fields.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../de/manual/templates/fields.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../es/manual/templates/fields.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/manual/templates/fields.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../uk/manual/templates/fields.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../../it/manual/templates/fields.html" hreflang="it" lang="it">Italiano</a></li><li><a href="fields.html" hreflang="pl" lang="pl" aria-current="true">Polski</a></li><li><a href="../../../zh-Hant/manual/templates/fields.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Oficjalna dokumentacja Anki (po angielsku)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menu"><details class="tab" open><summary class="tab-title">Podręcznik Anki na komputer</summary><ul><li><a href="../intro.html">Wprowadzenie</a></li><li><a href="../getting-started.html">Pierwsze kroki</a></li><li><a href="../background.html">Podstawy</a></li><li class="group"><details><summary>Uwagi dotyczące systemów operacyjnych</summary><ul><li><a href="../platform/intro.html">Uwagi dotyczące systemów operacyjnych</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html">Windows</a></li><li><a href="../platform/windows/installing.html">Instalacja i aktualizacja</a></li><li><a href="../platform/windows/installation-issues.html">Problemy z instalacją</a></li><li><a href="../platform/windows/startup-issues.html">Problemy z uruchamianiem</a></li><li><a href="../platform/windows/display-issues.html">Problemy z wyświetlaniem</a></li><li><a href="../platform/windows/copy-and-paste.html">Problemy z kopiowaniem i wklejaniem</a></li><li><a href="../platform/windows/text-size.html">Rozmiar tekstu</a></li><li><a href="../platform/windows/permission-problems.html">Problemy z uprawnieniami</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="../platform/mac/intro.html">macOS</a></li><li><a href="../platform/mac/installing.html">Instalacja i aktualizacja</a></li><li><a href="../platform/mac/display-issues.html">Problemy z wyświetlaniem</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html">Linux</a></li><li><a href="../platform/linux/installing.html">Instalacja i aktualizacja</a></li><li><a href="../platform/linux/missing-libraries.html">Brakujące biblioteki</a></li><li><a href="../platform/linux/display-issues.html">Problemy z wyświetlaniem</a></li><li><a href="../platform/linux/blank-window.html">Puste okno główne</a></li><li><a href="../platform/linux/distro-packages.html">Pakiety dystrybucji Linuksa</a></li><li><a href="../platform/linux/gtk-theme.html">Nieprawidłowy motyw GTK</a></li><li><a href="../platform/linux/wayland.html">Wayland</a></li><li><a href="../platform/linux/input-methods.html">Metody wprowadzania</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">Jak uzyskać pomoc</a></li><li><a href="../studying.html">Nauka</a></li><li><a href="../editing.html">Dodawanie i edytowanie</a></li><li class="group"><details open><summary>Szablony kart</summary><ul><li><a href="intro.html">Szablony kart</a></li><li><a href="fields.html" aria-current="page" class="current">Podstawienia pól</a></li><li><a href="generation.html">Generowanie kart</a></li><li><a href="styling.html">Styl i HTML</a></li><li><a href="errors.html">Sprawdzanie i błędy</a></li></ul></details></li><li><a href="../preferences.html">Ustawienia</a></li><li><a href="../deck-options.html">Opcje talii</a></li><li><a href="../syncing.html">Synchronizacja z AnkiWeb</a></li><li><a href="../profiles.html">Profile</a></li><li><a href="../browsing.html">Przeglądanie</a></li><li><a href="../filtered-decks.html">Talie filtrowane</a></li><li><a href="../searching.html">Wyszukiwanie</a></li><li class="group"><details><summary>Importowanie</summary><ul><li><a href="../importing/intro.html">Importowanie</a></li><li><a href="../importing/text-files.html">Pliki tekstowe</a></li><li><a href="../importing/packaged-decks.html">Spakowane talie</a></li></ul></details></li><li><a href="../exporting.html">Eksportowanie</a></li><li><a href="../backups.html">Kopie zapasowe</a></li><li><a href="../files.html">Zarządzanie plikami</a></li><li><a href="../stats.html">Statystyki</a></li><li><a href="../media.html">Pliki multimedialne</a></li><li><a href="../math.html">Matematyka i symbole</a></li><li><a href="../leeches.html">Pijawki</a></li><li><a href="../addons.html">Dodatki</a></li><li><a href="../troubleshooting.html">Rozwiązywanie problemów</a></li><li><a href="../sync-server.html">Serwer synchronizacji</a></li><li><a href="../misc.html">Różne</a></li><li><a href="../contrib.html">Współtworzenie</a></li><li><a href="../resources.html">Materiały</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">Wprowadzenie</a></li><li><a href="../../ankimobile/support.html">Pomoc techniczna</a></li><li><a href="../../ankimobile/interface-language.html">Język interfejsu</a></li><li><a href="../../ankimobile/syncing.html">Synchronizacja w chmurze</a></li><li><a href="../../ankimobile/shared-decks.html">Udostępnione talie</a></li><li><a href="../../ankimobile/deck-list.html">Lista talii</a></li><li><a href="../../ankimobile/study-screen.html">Ekran nauki</a></li><li><a href="../../ankimobile/study-tools.html">Narzędzia do nauki</a></li><li><a href="../../ankimobile/editing.html">Dodawanie i edytowanie</a></li><li><a href="../../ankimobile/preferences.html">Ustawienia</a></li><li><a href="../../ankimobile/collection-transfer.html">Przenoszenie kolekcji</a></li><li><a href="../../ankimobile/tts.html">Zamiana tekstu na mowę</a></li><li><a href="../../ankimobile/mathjax.html">MathJax</a></li><li><a href="../../ankimobile/custom-fonts.html">Własne czcionki</a></li><li><a href="../../ankimobile/night-mode.html">Styl w trybie nocnym</a></li><li><a href="../../ankimobile/url-schemes.html">Schematy URL</a></li><li><a href="../../ankimobile/reinstalling.html">Instalowanie AnkiMobile na kilku urządzeniach</a></li><li><a href="../../ankimobile/beta-testing.html">Testy wersji beta AnkiMobile</a></li><li><a href="../../ankimobile/more.html">Więcej funkcji</a></li></ul></details><details class="tab"><summary class="tab-title">Najczęstsze pytania</summary><ul><li><a href="../../faqs/intro.html">Wprowadzenie</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Przywracanie automatycznej kopii zapasowej (odzyskiwanie utraconych danych)</a></li><li class="group"><details><summary>Karty i notatki</summary><ul><li><a href="../../faqs/linking-cards-together.html">Czy mogę powiązać ze sobą karty?</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Czy mogę odsłaniać części karty jedną po drugiej?</a></li><li><a href="../../faqs/card-template-has-a-problem.html">Problem z szablonem karty</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">Karty są odwrócone lub pojawiają się dwukrotnie</a></li><li><a href="../../faqs/characters-are-cut-off.html">Znaki są ucięte</a></li><li><a href="../../faqs/customizing-mathjax.html">Dostosowywanie MathJax</a></li><li><a href="../../faqs/errors-when-recording.html">Błędy podczas nagrywania</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">Na kartach pojawiają się dodatkowe znaki</a></li><li><a href="../../faqs/multiple-choice-questions.html">Pytania wielokrotnego wyboru</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">Nie znaleziono luki na karcie</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">Drukowanie kart z kolekcji</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">Usuwanie zduplikowanych typów notatek</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">„Notatka nie została zaktualizowana, ponieważ typ notatki został zmodyfikowany od czasu kiedy pierwszy raz zaimportowałeś tę notatkę oraz opcja «Połącz typy notatek» nie była włączona.”</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">Zniknęły pliki multimedialne z dźwiękami lub obrazami!</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">Dzielenie pola na kilka pól</a></li><li><a href="../../faqs/text-to-speech-support.html">Obsługa zamiany tekstu na mowę</a></li><li><a href="../../faqs/sticky-fields.html">Przy dodawaniu nowej karty niektóre pola nie są czyszczone!</a></li></ul></details></li><li class="group"><details><summary>Talie</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Talia, której szukam, zniknęła z AnkiWeb</a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">W udostępnionej talii nie wyświetlają się obrazy / nie odtwarza się dźwięk</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">Karty trafiają do talii „Domyślna”</a></li><li><a href="../../faqs/hiding-decks.html">Ukrywanie talii</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Jak mogę tworzyć talię wspólnie z kimś innym?</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">Jak przenosić karty między taliami?</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">Scalanie/łączenie dwóch talii</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">Udostępnione talie z wadliwym Javascriptem</a></li><li><a href="../../faqs/timestamps-in-the-future.html">Import lub eksport kończy się błędem z powodu dat z przyszłości</a></li></ul></details></li><li class="group"><details><summary>Planowanie</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html">Anki nie pokazuje mi wszystkich kart!</a></li><li><a href="../../faqs/study-in-a-particular-order.html">Czy mogę uczyć się kart w określonej kolejności?</a></li><li><a href="../../faqs/due-times-after-a-break.html">Terminy powtórek po dłuższej nieobecności</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">Pojawiają się dodatkowe kopie karty</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">Przerwa dla „Trudna”/„Dobra” jest dłuższa niż dla „Dobra”/„Łatwa”</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Wyjeżdżam na urlop. Czy mogę wstrzymać planowanie powtórek?</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">Kroki nauki są pomijane lub powtarzane</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">Resetowanie postępów w talii</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Ustawienia Anki przy przygotowaniach do dużego egzaminu</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">Algorytm planowania Anki 2.1</a></li><li><a href="../../faqs/the-2021-scheduler.html">Algorytm planowania V3 w Anki</a></li><li><a href="../../faqs/timezone-handling-changes.html">Zmiany w obsłudze stref czasowych</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">Jakiego algorytmu powtórek rozłożonych w czasie używa Anki?</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">Najczęstsze pytania o FSRS</a></li></ul></details></li><li class="group"><details><summary>Synchronizacja i AnkiWeb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">Usuwanie konta AnkiWeb</a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Czy AnkiWeb ma limity rozmiaru plików?</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">Czy mogę synchronizować tylko niektóre talie?</a></li><li><a href="../../faqs/email-verification.html">Weryfikacja adresu e-mail</a></li><li><a href="../../faqs/emails-not-being-received.html">Wiadomości e-mail nie docierają</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">„Wystąpił błąd sieci” przy synchronizacji</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">Synchronizacja plików multimedialnych może trochę potrwać</a></li><li><a href="../../faqs/outlook-silently-discards-email.html">Outlook.com po cichu odrzuca wiadomości e-mail</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">Synchronizacja kilku profili</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Błędy „Przekroczono limit czasu połączenia.” przy synchronizacji</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Dźwięki lub obrazy nie pojawiają się w AnkiWeb ani w aplikacjach mobilnych</a></li></ul></details></li><li class="group"><details><summary>Anki na komputer</summary><ul><li><a href="../../faqs/shortcut-not-working.html">Skrót klawiszowy nie działa</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki musi móc połączyć się z portem lokalnym</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">Anki twierdzi, że mój zegar jest źle ustawiony</a></li><li><a href="../../faqs/changing-the-font.html">Zmiana czcionki</a></li><li><a href="../../faqs/changing-the-interface-language.html">Zmiana języka interfejsu</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">Mój program antywirusowy twierdzi, że Anki jest zainfekowane!</a></li><li><a href="../../faqs/running-from-python.html">Uruchamianie z Pythona</a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">Zrzuty ekranu są duże i rozmazane na wyświetlaczach Retina</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">Prośba o zwrot pieniędzy za AnkiMobile</a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">Pobieranie dzienników awarii AnkiMobile</a></li></ul></details></li><li class="group"><details><summary>Inne aplikacje</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid ma osobną stronę wsparcia technicznego</a></li><li><a href="../../faqs/anki-knockoffs.html">Podróbki Anki</a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">Nie udzielamy tu wsparcia dla AnkiUniversal</a></li><li><a href="../../faqs/we-do-not-make-robots.html">Nie produkujemy robotów</a></li></ul></details></li><li class="group"><details><summary>Różne</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">Zakończono wsparcie dla Anki 2.0</a></li><li><a href="../../faqs/anki-2.0-add-ons.html">Dodatki do Anki 2.0</a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">Czy mogę używać Anki w firmie lub szkole?</a></li><li><a href="../../faqs/how-can-i-donate.html">Jak mogę przekazać darowiznę?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">O tłumaczeniach</a></div></nav>
+<main>
+<article>
+<h1>Podstawienia pól</h1>
+
+<div class="callout callout-info" role="note"><p>Ta strona jest nieoficjalnym tłumaczeniem <a href="https://docs.ankiweb.net/manual/templates/fields" rel="noopener">angielskiej strony</a> dokumentacji Anki (wersja db1458ced9), przygotowanym przez AI Claude. Tłumaczenie nie jest powiązane z Ankitects. Licencja: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../../about.html">O tych tłumaczeniach i zgłaszaniu błędów</a>.</p>
+</div>
+<h2 id="basic-replacements">Proste podstawienia<a class="anchor" href="#basic-replacements" aria-hidden="true">#</a></h2>
+<p>Najprostszy szablon wygląda mniej więcej tak:</p>
+<pre><code class="language-text">    {{Przód}}</code></pre>
+<div class="callout callout-note" role="note"><p>Nazwy pól w tych przykładach, takie jak Przód, Tył i Tekst, to te, które Anki nadaje polom wbudowanych typów notatek, gdy działa w języku polskim. Typy notatek utworzone, gdy Anki działało w innym języku (na przykład w starszej kolekcji lub w udostępnionej talii), mogą mieć inne nazwy pól, np. angielskie Front i Back. Używaj takich nazw pól, jakie ma twój typ notatki.</p>
+</div>
+<p>Gdy umieścisz tekst w nawiasach klamrowych, Anki szuka pola o takiej nazwie i zastępuje ten tekst zawartością tego pola.</p>
+<p>W nazwach pól liczy się wielkość liter. Jeśli masz pole o nazwie <code>Front</code>, wpisanie <code>{{front}}</code> nie zadziała prawidłowo.</p>
+<p>Szablony nie ograniczają się do listy pól. Możesz w nich umieszczać także dowolny tekst. Jeśli na przykład uczysz się stolic państw i masz typ notatki z polem „Kraj”, możesz utworzyć taki szablon przodu:</p>
+<pre><code class="language-text">    Jaka jest stolica kraju {{Kraj}}?</code></pre>
+<p>Domyślny szablon tyłu wygląda mniej więcej tak:</p>
+<pre><code class="language-text">    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{Tył}}</code></pre>
+<p>Oznacza to: „pokaż tekst z przedniej strony, potem linię oddzielającą, a potem pole Tył”.</p>
+<p>Fragment „id=answer” wskazuje Anki, gdzie przebiega granica między pytaniem a odpowiedzią. Dzięki temu, gdy na długiej karcie naciśniesz <strong>Pokaż odpowiedź</strong>, program może automatycznie przewinąć ekran do miejsca, w którym zaczyna się odpowiedź (to szczególnie przydatne na urządzeniach mobilnych z małymi ekranami). Jeśli nie chcesz poziomej linii na początku odpowiedzi, możesz zamiast niej użyć innego elementu HTML, np. akapitu albo znacznika div.</p>
+<h2 id="newlines">Nowe wiersze<a class="anchor" href="#newlines" aria-hidden="true">#</a></h2>
+<p>Szablony kart działają jak strony internetowe, więc do utworzenia nowego wiersza potrzebny jest specjalny kod. Jeśli na przykład wpiszesz w szablonie:</p>
+<pre><code class="language-text">    jeden
+    dwa</code></pre>
+<p>W podglądzie zobaczysz jednak:</p>
+<pre><code class="language-text">    jeden dwa</code></pre>
+<p>Aby przejść do nowego wiersza, wstaw na końcu linii kod &lt;br&gt;, tak jak tutaj:</p>
+<pre><code class="language-text">    jeden&lt;br&gt;
+    dwa</code></pre>
+<p>Kod br to skrót od angielskiego „(line) br(eak)”.</p>
+<p>To samo dotyczy pól. Jeśli chcesz wyświetlić dwa pola, każde w osobnym wierszu, użyj</p>
+<pre><code class="language-text">    {{Field 1}}&lt;br&gt;
+    {{Field 2}}</code></pre>
+<h2 id="text-to-speech-for-individual-fields">Zamiana tekstu na mowę w pojedynczych polach<a class="anchor" href="#text-to-speech-for-individual-fields" aria-hidden="true">#</a></h2>
+<p>Ta funkcja wymaga wersji Anki 2.1.20, AnkiMobile 2.0.56 lub AnkiDroid 2.17.</p>
+<p>Aby Anki czytało pole Przód po angielsku z amerykańską wymową, możesz umieścić w szablonie karty następujący kod:</p>
+<pre><code class="language-text">    {{tts en_US:Przód}}</code></pre>
+<p>W Windows, macOS i iOS Anki korzysta z głosów wbudowanych w system.</p>
+<p>W systemie Linux Anki nie ma wbudowanego mechanizmu TTS. Na kartach ze znacznikami <code>{{tts}}</code> będzie widoczny komunikat <code>no players found for TTSTag(...)</code>, dopóki nie zainstalujesz dodatku TTS. Wielu osobom wystarczy przykładowy dodatek <a href="https://ankiweb.net/shared/info/391644525" rel="noopener">gTTS text to speech support</a> (po angielsku):</p>
+<ol>
+<li><strong>Narzędzia → Dodatki → Pobierz dodatki...</strong></li>
+<li>Wklej <code>391644525</code> i kliknij OK.</li>
+<li>Uruchom ponownie Anki.</li>
+</ol>
+<p>Po ponownym uruchomieniu Anki znaczniki TTS mogą korzystać z języków obsługiwanych przez zainstalowany dodatek.</p>
+<p>Aby zobaczyć listę wszystkich dostępnych języków i głosów, umieść w szablonie karty następujący kod:</p>
+<pre><code class="language-text">    {{tts-voices:}}</code></pre>
+<p>Jeśli dla wybranego języka jest kilka głosów, możesz wymienić te, które wolisz, a Anki wybierze pierwszy dostępny. Na przykład:</p>
+<pre><code class="language-text">    {{tts ja_JP voices=Apple_Otoya,Microsoft_Haruka:Field}}</code></pre>
+<p>Na urządzeniu Apple zostanie wtedy użyty głos Otoya, a na komputerze z Windows – Haruka.</p>
+<p>W niektórych implementacjach TTS można też podać inną prędkość:</p>
+<pre><code class="language-text">    {{tts fr_FR speed=0.8:SomeField}}</code></pre>
+<p>Prędkość i głosy są opcjonalne, ale język trzeba podać.</p>
+<p>Na Macu możesz dostosować dostępne głosy:</p>
+<ul>
+<li>Otwórz „Ustawienia systemowe” (w starszych wersjach macOS „Preferencje systemowe”). </li>
+<li>Kliknij „Dostępność”.</li>
+<li>Kliknij „Czytaj i mów” (w starszych wersjach macOS „Zawartość mówiona”). </li>
+<li>Kliknij przycisk informacji obok listy rozwijanej „Głos systemowy” (w starszych wersjach macOS wybierz z tej listy „Zarządzaj głosami” lub „Dostosuj”). </li>
+</ul>
+<p>Niektóre głosy brzmią lepiej od innych, więc wypróbuj kilka i wybierz ten, który najbardziej ci odpowiada. Pamiętaj, że głosu Siri mogą używać tylko aplikacje Apple. Po zainstalowaniu nowych głosów musisz ponownie uruchomić Anki, aby stały się dostępne.</p>
+<p>W systemie Windows niektórych głosów, np. Cortany, nie można wybrać, ponieważ Microsoft nie udostępnia ich innym aplikacjom.</p>
+<p>W typie notatki z luką możesz użyć filtru <code>cloze-only</code>, aby Anki czytało tylko ukryte fragmenty, tak jak tutaj:</p>
+<pre><code class="language-text">    {{tts en_US:cloze-only:Tekst}}</code></pre>
+<p>Filtr cloze-only jest obsługiwany w Anki 2.1.29+, AnkiMobile 2.0.65+ i AnkiDroid 2.17+.</p>
+<h2 id="text-to-speech-for-multiple-fields-and-static-text">Zamiana tekstu na mowę dla wielu pól i stałego tekstu<a class="anchor" href="#text-to-speech-for-multiple-fields-and-static-text" aria-hidden="true">#</a></h2>
+<p>Ta funkcja wymaga wersji Anki 2.1.50+, AnkiMobile 2.0.84+ lub AnkiDroid 2.17+.</p>
+<p>Jeśli chcesz, aby TTS czytało kilka pól lub stały tekst umieszczony w szablonie, możesz użyć następującego zapisu:</p>
+<pre><code>[anki:tts lang=pl_PL] Ten tekst powinien zostać przeczytany. Oto {{Field1}} i {{Field2}}[/anki:tts]
+
+To jest inny tekst w szablonie. Znajduje się poza znacznikami, więc nie powinien zostać przeczytany.</code></pre>
+<h2 id="special-fields">Pola specjalne<a class="anchor" href="#special-fields" aria-hidden="true">#</a></h2>
+<p>W szablonach możesz umieszczać kilka pól specjalnych:</p>
+<pre><code class="language-text">    Tagi notatki: {{Tags}}
+
+    Typ notatki: {{Type}}
+
+    Talia karty: {{Deck}}
+
+    Podtalia karty: {{Subdeck}}
+
+    Flaga karty: {{CardFlag}}
+
+    Typ karty („Karta 1” itp.): {{Card}}
+
+    Zawartość szablonu przodu
+    (tylko w szablonie tyłu): {{FrontSide}}</code></pre>
+<p>FrontSide nie odtwarza automatycznie dźwięków z przedniej strony karty. Jeśli chcesz, aby te same dźwięki były odtwarzane automatycznie zarówno z przodu, jak i z tyłu karty, musisz ręcznie dodać pola z dźwiękiem także na tylnej stronie.</p>
+<p>Podobnie jak w przypadku innych pól, w nazwach pól specjalnych liczy się wielkość liter – musisz na przykład użyć <code>{{Tags}}</code>, a nie <code>{{tags}}</code>.</p>
+<h2 id="hint-fields">Pola podpowiedzi<a class="anchor" href="#hint-fields" aria-hidden="true">#</a></h2>
+<p>Możesz dodać pole na przedniej lub tylnej stronie karty, ale ukryć je, dopóki go celowo nie wyświetlisz. Takie pole nazywamy <em>polem podpowiedzi</em>. Zanim dodasz podpowiedź, pamiętaj, że im łatwiej odpowiedzieć na pytanie w Anki, tym mniejsza szansa, że przypomnisz sobie odpowiedź, gdy to samo pytanie pojawi się w prawdziwym życiu. Zanim przejdziesz dalej, przeczytaj o „zasadzie minimalnej informacji” na stronie <a href="https://super-memory.com/articles/20rules.htm" rel="noopener">https://super-memory.com/articles/20rules.htm</a> (po angielsku).</p>
+<p>Najpierw dodaj pole na podpowiedź, jeśli jeszcze go nie masz. Jeśli nie wiesz, jak to zrobić, zajrzyj do rozdziału <a href="../editing.html#customizing-fields">Dostosowywanie pól</a>.</p>
+<p>Jeśli masz już pole o nazwie MyField, możesz kazać Anki umieścić je na karcie, ale domyślnie ukryć, dodając do szablonu następujący zapis:</p>
+<pre><code class="language-text">    {{hint:MyField}}</code></pre>
+<p>Pojawi się wtedy link z nazwą pola (tutaj MyField); gdy go klikniesz, na karcie wyświetli się zawartość pola. (Jeśli pole MyField jest puste, nic się nie pojawi.) </p>
+<p>Jeśli wyświetlisz podpowiedź przy pytaniu, a potem odsłonisz odpowiedź, podpowiedź znów zostanie ukryta. Jeśli chcesz, aby po pokazaniu odpowiedzi podpowiedź była zawsze widoczna, musisz usunąć <code>{{FrontSide}}</code> z szablonu tyłu i ręcznie dodać pola, które mają się pojawić.</p>
+<p>Obecnie nie można używać pola podpowiedzi do dźwięku – dźwięk zostanie odtworzony niezależnie od tego, czy link podpowiedzi został kliknięty.</p>
+<p>Jeśli chcesz dostosować wygląd lub działanie podpowiedzi, musisz samodzielnie zaimplementować pole podpowiedzi. Nie możemy w tym pomóc, ale poniższy kod powinien posłużyć za punkt wyjścia:</p>
+<pre><code class="language-text">    {{#Tył}}
+    &lt;a class=hint href=&quot;#&quot;
+    onclick=&quot;this.style.display='none';document.getElementById('hint4753594160').style.display='inline-block';return false;&quot;&gt;
+    Pokaż tył&lt;/a&gt;&lt;div id=&quot;hint4753594160&quot; class=hint style=&quot;display: none&quot;&gt;{{Tył}}&lt;/div&gt;
+    {{/Tył}}</code></pre>
+<h2 id="dictionary-links">Linki do słowników<a class="anchor" href="#dictionary-links" aria-hidden="true">#</a></h2>
+<p>Podstawień pól możesz też używać do tworzenia linków do słowników. Wyobraź sobie, że uczysz się języka, a twój ulubiony słownik internetowy pozwala wyszukiwać tekst za pomocą adresu URL takiego jak:</p>
+<pre><code class="language-text">    http://example.com/search?q=myword</code></pre>
+<p>Automatyczny link możesz dodać, wpisując w szablonie:</p>
+<pre><code class="language-text">    {{Wyrażenie}}
+
+    &lt;a href=&quot;http://example.com/search?q={{Wyrażenie}}&quot;&gt;sprawdź w słowniku&lt;/a&gt;</code></pre>
+<p>Dzięki takiemu szablonowi możesz podczas powtórek kliknąć link i wyszukać w słowniku zawartość pola Wyrażenie danej notatki. Jest w tym jednak pewien haczyk – zajrzyj do następnego rozdziału.</p>
+<h2 id="html-stripping">Usuwanie kodu HTML<a class="anchor" href="#html-stripping" aria-hidden="true">#</a></h2>
+<p>Podobnie jak szablony, pola są zapisywane w HTML. Jeśli w powyższym przykładzie z linkiem do słownika pole Wyrażenie zawiera słowo „myword” bez żadnego formatowania, kod HTML będzie taki sam: „myword”. Gdy jednak formatujesz tekst w polach, dochodzi dodatkowy kod HTML. Jeśli na przykład „myword” jest pogrubione, rzeczywisty kod HTML to „&lt;b&gt;myword&lt;/b&gt;”.</p>
+<p>Może to sprawiać problemy np. w linkach do słowników. W powyższym przykładzie link do słownika wyglądałby wtedy tak:</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q=&lt;b&gt;myword&lt;/b&gt;&quot;&gt;sprawdź w słowniku&lt;/a&gt;</code></pre>
+<p>Przez dodatkowe znaki w linku strona słownika prawdopodobnie nie zrozumiałaby zapytania i wyszukiwanie najpewniej nie dałoby żadnych wyników.</p>
+<p>Aby rozwiązać ten problem, Anki może usuwać formatowanie z pól podczas ich podstawiania. Jeśli poprzedzisz nazwę pola przedrostkiem text:, program pominie całe formatowanie. Link do słownika, który działa także ze sformatowanym tekstem, wygląda więc tak:</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q={{text:Wyrażenie}}&quot;&gt;sprawdź w słowniku&lt;/a&gt;</code></pre>
+<h2 id="right-to-left-text">Tekst pisany od prawej do lewej<a class="anchor" href="#right-to-left-text" aria-hidden="true">#</a></h2>
+<p>Jeśli używasz języka zapisywanego od prawej do lewej, musisz dostosować szablon w ten sposób:</p>
+<pre><code class="language-text">    &lt;div dir=rtl&gt;{{FieldThatHasRTLTextInIt}}&lt;/div&gt;</code></pre>
+<h2 id="ruby-characters">Znaki ruby<a class="anchor" href="#ruby-characters" aria-hidden="true">#</a></h2>
+<p>W niektórych językach nad tekstem często umieszcza się adnotacje pokazujące wymowę znaków. Takie adnotacje nazywa się <a href="https://en.wikipedia.org/wiki/Ruby_character" rel="noopener">znakami ruby</a> (po angielsku). W japońskim są to <a href="https://en.wikipedia.org/wiki/Furigana" rel="noopener">furigana</a> (po angielsku).</p>
+<p>W Anki znaki ruby możesz wyświetlać za pomocą następującej składni:</p>
+<pre><code class="language-text">    Text[Ruby]</code></pre>
+<p>Załóżmy, że powyższy tekst jest zapisany w polu MyField. Jeśli po prostu użyjesz <code>{{Myfield}}</code>, pole zostanie domyślnie wyświetlone bez zmian. Aby prawidłowo umieścić znaki ruby nad tekstem, użyj w szablonach filtru <code>furigana</code>, w ten sposób:</p>
+<pre><code class="language-text">    {{furigana:MyField}}</code></pre>
+<p>Oto kilka przykładów:</p>
+<div class="table-wrap"><table><thead><tr><th>Tekst źródłowy</th><th>Wyświetlany tekst</th></tr></thead><tbody><tr><td><code>Text[Ruby]</code></td><td><ruby><rb>Text</rb><rt>Ruby</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>世[よ]の 中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby>の<ruby><rb>中</rb><rt>なか</rt></ruby></td></tr>
+<tr><td><code>世[よ]の中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby><ruby><rb>の中</rb><rt>なか</rt></ruby> <em>(niepoprawnie!)</em></td></tr></tbody></table></div>
+<p>Zwróć uwagę, że w trzecim przykładzie przed znakiem 中 jest spacja. Jest ona potrzebna, aby tekst ruby dotyczył tylko tego znaku. Bez spacji tekst ruby zostanie błędnie umieszczony nad znakiem の, jak widać w czwartym przykładzie.</p>
+<h3 id="additional-ruby-character-filters">Dodatkowe filtry znaków ruby<a class="anchor" href="#additional-ruby-character-filters" aria-hidden="true">#</a></h3>
+<p>Oprócz filtru <code>furigana</code> możesz też za pomocą filtrów <code>kana</code> i <code>kanji</code> wyświetlać tylko część tekstu ze znakami ruby. Filtr <code>kana</code> pokazuje sam tekst ruby, a filtr <code>kanji</code> całkowicie go usuwa.</p>
+<div class="table-wrap"><table><thead><tr><th>Tekst źródłowy</th><th>Filtr pola</th><th>Wyświetlany tekst</th></tr></thead><tbody><tr><td><code>日本語[にほんご]</code></td><td><code>{{furigana:MyField}}</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kana:MyField}}</code></td><td>にほんご</td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kanji:MyField}}</code></td><td>日本語</td></tr></tbody></table></div>
+<p>Te nazwy również pochodzą z japońskiego. Termin <a href="https://en.wikipedia.org/wiki/Kana" rel="noopener">kana</a> (po angielsku) oznacza system fonetyczny opisujący wymowę słów, a termin <a href="https://en.wikipedia.org/wiki/Kanji" rel="noopener">kanji</a> (po angielsku) – używane w tym języku znaki chińskie.</p>
+<h2 id="media--latex">Pliki multimedialne i LaTeX<a class="anchor" href="#media--latex" aria-hidden="true">#</a></h2>
+<p>Anki nie przeszukuje szablonów pod kątem odwołań do plików multimedialnych, ponieważ trwałoby to zbyt długo. Ma to znaczenie, gdy umieszczasz pliki multimedialne w szablonie.</p>
+<h3 id="static-soundsimages">Stałe dźwięki i obrazy<a class="anchor" href="#static-soundsimages" aria-hidden="true">#</a></h3>
+<p>Jeśli chcesz umieścić obrazy lub dźwięki wspólne dla wszystkich kart (np. logo firmy u góry każdej karty):</p>
+<ol>
+<li>Zmień nazwę pliku tak, aby zaczynała się od podkreślenia, np. „_logo.jpg”. Podkreślenie informuje Anki, że plik jest używany przez szablon i należy go wyeksportować przy udostępnianiu talii.</li>
+<li>Dodaj odwołanie do pliku w szablonie przodu lub tyłu, np.:</li>
+</ol>
+<pre><code class="language-text">    &lt;img src=&quot;_logo.jpg&quot;&gt;</code></pre>
+<h3 id="field-references">Odwołania do pól<a class="anchor" href="#field-references" aria-hidden="true">#</a></h3>
+<p>Odwołania do plików multimedialnych tworzone z zawartości pól nie są obsługiwane. Podczas powtórek mogą się wyświetlać lub nie, a przy sprawdzaniu nieużywanych plików, importowaniu, eksportowaniu itp. nie będą działać. Przykłady, które nie zadziałają:</p>
+<pre><code class="language-text">    &lt;img src=&quot;{{Wyrażenie}}.jpg&quot;&gt;
+
+    [sound:{{Słowo}}]
+
+    [latex]{{Field 1}}[/latex]</code></pre>
+<p>Zamiast tego umieść odwołania do plików multimedialnych w polu. Więcej informacji znajdziesz w rozdziale <a href="../importing/text-files.html#importing-media">Importowanie plików multimedialnych</a>.</p>
+<h2 id="checking-your-answer">Sprawdzanie odpowiedzi<a class="anchor" href="#checking-your-answer" aria-hidden="true">#</a></h2>
+<p>Na YouTube możesz obejrzeć <a href="http://www.youtube.com/watch?v=5tYObQ3ocrw&amp;yt:cc=on" rel="noopener">film o tej funkcji</a> (po angielsku).</p>
+<p>Najprostszy sposób na sprawdzanie odpowiedzi: w lewym górnym rogu okna dodawania kart kliknij „Podstawowy” i wybierz „Podstawowy (wpisywanie odpowiedzi)”.</p>
+<p>Jeśli w pobranej udostępnionej talii chcesz wpisywać odpowiedzi, możesz zmienić jej szablon karty. Jeśli szablon wygląda na przykład tak:</p>
+<pre><code class="language-text">    {{Słowo po polsku}}
+
+    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{Słowo obce}}</code></pre>
+<p>Aby wpisywać zawartość pola Słowo obce i sprawdzać, czy jest poprawna, zmień szablon przodu na następujący:</p>
+<pre><code class="language-text">    {{Słowo po polsku}}
+    {{type:Słowo obce}}</code></pre>
+<p>Dodaliśmy tu <code>type:</code> przed polem, które chcemy porównywać. Ponieważ FrontSide jest na tylnej stronie karty, okienko do wpisywania odpowiedzi pojawi się również na tylnej stronie.</p>
+<p>Podczas powtórek Anki wyświetla okienko tekstowe, w którym możesz wpisać odpowiedź. Gdy naciśniesz <kbd>Enter</kbd> lub odsłonisz odpowiedź, program zaznaczy, które jej części są poprawne, a które błędne. Rozmiar czcionki w okienku tekstowym odpowiada rozmiarowi ustawionemu dla tego pola (przyciskiem „Pola” podczas edycji).</p>
+<p>Okienka do wpisywania odpowiedzi nie pojawiają się w oknie podglądu ani w AnkiWeb.</p>
+<p>Ta funkcja nie zmienia sposobu odpowiadania na karty, więc nadal to ty decydujesz, czy pamiętasz odpowiedź i jak dobrze.</p>
+<p>Na karcie można użyć tylko jednego porównania wpisanej odpowiedzi. Jeśli dodasz powyższy tekst kilka razy, nie będzie to działać. Porównanie obsługuje też tylko jeden wiersz, więc nie przyda się przy polu, które składa się z wielu wierszy.</p>
+<p>Anki wyświetla porównanie odpowiedzi czcionką o stałej szerokości, aby wpisany tekst i poprawna odpowiedź były ułożone znak pod znakiem. Jeśli chcesz zmienić czcionkę porównania odpowiedzi, możesz dodać na końcu sekcji „Styl” następujący kod:</p>
+<pre><code class="language-text">    code#typeans { font-family: &quot;myfontname&quot;; }</code></pre>
+<p>Dotyczy to następującego kodu HTML porównania odpowiedzi:</p>
+<pre><code class="language-text">    &lt;code id=typeans&gt;...&lt;/code&gt;</code></pre>
+<p>Zaawansowani użytkownicy mogą zmienić domyślne kolory porównania wpisanej odpowiedzi za pomocą klas CSS „typeGood”, „typeBad” i „typeMissed”. AnkiMobile obsługuje „typeGood” i „typeBad”, ale nie „typeMissed”.</p>
+<p>Jeśli chcesz zmienić rozmiar okienka do wpisywania odpowiedzi bez zmieniania czcionki w oknie „Pola”, możesz nadpisać domyślny styl wbudowany za pomocą <code>!important</code>, w ten sposób:</p>
+<pre><code class="language-python">    #typeans { font-size: 50px !important; }</code></pre>
+<p>Odpowiedź można też wpisywać na kartach z lukami. Aby to zrobić, dodaj <code>{{type:cloze:Tekst}}</code> zarówno do szablonu przodu, jak i tyłu, tak aby tył wyglądał mniej więcej tak:</p>
+<pre><code class="language-text">    {{cloze:Tekst}}
+    {{type:cloze:Tekst}}
+    {{Tył dodatkowy}}
+</code></pre>
+<p>Jeśli ukrytych fragmentów jest kilka, odpowiedzi w okienku tekstowym możesz oddzielić przecinkami.</p>
+<h3 id="ignoring-diacritics">Ignorowanie znaków diakrytycznych<a class="anchor" href="#ignoring-diacritics" aria-hidden="true">#</a></h3>
+<p>Jeśli nie chcesz, aby Anki uwzględniało znaki diakrytyczne przy porównywaniu wpisanego tekstu z poprawną odpowiedzią, możesz użyć w polach <code>type:nc</code>.</p>
+<pre><code class="language-text">    {{type:nc:Przód}}</code></pre>
+<p>Dzięki temu Anki nie oznacza różnicy w znakach diakrytycznych jako błędu. Na przykład <code>بطيخ</code> będzie traktowane tak samo jak <code>بَطِّيخ</code>, a <code>elite</code> tak samo jak <code>élite</code>.</p>
+<h3 id="ignoring-capitalization">Ignorowanie wielkości liter<a class="anchor" href="#ignoring-capitalization" aria-hidden="true">#</a></h3>
+<p>Jeśli nie chcesz sprawdzać wielkości liter, możesz użyć <code>type:ci</code> – porównanie nie będzie jej wtedy uwzględniać.</p>
+<pre><code class="language-text">{{type:ci:Przód}}</code></pre>
+<p>Wtedy wpisanie <code>paris</code>, gdy pole zawiera <code>Paris</code>, nie zostanie oznaczone jako błąd. Poprawna odpowiedź nadal jest wyświetlana z oryginalną wielkością liter.</p>
+<p>Modyfikatory można łączyć w dowolnej kolejności, tak aby ignorowane były zarówno znaki diakrytyczne, jak i wielkość liter:</p>
+<pre><code class="language-text">{{type:nc:ci:Przód}}</code></pre>
+<p>Można je też łączyć z <code>cloze</code>, np. <code>{{type:cloze:ci:Tekst}}</code>.</p>
+
+</article>
+<div class="pager"><a class="prev" href="intro.html">← Szablony kart</a><a class="next" href="generation.html">Generowanie kart →</a></div>
+</main>
+<nav class="toc" aria-label="Na tej stronie"><div class="toc-title">Na tej stronie</div><ul><li class="d2"><a href="#basic-replacements">Proste podstawienia</a></li><li class="d2"><a href="#newlines">Nowe wiersze</a></li><li class="d2"><a href="#text-to-speech-for-individual-fields">Zamiana tekstu na mowę w pojedynczych polach</a></li><li class="d2"><a href="#text-to-speech-for-multiple-fields-and-static-text">Zamiana tekstu na mowę dla wielu pól i stałego tekstu</a></li><li class="d2"><a href="#special-fields">Pola specjalne</a></li><li class="d2"><a href="#hint-fields">Pola podpowiedzi</a></li><li class="d2"><a href="#dictionary-links">Linki do słowników</a></li><li class="d2"><a href="#html-stripping">Usuwanie kodu HTML</a></li><li class="d2"><a href="#right-to-left-text">Tekst pisany od prawej do lewej</a></li><li class="d2"><a href="#ruby-characters">Znaki ruby</a></li><li class="d3"><a href="#additional-ruby-character-filters">Dodatkowe filtry znaków ruby</a></li><li class="d2"><a href="#media--latex">Pliki multimedialne i LaTeX</a></li><li class="d3"><a href="#static-soundsimages">Stałe dźwięki i obrazy</a></li><li class="d3"><a href="#field-references">Odwołania do pól</a></li><li class="d2"><a href="#checking-your-answer">Sprawdzanie odpowiedzi</a></li><li class="d3"><a href="#ignoring-diacritics">Ignorowanie znaków diakrytycznych</a></li><li class="d3"><a href="#ignoring-capitalization">Ignorowanie wielkości liter</a></li></ul></nav>
+</div>
+</body>
+</html>

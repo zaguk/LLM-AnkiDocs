@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Стиль і HTML · Неофіційна документація Anki в перекладі ШІ</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/templates/styling.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/templates/styling">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/templates/styling.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/templates/styling.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/templates/styling.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/templates/styling.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/templates/styling.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/templates/styling.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/templates/styling.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/templates/styling.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/templates/styling.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/templates/styling.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/templates/styling.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/templates/styling.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/templates/styling">
+<link rel="icon" href="../../../favicon.svg">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="uk" data-stem="1" data-root="../../../" data-noresults="Нічого не знайдено" data-unmark="Шукані слова. Клацніть будь-яке з них або натисніть Esc, щоб прибрати виділення">
+<header class="top">
+<button class="menu" aria-label="Меню" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Меню">☰</a></noscript>
+<a class="brand" href="../../index.html">Неофіційна документація Anki в перекладі ШІ</a>
+<div class="search"><input type="search" placeholder="Пошук" aria-label="Пошук" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Мова" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../../manual/templates/styling.html" data-lang="en" data-same>English</option><option value="../../../ja/manual/templates/styling.html" data-lang="ja" data-same>日本語</option><option value="../../../pt-BR/manual/templates/styling.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../../ru/manual/templates/styling.html" data-lang="ru" data-same>Русский</option><option value="../../../zh-Hans/manual/templates/styling.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../../id/manual/templates/styling.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../../de/manual/templates/styling.html" data-lang="de" data-same>Deutsch</option><option value="../../../es/manual/templates/styling.html" data-lang="es" data-same>Español</option><option value="../../../fr/manual/templates/styling.html" data-lang="fr" data-same>Français</option><option value="styling.html" data-lang="uk" data-same selected>Українська</option><option value="../../../it/manual/templates/styling.html" data-lang="it" data-same>Italiano</option><option value="../../../pl/manual/templates/styling.html" data-lang="pl" data-same>Polski</option><option value="../../../zh-Hant/manual/templates/styling.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Мова">Українська</summary><ul><li><a href="../../../manual/templates/styling.html" hreflang="en" lang="en">English</a></li><li><a href="../../../ja/manual/templates/styling.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../../pt-BR/manual/templates/styling.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../../ru/manual/templates/styling.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../../zh-Hans/manual/templates/styling.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../id/manual/templates/styling.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../de/manual/templates/styling.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../es/manual/templates/styling.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/manual/templates/styling.html" hreflang="fr" lang="fr">Français</a></li><li><a href="styling.html" hreflang="uk" lang="uk" aria-current="true">Українська</a></li><li><a href="../../../it/manual/templates/styling.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../../pl/manual/templates/styling.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../../zh-Hant/manual/templates/styling.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Офіційна документація Anki (англійською)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Меню"><details class="tab" open><summary class="tab-title">Довідник з Anki для комп’ютера</summary><ul><li><a href="../intro.html">Вступ</a></li><li><a href="../getting-started.html">Початок роботи</a></li><li><a href="../background.html">Загальні відомості</a></li><li class="group"><details><summary>Особливості платформ</summary><ul><li><a href="../platform/intro.html">Особливості платформ</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html">Windows</a></li><li><a href="../platform/windows/installing.html">Встановлення та оновлення</a></li><li><a href="../platform/windows/installation-issues.html">Проблеми зі встановленням</a></li><li><a href="../platform/windows/startup-issues.html">Проблеми із запуском</a></li><li><a href="../platform/windows/display-issues.html">Проблеми з відображенням</a></li><li><a href="../platform/windows/copy-and-paste.html">Проблеми з копіюванням і вставлянням</a></li><li><a href="../platform/windows/text-size.html">Розмір тексту</a></li><li><a href="../platform/windows/permission-problems.html">Проблеми з дозволами</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="../platform/mac/intro.html">macOS</a></li><li><a href="../platform/mac/installing.html">Встановлення та оновлення</a></li><li><a href="../platform/mac/display-issues.html">Проблеми з відображенням</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html">Linux</a></li><li><a href="../platform/linux/installing.html">Встановлення та оновлення</a></li><li><a href="../platform/linux/missing-libraries.html">Відсутні бібліотеки</a></li><li><a href="../platform/linux/display-issues.html">Проблеми з відображенням</a></li><li><a href="../platform/linux/blank-window.html">Порожнє головне вікно</a></li><li><a href="../platform/linux/distro-packages.html">Пакети дистрибутивів Linux</a></li><li><a href="../platform/linux/gtk-theme.html">Неправильна тема GTK</a></li><li><a href="../platform/linux/wayland.html">Wayland</a></li><li><a href="../platform/linux/input-methods.html">Методи введення</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">Отримання допомоги</a></li><li><a href="../studying.html">Навчання</a></li><li><a href="../editing.html">Додавання та редагування</a></li><li class="group"><details open><summary>Шаблони карток</summary><ul><li><a href="intro.html">Шаблони карток</a></li><li><a href="fields.html">Заміна полів</a></li><li><a href="generation.html">Створення карток</a></li><li><a href="styling.html" aria-current="page" class="current">Стиль і HTML</a></li><li><a href="errors.html">Перевірки та помилки</a></li></ul></details></li><li><a href="../preferences.html">Налаштування</a></li><li><a href="../deck-options.html">Налаштування колоди</a></li><li><a href="../syncing.html">Синхронізація з AnkiWeb</a></li><li><a href="../profiles.html">Профілі</a></li><li><a href="../browsing.html">Навігація</a></li><li><a href="../filtered-decks.html">Відфільтровані колоди</a></li><li><a href="../searching.html">Пошук</a></li><li class="group"><details><summary>Імпорт</summary><ul><li><a href="../importing/intro.html">Імпорт</a></li><li><a href="../importing/text-files.html">Текстові файли</a></li><li><a href="../importing/packaged-decks.html">Запаковані колоди</a></li></ul></details></li><li><a href="../exporting.html">Експорт</a></li><li><a href="../backups.html">Резервні копії</a></li><li><a href="../files.html">Керування файлами</a></li><li><a href="../stats.html">Статистика</a></li><li><a href="../media.html">Медіа-файли</a></li><li><a href="../math.html">Математика та символи</a></li><li><a href="../leeches.html">Приставучі картки</a></li><li><a href="../addons.html">Доповнення</a></li><li><a href="../troubleshooting.html">Розв’язання проблем</a></li><li><a href="../sync-server.html">Сервер синхронізації</a></li><li><a href="../misc.html">Різне</a></li><li><a href="../contrib.html">Як долучитися</a></li><li><a href="../resources.html">Ресурси</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">Вступ</a></li><li><a href="../../ankimobile/support.html">Підтримка</a></li><li><a href="../../ankimobile/interface-language.html">Мова інтерфейсу</a></li><li><a href="../../ankimobile/syncing.html">Хмарна синхронізація</a></li><li><a href="../../ankimobile/shared-decks.html">Спільні колоди</a></li><li><a href="../../ankimobile/deck-list.html">Список колод</a></li><li><a href="../../ankimobile/study-screen.html">Екран пригадування</a></li><li><a href="../../ankimobile/study-tools.html">Інструменти навчання</a></li><li><a href="../../ankimobile/editing.html">Додавання та редагування</a></li><li><a href="../../ankimobile/preferences.html">Налаштування</a></li><li><a href="../../ankimobile/collection-transfer.html">Перенесення колекції</a></li><li><a href="../../ankimobile/tts.html">Синтез мовлення</a></li><li><a href="../../ankimobile/mathjax.html">MathJax</a></li><li><a href="../../ankimobile/custom-fonts.html">Власні шрифти</a></li><li><a href="../../ankimobile/night-mode.html">Стиль для нічного режиму</a></li><li><a href="../../ankimobile/url-schemes.html">Схеми URL</a></li><li><a href="../../ankimobile/reinstalling.html">Встановлення AnkiMobile на кілька пристроїв</a></li><li><a href="../../ankimobile/beta-testing.html">Бета-тестування AnkiMobile</a></li><li><a href="../../ankimobile/more.html">Інші можливості</a></li></ul></details><details class="tab"><summary class="tab-title">Часті запитання</summary><ul><li><a href="../../faqs/intro.html">Вступ</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Відновлення з автоматичної резервної копії (після втрати даних)</a></li><li class="group"><details><summary>Картки та нотатки</summary><ul><li><a href="../../faqs/linking-cards-together.html">Чи можна пов’язувати картки між собою?</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Чи можна показувати частини картки по одній?</a></li><li><a href="../../faqs/card-template-has-a-problem.html">Проблема в шаблоні картки</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">Картки обернені / з’являються двічі</a></li><li><a href="../../faqs/characters-are-cut-off.html">Символи обрізаються</a></li><li><a href="../../faqs/customizing-mathjax.html">Налаштування MathJax</a></li><li><a href="../../faqs/errors-when-recording.html">Помилки під час запису</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">Зайві символи на картках</a></li><li><a href="../../faqs/multiple-choice-questions.html">Запитання з варіантами відповідей</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">У картці не знайдено закритий текст</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">Друк карток колекції</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">Видалення дубльованих типів нотаток</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">«Нотатку не оновлено, оскільки тип нотатки змінився відколи її імпортували вперше і Об’єднати типи нотаток не увімкнено»</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">Зникли медіа-файли: звуки чи зображення!</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">Розділення поля на кілька полів</a></li><li><a href="../../faqs/text-to-speech-support.html">Підтримка синтезу мовлення</a></li><li><a href="../../faqs/sticky-fields.html">Коли я додаю нову картку, деякі поля не очищаються!</a></li></ul></details></li><li class="group"><details><summary>Колоди</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Потрібна мені колода зникла з AnkiWeb</a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">У спільній колоді не показуються зображення або не відтворюється аудіо</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">Картки потрапляють у колоду «Типовий»</a></li><li><a href="../../faqs/hiding-decks.html">Як сховати колоди</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Як створити колоду разом з іншою людиною?</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">Як переміщувати картки між колодами?</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">Об’єднання двох колод</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">Спільні колоди з несправним кодом Javascript</a></li><li><a href="../../faqs/timestamps-in-the-future.html">Імпорт або експорт не вдається через часові мітки в майбутньому</a></li></ul></details></li><li class="group"><details><summary>Планування</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html">Anki показує мені не всі картки!</a></li><li><a href="../../faqs/study-in-a-particular-order.html">Чи можна вчити картки в певному порядку?</a></li><li><a href="../../faqs/due-times-after-a-break.html">Дати пригадування після перерви</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">З’являються зайві копії картки</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">Інтервал «Тяжко»/«Добре» довший, ніж «Добре»/«Легко»</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Я їду у відпустку. Чи можна поставити планувальник на паузу?</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">Кроки вивчення пропускаються або повторюються</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">Скидання прогресу в колоді</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Налаштування Anki для підготовки до великого іспиту</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">Планувальник Anki 2.1</a></li><li><a href="../../faqs/the-2021-scheduler.html">Планувальник v3 в Anki</a></li><li><a href="../../faqs/timezone-handling-changes.html">Зміни в обробці часових поясів</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">Який алгоритм інтервального повторення використовує Anki?</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">Часті запитання про FSRS</a></li></ul></details></li><li class="group"><details><summary>Синхронізація та AnkiWeb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">Видалення облікового запису AnkiWeb</a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Чи є на AnkiWeb обмеження на розмір файлів?</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">Чи можна синхронізувати лише деякі колоди?</a></li><li><a href="../../faqs/email-verification.html">Підтвердження адреси електронної пошти</a></li><li><a href="../../faqs/emails-not-being-received.html">Листи не доходять</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">«Відбулася мережева помилка.» під час синхронізації</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">Синхронізація медіа-файлів може тривати певний час</a></li><li><a href="../../faqs/outlook-silently-discards-email.html">Outlook.com мовчки відкидає листи</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">Синхронізація кількох профілів</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Помилки «Час на з'єднання вийшов.» під час синхронізації</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Звуки/зображення не з’являються на AnkiWeb або в мобільних застосунках</a></li></ul></details></li><li class="group"><details><summary>Anki для комп’ютера</summary><ul><li><a href="../../faqs/shortcut-not-working.html">Гаряча клавіша не працює</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki потрібен доступ до локального порту</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">Anki повідомляє, що мій годинник іде неправильно</a></li><li><a href="../../faqs/changing-the-font.html">Зміна шрифту</a></li><li><a href="../../faqs/changing-the-interface-language.html">Зміна мови інтерфейсу</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">Мій антивірус каже, що Anki заражена!</a></li><li><a href="../../faqs/running-from-python.html">Запуск із Python</a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">Знімки екрана великі й розмиті на дисплеях Retina</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">Повернення коштів за AnkiMobile</a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">Отримання журналів збоїв AnkiMobile</a></li></ul></details></li><li class="group"><details><summary>Інші програми</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">В AnkiDroid окремий сайт підтримки</a></li><li><a href="../../faqs/anki-knockoffs.html">Підробки під Anki</a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal тут не підтримується</a></li><li><a href="../../faqs/we-do-not-make-robots.html">Ми не виробляємо роботів</a></li></ul></details></li><li class="group"><details><summary>Різне</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">Підтримку Anki 2.0 припинено</a></li><li><a href="../../faqs/anki-2.0-add-ons.html">Доповнення для Anki 2.0</a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">Чи можна користуватися Anki в компанії або школі?</a></li><li><a href="../../faqs/how-can-i-donate.html">Як можна зробити пожертву?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">Про переклади</a></div></nav>
+<main>
+<article>
+<h1>Стиль і HTML</h1>
+
+<div class="callout callout-info" role="note"><p>Ця сторінка — неофіційний переклад <a href="https://docs.ankiweb.net/manual/templates/styling" rel="noopener">англійської сторінки</a> документації Anki (версія db1458ced9), який зробив ШІ Claude. Переклад не пов’язаний з Ankitects. Ліцензія: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../../about.html">Про ці переклади і як повідомити про помилку</a>.</p>
+</div>
+<h2 id="card-styling">Стиль картки<a class="anchor" href="#card-styling" aria-hidden="true">#</a></h2>
+<p>На YouTube можна переглянути <a href="http://www.youtube.com/watch?v=F1j1Zx0mXME&amp;yt:cc=on" rel="noopener">відео про оформлення карток</a> (англійською). У відео показано інтерфейс Anki 2.0, але принципи здебільшого ті самі.</p>
+<p>Щоб відкрити частину «Стиль» у вікні шаблонів, натисніть кнопку «Стиль» поруч із кнопкою «Шаблон зворотної сторони». У цій частині можна змінити колір тла картки, типовий шрифт, вирівнювання тексту тощо.</p>
+<p>Стандартні параметри такі:</p>
+<p><strong>font-family</strong><br>
+Назва шрифту для картки. Якщо в назві шрифту є пробіли, як-от «MS Unicode», її треба взяти в подвійні лапки: <code>font-family: &quot;MS Unicode&quot;;</code>. На одній картці можна використовувати й кілька шрифтів; про це йдеться нижче.</p>
+<p><strong>font-size</strong><br>
+Розмір шрифту в пікселях. Змінюючи його, подбайте, щоб у кінці залишилося px.</p>
+<p><strong>text-align</strong><br>
+Вирівнювання тексту: по центру, ліворуч чи праворуч.</p>
+<p><strong>color</strong><br>
+Колір тексту. Підійдуть прості назви кольорів, як-от «blue», «lightyellow» тощо; можна також вибрати будь-який колір за допомогою кодів кольорів HTML. Докладніше див. <a href="https://htmlcolorcodes.com/" rel="noopener">цю сторінку</a> (англійською).</p>
+<p><strong>background-color</strong><br>
+Колір тла картки.</p>
+<p>У частину «Стиль» можна вписати будь-який CSS: досвідчені користувачі можуть, наприклад, додати фонове зображення чи градієнт. Якщо вам цікаво, як отримати певне форматування, пошукайте в інтернеті, як це зробити в CSS: документації на цю тему дуже багато.</p>
+<p>Стиль спільний для всіх карток: якщо ви щось у ньому зміните, це вплине на всі картки цього типу нотатки. Проте можна задати й окремий стиль для конкретної картки. У наведеному нижче прикладі всі картки, крім першої, матимуть жовте тло:</p>
+<pre><code class="language-css">.card {
+    background-color: yellow;
+}
+.card1 {
+    background-color: blue;
+}</code></pre>
+<h2 id="image-resizing">Зміна розміру зображень<a class="anchor" href="#image-resizing" aria-hidden="true">#</a></h2>
+<p>Типово Anki зменшує зображення, щоб вони вміщалися на екрані. Це можна змінити, додавши в кінець частини «Стиль» (поза типовим блоком <code>.card { ... }</code>) таке:</p>
+<pre><code class="language-css">img {
+    max-width: none;
+    max-height: none;
+}</code></pre>
+<p>В AnkiDroid іноді <a href="https://github.com/ankidroid/Anki-Android/issues/3612" rel="noopener">не вдається масштабувати зображення під розмір екрана</a> (англійською). Задати максимальні розміри зображень у CSS мало б допомогти, але, схоже, з AnkiDroid 2.9 це ігнорується. Виправити це можна, додавши <code>!important</code> до кожної директиви стилю, наприклад:</p>
+<pre><code class="language-css">img {
+    max-width: 300px !important;
+    max-height: 300px !important;
+}</code></pre>
+<p>Якщо ви змінюєте стиль зображень і помічаєте, що це зачіпає й зірочку на позначених картках (наприклад, вона стає завеликою), її можна вибрати окремо таким правилом:</p>
+<pre><code class="language-css">img#star {
+  ...;
+}</code></pre>
+<p>Стиль карток можна досліджувати інтерактивно за допомогою Chrome:</p>
+<p><a href="https://docs.ankiweb.net/addons/porting2.0#webview-changes" rel="noopener">Зміни у webview</a> (англійською)</p>
+<p>В Anki 2.1.50+ розмір зображень можна змінювати прямо в редакторі.</p>
+<h2 id="field-styling">Стиль полів<a class="anchor" href="#field-styling" aria-hidden="true">#</a></h2>
+<p>Типовий стиль застосовується до всієї картки. Але окремим полям чи частині картки можна задати інший шрифт, колір тощо. Це особливо важливо, коли ви вивчаєте іноземні мови: іноді Anki не може правильно показати символи, якщо не вибрано відповідного шрифту.</p>
+<p>Скажімо, у вас є поле «Вираз», і ви хочете задати для нього тайський шрифт macOS «Ayuthaya». Уявіть, що ваш шаблон уже має такий вигляд:</p>
+<pre><code class="language-text">    Що означає {{Вираз}}?
+
+    {{Примітки}}</code></pre>
+<p>Текст, якому ми хочемо задати стиль, потрібно обгорнути в HTML. Перед текстом вставимо таке:</p>
+<pre><code class="language-text">    &lt;div class=mystyle1&gt;</code></pre>
+<p>А після нього — таке:</p>
+<pre><code class="language-text">    &lt;/div&gt;</code></pre>
+<p>Обгорнувши текст так, як показано вище, ми повідомляємо Anki, що до нього треба застосувати власний стиль «mystyle1», який створимо пізніше.</p>
+<p>Тож якби ми хотіли, щоб увесь рядок «Що означає …​?» відображався тайським шрифтом, то написали б:</p>
+<pre><code class="language-text">    &lt;div class=mystyle1&gt;Що означає {{Вираз}}?&lt;/div&gt;
+
+    {{Примітки}}</code></pre>
+<p>А якби тайським шрифтом мало відображатися лише саме поле «Вираз», ми написали б:</p>
+<pre><code class="language-text">    Що означає &lt;div class=mystyle1&gt;{{Вираз}}&lt;/div&gt;?
+
+    {{Примітки}}</code></pre>
+<p>Відредагувавши шаблон, перейдімо до частини «Стиль» (її кнопка розташована поруч із кнопкою «Шаблон зворотної сторони»). До редагування ця частина має бути приблизно такою: </p>
+<pre><code class="language-css">.card {
+    font-family: arial;
+    font-size: 20px;
+    text-align: center;
+    color: black;
+    background-color: white;
+}</code></pre>
+<p>Додайте новий стиль у кінець, щоб вийшло приблизно так:</p>
+<pre><code class="language-css">.card {
+    font-family: arial;
+    font-size: 20px;
+    text-align: center;
+    color: black;
+    background-color: white;
+}
+
+.mystyle1 {
+    font-family: ayuthaya;
+}</code></pre>
+<p>У стиль можна додати будь-яке оформлення. Якби ви хотіли ще й збільшити розмір шрифту, блок mystyle1 треба було б змінити так:</p>
+<pre><code class="language-css">.mystyle1 {
+    font-family: ayuthaya;
+    font-size: 30px;
+}</code></pre>
+<p>До колоди можна також додати власні шрифти, щоб не встановлювати їх на комп’ютер чи мобільний пристрій. Докладніше див. розділ <a href="styling.html#installing-fonts">Встановлення шрифтів</a>.</p>
+<h2 id="audio-replay-buttons">Кнопки повторного відтворення аудіо<a class="anchor" href="#audio-replay-buttons" aria-hidden="true">#</a></h2>
+<p>Якщо на картках є аудіо або синтез мовлення, Anki показує кнопки, якими можна відтворити аудіо ще раз.</p>
+<p>Якщо ці кнопки вам не потрібні, їх можна сховати у вікні налаштувань.</p>
+<p>Їхній вигляд можна змінити в стилі карток. Наприклад, щоб зробити їх меншими й кольоровими, можна використати таке:</p>
+<pre><code class="language-css">.replay-button svg {
+    width: 20px;
+    height: 20px;
+}
+.replay-button svg circle {
+    fill: blue;
+}
+.replay-button svg path {
+    stroke: white;
+    fill: green;
+}</code></pre>
+<h2 id="text-direction">Напрямок тексту<a class="anchor" href="#text-direction" aria-hidden="true">#</a></h2>
+<p>Для мов, у яких пишуть справа наліво (як-от арабської чи івриту), можна додати до блоку .card властивість CSS <code>direction</code>, щоб текст правильно показувався під час пригадування:</p>
+<pre><code class="language-css">.card {
+    direction: rtl;
+}</code></pre>
+<p>Це змінить напрямок тексту на всій картці. Щоб змінити напрямок лише окремих полів, обгорніть посилання на них тегом HTML:</p>
+<pre><code class="language-text">    &lt;div dir=&quot;rtl&quot;&gt;{{Передня сторона}}&lt;/div&gt;</code></pre>
+<div class="callout callout-note" role="note"><p>Назви полів у цих прикладах (як-от «Передня сторона», «Зворотна сторона» і «Текст») взято з вбудованих типів нотаток, які Anki створює українською. Якщо тип нотатки створено, коли в Anki була вибрана інша мова (наприклад, у старішій колекції чи в спільній колоді), його поля можуть називатися інакше — скажімо, англійською Front і Back. Використовуйте назви полів із вашого типу нотатки.</p>
+</div>
+<p>Як змінити напрямок тексту полів у редакторі, див. у розділі <a href="../editing.html#customizing-fields">Налаштування полів</a>.</p>
+<h2 id="displaying-code-snippets">Показ фрагментів коду<a class="anchor" href="#displaying-code-snippets" aria-hidden="true">#</a></h2>
+<p>Якщо ви хочете додати код у картки Anki, текст можна оформити як код за допомогою тегів HTML. Для цього відкрийте <a href="../editing.html#editing-features">редактор HTML</a>.</p>
+<h3 id="inline-code">Код у рядку<a class="anchor" href="#inline-code" aria-hidden="true">#</a></h3>
+<p>Обгорніть текст тегом <code>&lt;code&gt;</code>:</p>
+<pre><code class="language-html">&lt;code&gt;console.log(&quot;Hello World!&quot;);&lt;/code&gt;</code></pre>
+<h3 id="code-blocks">Блоки коду<a class="anchor" href="#code-blocks" aria-hidden="true">#</a></h3>
+<p>Для багаторядкового коду використовуйте <code>&lt;pre&gt;&lt;code&gt;</code>:</p>
+<pre><code class="language-html">&lt;pre&gt;&lt;code&gt;
+function square(number) {
+  return number * number;
+};
+&lt;/code&gt;&lt;/pre&gt;</code></pre>
+<h2 id="other-html">Інший HTML<a class="anchor" href="#other-html" aria-hidden="true">#</a></h2>
+<p>Шаблони можуть містити будь-який HTML, тож на картках можна використовувати всі ті способи верстки, що й на вебсторінках в інтернеті. Підтримуються таблиці, списки, зображення, посилання на зовнішні сторінки тощо. Наприклад, за допомогою таблиць можна змінити розташування так, щоб передня і зворотна сторони картки були ліворуч і праворуч, а не вгорі й унизу.</p>
+<p>Опис усіх можливостей HTML виходить за межі цього довідника, але якщо ви хочете дізнатися більше, в інтернеті є чимало добрих вступних посібників з HTML.</p>
+<h2 id="browser-appearance">Вигляд переглядача<a class="anchor" href="#browser-appearance" aria-hidden="true">#</a></h2>
+<p>Якщо шаблони карток складні, стовпці «Питання» і «Відповідь» у <a href="../browsing.html#cardnote-table">таблиці карток/нотаток</a> може бути важко читати. Параметром «Вигляд переглядача» (він відкриває вікно «Зовнішній вигляд Навігатора») можна задати окремий шаблон, який використовуватиметься лише в Навігаторі: у нього можна включити тільки важливі поля й за бажання змінити їхній порядок. Синтаксис такий самий, як у звичайних шаблонах карток. </p>
+<p>Якщо ви користуєтеся цим параметром, а текст стовпця «Питання» повторюється на початку стовпця «Відповідь», Anki покаже цей текст лише в стовпці «Питання». Наприклад, якщо в стовпці питання написано «У Ладакху розмовляють», а відповідь — «У Ладакху розмовляють ладакхі», у стовпці відповіді буде лише «ладакхі», а решту пропущено.</p>
+<h2 id="platform-specific-css">CSS для окремих платформ<a class="anchor" href="#platform-specific-css" aria-hidden="true">#</a></h2>
+<p>Anki визначає кілька спеціальних класів CSS, за допомогою яких можна задати різний стиль для різних платформ. У прикладі нижче показано, як змінювати шрифт залежно від того, де ви пригадуєте картки:</p>
+<pre><code class="language-css">/* Windows */
+.win .example {
+    font-family: &quot;Example1&quot;;
+}
+/* macOS */
+.mac .example {
+    font-family: &quot;Example2&quot;;
+}
+/* Linux на комп’ютерах */
+.linux:not(.android) .example {
+    font-family: &quot;Example3&quot;;
+}
+/* і Linux на комп’ютерах, і пристрої з Android */
+.linux .example {
+    font-family: &quot;Example4&quot;;
+}
+/* і Android, і iOS */
+.mobile .example {
+    font-family: &quot;Example5&quot;;
+}
+/* iOS */
+.iphone .example,
+.ipad .example {
+    font-family: &quot;Example6&quot;;
+}
+/* Android */
+.android .example {
+    font-family: &quot;Example7&quot;;
+}</code></pre>
+<p>А в шаблоні:</p>
+<pre><code class="language-html">&lt;div class=&quot;example&quot;&gt;{{Field}}&lt;/div&gt;</code></pre>
+<p>На AnkiWeb можна також використовувати властивості на зразок .gecko, .opera та .ie, щоб вибирати певні браузери. Повний перелік варіантів див. на <a href="http://rafael.adm.br/css_browser_selector/" rel="noopener">http://rafael.adm.br/css_browser_selector/</a> (англійською).</p>
+<h2 id="installing-fonts">Встановлення шрифтів<a class="anchor" href="#installing-fonts" aria-hidden="true">#</a></h2>
+<p>Шрифти можна встановити безпосередньо в Anki. Це знадобиться, якщо ви користуєтеся Anki на робочому чи шкільному комп’ютері, де не маєте дозволу встановлювати нові шрифти, або на мобільному пристрої.</p>
+<p>Anki підтримує найпоширеніші формати шрифтів, як-от TrueType (.ttf), OpenType (.otf), Web Open Font Format (.woff) та інші.</p>
+<h3 id="add-font-to-media-folder">Додавання шрифту в медіа-теку<a class="anchor" href="#add-font-to-media-folder" aria-hidden="true">#</a></h3>
+<p>Завантаживши підтримуваний шрифт, наприклад «Arial.ttf», додайте його в медіа-теку.</p>
+<ol>
+<li>Перейменуйте файл, додавши на початок підкреслення, щоб вийшло щось на зразок «_arial.ttf». Підкреслення повідомить Anki, що цей файл використовується в шаблоні й його не слід видаляти під час пошуку невикористаних медіа-файлів.</li>
+<li>У файловому менеджері комп’ютера перейдіть до теки даних програми Anki (докладніше див. розділ <a href="../files.html#file-locations">Дані користувача</a>), а потім — до теки вашого профілю (наприклад, «Користувач 1»).</li>
+<li>У теці профілю має бути тека collection.media. Перетягніть перейменований файл у цю теку.</li>
+</ol>
+<h3 id="update-template-to-use-that-font">Використання шрифту в шаблоні<a class="anchor" href="#update-template-to-use-that-font" aria-hidden="true">#</a></h3>
+<p>Коли шрифт додано в медіа-теку, потрібно оновити шаблон.</p>
+<ol>
+<li>Натисніть <strong>Додати</strong> вгорі головного вікна, а потім кнопкою вгорі ліворуч виберіть тип нотатки, який хочете змінити.</li>
+<li>Натисніть <strong>Картки</strong>.</li>
+<li>У частині «Стиль» додайте в кінець (після останнього символу «}») наведений нижче текст, замінивши «_arial.ttf» назвою файлу, який ви скопіювали в медіа-теку:</li>
+</ol>
+<pre><code class="language-css">@font-face {
+    font-family: myfont;
+    src: url(&quot;_arial.ttf&quot;);
+}</code></pre>
+<p>Змінюйте лише частину «arial», а не «myfont».</p>
+<p>Після цього можна змінити шрифт або для всієї картки, або для окремих полів. Щоб змінити шрифт для всієї картки, просто знайдіть рядок font-family: у блоці .card і замініть шрифт на «myfont». Щоб змінити шрифт лише для певних полів, див. вказівки в розділі <a href="styling.html#field-styling">Стиль полів</a> вище.</p>
+<p>Подбайте, щоб назви файлів точно збігалися. Якщо файл називається arial.TTF, а в шаблонах карток ви напишете arial.ttf, це не працюватиме.</p>
+<h2 id="night-mode">Нічний режим<a class="anchor" href="#night-mode" aria-hidden="true">#</a></h2>
+<p>Можна налаштувати, як виглядатимуть шаблони, коли у вікні налаштувань увімкнено нічний режим.</p>
+<p>Якщо вам потрібне світліше сіре тло, можна використати щось на зразок:</p>
+<pre><code class="language-css">.card.nightMode {
+    background-color: #555;
+}</code></pre>
+<p>Якщо у вас є стиль «myclass», то з таким правилом текст у нічному режимі буде жовтим:</p>
+<pre><code class="language-css">.nightMode .myclass {
+    color: yellow;
+}</code></pre>
+<h2 id="fading-and-scrolling">Поява й прокручування<a class="anchor" href="#fading-and-scrolling" aria-hidden="true">#</a></h2>
+<p>Типово Anki автоматично прокручує картку до відповіді: шукає елемент HTML з id=answer і переходить до нього. Щоб змінити місце прокручування, задайте цей id іншому елементу, а щоб вимкнути прокручування, приберіть id=answer.</p>
+<p>Типово сторона запитання з’являється поступово. Щоб змінити тривалість цього ефекту, додайте на початок шаблону передньої сторони таке:</p>
+<pre><code class="language-html">&lt;script&gt;
+    qFade = 100;
+    if (typeof anki !== &quot;undefined&quot;) anki.qFade = qFade;
+&lt;/script&gt;</code></pre>
+<p>Типове значення — 100 (мілісекунд); щоб вимкнути поступову появу, задайте 0.</p>
+<h2 id="javascript">Javascript<a class="anchor" href="#javascript" aria-hidden="true">#</a></h2>
+<p>Оскільки картки Anki обробляються як вебсторінки, у шаблон картки можна вбудувати код Javascript. Добрий довідковий матеріал — <a href="https://forums.ankiweb.net/t/card-templates-user-input-101-buttons-keyboard-shortcuts-etc-guide/13756" rel="noopener">цей допис</a> (англійською) на форумі.</p>
+<p>Javascript — можливість для досвідчених користувачів, і тут багато що може піти не так, тому <strong>ми надаємо її без жодної підтримки чи гарантій</strong>. Ми не можемо допомагати з написанням коду Javascript і не гарантуємо, що будь-який написаний вами код і далі працюватиме без змін у майбутніх оновленнях Anki. Якщо ви не готові самостійно розв’язувати проблеми, що виникатимуть, будь ласка, не використовуйте Javascript.</p>
+<p>Кожен клієнт Anki може показувати картки по-своєму, тож поведінку доведеться перевірити на різних платформах. Деякі клієнти весь час тримають відкритою одну вебсторінку й під час пригадування динамічно оновлюють її частини, тож ваш Javascript має оновлювати частини документа за допомогою засобів на зразок document.getElementById(), а не document.write().</p>
+<p>Функції на зразок window.alert можуть бути недоступні. Anki виводить помилки javascript у термінал, тож щоб їх побачити, потрібно <a href="https://docs.ankiweb.net/addons/console-output#console-output" rel="noopener">переглянути консоль</a> (англійською). Для налагодження проблем з JavaScript можна скористатися <a href="https://docs.ankiweb.net/addons/debugging#webviews" rel="noopener">інспектором</a> (англійською) Chrome.</p>
+
+</article>
+<div class="pager"><a class="prev" href="generation.html">← Створення карток</a><a class="next" href="errors.html">Перевірки та помилки →</a></div>
+</main>
+<nav class="toc" aria-label="На цій сторінці"><div class="toc-title">На цій сторінці</div><ul><li class="d2"><a href="#card-styling">Стиль картки</a></li><li class="d2"><a href="#image-resizing">Зміна розміру зображень</a></li><li class="d2"><a href="#field-styling">Стиль полів</a></li><li class="d2"><a href="#audio-replay-buttons">Кнопки повторного відтворення аудіо</a></li><li class="d2"><a href="#text-direction">Напрямок тексту</a></li><li class="d2"><a href="#displaying-code-snippets">Показ фрагментів коду</a></li><li class="d3"><a href="#inline-code">Код у рядку</a></li><li class="d3"><a href="#code-blocks">Блоки коду</a></li><li class="d2"><a href="#other-html">Інший HTML</a></li><li class="d2"><a href="#browser-appearance">Вигляд переглядача</a></li><li class="d2"><a href="#platform-specific-css">CSS для окремих платформ</a></li><li class="d2"><a href="#installing-fonts">Встановлення шрифтів</a></li><li class="d3"><a href="#add-font-to-media-folder">Додавання шрифту в медіа-теку</a></li><li class="d3"><a href="#update-template-to-use-that-font">Використання шрифту в шаблоні</a></li><li class="d2"><a href="#night-mode">Нічний режим</a></li><li class="d2"><a href="#fading-and-scrolling">Поява й прокручування</a></li><li class="d2"><a href="#javascript">Javascript</a></li></ul></nav>
+</div>
+</body>
+</html>

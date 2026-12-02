@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数学与符号 · 非官方 AI 翻译版 Anki 文档</title>
+<meta name="description" content="数学与符号">
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/math.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/math">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/math.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/math.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/math.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/math.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/math.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/math.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/math.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/math.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/math.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/math.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/math.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/math.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/math">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="zh-Hans" data-root="../../" data-noresults="没有结果" data-unmark="搜索的词语。点击其中一个或按 Esc 键可清除高亮">
+<header class="top">
+<button class="menu" aria-label="菜单" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="菜单">☰</a></noscript>
+<a class="brand" href="../index.html">非官方 AI 翻译版 Anki 文档</a>
+<div class="search"><input type="search" placeholder="搜索" aria-label="搜索" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="语言" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/math.html" data-lang="en" data-same>English</option><option value="../../ja/manual/math.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/math.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/math.html" data-lang="ru" data-same>Русский</option><option value="math.html" data-lang="zh-Hans" data-same selected>简体中文</option><option value="../../id/manual/math.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/math.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/math.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/math.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/math.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/math.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/math.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/math.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="语言">简体中文</summary><ul><li><a href="../../manual/math.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/math.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/math.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/math.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="math.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li><li><a href="../../id/manual/math.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/math.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/math.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/math.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/math.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/math.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/math.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/math.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Anki 官方文档（英文）</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="菜单"><details class="tab" open><summary class="tab-title">电脑版手册</summary><ul><li><a href="intro.html">简介</a></li><li><a href="getting-started.html">入门指南</a></li><li><a href="background.html">背景</a></li><li class="group"><details><summary>各平台说明</summary><ul><li><a href="platform/intro.html">各平台说明</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">安装与升级</a></li><li><a href="platform/windows/installation-issues.html">安装问题</a></li><li><a href="platform/windows/startup-issues.html">启动问题</a></li><li><a href="platform/windows/display-issues.html">显示问题</a></li><li><a href="platform/windows/copy-and-paste.html">复制和粘贴问题</a></li><li><a href="platform/windows/text-size.html">文字大小</a></li><li><a href="platform/windows/permission-problems.html">权限问题</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">安装与升级</a></li><li><a href="platform/mac/display-issues.html">显示问题</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">安装与升级</a></li><li><a href="platform/linux/missing-libraries.html">缺少库</a></li><li><a href="platform/linux/display-issues.html">显示问题</a></li><li><a href="platform/linux/blank-window.html">主窗口空白</a></li><li><a href="platform/linux/distro-packages.html">Linux 发行版软件包</a></li><li><a href="platform/linux/gtk-theme.html">GTK 主题不正确</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">输入法</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">获取帮助</a></li><li><a href="studying.html">学习</a></li><li><a href="editing.html">添加/编辑</a></li><li class="group"><details><summary>内容模板</summary><ul><li><a href="templates/intro.html">内容模板</a></li><li><a href="templates/fields.html">字段替换</a></li><li><a href="templates/generation.html">卡片生成</a></li><li><a href="templates/styling.html">样式与 HTML</a></li><li><a href="templates/errors.html">检查与错误</a></li></ul></details></li><li><a href="preferences.html">设置</a></li><li><a href="deck-options.html">牌组选项</a></li><li><a href="syncing.html">与 AnkiWeb 同步</a></li><li><a href="profiles.html">账户</a></li><li><a href="browsing.html">浏览</a></li><li><a href="filtered-decks.html">筛选牌组</a></li><li><a href="searching.html">搜索</a></li><li class="group"><details><summary>导入</summary><ul><li><a href="importing/intro.html">导入</a></li><li><a href="importing/text-files.html">文本文件</a></li><li><a href="importing/packaged-decks.html">打包的牌组</a></li></ul></details></li><li><a href="exporting.html">导出</a></li><li><a href="backups.html">备份</a></li><li><a href="files.html">管理文件</a></li><li><a href="stats.html">统计数据</a></li><li><a href="media.html">媒体</a></li><li><a href="math.html" aria-current="page" class="current">数学与符号</a></li><li><a href="leeches.html">记忆难点</a></li><li><a href="addons.html">插件</a></li><li><a href="troubleshooting.html">故障排除</a></li><li><a href="sync-server.html">同步服务器</a></li><li><a href="misc.html">杂项</a></li><li><a href="contrib.html">参与贡献</a></li><li><a href="resources.html">资源</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">简介</a></li><li><a href="../ankimobile/support.html">支持</a></li><li><a href="../ankimobile/interface-language.html">用户界面语言</a></li><li><a href="../ankimobile/syncing.html">云同步</a></li><li><a href="../ankimobile/shared-decks.html">共享牌组</a></li><li><a href="../ankimobile/deck-list.html">牌组列表</a></li><li><a href="../ankimobile/study-screen.html">学习界面</a></li><li><a href="../ankimobile/study-tools.html">学习工具</a></li><li><a href="../ankimobile/editing.html">添加与编辑</a></li><li><a href="../ankimobile/preferences.html">设置</a></li><li><a href="../ankimobile/collection-transfer.html">集合传输</a></li><li><a href="../ankimobile/tts.html">文字转语音</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">自定义字体</a></li><li><a href="../ankimobile/night-mode.html">夜间模式样式</a></li><li><a href="../ankimobile/url-schemes.html">URL 协议</a></li><li><a href="../ankimobile/reinstalling.html">在多台设备上安装 AnkiMobile</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile 测试版</a></li><li><a href="../ankimobile/more.html">更多功能</a></li></ul></details><details class="tab"><summary class="tab-title">常见问题</summary><ul><li><a href="../faqs/intro.html">简介</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">恢复自动备份（找回丢失的数据）</a></li><li class="group"><details><summary>卡片与笔记</summary><ul><li><a href="../faqs/linking-cards-together.html">可以把卡片关联在一起吗？</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">可以逐步显示卡片的各个部分吗？</a></li><li><a href="../faqs/card-template-has-a-problem.html">内容模板存在问题</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">卡片被翻转 / 出现两次</a></li><li><a href="../faqs/characters-are-cut-off.html">字符显示不全</a></li><li><a href="../faqs/customizing-mathjax.html">自定义 MathJax</a></li><li><a href="../faqs/errors-when-recording.html">录音时出错</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">卡片上出现多余的字符</a></li><li><a href="../faqs/multiple-choice-questions.html">选择题</a></li><li><a href="../faqs/no-cloze-found-on-card.html">未在此卡片上找到填空</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">打印集合中的卡片</a></li><li><a href="../faqs/removing-duplicate-note-types.html">删除重复的笔记模板</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「由于笔记模板在首次导入笔记后已被修改，同时『合并笔记模板』未被启用，因此笔记未能被更新。」</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">声音/图片媒体文件不见了！</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">将一个字段拆分为多个字段</a></li><li><a href="../faqs/text-to-speech-support.html">文字转语音支持</a></li><li><a href="../faqs/sticky-fields.html">添加新卡片时，有些字段没有清空！</a></li></ul></details></li><li class="group"><details><summary>牌组</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">我想要的牌组从 AnkiWeb 上消失了</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共享牌组不显示图片/不播放音频</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">卡片被放进了「系统默认」牌组</a></li><li><a href="../faqs/hiding-decks.html">隐藏牌组</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">如何与他人合作制作牌组？</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">如何在牌组之间移动卡片？</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">合并/整合两个牌组</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">共享牌组中的 Javascript 无法正常工作</a></li><li><a href="../faqs/timestamps-in-the-future.html">导入/导出因时间戳为未来日期而失败</a></li></ul></details></li><li class="group"><details><summary>排程</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki 没有显示我的全部卡片！</a></li><li><a href="../faqs/study-in-a-particular-order.html">可以按特定顺序学习卡片吗？</a></li><li><a href="../faqs/due-times-after-a-break.html">中断学习后的到期时间</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">同一张卡片出现了多余的副本</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">「困难」/「良好」的间隔比「良好」/「简单」更长</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">我要去度假，可以暂停排程吗？</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">初学间隔被跳过或重复</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">重置牌组中的学习进度</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">使用 Anki 备考大型考试的设置</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 排程算法</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki V3 排程算法</a></li><li><a href="../faqs/timezone-handling-changes.html">时区处理方式的变更</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki 使用的是哪种间隔重复算法？</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">关于 FSRS 的常见问题</a></li></ul></details></li><li class="group"><details><summary>同步与 AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb 账号删除</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb 对文件大小有限制吗？</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">可以只同步部分牌组吗？</a></li><li><a href="../faqs/email-verification.html">电子邮件验证</a></li><li><a href="../faqs/emails-not-being-received.html">收不到邮件</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">同步时出现「发生网络错误。」</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">媒体文件的同步可能需要一些时间</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com 会悄无声息地丢弃邮件</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">同步多个账户</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同步时出现「连接超时，请更换网络后重试。」错误</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">声音/图片在 AnkiWeb 或移动端上无法显示</a></li></ul></details></li><li class="group"><details><summary>Anki 电脑版</summary><ul><li><a href="../faqs/shortcut-not-working.html">某个快捷键不起作用</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki 必须能够连接到本地端口</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki 提示我的时钟不正确</a></li><li><a href="../faqs/changing-the-font.html">更改字体</a></li><li><a href="../faqs/changing-the-interface-language.html">更改界面语言</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">我的杀毒软件说 Anki 感染了病毒！</a></li><li><a href="../faqs/running-from-python.html">通过 Python 运行</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">截图在 Retina 显示屏上又大又模糊</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">申请 AnkiMobile 退款</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">获取 AnkiMobile 的崩溃日志</a></li></ul></details></li><li class="group"><details><summary>其他应用</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid 有单独的支持网站</a></li><li><a href="../faqs/anki-knockoffs.html">Anki 仿冒应用</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">此处不提供 AnkiUniversal 支持</a></li><li><a href="../faqs/we-do-not-make-robots.html">我们不生产机器人</a></li></ul></details></li><li class="group"><details><summary>其他</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 的支持已终止</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 插件</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">可以在公司或学校中使用 Anki 吗？</a></li><li><a href="../faqs/how-can-i-donate.html">如何捐赠？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">关于本站翻译</a></div></nav>
+<main>
+<article>
+<h1>数学与符号</h1>
+<p class="lead">数学与符号</p>
+<div class="callout callout-info" role="note"><p>本页面是由 Claude 根据 Anki 文档的<a href="https://docs.ankiweb.net/manual/math" rel="noopener">英文原文</a>制作的非官方 AI 翻译（英文版本 db1458ced9）。本翻译与 Ankitects 无关。许可协议：<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../about.html">关于本站翻译及报告错误</a>。</p>
+</div>
+<div class="callout callout-note" role="note"><p>标有 <abbr class="en-tag" title="保留英文的界面名称">EN</abbr> 的界面名称沿用英文版文档中的写法，因为无法确认它们的官方中文译名（例如 AnkiMobile 的界面文字并未公开），或者因为应用本身显示的就是英文。如有助于理解，会在其后用括号附上中文译名。应用中实际的措辞可能有所不同。</p>
+</div>
+<h2 id="mathjax">MathJax<a class="anchor" href="#mathjax" aria-hidden="true">#</a></h2>
+<p><a href="https://www.mathjax.org" rel="noopener">MathJax</a> 是一个基于浏览器的现代排版系统，适用于数学公式和化学方程式。它无需安装任何额外的软件，因此上手容易，推荐大多数用户选用。</p>
+<p>Anki 2.1+、AnkiMobile 和 AnkiDroid 2.9+ 都原生支持 MathJax。</p>
+<p>试用方法：</p>
+<ol>
+<li>在字段中输入以下内容：</li>
+</ol>
+<pre><code class="language-text">       \sqrt{x}</code></pre>
+<ol start="2">
+<li>选中刚刚输入的文本。</li>
+<li>点击编辑器中最右侧的按钮，然后从菜单中选择「MathJax 行内公式」。Anki 会将文本更改为：</li>
+</ol>
+<pre><code class="language-text">       \(\sqrt{x}\)</code></pre>
+<ol start="4">
+<li><p>点击 <strong>卡片…</strong> 按钮，就能预览复习这张卡片时公式的显示效果。</p>
+<p>$$ \sqrt{x} $$</p>
+<p>在 Anki 中使用 MathJax 时，内容须采用 TeX 格式。如果您不熟悉 TeX 格式，请参阅<a href="https://math.meta.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference" rel="noopener">这份速查表</a>（英文）。请注意，其中第 1 点不适用于 Anki——Anki 使用 <code>\(</code> 和 <code>\)</code> 表示行内公式，使用 <code>\[</code> 和 <code>\]</code> 表示行间公式。</p>
+</li>
+</ol>
+<p>如果您想在 MathJax 表达式中换行，请使用</p>
+<p><kbd>Shift</kbd>+<kbd>Enter</kbd>，而不是只按 <kbd>Enter</kbd>，因为普通的换行会导致 MathJax 无法正常工作。</p>
+<p>Anki 内置了对 mhchem 的支持，可用于渲染化学方程式。更多信息请参阅以下页面中的「chemical equations」（化学方程式）一节及其后各节：<a href="https://mhchem.github.io/MathJax-mhchem/" rel="noopener">https://mhchem.github.io/MathJax-mhchem/</a>（英文）</p>
+<h3 id="customize-mathjax">自定义 MathJax<a class="anchor" href="#customize-mathjax" aria-hidden="true">#</a></h3>
+<p>Anki 内置的 MathJax 支持会在卡片内容之前加载，因此如果您想自定义 MathJax，就必须采用特定的方式。下面提供了一个示例。</p>
+<pre><code class="language-javascript">&lt;script&gt;
+MathJax.config.tex['macros'] = {
+    R: '{\\mathbb {R}}',
+};
+if (typeof is_already_run == 'undefined') {
+  is_already_run = true
+  MathJax.startup.getComponents();
+}
+&lt;/script&gt;</code></pre>
+<div class="callout callout-note" role="note"><p>Anki 对填空有特殊的处理逻辑，如果您更改了 MathJax 公式的标准定界符，这些逻辑可能无法正常工作。</p>
+</div>
+<h2 id="latex">LaTeX<a class="anchor" href="#latex" aria-hidden="true">#</a></h2>
+<p>LaTeX 是一个强大的排版系统，可用于输入数学公式、化学式、乐谱等。Anki 对 LaTeX 提供了一定的支持，允许您在笔记中输入 LaTeX 代码。复习卡片时，Anki 会调用 LaTeX，并改为显示生成的图片。</p>
+<p>LaTeX 的设置工作更多，而且只能用电脑版 Anki 生成图片——不过图片生成后，移动端也可以显示这些图片。由于 LaTeX 用起来更复杂，我们只推荐需要比 MathJax 更多功能的用户使用。</p>
+<h3 id="enable-latex">启用 LaTeX<a class="anchor" href="#enable-latex" aria-hidden="true">#</a></h3>
+<div class="callout callout-danger" role="note"><p>LaTeX 代码中可能包含恶意命令，这些命令可以读取或写入您电脑上的非 Anki 数据。因此，较新的 Anki 版本默认会拒绝生成 LaTeX 图片。</p>
+<p><strong>如果您使用共享牌组，或者认为自己将来会导入共享牌组，我们强烈建议您不要启用此选项，因为这可能会让任何共享牌组的作者访问您的电脑</strong>。</p>
+</div>
+<p>如果您想在自己的卡片上使用 LaTeX，需要在设置界面中启用<strong>生成 LaTeX 图片</strong>选项。</p>
+<p>对于共享牌组，您无需启用此选项。如果共享牌组的作者在分享牌组之前已正确生成了所有图片，这些图片应该已经可以使用。</p>
+<h3 id="assumed-knowledge">前提知识<a class="anchor" href="#assumed-knowledge" aria-hidden="true">#</a></h3>
+<p>Anki 对 LaTeX 的支持并非开箱即用：前提是您已经会用 LaTeX，并且已经装好了 LaTeX。如果您没有使用 LaTeX 的经验，网上有许多指南可以参考。如果您在标记语法方面遇到问题，请到 LaTeX 论坛上提问。</p>
+<p>要安装 LaTeX，在 Windows 上请使用 MiKTeX；在 macOS 上请使用 MacTeX；在 Linux 上请使用您所用发行版的软件包管理器。此外还必须安装 Dvipng。</p>
+<p>在 Windows 上，请在 MiKTeX 的维护窗口中进入「Settings」<abbr class="en-tag" title="保留英文的界面名称">EN</abbr>（设置），确保「Install missing packages on the fly」<abbr class="en-tag" title="保留英文的界面名称">EN</abbr>（即时安装缺失的宏包）设为「Always」<abbr class="en-tag" title="保留英文的界面名称">EN</abbr>（总是），而不是「Ask me first」<abbr class="en-tag" title="保留英文的界面名称">EN</abbr>（先询问我）。如果仍然遇到困难，有用户反映，在所有宏包下载完毕之前，一直以管理员身份运行 Anki 会有帮助。</p>
+<p>在 macOS 上，LaTeX 仅在 MacTeX 和 BasicTeX 上测试过。如果您使用 BasicTeX，需要使用以下命令单独安装 dvipng：</p>
+<pre><code class="language-text">    sudo tlmgr update --self; sudo tlmgr install dvipng</code></pre>
+<p>该命令可能不在 PATH 路径中，因此您可能需要提供完整路径，例如 /usr/local/texlive/2014basic/bin/x86_64-darwin/tlmgr。</p>
+<p>如果您没有使用上述 LaTeX 软件包，则需要使用 <a href="https://ankiweb.net/shared/info/937148547" rel="noopener">edit LaTeX</a>（英文） 插件来指定 latex 和 dvipng 的完整路径。</p>
+<h3 id="webmobile">网页版/移动端<a class="anchor" href="#webmobile" aria-hidden="true">#</a></h3>
+<p>当您复习包含 LaTeX 的卡片时，Anki 会为该 LaTeX 生成一张图片，并将图片放入集合的媒体文件夹中以备将来使用。网页版和移动端如果已有这些图片就会显示它们，但无法自行生成图片。</p>
+<p>Anki 可以批量生成图片，这样就不必在其他客户端上学习之前，先把所有卡片至少复习一遍。要生成所有图片，请选择「工具 &gt; 检查媒体」。之后，同步应该会将生成的媒体文件上传到 AnkiWeb 和其他客户端。</p>
+<h3 id="example">示例<a class="anchor" href="#example" aria-hidden="true">#</a></h3>
+<p>输入 LaTeX 内容最通用的方法是用 [latex][/latex] 标签将其括起来。<a href="editing.html">编辑器</a>一节介绍了完成此操作的快捷按钮。</p>
+<p>[latex] 标签必须在字段内使用——把它们放在内容模板中会<a href="templates/fields.html">导致问题</a>。</p>
+<p>例如，在 Anki 抽认卡的正面输入以下内容：</p>
+<pre><code class="language-text">    [latex]\begin{math}\sum_{k = 1}^{\infty}\frac{1}{k}\end{math}[/latex] 是否收敛？</code></pre>
+<p>查看这张抽认卡时就会显示：</p>
+<p><img src="../../media/convergence_question.webp" alt="收敛问题" loading="lazy"></p>
+<p>上例中的公式称为「文本公式」，因为它直接显示在非数学的文本之中。与之相对，下面的示例展示的是「行间公式」：</p>
+<pre><code class="language-text">    下面的级数是否收敛？
+
+    [latex]\begin{displaymath}\sum_{k = 1}^{\infty}\frac{1}{k}\end{displaymath}[/latex]</code></pre>
+<p><img src="../../media/convergence_question_2.webp" alt="收敛问题 2" loading="lazy"></p>
+<p>「文本公式」和「行间公式」是最常见的 LaTeX 表达式类型，因此 Anki 为它们提供了简写形式。以下形式的表达式：</p>
+<pre><code class="language-text">    [latex]\begin{math}...\end{math}[/latex]</code></pre>
+<p>可以简写为</p>
+<pre><code class="language-text">    [$]...[/$]</code></pre>
+<p>而以下形式的表达式</p>
+<pre><code class="language-text">    [latex]\begin{displaymath}...\end{displaymath}[/latex]</code></pre>
+<p>可以简写为</p>
+<pre><code class="language-text">    [$$]...[/$$]</code></pre>
+<p>例如，前面展示的两个 LaTeX 片段等价于</p>
+<pre><code class="language-text">    [$]\sum_{k = 1}^{\infty}\frac{1}{k}[/$] 是否收敛？</code></pre>
+<p>和</p>
+<pre><code class="language-text">    下面的级数是否收敛？
+
+    [$$]\sum_{k = 1}^{\infty}\frac{1}{k}[/$$]</code></pre>
+<p>（二者按顺序分别对应。）</p>
+<h3 id="packages">宏包<a class="anchor" href="#packages" aria-hidden="true">#</a></h3>
+<p>在 Anki 中可以自定义 LaTeX 导言区，以便导入用于化学、音乐等领域的自定义宏包。例如，假设您在网上找到了一个 chemtex 的示例文件：</p>
+<pre><code class="language-text">    \documentclass[a4paper,12pt]{report}
+    \usepackage{chemtex}
+    \begin{document}
+
+    \initial
+    \begin{figure}[h]\centering
+    \parbox{.3\textwidth}{\ethene{H}{H$_3$C}{CH$_3$}{Br}}
+    \hfil
+    \parbox{.3\textwidth}{\cbranch{H}{S}{H}{S}{C}{S}{}{S}{H}
+      \xi=-200 \cright{}{Q}{C}{D}{O}{S}{OH}}
+    \hfil
+    \parbox{.3\textwidth}{\hetisix{Q}{Q}{Q}{Q}{Q}{Q}{O}{Q}{O}
+      \xi=-171 \fuseup{Q}{Q}{Q}{Q}{D}{Q}{D}{Q}{D}}
+    \caption{Chemie mit {\tt CHEMTEX}\label{a1}}
+    \end{figure}
+
+    \end{document}</code></pre>
+<p>首先，请按照宏包本身以及 MiKTeX/MacTeX 的文档安装它。要检查宏包是否正常工作，您可以将类似上面的代码放入一个 .latex 文件中，测试能否在命令行中编译它。确认该宏包可用且正常工作后，就可以将其集成到 Anki 中了。</p>
+<p>要在 Anki 中使用该宏包，请在主窗口中点击「添加」，然后点击笔记模板选择按钮。点击「管理」按钮，然后选择您打算使用的笔记模板并点击「选项」。这时会显示 LaTeX 的「标题」和「底部」设置。「标题」中的内容看起来类似于：</p>
+<pre><code class="language-text">    \documentclass[12pt]{article}
+    \special{papersize=3in,5in}
+    \usepackage{amssymb,amsmath}
+    \pagestyle{empty}
+    \setlength{\parindent}{0in}
+    \begin{document}</code></pre>
+<p>要使用 chemtex，您需要添加前面示例中的 usepackage 行，使其看起来像这样：</p>
+<pre><code class="language-text">    \documentclass[12pt]{article}
+    \special{papersize=3in,5in}
+    \usepackage{amssymb,amsmath}
+    \usepackage{chemtex}
+    \pagestyle{empty}
+    \setlength{\parindent}{0in}
+    \begin{document}</code></pre>
+<p>之后，您就可以在 Anki 卡片中加入类似下面的行：</p>
+<pre><code class="language-text">    [latex]\ethene{H}{H$_3$C}{CH$_3$}{Br}[/latex]</code></pre>
+<h3 id="template-conflicts">内容模板冲突<a class="anchor" href="#template-conflicts" aria-hidden="true">#</a></h3>
+<p>从 Anki 2.1.20 / AnkiMobile 2.0.56 / AnkiDroid 2.13 开始，不再需要下文介绍的变通方法，因为字段中的 <code>{{field}}</code> 文本不再会引起问题。如果您需要支持较旧的版本并想继续使用这种语法，请务必将 <code>{{=&lt;% %&gt;=}}</code> 字符串放在正面和背面内容模板的最顶部，因为较新的 Anki 版本只能识别位于开头的该字符串。</p>
+<p>对于较旧的版本：</p>
+<p>编写数学公式时，LaTeX 代码中经常会出现 {{ 和 }}。为了确保您的 LaTeX 公式不会与 Anki 的字段替换发生冲突，可以将分隔符改为其他符号。</p>
+<p>例如，如果您有这样一个内容模板：</p>
+<pre><code class="language-text">    {{latex field}}</code></pre>
+<p>将其改为以下内容，LaTeX 就不太可能发生冲突：</p>
+<pre><code class="language-text">    {{=&lt;% %&gt;=}}
+    &lt;%latex field%&gt;</code></pre>
+<h3 id="cloze-conflicts">填空冲突<a class="anchor" href="#cloze-conflicts" aria-hidden="true">#</a></h3>
+<p>填空以 <code>}}</code> 结束，这可能会与 LaTeX 中出现的 <code>}}</code> 冲突。为了防止 LaTeX 被解释为填空的结束标记，只要两个右花括号不是用来结束填空的，就可以在它们之间加一个空格，因此</p>
+<pre><code class="language-text">    {{c1::[$]\frac{foo}{\frac{bar}{baz}}[/$] 巴拉巴拉巴拉。}}</code></pre>
+<p>无法正常工作，但</p>
+<pre><code class="language-text">    {{c1::[$]\frac{foo}{\frac{bar}{baz} }[/$] 巴拉巴拉巴拉。}}</code></pre>
+<p>可以正常工作（LaTeX 在数学模式下会忽略空格，因此公式的渲染结果相同）。如果您不想在渲染的文本中添加额外的空格（例如，在制作用于学习编程语言的填空卡片时），另一种方法是以 HTML 模式编辑卡片，加入 HTML 注释：</p>
+<pre><code class="language-text">    {{c1::[$]\frac{foo}{\frac{bar}{baz}&lt;!-- --&gt;}[/$] 巴拉巴拉巴拉。}}</code></pre>
+<p>如果您需要在填空文本中使用 <code>::</code> 字符序列，可以使用这两种变通方法中的任意一种。根据以下笔记文本生成的第一张卡片将显示为 <code>[type] 在 C++ 中是一种类型安全的联合体</code>：</p>
+<pre><code class="language-text">    {{c1::std:&lt;!-- --&gt;:variant::~type~}} 在 C++ 中是一种{{c2::类型安全的联合体}}</code></pre>
+<h3 id="unsafe-commands">不安全的命令<a class="anchor" href="#unsafe-commands" aria-hidden="true">#</a></h3>
+<p>Anki 禁止在卡片或内容模板中使用 \input 或 \def 等某些命令，因为允许使用它们可能会让恶意的共享牌组破坏您的系统。（为安全起见，这些命令即使在注释中也被禁止，所以如果您遇到这个错误，但认为自己没有使用这类命令，请仔细检查 LaTeX「标题」、内容模板和卡片中的所有注释。）如果您需要使用这些命令，请将它们添加到一个系统宏包中，然后按照上一节所述导入该宏包。</p>
+
+</article>
+<div class="pager"><a class="prev" href="media.html">← 媒体</a><a class="next" href="leeches.html">记忆难点 →</a></div>
+</main>
+<nav class="toc" aria-label="本页内容"><div class="toc-title">本页内容</div><ul><li class="d2"><a href="#mathjax">MathJax</a></li><li class="d3"><a href="#customize-mathjax">自定义 MathJax</a></li><li class="d2"><a href="#latex">LaTeX</a></li><li class="d3"><a href="#enable-latex">启用 LaTeX</a></li><li class="d3"><a href="#assumed-knowledge">前提知识</a></li><li class="d3"><a href="#webmobile">网页版/移动端</a></li><li class="d3"><a href="#example">示例</a></li><li class="d3"><a href="#packages">宏包</a></li><li class="d3"><a href="#template-conflicts">内容模板冲突</a></li><li class="d3"><a href="#cloze-conflicts">填空冲突</a></li><li class="d3"><a href="#unsafe-commands">不安全的命令</a></li></ul></nav>
+</div>
+</body>
+</html>

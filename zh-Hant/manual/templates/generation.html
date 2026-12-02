@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>產生卡片 · 非官方 AI 翻譯版 Anki 說明文件</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/templates/generation.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/templates/generation">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/templates/generation.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/templates/generation.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/templates/generation.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/templates/generation.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/templates/generation.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/templates/generation.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/templates/generation.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/templates/generation.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/templates/generation.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/templates/generation.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/templates/generation.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/templates/generation.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/templates/generation">
+<link rel="icon" href="../../../favicon.svg">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="zh-Hant" data-root="../../../" data-noresults="沒有結果" data-unmark="搜尋的字詞。點選其中一個或按 Esc 鍵可清除醒目提示">
+<header class="top">
+<button class="menu" aria-label="選單" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="選單">☰</a></noscript>
+<a class="brand" href="../../index.html">非官方 AI 翻譯版 Anki 說明文件</a>
+<div class="search"><input type="search" placeholder="搜尋" aria-label="搜尋" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="語言" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../../manual/templates/generation.html" data-lang="en" data-same>English</option><option value="../../../ja/manual/templates/generation.html" data-lang="ja" data-same>日本語</option><option value="../../../pt-BR/manual/templates/generation.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../../ru/manual/templates/generation.html" data-lang="ru" data-same>Русский</option><option value="../../../zh-Hans/manual/templates/generation.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../../id/manual/templates/generation.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../../de/manual/templates/generation.html" data-lang="de" data-same>Deutsch</option><option value="../../../es/manual/templates/generation.html" data-lang="es" data-same>Español</option><option value="../../../fr/manual/templates/generation.html" data-lang="fr" data-same>Français</option><option value="../../../uk/manual/templates/generation.html" data-lang="uk" data-same>Українська</option><option value="../../../it/manual/templates/generation.html" data-lang="it" data-same>Italiano</option><option value="../../../pl/manual/templates/generation.html" data-lang="pl" data-same>Polski</option><option value="generation.html" data-lang="zh-Hant" data-same selected>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="語言">繁體中文</summary><ul><li><a href="../../../manual/templates/generation.html" hreflang="en" lang="en">English</a></li><li><a href="../../../ja/manual/templates/generation.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../../pt-BR/manual/templates/generation.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../../ru/manual/templates/generation.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../../zh-Hans/manual/templates/generation.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../id/manual/templates/generation.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../de/manual/templates/generation.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../es/manual/templates/generation.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/manual/templates/generation.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../uk/manual/templates/generation.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../../it/manual/templates/generation.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../../pl/manual/templates/generation.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="generation.html" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Anki 官方文件（英文）</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="選單"><details class="tab" open><summary class="tab-title">電腦版使用手冊</summary><ul><li><a href="../intro.html">簡介</a></li><li><a href="../getting-started.html">入門指南</a></li><li><a href="../background.html">背景知識</a></li><li class="group"><details><summary>各平台說明</summary><ul><li><a href="../platform/intro.html">各平台說明</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html">Windows</a></li><li><a href="../platform/windows/installing.html">安裝與升級</a></li><li><a href="../platform/windows/installation-issues.html">安裝問題</a></li><li><a href="../platform/windows/startup-issues.html">啟動問題</a></li><li><a href="../platform/windows/display-issues.html">顯示問題</a></li><li><a href="../platform/windows/copy-and-paste.html">複製與貼上問題</a></li><li><a href="../platform/windows/text-size.html">文字大小</a></li><li><a href="../platform/windows/permission-problems.html">權限問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="../platform/mac/intro.html">macOS</a></li><li><a href="../platform/mac/installing.html">安裝與升級</a></li><li><a href="../platform/mac/display-issues.html">顯示問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html">Linux</a></li><li><a href="../platform/linux/installing.html">安裝與升級</a></li><li><a href="../platform/linux/missing-libraries.html">缺少程式庫</a></li><li><a href="../platform/linux/display-issues.html">顯示問題</a></li><li><a href="../platform/linux/blank-window.html">主視窗空白</a></li><li><a href="../platform/linux/distro-packages.html">Linux 發行版套件</a></li><li><a href="../platform/linux/gtk-theme.html">GTK 佈景主題不正確</a></li><li><a href="../platform/linux/wayland.html">Wayland</a></li><li><a href="../platform/linux/input-methods.html">輸入法</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">取得協助</a></li><li><a href="../studying.html">學習</a></li><li><a href="../editing.html">新增/編輯</a></li><li class="group"><details open><summary>卡片模板</summary><ul><li><a href="intro.html">卡片模板</a></li><li><a href="fields.html">欄位取代</a></li><li><a href="generation.html" aria-current="page" class="current">產生卡片</a></li><li><a href="styling.html">樣式與 HTML</a></li><li><a href="errors.html">檢查與錯誤</a></li></ul></details></li><li><a href="../preferences.html">偏好設定</a></li><li><a href="../deck-options.html">牌組選項</a></li><li><a href="../syncing.html">與 AnkiWeb 同步</a></li><li><a href="../profiles.html">設定檔</a></li><li><a href="../browsing.html">瀏覽</a></li><li><a href="../filtered-decks.html">篩選牌組</a></li><li><a href="../searching.html">搜尋</a></li><li class="group"><details><summary>匯入</summary><ul><li><a href="../importing/intro.html">匯入</a></li><li><a href="../importing/text-files.html">文字檔</a></li><li><a href="../importing/packaged-decks.html">封裝牌組</a></li></ul></details></li><li><a href="../exporting.html">匯出</a></li><li><a href="../backups.html">備份</a></li><li><a href="../files.html">管理檔案</a></li><li><a href="../stats.html">統計資料</a></li><li><a href="../media.html">媒體</a></li><li><a href="../math.html">數學與符號</a></li><li><a href="../leeches.html">低效卡</a></li><li><a href="../addons.html">附加元件</a></li><li><a href="../troubleshooting.html">疑難排解</a></li><li><a href="../sync-server.html">同步伺服器</a></li><li><a href="../misc.html">其他</a></li><li><a href="../contrib.html">參與貢獻</a></li><li><a href="../resources.html">資源</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">簡介</a></li><li><a href="../../ankimobile/support.html">技術支援</a></li><li><a href="../../ankimobile/interface-language.html">使用者介面語言</a></li><li><a href="../../ankimobile/syncing.html">雲端同步</a></li><li><a href="../../ankimobile/shared-decks.html">共享牌組</a></li><li><a href="../../ankimobile/deck-list.html">牌組清單</a></li><li><a href="../../ankimobile/study-screen.html">學習畫面</a></li><li><a href="../../ankimobile/study-tools.html">學習工具</a></li><li><a href="../../ankimobile/editing.html">新增與編輯</a></li><li><a href="../../ankimobile/preferences.html">偏好設定</a></li><li><a href="../../ankimobile/collection-transfer.html">集合傳輸</a></li><li><a href="../../ankimobile/tts.html">文字轉語音</a></li><li><a href="../../ankimobile/mathjax.html">MathJax</a></li><li><a href="../../ankimobile/custom-fonts.html">自訂字型</a></li><li><a href="../../ankimobile/night-mode.html">夜間模式樣式</a></li><li><a href="../../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../../ankimobile/reinstalling.html">在多部裝置上安裝 AnkiMobile</a></li><li><a href="../../ankimobile/beta-testing.html">AnkiMobile Beta 測試</a></li><li><a href="../../ankimobile/more.html">更多功能</a></li></ul></details><details class="tab"><summary class="tab-title">常見問題</summary><ul><li><a href="../../faqs/intro.html">簡介</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">回復自動備份（救回遺失的資料）</a></li><li class="group"><details><summary>卡片與筆記</summary><ul><li><a href="../../faqs/linking-cards-together.html">可以把卡片連結在一起嗎？</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">可以逐一顯示卡片的各個部分嗎？</a></li><li><a href="../../faqs/card-template-has-a-problem.html">卡片模板有問題</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">卡片正反顛倒／出現兩次</a></li><li><a href="../../faqs/characters-are-cut-off.html">字元顯示不完整</a></li><li><a href="../../faqs/customizing-mathjax.html">自訂 MathJax</a></li><li><a href="../../faqs/errors-when-recording.html">錄音時發生錯誤</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">卡片上出現多餘的字元</a></li><li><a href="../../faqs/multiple-choice-questions.html">選擇題</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">卡片上找不到克漏字</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">列印集合中的卡片</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">移除重複的筆記類型</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「由於首次匯入筆記後修改過筆記類型，且未啟用『合併筆記類型』，因此筆記未被更新」</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">音訊/影像媒體檔不見了！</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">將一個欄位拆分成多個欄位</a></li><li><a href="../../faqs/text-to-speech-support.html">文字轉語音支援</a></li><li><a href="../../faqs/sticky-fields.html">新增卡片時，有些欄位沒有清空！</a></li></ul></details></li><li class="group"><details><summary>牌組</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">我想要的牌組從 AnkiWeb 上消失了</a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共享牌組沒有顯示影像或播放音訊</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">卡片被放進「預設」牌組</a></li><li><a href="../../faqs/hiding-decks.html">隱藏牌組</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">如何與他人合作製作牌組？</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">如何在牌組之間移動卡片？</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">合併/整合兩個牌組</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">Javascript 無法正常運作的共享牌組</a></li><li><a href="../../faqs/timestamps-in-the-future.html">匯入/匯出因未來的時間戳記而失敗</a></li></ul></details></li><li class="group"><details><summary>排程</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html">Anki 沒有顯示我所有的卡片！</a></li><li><a href="../../faqs/study-in-a-particular-order.html">可以依照特定順序學習卡片嗎？</a></li><li><a href="../../faqs/due-times-after-a-break.html">中斷學習後的到期時間</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">同一張卡片出現了多餘的副本</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">「困難」/「良好」的間隔比「良好」/「簡單」更長</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">我要去度假了，可以暫停排程器嗎？</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">學習階段被略過或重複</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">重置牌組的學習進度</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">使用 Anki 準備大型考試的設定</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">Anki 2.1 排程器</a></li><li><a href="../../faqs/the-2021-scheduler.html">Anki V3 排程器</a></li><li><a href="../../faqs/timezone-handling-changes.html">時區處理方式的變更</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">Anki 使用哪種間隔重複演算法？</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">FSRS 常見問題</a></li></ul></details></li><li class="group"><details><summary>同步與 AnkiWeb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">AnkiWeb 帳號刪除</a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb 對檔案大小有上限嗎？</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">可以只同步部分牌組嗎？</a></li><li><a href="../../faqs/email-verification.html">電子郵件驗證</a></li><li><a href="../../faqs/emails-not-being-received.html">收不到電子郵件</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">同步時出現「發生網路錯誤。」</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">媒體檔可能需要一段時間才能同步完成</a></li><li><a href="../../faqs/outlook-silently-discards-email.html">Outlook.com 會悄悄丟棄電子郵件</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">同步多個設定檔</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同步時出現「連線逾時。」錯誤</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">音訊/影像無法在 AnkiWeb 或行動版應用程式上顯示</a></li></ul></details></li><li class="group"><details><summary>Anki 電腦版</summary><ul><li><a href="../../faqs/shortcut-not-working.html">快速鍵沒有作用</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki 必須能連線到本機連接埠</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">Anki 顯示我的時鐘有誤</a></li><li><a href="../../faqs/changing-the-font.html">更改字型</a></li><li><a href="../../faqs/changing-the-interface-language.html">更改介面語言</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">防毒軟體說 Anki 感染了病毒！</a></li><li><a href="../../faqs/running-from-python.html">從 Python 執行 Anki</a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina 顯示器上的螢幕截圖又大又模糊</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">申請 AnkiMobile 退款</a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">取得 AnkiMobile 的當機記錄</a></li></ul></details></li><li class="group"><details><summary>其他應用程式</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid 有獨立的支援網站</a></li><li><a href="../../faqs/anki-knockoffs.html">Anki 仿冒應用程式</a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">這裡不提供 AnkiUniversal 的支援</a></li><li><a href="../../faqs/we-do-not-make-robots.html">我們不製造機器人</a></li></ul></details></li><li class="group"><details><summary>其他問題</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">Anki 2.0 已停止支援</a></li><li><a href="../../faqs/anki-2.0-add-ons.html">Anki 2.0 附加元件</a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">可以在公司或學校中使用 Anki 嗎？</a></li><li><a href="../../faqs/how-can-i-donate.html">如何捐款？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">關於本站翻譯</a></div></nav>
+<main>
+<article>
+<h1>產生卡片</h1>
+
+<div class="callout callout-info" role="note"><p>本頁是非官方的 AI 翻譯，由 Claude 根據 Anki 說明文件的<a href="https://docs.ankiweb.net/manual/templates/generation" rel="noopener">英文原始頁面</a>（英文版本 db1458ced9）製作而成，與 Ankitects 沒有隸屬關係。授權條款：<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../../about.html">關於本站翻譯及錯誤回報</a>。</p>
+</div>
+<h2 id="reverse-cards">反向卡片<a class="anchor" href="#reverse-cards" aria-hidden="true">#</a></h2>
+<p>你可以在 YouTube 上觀看<a href="http://www.youtube.com/watch?v=DnbKwHEQ1mA&amp;yt:cc=on" rel="noopener">介紹反向卡片的影片</a>（英文）。</p>
+<p>如果想建立雙向的卡片，例如「ookii」→「大」和「大」→「ookii」都要有，有幾種方法可以選擇。最簡單的方法是選擇內建的「基本型（含反向卡片）」筆記類型，這樣會產生兩張卡片，每個方向各一張。</p>
+<p>有時你可能只想為部分內容產生反向卡片：也許只想花時間學習最重要內容的反向卡片，或者有些卡片反過來並沒有意義。這時可以選擇「基本型（選擇性反向卡片）」筆記類型。只填寫前兩個欄位時，這個筆記類型只會產生正向的卡片；如果另外在「加入反向卡片」欄位中輸入內容（例如「y」），Anki 也會產生反向卡片。這個欄位的內容永遠不會顯示在卡片上。</p>
+<h2 id="card-generation--deletion">產生與刪除卡片<a class="anchor" href="#card-generation--deletion" aria-hidden="true">#</a></h2>
+<p>Anki 不會建立正面空白的卡片。因此，如果「My Field」是空的，而某張卡片的正面模板只包含這個欄位，就不會建立這張卡片。</p>
+<p>編輯之前新增的筆記時，如果有卡片原本是空白的，現在不再空白，Anki 會自動建立這些額外的卡片。不過，如果編輯後讓某些原本不空白的卡片變成空白，Anki 不會立即刪除這些卡片，因為這樣可能會不小心造成資料遺失。如要移除空白卡片，請在主視窗中選擇「工具 → 空白卡片」。畫面上會列出空白卡片，並讓你選擇是否刪除。</p>
+<p>因為卡片是自動產生的，所以無法手動刪除個別卡片：刪了之後，下次編輯筆記時又會重新建立。請改為清空相關的條件取代欄位，再使用「空白卡片」選項。</p>
+<p>產生卡片時，Anki 不會考慮特殊欄位或欄位以外的文字。因此，如果正面模板像下面這樣，只要「國家」欄位是空的，就不會產生卡片：</p>
+<pre><code class="language-text">    {{國家}}在地圖上的哪裡？</code></pre>
+<h2 id="selective-card-generation">選擇性產生卡片<a class="anchor" href="#selective-card-generation" aria-hidden="true">#</a></h2>
+<p>有時你可能只想為部分內容產生額外的卡片，例如測驗自己能否回想起一組單字中最重要的幾個。做法是在筆記中新增一個欄位，並在需要額外卡片的筆記中，於這個欄位輸入一些文字，例如「1」。接著在卡片模板中，讓卡片只在這個欄位不是空白時才建立。詳情請參閱下方的「條件取代」一節。</p>
+<h2 id="conditional-replacement">條件取代<a class="anchor" href="#conditional-replacement" aria-hidden="true">#</a></h2>
+<p>可以設定只在某個欄位是空白或不是空白時，才在卡片上加入特定的文字、欄位或 HTML。例如：</p>
+<pre><code class="language-text">    這段文字一律會顯示。
+
+    {{#FieldName}}
+        只有在 FieldName 有文字時才會顯示這段文字
+    {{/FieldName}}
+
+    {{^FieldName}}
+        只有在 FieldName 是空的時才會顯示這段文字
+    {{/FieldName}}</code></pre>
+<p>舉個實際的例子，可以只在欄位有內容時，才顯示欄位前面的說明文字：</p>
+<pre><code class="language-text">    {{#Tags}}
+        標籤：{{Tags}}
+    {{/Tags}}</code></pre>
+<p>又或者，你可能想在卡片背面有額外備註時，把正面的某個欄位顯示成藍色，因為有備註，也許就是在提醒你要多花點時間思考答案。這時可以像這樣設定欄位的樣式：</p>
+<pre><code class="language-text">    {{#備註}}
+        &lt;span style=&quot;color:blue;&quot;&gt;
+    {{/備註}}
+
+    {{FieldToFormat}}
+
+    {{#備註}}
+        &lt;/span&gt;
+    {{/備註}}</code></pre>
+<p>也可以用條件取代來控制要產生哪些卡片。這是因為 Anki 不會產生正面空白的卡片。例如，假設一張卡片的正面有兩個欄位：</p>
+<pre><code class="language-text">    {{詞語}}
+    {{備註}}</code></pre>
+<p>一般來說，只要「詞語」或「備註」欄位中有文字，就會產生卡片。如果只想在「詞語」不是空白時才產生卡片，可以將模板改成這樣：</p>
+<pre><code class="language-text">    {{#詞語}}
+        {{詞語}}
+        {{備註}}
+    {{/詞語}}</code></pre>
+<p>如果兩個欄位都必須有內容，可以使用兩個條件取代：</p>
+<pre><code class="language-text">    {{#詞語}}
+        {{#備註}}
+            {{詞語}}
+            {{備註}}
+        {{/備註}}
+    {{/詞語}}</code></pre>
+<p>請記住，只有將條件取代的程式碼放在卡片的<em>正面</em>時，這種做法才有效；如果放在背面，只會產生背面空白的卡片。同樣地，由於這種做法是檢查正面是否為空白，因此務必用條件取代把整個正面都包起來。例如，下面的寫法就無法如預期運作：</p>
+<pre><code class="language-text">    {{#詞語}}
+        {{詞語}}
+    {{/詞語}}
+    {{備註}}</code></pre>
+<h2 id="blank-back-sides">背面空白<a class="anchor" href="#blank-back-sides" aria-hidden="true">#</a></h2>
+<p>產生卡片時只會看卡片的正面。例如，假設正面模板是：</p>
+<pre><code class="language-text">    {{Field 1}}</code></pre>
+<p>而背面模板是：</p>
+<pre><code class="language-text">    {{Field 2}}</code></pre>
+<p>這時只要 Field 1 不是空白，就會產生卡片。即使 Field 2 是空的，仍然會產生卡片，只是背面會是空白的。</p>
+<p>如果想避免背面空白，就需要在正面模板中將必填欄位設為條件，如下所示：</p>
+<pre><code class="language-text">    {{#Field 2}}
+        {{Field 1}}
+    {{/Field 2}}</code></pre>
+<p>這樣可以確保只有在 Field 2 和 Field 1 都不是空白時，才會產生卡片。</p>
+<h2 id="adding-empty-notes">新增空白筆記<a class="anchor" href="#adding-empty-notes" aria-hidden="true">#</a></h2>
+<p>在 Anki 中新增筆記時，如果卡片模板和筆記欄位組合起來無法產生任何卡片，就會用第一個模板建立一張空白卡片。這樣即使內容還不完整，也能先加入，之後再修改內容或模板，讓筆記變得有效。如果不想保留空白筆記，可以用「空白卡片」功能移除。</p>
+<h2 id="cloze-templates">克漏字模板<a class="anchor" href="#cloze-templates" aria-hidden="true">#</a></h2>
+<p>如需背景資訊，請參閱<a href="../editing.html#cloze-deletion">克漏字空格</a>一節。</p>
+<p>克漏字筆記類型的運作方式與普通筆記類型不同：卡片類型的數量無法自訂，只有一個，由筆記中所有克漏字空格共用。</p>
+<p>如前面「產生與刪除卡片」一節所述，普通卡片只有在問題中至少有一個欄位不是空白時才會產生。克漏字筆記類型產生卡片的方式則不同：</p>
+<ul>
+<li>Anki 會在正面模板中尋找一個或多個克漏字取代，例如 {{cloze:FieldName}}。</li>
+<li>接著在 FieldName 欄位中尋找所有克漏字引用，例如 {{c1::text}}。</li>
+<li>每個不同的編號都會產生一張卡片。</li>
+</ul>
+<p>由於克漏字卡片的產生方式不同，{{cloze:…​}} 標籤無法用於普通筆記類型，只有在克漏字筆記類型中使用時才能正常運作。</p>
+<p>在條件產生中，可以用一個特殊欄位判斷目前呈現的是哪一張卡片。例如，如果想在第一個克漏字顯示「提示1」欄位，在第二個克漏字顯示「提示2」欄位，可以使用以下模板：</p>
+<pre><code class="language-text">    {{cloze:文字}}
+
+    {{#c1}}
+        {{提示1}}
+    {{/c1}}
+
+    {{#c2}}
+        {{提示2}}
+    {{/c2}}</code></pre>
+<div class="callout callout-note" role="note"><p>這些範例中的欄位名稱，例如「正面」、「背面」和「文字」，來自 Anki 在介面設為繁體中文時所建立的內建筆記類型。如果筆記類型是在 Anki 設為其他語言時建立的（例如在較舊的集合或共享牌組中），欄位名稱就可能不同，像是英文的 Front 和 Back。請使用你的筆記類型中顯示的欄位名稱。</p>
+</div>
+
+</article>
+<div class="pager"><a class="prev" href="fields.html">← 欄位取代</a><a class="next" href="styling.html">樣式與 HTML →</a></div>
+</main>
+<nav class="toc" aria-label="本頁內容"><div class="toc-title">本頁內容</div><ul><li class="d2"><a href="#reverse-cards">反向卡片</a></li><li class="d2"><a href="#card-generation--deletion">產生與刪除卡片</a></li><li class="d2"><a href="#selective-card-generation">選擇性產生卡片</a></li><li class="d2"><a href="#conditional-replacement">條件取代</a></li><li class="d2"><a href="#blank-back-sides">背面空白</a></li><li class="d2"><a href="#adding-empty-notes">新增空白筆記</a></li><li class="d2"><a href="#cloze-templates">克漏字模板</a></li></ul></nav>
+</div>
+</body>
+</html>

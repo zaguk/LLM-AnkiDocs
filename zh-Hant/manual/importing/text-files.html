@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>文字檔 · 非官方 AI 翻譯版 Anki 說明文件</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/importing/text-files.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/importing/text-files">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/importing/text-files.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/importing/text-files.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/importing/text-files.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/importing/text-files.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/importing/text-files.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/importing/text-files.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/importing/text-files.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/importing/text-files.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/importing/text-files.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/importing/text-files.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/importing/text-files.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/importing/text-files.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/importing/text-files">
+<link rel="icon" href="../../../favicon.svg">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="zh-Hant" data-root="../../../" data-noresults="沒有結果" data-unmark="搜尋的字詞。點選其中一個或按 Esc 鍵可清除醒目提示">
+<header class="top">
+<button class="menu" aria-label="選單" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="選單">☰</a></noscript>
+<a class="brand" href="../../index.html">非官方 AI 翻譯版 Anki 說明文件</a>
+<div class="search"><input type="search" placeholder="搜尋" aria-label="搜尋" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="語言" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../../manual/importing/text-files.html" data-lang="en" data-same>English</option><option value="../../../ja/manual/importing/text-files.html" data-lang="ja" data-same>日本語</option><option value="../../../pt-BR/manual/importing/text-files.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../../ru/manual/importing/text-files.html" data-lang="ru" data-same>Русский</option><option value="../../../zh-Hans/manual/importing/text-files.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../../id/manual/importing/text-files.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../../de/manual/importing/text-files.html" data-lang="de" data-same>Deutsch</option><option value="../../../es/manual/importing/text-files.html" data-lang="es" data-same>Español</option><option value="../../../fr/manual/importing/text-files.html" data-lang="fr" data-same>Français</option><option value="../../../uk/manual/importing/text-files.html" data-lang="uk" data-same>Українська</option><option value="../../../it/manual/importing/text-files.html" data-lang="it" data-same>Italiano</option><option value="../../../pl/manual/importing/text-files.html" data-lang="pl" data-same>Polski</option><option value="text-files.html" data-lang="zh-Hant" data-same selected>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="語言">繁體中文</summary><ul><li><a href="../../../manual/importing/text-files.html" hreflang="en" lang="en">English</a></li><li><a href="../../../ja/manual/importing/text-files.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../../pt-BR/manual/importing/text-files.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../../ru/manual/importing/text-files.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../../zh-Hans/manual/importing/text-files.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../id/manual/importing/text-files.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../de/manual/importing/text-files.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../es/manual/importing/text-files.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/manual/importing/text-files.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../uk/manual/importing/text-files.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../../it/manual/importing/text-files.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../../pl/manual/importing/text-files.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="text-files.html" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Anki 官方文件（英文）</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="選單"><details class="tab" open><summary class="tab-title">電腦版使用手冊</summary><ul><li><a href="../intro.html">簡介</a></li><li><a href="../getting-started.html">入門指南</a></li><li><a href="../background.html">背景知識</a></li><li class="group"><details><summary>各平台說明</summary><ul><li><a href="../platform/intro.html">各平台說明</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html">Windows</a></li><li><a href="../platform/windows/installing.html">安裝與升級</a></li><li><a href="../platform/windows/installation-issues.html">安裝問題</a></li><li><a href="../platform/windows/startup-issues.html">啟動問題</a></li><li><a href="../platform/windows/display-issues.html">顯示問題</a></li><li><a href="../platform/windows/copy-and-paste.html">複製與貼上問題</a></li><li><a href="../platform/windows/text-size.html">文字大小</a></li><li><a href="../platform/windows/permission-problems.html">權限問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="../platform/mac/intro.html">macOS</a></li><li><a href="../platform/mac/installing.html">安裝與升級</a></li><li><a href="../platform/mac/display-issues.html">顯示問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html">Linux</a></li><li><a href="../platform/linux/installing.html">安裝與升級</a></li><li><a href="../platform/linux/missing-libraries.html">缺少程式庫</a></li><li><a href="../platform/linux/display-issues.html">顯示問題</a></li><li><a href="../platform/linux/blank-window.html">主視窗空白</a></li><li><a href="../platform/linux/distro-packages.html">Linux 發行版套件</a></li><li><a href="../platform/linux/gtk-theme.html">GTK 佈景主題不正確</a></li><li><a href="../platform/linux/wayland.html">Wayland</a></li><li><a href="../platform/linux/input-methods.html">輸入法</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">取得協助</a></li><li><a href="../studying.html">學習</a></li><li><a href="../editing.html">新增/編輯</a></li><li class="group"><details><summary>卡片模板</summary><ul><li><a href="../templates/intro.html">卡片模板</a></li><li><a href="../templates/fields.html">欄位取代</a></li><li><a href="../templates/generation.html">產生卡片</a></li><li><a href="../templates/styling.html">樣式與 HTML</a></li><li><a href="../templates/errors.html">檢查與錯誤</a></li></ul></details></li><li><a href="../preferences.html">偏好設定</a></li><li><a href="../deck-options.html">牌組選項</a></li><li><a href="../syncing.html">與 AnkiWeb 同步</a></li><li><a href="../profiles.html">設定檔</a></li><li><a href="../browsing.html">瀏覽</a></li><li><a href="../filtered-decks.html">篩選牌組</a></li><li><a href="../searching.html">搜尋</a></li><li class="group"><details open><summary>匯入</summary><ul><li><a href="intro.html">匯入</a></li><li><a href="text-files.html" aria-current="page" class="current">文字檔</a></li><li><a href="packaged-decks.html">封裝牌組</a></li></ul></details></li><li><a href="../exporting.html">匯出</a></li><li><a href="../backups.html">備份</a></li><li><a href="../files.html">管理檔案</a></li><li><a href="../stats.html">統計資料</a></li><li><a href="../media.html">媒體</a></li><li><a href="../math.html">數學與符號</a></li><li><a href="../leeches.html">低效卡</a></li><li><a href="../addons.html">附加元件</a></li><li><a href="../troubleshooting.html">疑難排解</a></li><li><a href="../sync-server.html">同步伺服器</a></li><li><a href="../misc.html">其他</a></li><li><a href="../contrib.html">參與貢獻</a></li><li><a href="../resources.html">資源</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">簡介</a></li><li><a href="../../ankimobile/support.html">技術支援</a></li><li><a href="../../ankimobile/interface-language.html">使用者介面語言</a></li><li><a href="../../ankimobile/syncing.html">雲端同步</a></li><li><a href="../../ankimobile/shared-decks.html">共享牌組</a></li><li><a href="../../ankimobile/deck-list.html">牌組清單</a></li><li><a href="../../ankimobile/study-screen.html">學習畫面</a></li><li><a href="../../ankimobile/study-tools.html">學習工具</a></li><li><a href="../../ankimobile/editing.html">新增與編輯</a></li><li><a href="../../ankimobile/preferences.html">偏好設定</a></li><li><a href="../../ankimobile/collection-transfer.html">集合傳輸</a></li><li><a href="../../ankimobile/tts.html">文字轉語音</a></li><li><a href="../../ankimobile/mathjax.html">MathJax</a></li><li><a href="../../ankimobile/custom-fonts.html">自訂字型</a></li><li><a href="../../ankimobile/night-mode.html">夜間模式樣式</a></li><li><a href="../../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../../ankimobile/reinstalling.html">在多部裝置上安裝 AnkiMobile</a></li><li><a href="../../ankimobile/beta-testing.html">AnkiMobile Beta 測試</a></li><li><a href="../../ankimobile/more.html">更多功能</a></li></ul></details><details class="tab"><summary class="tab-title">常見問題</summary><ul><li><a href="../../faqs/intro.html">簡介</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">回復自動備份（救回遺失的資料）</a></li><li class="group"><details><summary>卡片與筆記</summary><ul><li><a href="../../faqs/linking-cards-together.html">可以把卡片連結在一起嗎？</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">可以逐一顯示卡片的各個部分嗎？</a></li><li><a href="../../faqs/card-template-has-a-problem.html">卡片模板有問題</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">卡片正反顛倒／出現兩次</a></li><li><a href="../../faqs/characters-are-cut-off.html">字元顯示不完整</a></li><li><a href="../../faqs/customizing-mathjax.html">自訂 MathJax</a></li><li><a href="../../faqs/errors-when-recording.html">錄音時發生錯誤</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">卡片上出現多餘的字元</a></li><li><a href="../../faqs/multiple-choice-questions.html">選擇題</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">卡片上找不到克漏字</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">列印集合中的卡片</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">移除重複的筆記類型</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「由於首次匯入筆記後修改過筆記類型，且未啟用『合併筆記類型』，因此筆記未被更新」</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">音訊/影像媒體檔不見了！</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">將一個欄位拆分成多個欄位</a></li><li><a href="../../faqs/text-to-speech-support.html">文字轉語音支援</a></li><li><a href="../../faqs/sticky-fields.html">新增卡片時，有些欄位沒有清空！</a></li></ul></details></li><li class="group"><details><summary>牌組</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">我想要的牌組從 AnkiWeb 上消失了</a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共享牌組沒有顯示影像或播放音訊</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">卡片被放進「預設」牌組</a></li><li><a href="../../faqs/hiding-decks.html">隱藏牌組</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">如何與他人合作製作牌組？</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">如何在牌組之間移動卡片？</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">合併/整合兩個牌組</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">Javascript 無法正常運作的共享牌組</a></li><li><a href="../../faqs/timestamps-in-the-future.html">匯入/匯出因未來的時間戳記而失敗</a></li></ul></details></li><li class="group"><details><summary>排程</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html">Anki 沒有顯示我所有的卡片！</a></li><li><a href="../../faqs/study-in-a-particular-order.html">可以依照特定順序學習卡片嗎？</a></li><li><a href="../../faqs/due-times-after-a-break.html">中斷學習後的到期時間</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">同一張卡片出現了多餘的副本</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">「困難」/「良好」的間隔比「良好」/「簡單」更長</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">我要去度假了，可以暫停排程器嗎？</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">學習階段被略過或重複</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">重置牌組的學習進度</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">使用 Anki 準備大型考試的設定</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">Anki 2.1 排程器</a></li><li><a href="../../faqs/the-2021-scheduler.html">Anki V3 排程器</a></li><li><a href="../../faqs/timezone-handling-changes.html">時區處理方式的變更</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">Anki 使用哪種間隔重複演算法？</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">FSRS 常見問題</a></li></ul></details></li><li class="group"><details><summary>同步與 AnkiWeb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">AnkiWeb 帳號刪除</a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb 對檔案大小有上限嗎？</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">可以只同步部分牌組嗎？</a></li><li><a href="../../faqs/email-verification.html">電子郵件驗證</a></li><li><a href="../../faqs/emails-not-being-received.html">收不到電子郵件</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">同步時出現「發生網路錯誤。」</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">媒體檔可能需要一段時間才能同步完成</a></li><li><a href="../../faqs/outlook-silently-discards-email.html">Outlook.com 會悄悄丟棄電子郵件</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">同步多個設定檔</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同步時出現「連線逾時。」錯誤</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">音訊/影像無法在 AnkiWeb 或行動版應用程式上顯示</a></li></ul></details></li><li class="group"><details><summary>Anki 電腦版</summary><ul><li><a href="../../faqs/shortcut-not-working.html">快速鍵沒有作用</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki 必須能連線到本機連接埠</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">Anki 顯示我的時鐘有誤</a></li><li><a href="../../faqs/changing-the-font.html">更改字型</a></li><li><a href="../../faqs/changing-the-interface-language.html">更改介面語言</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">防毒軟體說 Anki 感染了病毒！</a></li><li><a href="../../faqs/running-from-python.html">從 Python 執行 Anki</a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina 顯示器上的螢幕截圖又大又模糊</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">申請 AnkiMobile 退款</a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">取得 AnkiMobile 的當機記錄</a></li></ul></details></li><li class="group"><details><summary>其他應用程式</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid 有獨立的支援網站</a></li><li><a href="../../faqs/anki-knockoffs.html">Anki 仿冒應用程式</a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">這裡不提供 AnkiUniversal 的支援</a></li><li><a href="../../faqs/we-do-not-make-robots.html">我們不製造機器人</a></li></ul></details></li><li class="group"><details><summary>其他問題</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">Anki 2.0 已停止支援</a></li><li><a href="../../faqs/anki-2.0-add-ons.html">Anki 2.0 附加元件</a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">可以在公司或學校中使用 Anki 嗎？</a></li><li><a href="../../faqs/how-can-i-donate.html">如何捐款？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">關於本站翻譯</a></div></nav>
+<main>
+<article>
+<h1>文字檔</h1>
+
+<div class="callout callout-info" role="note"><p>本頁是非官方的 AI 翻譯，由 Claude 根據 Anki 說明文件的<a href="https://docs.ankiweb.net/manual/importing/text-files" rel="noopener">英文原始頁面</a>（英文版本 db1458ced9）製作而成，與 Ankitects 沒有隸屬關係。授權條款：<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../../about.html">關於本站翻譯及錯誤回報</a>。</p>
+</div>
+<p>只要符合下列條件，任何以逗號、分號或 Tab 分隔欄位的<strong>純文字</strong>檔案，都可以匯入 Anki。</p>
+<ul>
+<li>檔案必須是純文字格式（myfile.txt）。myfile.xls、myfile.rtf、myfile.doc 等其他格式，必須先另存為純文字檔案。</li>
+<li>檔案必須是 UTF-8 格式（請參閱下文）。</li>
+<li>Anki 會查看第一個非註解行，來判斷檔案中的欄位數。如果檔案中後面的某些記錄欄位較少，Anki 會將缺少的欄位視為空白。如果某些記錄的欄位較多，多出的內容不會匯入。</li>
+<li>Anki 會嘗試猜測檔案使用的欄位分隔符號（逗號、Tab 等）。如果猜錯了，可以在匯入選項視窗中更改，並預覽結果；也可以加入<a href="text-files.html#file-headers">檔案標頭</a>，強制使用特定的欄位分隔符號。</li>
+</ul>
+<p>文字檔中的欄位可以對應到筆記中的任何欄位，包括標籤欄位。匯入時，可以選擇文字檔中的哪個欄位對應到筆記中的哪個欄位。</p>
+<p>匯入文字檔時，可以選擇要將卡片放進哪個牌組。請注意，如果你為某些模板設定了「覆蓋牌組」選項，卡片會放進那個牌組，而不是你選取的牌組。</p>
+<p>以下是包含三個欄位的有效檔案範例：</p>
+<pre><code class="language-text">    蘋果;香蕉;葡萄
+    第一個欄位;第二個欄位;第三個欄位</code></pre>
+<p>如要在欄位中加入換行或欄位分隔符號，有兩種方法。</p>
+<p><strong>用引號括住欄位內容，以跳脫這些字元</strong>：</p>
+<pre><code class="language-text">    你好;&quot;這是
+    兩行的答案&quot;
+    二;這是只有一行的欄位
+    &quot;這裡包含一個 ; （分號）&quot;;另一個欄位</code></pre>
+<p>引號是用來標示欄位的開頭和結尾，所以如果欄位內容本身要包含引號，就必須把一個雙引號寫成兩個雙引號，讓引號「跳脫」一般的處理方式，例如：</p>
+<pre><code class="language-text">    欄位一;&quot;內含&quot;&quot;跳脫引號&quot;&quot;的欄位二&quot;</code></pre>
+<p>如果使用 LibreOffice 等試算表程式來建立 CSV 檔案，程式會自動幫你跳脫雙引號。</p>
+<p><strong>使用 HTML 換行</strong>：</p>
+<pre><code class="language-text">    你好; 這是&lt;br&gt;兩行的答案
+    二; 這是只有一行的答案</code></pre>
+<p>如要讓 HTML 換行生效，需要在匯入視窗中開啟<strong>允許在欄位中使用 HTML 語法</strong>。</p>
+<p>如果使用跨越多行的克漏字空格，以引號跳脫的多行內容就無法正常運作。在這種情況下，請改用 HTML 換行。</p>
+<p>你也可以將標籤放在另一個欄位中，並在匯入視窗中將這個欄位選為標籤欄位：</p>
+<pre><code class="language-text">    第一個欄位;第二個欄位;標籤</code></pre>
+<p>以下是有效的檔案範例，其中第一行以 # 開頭，匯入時會忽略這一行：</p>
+<pre><code class="language-text">    # 這是註解，會被忽略
+    foo bar;bar baz;baz quux
+    field1;field2;field3</code></pre>
+<h2 id="spreadsheets-and-utf-8">試算表與 UTF-8<a class="anchor" href="#spreadsheets-and-utf-8" aria-hidden="true">#</a></h2>
+<p>如果檔案中有非拉丁字元（例如帶重音的字母、日文等），Anki 會要求檔案以「UTF-8 編碼」儲存。最簡單的方法，是改用免費的 LibreOffice 試算表程式來編輯檔案，而不要使用 Excel，因為 LibreOffice 能輕鬆支援 UTF-8，而且能正確匯出多行內容，這點 Excel 做不到。如果想繼續使用 Excel，請參閱<a href="https://docs.google.com/document/d/12YE_FS6A9ANLTESJNtPP116ti4nNmCBghyoJBRtno_k/edit?usp=sharing" rel="noopener">這份文件</a>（英文）以了解詳情。</p>
+<p>如要用 LibreOffice 將試算表儲存成 Anki 能讀取的檔案，請選擇 <strong>檔案 &gt; 另存新檔</strong>，然後將檔案類型選為 CSV。接受預設選項、完成儲存後，就可以將檔案匯入 Anki。</p>
+<h2 id="html">HTML<a class="anchor" href="#html" aria-hidden="true">#</a></h2>
+<p>Anki 可以將從文字檔匯入的文字視為 HTML（網頁使用的語言）。也就是說，帶有粗體、斜體等格式的文字，可以匯出成文字檔後再匯入。如果想包含 HTML 格式，可以在匯入時勾選「允許在欄位中使用 HTML 語法」核取方塊。如果要匯入的卡片內容含有角括號或其他 HTML 語法，可能就需要關閉這個選項。</p>
+<p>如果想用 HTML 設定檔案的格式，同時又想包含角括號或「&amp;」符號，可以使用以下替代寫法：</p>
+<div class="table-wrap"><table><thead><tr><th>字元</th><th>替代寫法</th></tr></thead><tbody><tr><td>&lt;</td><td><code>&amp;lt;</code></td></tr>
+<tr><td>&gt;</td><td><code>&amp;gt;</code></td></tr>
+<tr><td>&amp;</td><td><code>&amp;amp;</code></td></tr></tbody></table></div>
+<h2 id="importing-media">匯入媒體<a class="anchor" href="#importing-media" aria-hidden="true">#</a></h2>
+<p>如果想在匯入文字檔時一併加入音訊和圖片，請將檔案複製到 <a href="../files.html">collection.media 資料夾</a>中。<strong>請勿在媒體資料夾中建立子資料夾，否則某些功能將無法運作。</strong></p>
+<p>複製檔案後，將文字檔中的某個欄位改成這樣：</p>
+<pre><code class="language-text">    &lt;img src=&quot;myimage.jpg&quot;&gt;</code></pre>
+<p>或</p>
+<pre><code class="language-text">    [sound:myaudio.mp3]</code></pre>
+<p>你也可以改用「瀏覽」視窗中的<a href="../browsing.html">尋找與取代</a>功能，一次更新所有欄位。如果每個欄位都含有「myaudio」這樣的文字，而你想讓欄位播放對應的聲音，可以啟用<strong>輸入正規表達式</strong>選項，搜尋 (.*)，並取代為「[sound:\1.mp3]」。 </p>
+<p>匯入含有這些媒體標記的文字檔時，務必啟用「允許在欄位中使用 HTML 語法」選項。</p>
+<p>你可能會想在模板中這樣做，例如：</p>
+<pre><code class="language-text">    &lt;img src=&quot;{{field name}}&quot;&gt;</code></pre>
+<p>Anki 不支援這種做法，原因有兩個：要找出用到了哪些媒體檔，就得逐一轉譯每張卡片，非常耗費資源；而且使用共享牌組的人不容易察覺這種功能。請改用尋找與取代的方法。</p>
+<h2 id="bulk-media">批次匯入媒體<a class="anchor" href="#bulk-media" aria-hidden="true">#</a></h2>
+<p>一次匯入大量媒體的另一個方法，是使用<a href="https://ankiweb.net/shared/info/129299120" rel="noopener">媒體匯入附加元件</a>（英文）。這個附加元件會為你所選資料夾中的每個檔案自動建立筆記，正面是檔名（不含副檔名，例如檔案名為 apple.jpg，正面就會顯示「apple」），背面則是影像或音訊。如果想以不同的方式安排媒體和檔名，之後可以為建立的卡片<a href="../browsing.html">更改筆記類型</a>。</p>
+<h2 id="duplicates-and-updating">重複項目與更新<a class="anchor" href="#duplicates-and-updating" aria-hidden="true">#</a></h2>
+<p>匯入文字檔時，Anki 會根據第一個欄位來判斷筆記是否重複。預設情況下，如果匯入檔案中某則筆記的第一個欄位與集合中某則現有筆記相符，而且這則現有筆記的類型與匯入的類型相同，Anki 就會依匯入檔案的內容更新現有筆記的其他欄位。如果不想這樣，可以在匯入視窗的下拉式選單中改為完全忽略重複的筆記，或匯入為新筆記，而不更新現有的筆記。</p>
+<p><strong>符合條件範圍</strong>設定決定如何判定重複項目。選取<strong>筆記類型</strong>時，只要另一則相同筆記類型的筆記有相同的第一個欄位，Anki 就會判定為重複。設為<strong>筆記類型和牌組</strong>時，只有在現有筆記剛好也位於你要匯入的牌組中時，才會視為重複。</p>
+<p>如果開啟了更新功能，而要匯入的筆記在集合中已有舊版本，這些筆記會在原處（目前所在的牌組中）更新，而不會移到你在匯入視窗中設定的牌組。筆記在原處更新時，所有卡片上現有的排程資訊都會保留。</p>
+<p>如要了解 .apkg 檔中的重複項目如何處理，請參閱<a href="../exporting.html#packaged-decks">封裝牌組</a>一節。</p>
+<h2 id="file-headers">檔案標頭<a class="anchor" href="#file-headers" aria-hidden="true">#</a></h2>
+<p>Anki 2.1.54 以上版本支援在文字檔中加入某些標頭，讓匯入功能更強大或更方便。標頭由 <code>#key:value</code> 這樣的鍵值對組成，必須在檔案開頭分行列出。</p>
+<div class="table-wrap"><table><thead><tr><th>鍵</th><th>允許的值</th><th>作用</th></tr></thead><tbody><tr><td><code>separator</code></td><td><code>Comma</code>（逗號）、<code>Semicolon</code>（分號）、<code>Tab</code>（Tab 字元）、<code>Space</code>（空白）、<code>Pipe</code>（直立線符號）、<code>Colon</code>（冒號），或對應的字元本身</td><td>決定欄位分隔符號。</td></tr>
+<tr><td><code>html</code></td><td><code>true</code>, <code>false</code></td><td>決定是否將檔案視為 HTML。</td></tr>
+<tr><td><code>tags</code></td><td>以空格分隔的標籤清單</td><td>為每則匯入的筆記加上列出的標籤。</td></tr>
+<tr><td><code>columns</code></td><td>以先前設定的分隔符號分隔的名稱清單</td><td>決定欄數，並在匯入時顯示各欄指定的名稱。</td></tr>
+<tr><td><code>notetype</code></td><td>筆記類型名稱或 ID</td><td>預先選取該筆記類型（如果存在）。</td></tr>
+<tr><td><code>deck</code></td><td>牌組名稱或 ID</td><td>預先選取該牌組（如果存在）。</td></tr>
+<tr><td><code>notetype column</code></td><td><code>1</code>, <code>2</code>, <code>3</code>, ...</td><td>決定哪一欄包含每則筆記的筆記類型名稱或 ID，請參閱<a href="text-files.html#notetype-column">筆記類型欄</a>。</td></tr>
+<tr><td><code>deck column</code></td><td><code>1</code>, <code>2</code>, <code>3</code>, ...</td><td>決定哪一欄包含每則筆記的牌組名稱或 ID，請參閱<a href="text-files.html#deck-column">牌組欄</a>。</td></tr>
+<tr><td><code>tags column</code></td><td><code>1</code>, <code>2</code>, <code>3</code>, ...</td><td>決定哪一欄包含每則筆記的標籤。</td></tr>
+<tr><td><code>guid column</code></td><td><code>1</code>, <code>2</code>, <code>3</code>, ...</td><td>決定哪一欄包含每則筆記的 GUID，請參閱 <a href="text-files.html#guid-column">GUID 欄</a>。</td></tr></tbody></table></div>
+<p>有些標頭還會帶來其他影響。</p>
+<h3 id="notetype-column">筆記類型欄<a class="anchor" href="#notetype-column" aria-hidden="true">#</a></h3>
+<p>通常，檔案中的所有筆記都會對應到同一個筆記類型。但如果有一欄包含筆記類型名稱或 ID，情況就不同了。</p>
+<p>這樣就可以匯入不同筆記類型的筆記，而這些筆記的欄位會自動對應：無論筆記類型為何，第一個一般欄都會用於筆記的第一個欄位，第二個一般欄用於第二個欄位，依此類推。這裡所說的<em>一般欄</em>，是指不含牌組、標籤、筆記類型或 GUID 等特殊資訊的欄。</p>
+<h3 id="deck-column">牌組欄<a class="anchor" href="#deck-column" aria-hidden="true">#</a></h3>
+<p>通常，匯入文字檔時建立的所有新卡片，都會放進你選擇的同一個牌組。不過，如果檔案中有牌組欄，筆記的新卡片就會改為放進該筆記指定的牌組。如果該牌組不存在，Anki 會以指定的名稱建立牌組。</p>
+<h3 id="guid-column">GUID 欄<a class="anchor" href="#guid-column" aria-hidden="true">#</a></h3>
+<p>GUID 是<em>全域唯一識別碼</em>（Globally Unique Identifier）的縮寫。在 Anki 中建立筆記時，程式會為每則筆記指定一個唯一 ID，可用於檢查重複項目。如果匯出筆記時包含 GUID，就可以先修改筆記，再匯入回 Anki 更新現有的筆記，只要不改動 GUID 欄位即可。</p>
+<p>請注意，GUID 應該由 Anki 建立。如果你要自行建立 ID，例如 <code>MYNOTE0001</code>，建議將這些 ID 放在第一個欄位，而不要指定為 Anki 內部的 GUID。匯入時，Anki 可以使用第一個欄位或 GUID 來檢查重複項目，因此不需要將 ID 設為 GUID，也能更新筆記。</p>
+<p>另外要注意的是，如果某一列的 GUID 不是空白，「現有筆記」的「複製」選項對這一列就不會生效。如果提供了 GUID，而集合中已經有這個 GUID，就不會建立重複的筆記。</p>
+
+</article>
+<div class="pager"><a class="prev" href="intro.html">← 匯入</a><a class="next" href="packaged-decks.html">封裝牌組 →</a></div>
+</main>
+<nav class="toc" aria-label="本頁內容"><div class="toc-title">本頁內容</div><ul><li class="d2"><a href="#spreadsheets-and-utf-8">試算表與 UTF-8</a></li><li class="d2"><a href="#html">HTML</a></li><li class="d2"><a href="#importing-media">匯入媒體</a></li><li class="d2"><a href="#bulk-media">批次匯入媒體</a></li><li class="d2"><a href="#duplicates-and-updating">重複項目與更新</a></li><li class="d2"><a href="#file-headers">檔案標頭</a></li><li class="d3"><a href="#notetype-column">筆記類型欄</a></li><li class="d3"><a href="#deck-column">牌組欄</a></li><li class="d3"><a href="#guid-column">GUID 欄</a></li></ul></nav>
+</div>
+</body>
+</html>

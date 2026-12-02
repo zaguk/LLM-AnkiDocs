@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>卡片信息、图表和统计数据 · 非官方 AI 翻译版 Anki 文档</title>
+<meta name="description" content="统计数据">
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/stats.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/stats">
+<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/stats.html">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/stats.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/stats.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/stats.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/stats.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/stats.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/stats.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/stats.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/stats.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/stats.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/stats.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/stats.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/stats">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="zh-Hans" data-root="../../" data-noresults="没有结果" data-unmark="搜索的词语。点击其中一个或按 Esc 键可清除高亮">
+<header class="top">
+<button class="menu" aria-label="菜单" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="菜单">☰</a></noscript>
+<a class="brand" href="../index.html">非官方 AI 翻译版 Anki 文档</a>
+<div class="search"><input type="search" placeholder="搜索" aria-label="搜索" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="语言" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/stats.html" data-lang="en" data-same>English</option><option value="../../ja/manual/stats.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/stats.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/stats.html" data-lang="ru" data-same>Русский</option><option value="stats.html" data-lang="zh-Hans" data-same selected>简体中文</option><option value="../../id/manual/stats.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/stats.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/stats.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/stats.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/stats.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/stats.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/stats.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/stats.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="语言">简体中文</summary><ul><li><a href="../../manual/stats.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/stats.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/stats.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/stats.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="stats.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li><li><a href="../../id/manual/stats.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/stats.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/stats.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/stats.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/stats.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/stats.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/stats.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/stats.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Anki 官方文档（英文）</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="菜单"><details class="tab" open><summary class="tab-title">电脑版手册</summary><ul><li><a href="intro.html">简介</a></li><li><a href="getting-started.html">入门指南</a></li><li><a href="background.html">背景</a></li><li class="group"><details><summary>各平台说明</summary><ul><li><a href="platform/intro.html">各平台说明</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">安装与升级</a></li><li><a href="platform/windows/installation-issues.html">安装问题</a></li><li><a href="platform/windows/startup-issues.html">启动问题</a></li><li><a href="platform/windows/display-issues.html">显示问题</a></li><li><a href="platform/windows/copy-and-paste.html">复制和粘贴问题</a></li><li><a href="platform/windows/text-size.html">文字大小</a></li><li><a href="platform/windows/permission-problems.html">权限问题</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">安装与升级</a></li><li><a href="platform/mac/display-issues.html">显示问题</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">安装与升级</a></li><li><a href="platform/linux/missing-libraries.html">缺少库</a></li><li><a href="platform/linux/display-issues.html">显示问题</a></li><li><a href="platform/linux/blank-window.html">主窗口空白</a></li><li><a href="platform/linux/distro-packages.html">Linux 发行版软件包</a></li><li><a href="platform/linux/gtk-theme.html">GTK 主题不正确</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">输入法</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">获取帮助</a></li><li><a href="studying.html">学习</a></li><li><a href="editing.html">添加/编辑</a></li><li class="group"><details><summary>内容模板</summary><ul><li><a href="templates/intro.html">内容模板</a></li><li><a href="templates/fields.html">字段替换</a></li><li><a href="templates/generation.html">卡片生成</a></li><li><a href="templates/styling.html">样式与 HTML</a></li><li><a href="templates/errors.html">检查与错误</a></li></ul></details></li><li><a href="preferences.html">设置</a></li><li><a href="deck-options.html">牌组选项</a></li><li><a href="syncing.html">与 AnkiWeb 同步</a></li><li><a href="profiles.html">账户</a></li><li><a href="browsing.html">浏览</a></li><li><a href="filtered-decks.html">筛选牌组</a></li><li><a href="searching.html">搜索</a></li><li class="group"><details><summary>导入</summary><ul><li><a href="importing/intro.html">导入</a></li><li><a href="importing/text-files.html">文本文件</a></li><li><a href="importing/packaged-decks.html">打包的牌组</a></li></ul></details></li><li><a href="exporting.html">导出</a></li><li><a href="backups.html">备份</a></li><li><a href="files.html">管理文件</a></li><li><a href="stats.html" aria-current="page" class="current">统计数据</a></li><li><a href="media.html">媒体</a></li><li><a href="math.html">数学与符号</a></li><li><a href="leeches.html">记忆难点</a></li><li><a href="addons.html">插件</a></li><li><a href="troubleshooting.html">故障排除</a></li><li><a href="sync-server.html">同步服务器</a></li><li><a href="misc.html">杂项</a></li><li><a href="contrib.html">参与贡献</a></li><li><a href="resources.html">资源</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">简介</a></li><li><a href="../ankimobile/support.html">支持</a></li><li><a href="../ankimobile/interface-language.html">用户界面语言</a></li><li><a href="../ankimobile/syncing.html">云同步</a></li><li><a href="../ankimobile/shared-decks.html">共享牌组</a></li><li><a href="../ankimobile/deck-list.html">牌组列表</a></li><li><a href="../ankimobile/study-screen.html">学习界面</a></li><li><a href="../ankimobile/study-tools.html">学习工具</a></li><li><a href="../ankimobile/editing.html">添加与编辑</a></li><li><a href="../ankimobile/preferences.html">设置</a></li><li><a href="../ankimobile/collection-transfer.html">集合传输</a></li><li><a href="../ankimobile/tts.html">文字转语音</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">自定义字体</a></li><li><a href="../ankimobile/night-mode.html">夜间模式样式</a></li><li><a href="../ankimobile/url-schemes.html">URL 协议</a></li><li><a href="../ankimobile/reinstalling.html">在多台设备上安装 AnkiMobile</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile 测试版</a></li><li><a href="../ankimobile/more.html">更多功能</a></li></ul></details><details class="tab"><summary class="tab-title">常见问题</summary><ul><li><a href="../faqs/intro.html">简介</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">恢复自动备份（找回丢失的数据）</a></li><li class="group"><details><summary>卡片与笔记</summary><ul><li><a href="../faqs/linking-cards-together.html">可以把卡片关联在一起吗？</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">可以逐步显示卡片的各个部分吗？</a></li><li><a href="../faqs/card-template-has-a-problem.html">内容模板存在问题</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">卡片被翻转 / 出现两次</a></li><li><a href="../faqs/characters-are-cut-off.html">字符显示不全</a></li><li><a href="../faqs/customizing-mathjax.html">自定义 MathJax</a></li><li><a href="../faqs/errors-when-recording.html">录音时出错</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">卡片上出现多余的字符</a></li><li><a href="../faqs/multiple-choice-questions.html">选择题</a></li><li><a href="../faqs/no-cloze-found-on-card.html">未在此卡片上找到填空</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">打印集合中的卡片</a></li><li><a href="../faqs/removing-duplicate-note-types.html">删除重复的笔记模板</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「由于笔记模板在首次导入笔记后已被修改，同时『合并笔记模板』未被启用，因此笔记未能被更新。」</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">声音/图片媒体文件不见了！</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">将一个字段拆分为多个字段</a></li><li><a href="../faqs/text-to-speech-support.html">文字转语音支持</a></li><li><a href="../faqs/sticky-fields.html">添加新卡片时，有些字段没有清空！</a></li></ul></details></li><li class="group"><details><summary>牌组</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">我想要的牌组从 AnkiWeb 上消失了</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共享牌组不显示图片/不播放音频</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">卡片被放进了「系统默认」牌组</a></li><li><a href="../faqs/hiding-decks.html">隐藏牌组</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">如何与他人合作制作牌组？</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">如何在牌组之间移动卡片？</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">合并/整合两个牌组</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">共享牌组中的 Javascript 无法正常工作</a></li><li><a href="../faqs/timestamps-in-the-future.html">导入/导出因时间戳为未来日期而失败</a></li></ul></details></li><li class="group"><details><summary>排程</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki 没有显示我的全部卡片！</a></li><li><a href="../faqs/study-in-a-particular-order.html">可以按特定顺序学习卡片吗？</a></li><li><a href="../faqs/due-times-after-a-break.html">中断学习后的到期时间</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">同一张卡片出现了多余的副本</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">「困难」/「良好」的间隔比「良好」/「简单」更长</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">我要去度假，可以暂停排程吗？</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">初学间隔被跳过或重复</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">重置牌组中的学习进度</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">使用 Anki 备考大型考试的设置</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 排程算法</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki V3 排程算法</a></li><li><a href="../faqs/timezone-handling-changes.html">时区处理方式的变更</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki 使用的是哪种间隔重复算法？</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">关于 FSRS 的常见问题</a></li></ul></details></li><li class="group"><details><summary>同步与 AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb 账号删除</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb 对文件大小有限制吗？</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">可以只同步部分牌组吗？</a></li><li><a href="../faqs/email-verification.html">电子邮件验证</a></li><li><a href="../faqs/emails-not-being-received.html">收不到邮件</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">同步时出现「发生网络错误。」</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">媒体文件的同步可能需要一些时间</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com 会悄无声息地丢弃邮件</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">同步多个账户</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同步时出现「连接超时，请更换网络后重试。」错误</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">声音/图片在 AnkiWeb 或移动端上无法显示</a></li></ul></details></li><li class="group"><details><summary>Anki 电脑版</summary><ul><li><a href="../faqs/shortcut-not-working.html">某个快捷键不起作用</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki 必须能够连接到本地端口</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki 提示我的时钟不正确</a></li><li><a href="../faqs/changing-the-font.html">更改字体</a></li><li><a href="../faqs/changing-the-interface-language.html">更改界面语言</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">我的杀毒软件说 Anki 感染了病毒！</a></li><li><a href="../faqs/running-from-python.html">通过 Python 运行</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">截图在 Retina 显示屏上又大又模糊</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">申请 AnkiMobile 退款</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">获取 AnkiMobile 的崩溃日志</a></li></ul></details></li><li class="group"><details><summary>其他应用</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid 有单独的支持网站</a></li><li><a href="../faqs/anki-knockoffs.html">Anki 仿冒应用</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">此处不提供 AnkiUniversal 支持</a></li><li><a href="../faqs/we-do-not-make-robots.html">我们不生产机器人</a></li></ul></details></li><li class="group"><details><summary>其他</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 的支持已终止</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 插件</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">可以在公司或学校中使用 Anki 吗？</a></li><li><a href="../faqs/how-can-i-donate.html">如何捐赠？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">关于本站翻译</a></div></nav>
+<main>
+<article>
+<h1>卡片信息、图表和统计数据</h1>
+<p class="lead">统计数据</p>
+<div class="callout callout-info" role="note"><p>本页面是由 Claude 根据 Anki 文档的<a href="https://docs.ankiweb.net/manual/stats" rel="noopener">英文原文</a>制作的非官方 AI 翻译（英文版本 db1458ced9）。本翻译与 Ankitects 无关。许可协议：<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../about.html">关于本站翻译及报告错误</a>。</p>
+</div>
+<h2 id="card-info">卡片信息<a class="anchor" href="#card-info" aria-hidden="true">#</a></h2>
+<p>您可以通过以下方式显示卡片的相关信息：使用「卡片 &gt; 卡片信息」菜单项；右键点击卡片，然后选择 <strong>卡片信息</strong>；或者在学习界面上按</p>
+<p><kbd>I</kbd> 键。</p>
+<p><img src="../../media/zh-Hans/card_info.webp" alt="卡片信息" loading="lazy"></p>
+<p>几点说明：</p>
+<p><strong>所在位置</strong><br>
+显示该卡片相对于其他新卡片的出现顺序。可以在「浏览」窗口中更改位置。卡片学习过之后，位置就不再使用，除非手动将卡片重置为新卡片。</p>
+<p><strong>间隔</strong><br>
+从一次复习到下一次复习之间的延迟。时间采用缩写形式：「0s, 1m, 3h, 4d, 5mo, 6y」分别表示秒、分钟、小时、天、月和年。</p>
+<p><strong>简易度</strong><br>
+当您用「良好」按钮回答复习卡片时，间隔大约会增长的倍数。</p>
+<p>底部区域显示该卡片的复习历史。评分表示所按的按钮（1 = 重来，4 = 简单）。当通过「重置」或「设置到期日」操作手动重新排程卡片时，类型会显示为「手动更改」，评分显示为 0。</p>
+<h2 id="statistics">统计数据<a class="anchor" href="#statistics" aria-hidden="true">#</a></h2>
+<p>点击主窗口顶部的 <strong>统计</strong> 按钮，或按 <kbd>T</kbd>，即可打开「统计数据」窗口。</p>
+<p><img src="../../media/zh-Hans/Statistics.webp" alt="「统计数据」窗口" loading="lazy"></p>
+<h2 id="selecting-decks--collection">选择牌组/集合<a class="anchor" href="#selecting-decks--collection" aria-hidden="true">#</a></h2>
+<h3 id="deck">牌组<a class="anchor" href="#deck" aria-hidden="true">#</a></h3>
+<p>默认情况下，「统计数据」窗口显示当前所选牌组及其所有子牌组的统计数据，但您也可以选择集合中的任意牌组：在窗口顶部的文本框中输入牌组名称，或者（从 Anki 2.1.61 开始）使用底部的牌组选择器。</p>
+<h3 id="collection">集合<a class="anchor" href="#collection" aria-hidden="true">#</a></h3>
+<p>如果勾选此复选框，将显示整个集合的统计数据。您也可以在顶部的搜索框中添加筛选条件，查看任意搜索结果的图表（2.1.28+）。</p>
+<h3 id="history">历史<a class="anchor" href="#history" aria-hidden="true">#</a></h3>
+<p>默认情况下，Anki 显示最近 12 个月（「近一年」）的统计数据。您可以在顶部将范围改为全部历史（「全部」）或牌组的整个使用期。（当然，顶部的「今天」部分不受此选择的影响。）</p>
+<h3 id="more">更多<a class="anchor" href="#more" aria-hidden="true">#</a></h3>
+<ul>
+<li>点击底部的「保存为 PDF」，统计数据会以 PDF 文档的形式保存到桌面，方便与他人分享。</li>
+<li>删除笔记后，其复习历史仍会保留在 Anki 中。查看某个牌组的统计数据时不计入这些记录（因为 Anki 无从得知已删除的卡片原本属于哪个牌组），查看整个集合的统计数据时则会计入。</li>
+<li>Anki 2.1.28+ 引入了重新设计的图表。按住 <kbd>Shift</kbd> 点击「统计」按钮，仍可打开旧版图表。</li>
+</ul>
+<h2 id="today">今天<a class="anchor" href="#today" aria-hidden="true">#</a></h2>
+<p>「统计数据」窗口顶部是一个简短的文字统计列表，列出您今天完成的复习情况。这里的「复习」指的是「回答一次卡片」，因此，一张卡片如果需要看好几遍，就可能算作多次复习；回答一张学习中的卡片也算作一次「复习」。以下几项统计数据的含义可能不太一目了然：</p>
+<h3 id="again-count">「重来」计数<a class="anchor" href="#again-count" aria-hidden="true">#</a></h3>
+<p>这是您答错（即按了「重来」）的复习次数。后面列出的正确率，是没有答错的卡片数除以学习的卡片总数。</p>
+<h3 id="learn-review-relearn-filtered">学习、复习、重新学习、已筛选<a class="anchor" href="#learn-review-relearn-filtered" aria-hidden="true">#</a></h3>
+<p>分别统计学习中的卡片、复习卡片、重新学习的卡片的复习次数，以及在筛选牌组中复习未到期卡片的次数。</p>
+<p>当天的统计数据并不能很好地反映您的整体学习进度；每个人都有状态好和状态不好的日子，某一天的正确率较低并不值得担心。其余统计数据涵盖的时间更长，如果想根据自己的表现调整学习习惯或排程设置，这些数据更有参考价值。</p>
+<p>「今天」部分的统计数据不受窗口顶部所选时间段的影响。 </p>
+<h2 id="the-graphs">图表<a class="anchor" href="#the-graphs" aria-hidden="true">#</a></h2>
+<h3 id="future-due">预测<a class="anchor" href="#future-due" aria-hidden="true">#</a></h3>
+<p>此图表显示在您不学习新卡片、也不答错任何卡片的情况下，未来某一天预计到期的复习数量。柱形（对应左侧坐标轴）表示：如果每天都学完所有卡片，每天会有多少张卡片到期；灰色阴影区域（对应右侧坐标轴）表示：如果在那天之前完全不学习，当天会有多少张卡片到期。请注意，预测图表不计算当前逾期的复习，因此如果您积压了大量卡片，逾期卡片将不会显示。</p>
+<p>每日工作量估算的是平均每天需要复习多少张卡片。如果您没有积压，每日工作量应大致等于您的到期卡片数量。</p>
+<p>计算方法如下：</p>
+<p>$$ \frac{1}{I_1} + \frac{1}{I_2} + \frac{1}{I_3} + \dots + \frac{1}{I_n} $$</p>
+<p>其中，\(I_n\) 是第 n 张卡片的间隔。如果间隔小于一天，则该求和项记为 1。这样可以避免间隔很短的卡片把每日工作量拉高到不切实际的程度。</p>
+<p>示例：您有一张间隔为 10 天的卡片和一张间隔为 50 天的卡片。每日工作量 = \(\frac{1}{10} + \frac{1}{50} = 0.12\)，这意味着 <em>平均而言</em>，您每天会有 0.12 张到期卡片。</p>
+<h3 id="calendar">日程表<a class="anchor" href="#calendar" aria-hidden="true">#</a></h3>
+<p>此图表显示过去的卡片复习活动。将鼠标悬停在某一项上，可以查看当天的复习次数。点击一周中的某一天，可以将其设为每周的起始日。</p>
+<h3 id="reviews">复习<a class="anchor" href="#reviews" aria-hidden="true">#</a></h3>
+<p>此图表统计您完成的卡片复习次数。根据您用图表上方的按钮选择的时间段，柱形可能对应天、周或月。不同颜色的色块表示您每天回答的卡片中，有多少是<a href="getting-started.html#card-states">已熟练</a>、欠熟练、重学中或学习中的卡片。在筛选/突击复习牌组中回答的未到期卡片也单独列为一组。灰色阴影区域（对应右侧坐标轴）显示每种复习类型随时间累计的总数（因此在 0 天处显示的是图表所示整个时间段的总数）。 </p>
+<h3 id="card-counts">卡片数量<a class="anchor" href="#card-counts" aria-hidden="true">#</a></h3>
+<p>此饼图显示您的牌组或集合中已熟练、未学习、欠熟练/学习中以及已暂停的卡片各占多少百分比。图例中列出了每个部分的确切卡片数量，旁边还显示了卡片总数，可用来计算更精确的百分比。</p>
+<h3 id="review-time">复习用时<a class="anchor" href="#review-time" aria-hidden="true">#</a></h3>
+<p>此图表的工作方式与「复习」图表完全相同，只不过统计的是您在每张卡片上花费的时间，而不是回答的卡片数量。 </p>
+<h3 id="review-intervals">复习间隔<a class="anchor" href="#review-intervals" aria-hidden="true">#</a></h3>
+<p>此图表显示具有特定间隔（两次复习之间的延迟）的卡片数量。灰色阴影区域（对应右侧坐标轴）表示：间隔不超过该点下方所示时间的卡片占多少百分比。时间范围对此图表的作用与其他图表不同：它不会改变所包含的卡片或学习时间段，而是限制间隔最远显示到多久（因此在 1 年的图表上，完全不会显示 14 个月的间隔）。</p>
+<h3 id="card-ease">卡片简易度<a class="anchor" href="#card-ease" aria-hidden="true">#</a></h3>
+<p>此图表显示具有特定简易度的卡片数量。这里还会显示所选牌组/集合的平均简易度。</p>
+<h3 id="card-stability">卡片记忆稳定期<a class="anchor" href="#card-stability" aria-hidden="true">#</a></h3>
+<p>仅在启用 FSRS 时显示。记忆稳定期的定义是回忆成功概率从 100% 降至 90% 所需的时间。</p>
+<h3 id="card-difficulty">卡片难度<a class="anchor" href="#card-difficulty" aria-hidden="true">#</a></h3>
+<p>仅在启用 FSRS 时显示。难度决定了每次复习后卡片间隔增长的速度。</p>
+<h3 id="card-retrievability">卡片记忆可提取性<a class="anchor" href="#card-retrievability" aria-hidden="true">#</a></h3>
+<p>仅在启用 FSRS 时显示。「记忆可提取性」与「回忆成功概率」是同义词。</p>
+<p>预估习得总数是您目前可能记得的卡片总数，计算方法是将平均记忆可提取性乘以至少复习过一次的卡片数量。</p>
+<h3 id="hourly-breakdown">逐小时分析<a class="anchor" href="#hourly-breakdown" aria-hidden="true">#</a></h3>
+<p>此图表显示在各个时段中，您通过的复习占复习总数的百分比。</p>
+<ol>
+<li>x 轴（底部）：一天中的时间（按小时）。</li>
+<li>y 轴（右侧）：学习的卡片数量。</li>
+<li>次 y 轴（左侧）：以百分比表示的成功率。</li>
+</ol>
+<p>蓝色柱形显示您在该小时内完成的复习次数（以便了解结果的参考价值有多大）。灰色阴影区域显示您在该小时内通过（即没有按 <em>重来</em>）的复习占复习总数的百分比。</p>
+<h3 id="answer-buttons">回答按钮<a class="anchor" href="#answer-buttons" aria-hidden="true">#</a></h3>
+<p>此图表显示，对于学习中/新卡片、欠熟练卡片和<a href="getting-started.html#card-states">已熟练</a>卡片，您分别选择「重来」、「困难」、「良好」或「简单」按钮的次数。Anki 还会显示每种卡片的正确复习百分比。</p>
+<h3 id="true-retention-table">真实记忆保留率表<a class="anchor" href="#true-retention-table" aria-hidden="true">#</a></h3>
+<p>此表显示您在不同卡片和不同时间范围内的记忆保留率。如果卡片的间隔 ≥21 天，则定义为「已熟练」。每天只计算一次复习，即第一次复习。「重来」计为「失败」；「困难」、「良好」和「简单」计为「通过」。此表可用于检查 <a href="../faqs/what-spaced-repetition-algorithm.html">Anki 的间隔重复算法</a>对您的效果如何。</p>
+<p>使用 FSRS 时，真实记忆保留率应该接近<a href="deck-options.html#desired-retention">期望的记忆保留率</a>。请记住，单日数据波动较大，最好查看月度数据。如果两者相差较大，可以参考以下通用建议：</p>
+<ol>
+<li>优化您的 FSRS 参数。</li>
+<li>为不同的材料使用不同的预设配置，各自采用自己的参数。</li>
+<li>暂停/改写<a href="leeches.html">记忆难点</a>。</li>
+<li>确保您<a href="studying.html#answer-buttons">按预期方式使用回答按钮</a>。</li>
+</ol>
+<h2 id="manual-analysis">手动分析<a class="anchor" href="#manual-analysis" aria-hidden="true">#</a></h2>
+<p>如果想从统计数据中了解 Anki 没有提供的信息，可以直接访问数据。由于涉及的内容较为复杂，我们无法为此提供任何支持。</p>
+<p>一种方法是<a href="addons.html">编写插件</a>，向「统计数据」窗口添加新的图表或更多详细信息。AnkiWeb 上已经有好几个这类插件，您可以参考它们来了解实现方法。</p>
+<p>另一种功能更强大但也更复杂的方法，是直接从 Anki 的数据库中提取复习记录信息，并在外部程序中进行分析。Anki 使用的数据库格式称为 SQLite。有许多工具可以处理 SQLite 数据库；最容易上手的工具之一是 <a href="http://sqlitebrowser.org/" rel="noopener">SQLite Browser</a>（英文），用它可以浏览数据库，也能把表导出为 CSV 格式，以便导入其他程序。</p>
+<p>对统计而言最重要的是「revlog」表，您的每次复习都会在其中记为一条记录。各列如下：</p>
+<p><strong>id</strong><br>
+进行复习的时间，以自 1970 年 1 月 1 日 UTC 午夜以来经过的毫秒数表示。（这有时被称为「Unix 纪元时间」，尤其是以秒而不是毫秒为单位时。）</p>
+<p><strong>cid</strong><br>
+所复习卡片的 ID。您可以在「cards」表的 id 字段中查找此值，以获取有关该卡片的更多信息，但请注意，从记录 revlog 条目到您查询之间，卡片可能已经发生了变化。该 ID 同时也是卡片创建时间的毫秒级时间戳。</p>
+<p><strong>usn</strong><br>
+此列用于跟踪复习的同步状态，对分析没有任何用处。</p>
+<p><strong>ease</strong><br>
+复习结束时您按下的按钮（1 表示「重来」，4 表示「简单」）。</p>
+<p><strong>ivl</strong><br>
+复习后卡片获得的新间隔。正值以天为单位；负值以秒为单位（用于学习中的卡片）。</p>
+<p><strong>lastIvl</strong><br>
+复习前卡片的间隔。首次学习的卡片，其上次间隔等于「重来」的延迟。</p>
+<p><strong>factor</strong><br>
+卡片新的简易度，以千分比（‰）表示。如果简易度为 2500，下次您按「良好」时，卡片的间隔将乘以 2.5。</p>
+<p><strong>time</strong><br>
+在选择回答按钮之前，您在卡片的问题面和答案面上花费的时间（以毫秒为单位）。</p>
+<p><strong>type</strong><br>
+学习中的卡片为 0，复习卡片为 1，重学中的卡片为 2，提前「突击复习」的卡片（在未到期时于筛选牌组中学习的卡片）为 3。</p>
+
+</article>
+<div class="pager"><a class="prev" href="files.html">← 管理文件</a><a class="next" href="media.html">媒体 →</a></div>
+</main>
+<nav class="toc" aria-label="本页内容"><div class="toc-title">本页内容</div><ul><li class="d2"><a href="#card-info">卡片信息</a></li><li class="d2"><a href="#statistics">统计数据</a></li><li class="d2"><a href="#selecting-decks--collection">选择牌组/集合</a></li><li class="d3"><a href="#deck">牌组</a></li><li class="d3"><a href="#collection">集合</a></li><li class="d3"><a href="#history">历史</a></li><li class="d3"><a href="#more">更多</a></li><li class="d2"><a href="#today">今天</a></li><li class="d3"><a href="#again-count">「重来」计数</a></li><li class="d3"><a href="#learn-review-relearn-filtered">学习、复习、重新学习、已筛选</a></li><li class="d2"><a href="#the-graphs">图表</a></li><li class="d3"><a href="#future-due">预测</a></li><li class="d3"><a href="#calendar">日程表</a></li><li class="d3"><a href="#reviews">复习</a></li><li class="d3"><a href="#card-counts">卡片数量</a></li><li class="d3"><a href="#review-time">复习用时</a></li><li class="d3"><a href="#review-intervals">复习间隔</a></li><li class="d3"><a href="#card-ease">卡片简易度</a></li><li class="d3"><a href="#card-stability">卡片记忆稳定期</a></li><li class="d3"><a href="#card-difficulty">卡片难度</a></li><li class="d3"><a href="#card-retrievability">卡片记忆可提取性</a></li><li class="d3"><a href="#hourly-breakdown">逐小时分析</a></li><li class="d3"><a href="#answer-buttons">回答按钮</a></li><li class="d3"><a href="#true-retention-table">真实记忆保留率表</a></li><li class="d2"><a href="#manual-analysis">手动分析</a></li></ul></nav>
+</div>
+</body>
+</html>
