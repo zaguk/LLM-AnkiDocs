@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>خيارات الرزمة · وثائق Anki: ترجمة غير رسمية بالذكاء الاصطناعي</title>
+
+<link rel="canonical" href="https://docs.ankiweb.net/ar/manual/deck-options">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ar" data-stem="1" data-root="../../" data-noresults="لا توجد نتائج" data-unmark="كلمات البحث. انقر إحداها أو اضغط Esc لإزالة التمييز">
+<header class="top">
+<button class="menu" aria-label="القائمة" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="القائمة">☰</a></noscript>
+<a class="brand" href="../index.html">وثائق <bdi dir="ltr">Anki</bdi>: ترجمة غير رسمية بالذكاء الاصطناعي</a>
+<div class="search"><input type="search" placeholder="بحث" aria-label="بحث" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="اللغة" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/deck-options.html" data-lang="en" data-same>English</option><option value="../../ja/manual/deck-options.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/deck-options.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/deck-options.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/deck-options.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/deck-options.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/deck-options.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/deck-options.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/deck-options.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/deck-options.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/deck-options.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/deck-options.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/deck-options.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../ko/manual/deck-options.html" data-lang="ko" data-same>한국어</option><option value="../../vi/manual/deck-options.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../tr/manual/deck-options.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/deck-options.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/deck-options.html" data-lang="sv" data-same>Svenska</option><option value="../../hu/manual/deck-options.html" data-lang="hu" data-same>Magyar</option><option value="../../fi/manual/deck-options.html" data-lang="fi" data-same>Suomi</option><option value="../../ca/manual/deck-options.html" data-lang="ca" data-same>Català</option><option value="../../el/manual/deck-options.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/deck-options.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/deck-options.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/deck-options.html" data-lang="kk" data-same>Қазақша</option><option value="../../eo/manual/deck-options.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/deck-options.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/deck-options.html" data-lang="be" data-same>Беларуская</option><option value="deck-options.html" data-lang="ar" data-same selected>العربية</option><option value="../../fa/manual/deck-options.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/deck-options.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/deck-options.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/deck-options.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="اللغة">العربية</summary><ul><li><a href="../../manual/deck-options.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/deck-options.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/deck-options.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/deck-options.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/deck-options.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/deck-options.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/deck-options.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/deck-options.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/deck-options.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/deck-options.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/deck-options.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/deck-options.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/deck-options.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../ko/manual/deck-options.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../vi/manual/deck-options.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../tr/manual/deck-options.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/deck-options.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/deck-options.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../hu/manual/deck-options.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../fi/manual/deck-options.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../ca/manual/deck-options.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../el/manual/deck-options.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/deck-options.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/deck-options.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/deck-options.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../eo/manual/deck-options.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/deck-options.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/deck-options.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="deck-options.html" hreflang="ar" lang="ar" aria-current="true">العربية</a></li><li><a href="../../fa/manual/deck-options.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/deck-options.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/deck-options.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/deck-options.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">وثائق Anki الرسمية (بالإنجليزية)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="القائمة"><details class="tab" open><summary class="tab-title">دليل Anki للحاسوب</summary><ul><li><a href="intro.html">مقدمة</a></li><li><a href="getting-started.html">الخطوات الأولى</a></li><li><a href="background.html">خلفية عامة</a></li><li class="group"><details><summary>معلومات خاصة بكل نظام تشغيل</summary><ul><li><a href="platform/intro.html">معلومات خاصة بكل نظام تشغيل</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html"><bdi dir="ltr">Windows</bdi></a></li><li><a href="platform/windows/installing.html">التثبيت والترقية</a></li><li><a href="platform/windows/installation-issues.html">مشكلات التثبيت</a></li><li><a href="platform/windows/startup-issues.html">مشكلات بدء التشغيل</a></li><li><a href="platform/windows/display-issues.html">مشكلات العرض</a></li><li><a href="platform/windows/copy-and-paste.html">مشكلات النسخ واللصق</a></li><li><a href="platform/windows/text-size.html">حجم النص</a></li><li><a href="platform/windows/permission-problems.html">مشكلات الأذونات</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html"><bdi dir="ltr">macOS</bdi></a></li><li><a href="platform/mac/installing.html">التثبيت والترقية</a></li><li><a href="platform/mac/display-issues.html">مشكلات العرض</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html"><bdi dir="ltr">Linux</bdi></a></li><li><a href="platform/linux/installing.html">التثبيت والترقية</a></li><li><a href="platform/linux/missing-libraries.html">مكتبات مفقودة</a></li><li><a href="platform/linux/display-issues.html">مشكلات العرض</a></li><li><a href="platform/linux/blank-window.html">نافذة رئيسية فارغة</a></li><li><a href="platform/linux/distro-packages.html">حزم توزيعات <bdi dir="ltr">Linux</bdi></a></li><li><a href="platform/linux/gtk-theme.html">سمة <bdi dir="ltr">GTK</bdi> غير صحيحة</a></li><li><a href="platform/linux/wayland.html"><bdi dir="ltr">Wayland</bdi></a></li><li><a href="platform/linux/input-methods.html">طرق الإدخال</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">الحصول على المساعدة</a></li><li><a href="studying.html">الدراسة</a></li><li><a href="editing.html">الإضافة والتحرير</a></li><li class="group"><details><summary>قوالب البطاقات</summary><ul><li><a href="templates/intro.html">قوالب البطاقات</a></li><li><a href="templates/fields.html">استبدال الحقول</a></li><li><a href="templates/generation.html">إنشاء البطاقات</a></li><li><a href="templates/styling.html">التنسيق و<bdi dir="ltr">HTML</bdi></a></li><li><a href="templates/errors.html">الفحوص والأخطاء</a></li></ul></details></li><li><a href="preferences.html">التفضيلات</a></li><li><a href="deck-options.html" aria-current="page" class="current">خيارات الرزمة</a></li><li><a href="syncing.html">المزامنة مع <bdi dir="ltr">AnkiWeb</bdi></a></li><li><a href="profiles.html">الملفات الشخصية</a></li><li><a href="browsing.html">التصفّح</a></li><li><a href="filtered-decks.html">الرزم المفلترة</a></li><li><a href="searching.html">البحث</a></li><li class="group"><details><summary>الاستيراد</summary><ul><li><a href="importing/intro.html">الاستيراد</a></li><li><a href="importing/text-files.html">الملفات النصية</a></li><li><a href="importing/packaged-decks.html">الرزم المحزومة</a></li></ul></details></li><li><a href="exporting.html">التصدير</a></li><li><a href="backups.html">النسخ الاحتياطية</a></li><li><a href="files.html">إدارة الملفات</a></li><li><a href="stats.html">الإحصائيات</a></li><li><a href="media.html">الوسائط</a></li><li><a href="math.html">الرياضيات والرموز</a></li><li><a href="leeches.html">البطاقات المستعصية</a></li><li><a href="addons.html">الإضافات</a></li><li><a href="troubleshooting.html">استكشاف الأخطاء</a></li><li><a href="sync-server.html">خادم المزامنة</a></li><li><a href="misc.html">متفرقات</a></li><li><a href="contrib.html">المساهمة</a></li><li><a href="resources.html">الموارد</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">مقدمة</a></li><li><a href="../ankimobile/support.html">الدعم</a></li><li><a href="../ankimobile/interface-language.html">لغة واجهة المستخدم</a></li><li><a href="../ankimobile/syncing.html">المزامنة السحابية</a></li><li><a href="../ankimobile/shared-decks.html">الرزم المشتركة</a></li><li><a href="../ankimobile/deck-list.html">قائمة الرزم</a></li><li><a href="../ankimobile/study-screen.html">شاشة المراجعة</a></li><li><a href="../ankimobile/study-tools.html">أدوات الدراسة</a></li><li><a href="../ankimobile/editing.html">الإضافة والتحرير</a></li><li><a href="../ankimobile/preferences.html">التفضيلات</a></li><li><a href="../ankimobile/collection-transfer.html">نقل المجموعة</a></li><li><a href="../ankimobile/tts.html">تحويل النص إلى كلام</a></li><li><a href="../ankimobile/mathjax.html"><bdi dir="ltr">MathJax</bdi></a></li><li><a href="../ankimobile/custom-fonts.html">خطوط من اختيارك</a></li><li><a href="../ankimobile/night-mode.html">تنسيق الوضع الليلي</a></li><li><a href="../ankimobile/url-schemes.html">مخططات عناوين الويب</a></li><li><a href="../ankimobile/reinstalling.html">تثبيت <bdi dir="ltr">AnkiMobile</bdi> على عدة أجهزة</a></li><li><a href="../ankimobile/beta-testing.html">اختبار الإصدارات التجريبية من <bdi dir="ltr">AnkiMobile</bdi></a></li><li><a href="../ankimobile/more.html">ميزات أخرى</a></li></ul></details><details class="tab"><summary class="tab-title">الأسئلة الشائعة</summary><ul><li><a href="../faqs/intro.html">مقدمة</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">استعادة نسخة احتياطية تلقائية (التعافي من فقدان البيانات)</a></li><li class="group"><details><summary>البطاقات والملحوظات</summary><ul><li><a href="../faqs/linking-cards-together.html">هل يمكنني ربط البطاقات بعضها ببعض؟</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">هل يمكنني إظهار أجزاء البطاقة واحدًا تلو الآخر؟</a></li><li><a href="../faqs/card-template-has-a-problem.html">هناك مشكلة في قالب البطاقة</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">البطاقات معكوسة أو تظهر مرتين</a></li><li><a href="../faqs/characters-are-cut-off.html">الأحرف تظهر مقطوعة</a></li><li><a href="../faqs/customizing-mathjax.html">تخصيص <bdi dir="ltr">MathJax</bdi></a></li><li><a href="../faqs/errors-when-recording.html">أخطاء عند التسجيل</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">ظهور أحرف زائدة على البطاقات</a></li><li><a href="../faqs/multiple-choice-questions.html">أسئلة الاختيار من متعدد</a></li><li><a href="../faqs/no-cloze-found-on-card.html">عبارة ملء الفراغات غير موجودة في البطاقة</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">طباعة البطاقات الموجودة في مجموعتك</a></li><li><a href="../faqs/removing-duplicate-note-types.html">إزالة أنواع الملحوظات المكررة</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">«لم يتم تحديث الملحوظة، لأن نوع الملحوظة تغير منذ أن استردت الملحوظة للمرة الأولى، وخيار 'دمج أنواع الملحوظات' لم يكن مفعلًا»</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">اختفت ملفات الأصوات أو الصور!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">تقسيم حقل إلى عدة حقول</a></li><li><a href="../faqs/text-to-speech-support.html">دعم تحويل النص إلى كلام</a></li><li><a href="../faqs/sticky-fields.html">بعض الحقول لا تُفرَّغ عند إضافة بطاقة جديدة!</a></li></ul></details></li><li class="group"><details><summary>الرزم</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">رزمة أريدها اختفت من <bdi dir="ltr">AnkiWeb</bdi></a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">رزمة مشتركة لا تظهر صورها أو لا تُشغَّل أصواتها</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">البطاقات توضع في الرزمة «افتراضية»</a></li><li><a href="../faqs/hiding-decks.html">إخفاء الرزم</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">كيف يمكنني العمل مع شخص آخر على إنشاء رزمة؟</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">كيف أنقل البطاقات بين الرزم؟</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">دمج رزمتين في رزمة واحدة</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">الرزم المشتركة التي فيها أخطاء <bdi dir="ltr">JavaScript</bdi></a></li><li><a href="../faqs/timestamps-in-the-future.html">فشل الاستيراد أو التصدير بسبب تواريخ مستقبلية</a></li></ul></details></li><li class="group"><details><summary>الجدولة</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html"><bdi dir="ltr">Anki</bdi> لا يعرض لي كل بطاقاتي!</a></li><li><a href="../faqs/study-in-a-particular-order.html">هل يمكنني دراسة بطاقاتي بترتيب معيّن؟</a></li><li><a href="../faqs/due-times-after-a-break.html">مواعيد الاستحقاق بعد فترة انقطاع</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">ظهور نسخ زائدة من البطاقة</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">فاصل «صعب» أو «جيد» أطول من فاصل «جيد» أو «سهل»</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">سأذهب في إجازة. هل يمكنني إيقاف المجدول مؤقتًا؟</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">تخطي خطوات التعلم أو تكرارها</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">تصفير تقدمك في رزمة</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">إعدادات <bdi dir="ltr">Anki</bdi> للتحضير لامتحان كبير</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">مجدول <bdi dir="ltr">Anki 2.1</bdi></a></li><li><a href="../faqs/the-2021-scheduler.html">مجدول <bdi dir="ltr">V3</bdi> في <bdi dir="ltr">Anki</bdi></a></li><li><a href="../faqs/timezone-handling-changes.html">تغييرات في التعامل مع المناطق الزمنية</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">ما خوارزمية التكرار المتباعد التي يستخدمها <bdi dir="ltr">Anki</bdi>؟</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">الأسئلة الشائعة عن <bdi dir="ltr">FSRS</bdi></a></li></ul></details></li><li class="group"><details><summary>المزامنة وAnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">حذف حساب <bdi dir="ltr">AnkiWeb</bdi></a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">هل توجد حدود لأحجام الملفات على <bdi dir="ltr">AnkiWeb</bdi>؟</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">هل يمكنني مزامنة بعض رزمي فقط؟</a></li><li><a href="../faqs/email-verification.html">التحقق من البريد الإلكتروني</a></li><li><a href="../faqs/emails-not-being-received.html">عدم وصول رسائل البريد الإلكتروني</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">رسالة «حدث خطأ في الشبكة.» عند المزامنة</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">قد تستغرق مزامنة ملفات الوسائط بعض الوقت</a></li><li><a href="../faqs/outlook-silently-discards-email.html"><bdi dir="ltr">Outlook.com</bdi> يحذف رسائل البريد الإلكتروني دون إشعار</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">مزامنة عدة ملفات شخصية</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">رسالة «انتهت مدة الاتصال.» عند المزامنة</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">الأصوات لا تُشغَّل أو الصور لا تظهر على <bdi dir="ltr">AnkiWeb</bdi> أو على تطبيقات الأجهزة المحمولة</a></li></ul></details></li><li class="group"><details><summary>Anki للحاسوب</summary><ul><li><a href="../faqs/shortcut-not-working.html">أحد مفاتيح الاختصار لا يعمل</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">يحتاج <bdi dir="ltr">Anki</bdi> إلى الاتصال بمنفذ محلي</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">يقول <bdi dir="ltr">Anki</bdi> إن ساعتي غير مضبوطة</a></li><li><a href="../faqs/changing-the-font.html">تغيير الخط</a></li><li><a href="../faqs/changing-the-interface-language.html">تغيير لغة الواجهة</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">برنامج مكافحة الفيروسات يقول إن <bdi dir="ltr">Anki</bdi> مصاب بفيروس!</a></li><li><a href="../faqs/running-from-python.html">تشغيل <bdi dir="ltr">Anki</bdi> من <bdi dir="ltr">Python</bdi></a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">لقطات الشاشة كبيرة ومشوشة على شاشات <bdi dir="ltr">Retina</bdi></a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">طلب استرداد ثمن <bdi dir="ltr">AnkiMobile</bdi></a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">الحصول على سجلات أعطال <bdi dir="ltr">AnkiMobile</bdi></a></li></ul></details></li><li class="group"><details><summary>تطبيقات أخرى</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">لـ <bdi dir="ltr">AnkiDroid</bdi> موقع دعم مستقل</a></li><li><a href="../faqs/anki-knockoffs.html">التطبيقات المقلِّدة لـ <bdi dir="ltr">Anki</bdi></a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">لا نقدّم هنا دعمًا لـ <bdi dir="ltr">AnkiUniversal</bdi></a></li><li><a href="../faqs/we-do-not-make-robots.html">نحن لا نصنع الروبوتات</a></li></ul></details></li><li class="group"><details><summary>متفرقات</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">انتهى دعم <bdi dir="ltr">Anki 2.0</bdi></a></li><li><a href="../faqs/anki-2.0-add-ons.html">إضافات <bdi dir="ltr">Anki 2.0</bdi></a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">هل يمكنني استخدام <bdi dir="ltr">Anki</bdi> في شركة أو مدرسة؟</a></li><li><a href="../faqs/how-can-i-donate.html">كيف يمكنني التبرع؟</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">حول هذه الترجمات</a></div></nav>
+<main>
+<article>
+<h1>خيارات الرزمة</h1>
+
+<div class="callout callout-info" role="note"><p>هذه الصفحة ترجمة غير رسمية بالذكاء الاصطناعي، أعدّها <bdi dir="ltr">Claude</bdi> عن <a href="https://docs.ankiweb.net/manual/deck-options" rel="noopener">الصفحة الإنجليزية الأصلية</a> من وثائق <bdi dir="ltr">Anki</bdi> (النسخة الإنجليزية <bdi dir="ltr">9bbf015de0</bdi>). وهذه الترجمة غير تابعة لـ <bdi dir="ltr">Ankitects</bdi>. الرخصة: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener"><bdi dir="ltr">CC BY-SA 4.0</bdi></a>. <a href="../about.html">حول هذه الترجمات والإبلاغ عن الأخطاء</a>.</p>
+<p>تتوفر <a href="https://docs.ankiweb.net/ar/manual/deck-options" rel="noopener">ترجمة رسمية لهذه الصفحة</a> على موقع وثائق <bdi dir="ltr">Anki</bdi>.</p>
+</div>
+<p>تتحكم خيارات الرزمة أساسًا في الطريقة التي يجدول بها <bdi dir="ltr">Anki</bdi> البطاقات. ويُستحسن أن تستخدم القيم الافتراضية بضعة أسابيع لتعتاد طريقة عمل البرنامج قبل أن تبدأ بضبط الخيارات. واحرص على فهم الخيارات قبل تغييرها، فالأخطاء قد تقلل من فعالية <bdi dir="ltr">Anki</bdi>.</p>
+<p>لفتح نافذة خيارات الرزمة على حاسوبك، استخدم إحدى الطرق التالية:</p>
+<ul>
+<li>انقر أيقونة الترس في شاشة الرزم.</li>
+<li>حدد رزمة في شاشة الرزم، ثم انقر زر <strong>خيارات</strong> في أسفل الشاشة.</li>
+<li>انقر <strong>المزيد &gt; خيارات</strong> أثناء المراجعة.</li>
+<li>اضغط <kbd><bdi dir="ltr">O</bdi></kbd> أثناء المراجعة.</li>
+</ul>
+<p>إليك بعض ما نشره أعضاء مجتمع <bdi dir="ltr">Anki</bdi> سابقًا عن خيارات الرزمة:</p>
+<ul>
+<li><a href="https://forums.ankiweb.net/t/deck-options-explained/213" rel="noopener">شرح خيارات الرزمة</a> (بالإنجليزية)</li>
+<li><a href="https://forums.ankiweb.net/t/deck-options-in-a-mental-map/15757" rel="noopener">خيارات الرزمة في خريطة ذهنية</a> (بالإنجليزية)</li>
+</ul>
+<h2 id="presets">مجموعات الخيارات<a class="anchor" href="#presets" aria-hidden="true">#</a></h2>
+<p>يتيح لك <bdi dir="ltr">Anki</bdi> مشاركة الخيارات بين رزم مختلفة، ليسهل عليك تحديثها في رزم كثيرة دفعة واحدة. ولهذا الغرض، تُجمع الخيارات في <em>مجموعات خيارات</em>. فإذا غيّرت خيارًا في إحداها، طُبّق التغيير على كل الرزم التي تستخدمها. وتستخدم كل الرزم المنشأة حديثًا مجموعة الخيارات «افتراضية».</p>
+<p>لتغيير الخيارات في رزمة واحدة دون الرزم الأخرى، انقر أيقونة السهم المجاورة لزر الحفظ في أعلى نافذة خيارات الرزمة. وستجد هناك ما يلي:</p>
+<ul>
+<li><strong>حفظ</strong>: يحفظ كل التعديلات التي أجريتها في خيارات الرزمة.</li>
+<li><strong>إضافة مجموعة</strong>: يضيف مجموعة خيارات جديدة لهذه الرزمة، بالخيارات الافتراضية.</li>
+<li><strong>استنساخ المجموعة</strong>: يستنسخ مجموعة الخيارات الحالية. استخدمه إذا أردت تعديل بعض الخيارات مع إبقاء البقية كما هي.</li>
+<li><strong>إعادة تسمية المجموعة</strong>: يغيّر اسم مجموعة الخيارات الحالية.</li>
+<li><strong>حذف المجموعة</strong>: يحذف مجموعة الخيارات الحالية. وستكون مزامنتك التالية عندئذٍ <a href="syncing.html#conflicts">مزامنة كاملة في اتجاه واحد</a>.</li>
+<li><strong>حفظ في كل الرزم الفرعية</strong>: مثل <strong>حفظ</strong>، لكنه يعيّن أيضًا مجموعة الخيارات المحددة لكل الرزم الفرعية التابعة للرزمة المحددة حاليًا.</li>
+</ul>
+<p>لا تسري خيارات الرزمة بأثر رجعي. فمثلًا، إذا غيّرت خيارًا يتحكم في الفاصل الذي يلي الإخفاق في بطاقة، فستحتفظ البطاقات التي أخفقت فيها قبل تغيير هذا الخيار بالفاصل القديم لا الجديد.</p>
+<h2 id="subdecks">الرزم الفرعية<a class="anchor" href="#subdecks" aria-hidden="true">#</a></h2>
+<p>إذا كانت لرزمتك رزم فرعية وأردت أن تختلف إعدادات واحدة منها أو أكثر عن إعدادات الرزمة الأم، فيمكنك تعيين مجموعات خيارات منفصلة لتلك الرزم الفرعية. وعندما يعرض <bdi dir="ltr">Anki</bdi> بطاقة، ينظر أولًا إلى الرزمة الفرعية التي توجد فيها، ثم يطبّق خيارات تلك الرزمة. ولهذا استثناءان:</p>
+<ul>
+<li>تؤثر <a href="deck-options.html#daily-limits">الحدود</a> المضبوطة لرزمة فرعية (خيار <strong>عدد البطاقات الجديدة في اليوم</strong> وخيار <strong>عدد المراجعات الأقصى في اليوم</strong>) في عدد البطاقات التي يمكن جلبها منها. أما العدد الإجمالي للبطاقات التي تراها أثناء جلسة الدراسة، فتتحكم فيه حدود الرزمة التي تختار دراستها.</li>
+<li>تؤخذ خيارات <a href="deck-options.html#display-order">ترتيب العرض</a> من الرزمة التي تختار دراستها، لا من رزمة البطاقة الحالية.</li>
+</ul>
+<p>لنفترض مثلًا أن مجموعتك تتكون مما يلي:</p>
+<pre class="prose"><code>    - الرزمة أ (مجموعة الخيارات 1)
+      - الرزمة أ::الرزمة الفرعية ب (مجموعة الخيارات 2)</code></pre>
+<p>مجموعة الخيارات 1 ومجموعة الخيارات 2 متطابقتان، باستثناء أمرين:</p>
+<ul>
+<li>مجموعة الخيارات 1:<ul>
+<li><strong>خطوات التعلم</strong>: <code>1m 10m</code></li>
+<li><strong>ترتيب البطاقات الجديدة/المراجعات</strong>: <code>Mix with reviews</code> (خلط مع المراجعات)</li>
+</ul>
+</li>
+<li>مجموعة الخيارات 2:<ul>
+<li><strong>خطوات التعلم</strong>: <code>20m 2h</code></li>
+<li><strong>ترتيب البطاقات الجديدة/المراجعات</strong>: <code>Show after reviews</code> (إظهار بعد المراجعات)</li>
+</ul>
+</li>
+</ul>
+<p>إذا اخترت دراسة الرزمة الفرعية ب:</p>
+<ul>
+<li>ستكون خطوات التعلم لكل البطاقات الجديدة <code>20m 2h</code> (تُطبَّق مجموعة الخيارات 2).</li>
+<li>ستظهر كل البطاقات الجديدة بعد المراجعات (تُطبَّق مجموعة الخيارات 2).</li>
+</ul>
+<p>إذا اخترت دراسة الرزمة أ:</p>
+<ul>
+<li>ستكون خطوات التعلم للبطاقات الجديدة في الرزمة أ <code>1m 10m</code> (تُطبَّق مجموعة الخيارات 1).</li>
+<li>ستكون خطوات التعلم للبطاقات الجديدة في الرزمة الفرعية ب <code>20m 2h</code> (تُطبَّق مجموعة الخيارات 2).</li>
+<li>ستُخلط كل البطاقات الجديدة مع المراجعات (تُطبَّق مجموعة الخيارات 1).</li>
+</ul>
+<h2 id="daily-limits">الحدود اليومية<a class="anchor" href="#daily-limits" aria-hidden="true">#</a></h2>
+<h3 id="new-cardsday">عدد البطاقات الجديدة في اليوم<a class="anchor" href="#new-cardsday" aria-hidden="true">#</a></h3>
+<p>يتحكم هذا الخيار في عدد البطاقات الجديدة التي يمكن أن تُعرض عليك في كل يوم تفتح فيه البرنامج. وإذا درست أقل من الحد، أو فاتك يوم، عادت الأعداد في اليوم التالي إلى ما ضُبطت عليه أصلًا: فلن تظهر لك بطاقات أكثر مما يسمح به الحد الذي ضبطته.</p>
+<p>عند دراسة رزمة تحتوي على رزم فرعية، تتحكم الحدود المضبوطة لكل رزمة فرعية في العدد الأقصى للبطاقات المأخوذة من تلك الرزمة. أما حدود الرزمة المحددة، فتتحكم في العدد الإجمالي للبطاقات التي ستظهر.</p>
+<p>للإصدارات الأقدم، انظر <a href="../faqs/the-anki-2.1-scheduler.html">هذه الصفحة من الأسئلة الشائعة</a>.</p>
+<p>تزيد دراسة البطاقات الجديدة مؤقتًا عدد المراجعات المطلوبة منك في اليوم، لأن عليك أن تكرر المادة التي تعلمتها حديثًا عدة مرات قبل أن يطول الفاصل بين المراجعات بقدر ملحوظ. فإذا كنت تتعلم 20 بطاقة جديدة كل يوم بانتظام، فتوقّع أن تراجع نحو 200 بطاقة في اليوم. ويمكنك تقليل المراجعات المطلوبة بدراسة عدد أقل من البطاقات الجديدة كل يوم إلى أن يخف عبء المراجعة. وقد درس أكثر من مستخدم بحماس مئات البطاقات الجديدة في أيامه الأولى مع <bdi dir="ltr">Anki</bdi>، ثم أرهقته المراجعات المطلوبة.</p>
+<h3 id="maximum-reviewsday">عدد المراجعات الأقصى في اليوم<a class="anchor" href="#maximum-reviewsday" aria-hidden="true">#</a></h3>
+<p>يتيح لك وضع حد أعلى لعدد بطاقات المراجعة التي تظهر كل يوم. وعند بلوغ هذا الحد، لا يعرض <bdi dir="ltr">Anki</bdi> أي بطاقات مراجعة أخرى في ذلك اليوم، حتى إن بقيت بطاقات تنتظر. وإذا كنت تدرس بانتظام، فقد يساعدك هذا الإعداد على تخفيف الارتفاعات العابرة في عدد البطاقات المستحقة، وقد يقيك من نوبة قلبية حين تعود إلى <bdi dir="ltr">Anki</bdi> بعد انقطاع دام أسبوعًا. وعندما تُخفى مراجعات بسبب هذا الخيار، تظهر رسالة في شاشة التهنئة تقترح عليك رفع الحد إذا كان لديك وقت.</p>
+<p>عند دراسة رزمة تحتوي على رزم فرعية، يعمل حد المراجعات بطريقة مشابهة لحد البطاقات الجديدة.</p>
+<p>يحتسب <bdi dir="ltr">Anki</bdi> ضمن عدد المراجعات بطاقات التعلم التي <a href="preferences.html#scheduler">تخطّت الحد الفاصل بين يومين</a> (أي بطاقات التعلم التي تتجاوز خطواتها اليوم الواحد)، ولذلك تخضع هذه البطاقات لحد المراجعات.</p>
+<h3 id="per-deck-daily-limits">الحدود اليومية لكل رزمة<a class="anchor" href="#per-deck-daily-limits" aria-hidden="true">#</a></h3>
+<p>يمكن استخدام مجموعة الخيارات نفسها لرزم مختلفة مع حدود مخصصة لكل منها. وبذلك لا تحتاج إلى استنساخ مجموعات خيارات لهذا الغرض وحده، ويسهل عليك ضبط حدود مخصصة للرزم الفرعية.</p>
+<p>يوفّر <bdi dir="ltr">Anki</bdi> ثلاثة خيارات للحدود اليومية:</p>
+<ul>
+<li><strong>مجموعة الخيارات</strong>: ينطبق على كل الرزم التي تستخدم مجموعة الخيارات نفسها.</li>
+<li><strong>هذه الرزمة</strong>: خاص برزمة معيّنة.</li>
+<li><strong>اليوم فقط</strong>: خاص برزمة معيّنة، ومؤقت.</li>
+</ul>
+<h3 id="new-cards-ignore-review-limit">تتجاهل البطاقات الجديدة حد المراجعات<a class="anchor" href="#new-cards-ignore-review-limit" aria-hidden="true">#</a></h3>
+<p>ينطبق حد المراجعات افتراضيًا على البطاقات الجديدة أيضًا، فلا تظهر أي بطاقات جديدة بعد بلوغه. وإذا كان هذا الخيار مفعّلًا، فستظهر البطاقات الجديدة بغض النظر عن حد المراجعات.</p>
+<p>إذا تراكمت لديك بطاقات مراجعة متأخرة، فيُستحسن أن تتوقف عن دراسة بطاقات جديدة إلى أن تنتهي مما تراكم. فالاستمرار في دراسة بطاقات جديدة وأنت متأخر أصلًا قد يزيد التراكم سوءًا.</p>
+<h3 id="limits-start-from-top">الحدود تبدأ من الأعلى<a class="anchor" href="#limits-start-from-top" aria-hidden="true">#</a></h3>
+<p>افتراضيًا، إذا اخترت دراسة رزمة فرعية، فلا تنطبق عليها الحدود اليومية للرزمة التي تعلوها. لنفترض مثلًا أن حد البطاقات الجديدة 10 بطاقات في اليوم للرزمة الأم و20 بطاقة في اليوم لرزمها الفرعية. لا تؤثر الحدود المضبوطة للرزمة الأم في عدد البطاقات الجديدة التي يمكنك دراستها من رزمتها الفرعية.</p>
+<p>عند تفعيل هذا الخيار، إذا اخترت دراسة رزمة فرعية، فستنطبق عليها أيضًا الحدود المضبوطة للرزم التي تعلوها. ففي المثال السابق، لن تتمكن من دراسة إلا 10 بطاقات جديدة من الرزم الفرعية بدلًا من 20.</p>
+<p>قد يفيدك هذا الخيار إذا أردت دراسة الرزم الفرعية كلًّا على حدة، مع فرض حد إجمالي على البطاقات في كل الرزم الفرعية.</p>
+<h2 id="new-cards">بطاقات جديدة<a class="anchor" href="#new-cards" aria-hidden="true">#</a></h2>
+<p>لا تؤثر الخيارات هنا إلا في البطاقات الجديدة و<a href="getting-started.html#card-states">بطاقات التعلم</a>. وبعد أن تتخرج البطاقة (أي بعد أن تمر بكل خطوات التعلم)، لا تعود خيارات هذا القسم تنطبق عليها.</p>
+<h3 id="learning-steps">خطوات التعلم<a class="anchor" href="#learning-steps" aria-hidden="true">#</a></h3>
+<p>يتحكم في عدد مرات التكرار أثناء التعلم وفي الفاصل بينها. يجب إدخال فاصل واحد أو أكثر، مع ترك مسافة بين كل فاصلين. كلما نقرت زر <strong>جيد</strong> أثناء المراجعة، انتقلت البطاقة إلى الخطوة التالية. وكلما نقرت زر <strong>مجددًا</strong>، عادت البطاقة إلى الخطوة الأولى.</p>
+<p>لنفترض مثلًا أن خطوات التعلم لديك هي <code>1m 10m 1d</code>.</p>
+<ul>
+<li>عندما تنقر زر <strong>مجددًا</strong>، تعود البطاقة إلى الخطوة الأولى، وتظهر من جديد بعد دقيقة واحدة.</li>
+<li>عندما تنقر زر <strong>جيد</strong> على بطاقة جديدة، أو بعد خطوة الدقيقة الواحدة، تنتقل البطاقة إلى الخطوة التالية، وتظهر من جديد بعد 10 دقائق.</li>
+<li>عندما تنقر زر <strong>جيد</strong> على بطاقة بعد الخطوة التي مدتها 10 دقائق، تؤجَّل البطاقة إلى اليوم التالي.</li>
+<li>عندما تنقر زر <strong>جيد</strong> على البطاقة في اليوم التالي، تتخرج وتصبح بطاقة مراجعة. ثم تظهر من جديد بعد الفاصل المضبوط في خيار <em>فاصل التخرج</em>.</li>
+</ul>
+<p>يختلف عمل زر <strong>صعب</strong> بحسب الخطوة التي وصلت إليها.</p>
+<ul>
+<li>في الخطوة الأولى، يعرض زر <strong>صعب</strong> فاصلًا قدره <code>6m</code>. والفاصل <code>6m</code> هو متوسط الخطوتين الأوليين: <code>1m</code> و<code>10m</code>.<ul>
+<li>استثناء: إذا لم تكن لديك إلا خطوة تعلم واحدة، يعرض زر <strong>صعب</strong> فاصلًا يساوي تلك الخطوة مضروبة في 1.5. ولا يزيد هذا الفاصل على خطوة التعلم بأكثر من يوم واحد.</li>
+</ul>
+</li>
+<li>في أي خطوة أخرى، يكرر زر <strong>صعب</strong> تلك الخطوة.</li>
+</ul>
+<p>إذا لم يبقَ شيء آخر لدراسته، يعرض <bdi dir="ltr">Anki</bdi> افتراضيًا بطاقات التعلم قبل موعدها بما لا يزيد على 20 دقيقة. ولإيقاف ذلك أو تغيير هذه المدة، انظر <a href="preferences.html">التفضيلات</a>.</p>
+<h4 id="day-boundaries">الحد الفاصل بين يومين<a class="anchor" href="#day-boundaries" aria-hidden="true">#</a></h4>
+<p>تختلف معاملة <bdi dir="ltr">Anki</bdi> للخطوات الصغيرة عن معاملته للخطوات التي <a href="preferences.html#review">تتخطى الحد الفاصل بين يومين</a>. ففي الخطوات الصغيرة، تظهر البطاقات بمجرد انقضاء الفاصل، وتُقدَّم على بطاقات المراجعة والبطاقات الجديدة، لكي تجيب عن البطاقة بعد مدة أقرب ما تكون إلى الفاصل الذي طلبته. أما إذا تخطت الخطوة الحد الفاصل بين يومين، فيُحوَّل الفاصل تلقائيًا إلى أيام. فمثلًا، إذا كان اليوم التالي يبدأ بعد 5 ساعات وكان الفاصل 6 ساعات، يحوّل <bdi dir="ltr">Anki</bdi> الفاصل إلى يوم واحد.</p>
+<h3 id="graduating-interval">فاصل التخرج<a class="anchor" href="#graduating-interval" aria-hidden="true">#</a></h3>
+<p>عدد الأيام التي تمر قبل أن تظهر البطاقة من جديد، بعد أن تنقر زر «جيد» في خطوة التعلم الأخيرة. أي إنه أول فاصل زمني بعد تخرج بطاقة التعلم. انظر المثال الوارد <a href="deck-options.html#learning-steps">سابقًا في هذا القسم</a>.</p>
+<h3 id="easy-interval">فاصل البطاقات السهلة<a class="anchor" href="#easy-interval" aria-hidden="true">#</a></h3>
+<p>عدد الأيام التي تمر قبل أن تظهر البطاقة من جديد، بعد أن تنقر زر «سهل».</p>
+<p>يحوّل زر <strong>سهل</strong> بطاقة التعلم إلى بطاقة مراجعة أيًّا كانت الخطوة التي وصلت إليها، ويعطيها الفاصل الذي ضبطته في هذا الخيار. وينبغي دائمًا ألا يقل فاصل البطاقات السهلة عن فاصل التخرج، وعادةً ما يكون أطول منه ببضعة أيام.</p>
+<h3 id="insertion-order">ترتيب الإضافة<a class="anchor" href="#insertion-order" aria-hidden="true">#</a></h3>
+<p>يحدد هل تُضاف البطاقات الجديدة إلى الرزمة عشوائيًا أم بالتسلسل. وعندما تغيّر هذا الخيار، يعيد <bdi dir="ltr">Anki</bdi> ترتيب البطاقات في الرزم التي تستخدم مجموعة الخيارات الحالية.</p>
+<p>في إصدارات <bdi dir="ltr">Anki</bdi> الحديثة، ينبغي ترك هذا الخيار مضبوطًا على <code>Sequential</code> (متسلسل)، وضبط <a href="deck-options.html#display-order">ترتيب العرض</a> بدلًا منه.</p>
+<h2 id="lapses">سقطات<a class="anchor" href="#lapses" aria-hidden="true">#</a></h2>
+<p>عندما تنقر زر <strong>مجددًا</strong> على بطاقة مراجعة، يُسمى ذلك <em>سقطة</em>. وتؤثر الخيارات المذكورة هنا في البطاقات التي حدثت لها سقطة.</p>
+<h3 id="relearning-steps">خطوات إعادة التعلم<a class="anchor" href="#relearning-steps" aria-hidden="true">#</a></h3>
+<p>مثل خطوات التعلم، ولكن للبطاقات التي حدثت لها سقطة. عندما تخفق في بطاقة مراجعة (بالضغط على زر <strong>مجددًا</strong>)، تمر البطاقة عبر <em>خطوات إعادة التعلم</em> قبل أن تصبح بطاقة مراجعة من جديد.</p>
+<p>إذا تركت الخطوات فارغة، فستتخطى البطاقة مرحلة إعادة التعلم، وتُعطى افتراضيًا فاصلًا زمنيًا جديدًا مدته يوم واحد.</p>
+<h3 id="minimum-interval">الفاصل الأصغر<a class="anchor" href="#minimum-interval" aria-hidden="true">#</a></h3>
+<p>يحدد أقل عدد من الأيام يمر قبل أن تظهر البطاقة من جديد بعد انتهاء إعادة تعلمها. والقيمة الافتراضية يوم واحد، أي إن البطاقة تظهر من جديد في اليوم التالي لانتهاء إعادة التعلم.</p>
+<h3 id="leeches">البطاقات المستعصية<a class="anchor" href="#leeches" aria-hidden="true">#</a></h3>
+<p>تتحكم هذه الخيارات في طريقة تعامل <bdi dir="ltr">Anki</bdi> مع البطاقات المستعصية. للتفاصيل، انظر قسم <a href="leeches.html">البطاقات المستعصية</a>.</p>
+<h2 id="display-order">ترتيب العرض<a class="anchor" href="#display-order" aria-hidden="true">#</a></h2>
+<p>تؤخذ خيارات هذا القسم من الرزمة التي تختار دراستها، لا من رزمة البطاقة المعروضة حاليًا.</p>
+<p>تجد معلومات إضافية عن ترتيب العرض في <a href="studying.html#display-order">قسم الدراسة</a>.</p>
+<h3 id="new-card-gather-order">ترتيب جلب البطاقات الجديدة<a class="anchor" href="#new-card-gather-order" aria-hidden="true">#</a></h3>
+<p>يتحكم في كيفية جلب <bdi dir="ltr">Anki</bdi> البطاقات الجديدة من الرزمة. والخيارات هي:</p>
+<ul>
+<li><p><strong>الرزمة</strong>: يجلب البطاقات من كل رزمة فرعية بالترتيب، بدءًا من الأعلى. وتُجلب البطاقات من كل رزمة فرعية بترتيب مواضعها التصاعدي. وإذا بلغت الرزمة المحددة حدها اليومي، فقد يتوقف الجلب قبل المرور على كل الرزم الفرعية. وهذا الترتيب هو الأسرع في المجموعات الكبيرة، ويتيح لك إعطاء الأولوية للرزم الفرعية الأقرب إلى الأعلى.</p>
+<p>تُرتَّب الرزم والرزم الفرعية أبجديًا دائمًا، ولذلك يمكنك أن تضع قبل أسمائها أرقامًا مثل 001 للتحكم في ترتيب ظهورها. ويمكنك أيضًا وضع <code>_</code> أو <code>~</code> قبل الاسم لتظهر الرزمة في أعلى القائمة أو في أسفلها.</p>
+<div class="callout callout-note" role="note"><p>يرتّب <bdi dir="ltr">Anki</bdi> أسماء الرزم حرفًا حرفًا دون التمييز بين الأحرف الكبيرة والصغيرة، ولذلك تأتي علامة التلدة (~) بعد الأحرف من <bdi dir="ltr">A</bdi> إلى <bdi dir="ltr">Z</bdi>، ولكن قبل الأحرف ذات العلامات (مثل <bdi dir="ltr">É</bdi> أو <bdi dir="ltr">Ü</bdi>) وقبل أحرف أنظمة الكتابة الأخرى، كالعربية والسيريلية واليونانية والصينية واليابانية. فإذا كانت أسماء بعض رزمك تبدأ بحرف من هذه الأحرف، فضع علامة التلدة العريضة (～) قبل اسم الرزمة التي تريدها في أسفل القائمة، مثل «～غير مستخدمة». ولن يأتي بعدها عندئذٍ إلا الأسماء التي تبدأ برمز تعبيري (إيموجي).</p>
+</div>
+<p>يعتمد ترتيب المواضع في البداية على خيار «ترتيب الإضافة»، لكن يمكنك <a href="browsing.html#cards">تغيير موضع</a> البطاقات يدويًا بطرق مختلفة.</p>
+</li>
+<li><strong>الرزمة ثم ملحوظات عشوائية</strong>: يجلب البطاقات من كل رزمة فرعية بالترتيب، بدءًا من الأعلى. وتُجلب البطاقات في كل رزمة فرعية من ملحوظات مختارة عشوائيًا.</li>
+<li><strong>مواضع متصاعدة</strong>: يجلب البطاقات حسب مواضعها المتصاعدة (رقم الاستحقاق #)، أي الأقدم إضافةً أولًا في العادة.</li>
+<li><strong>مواضع متناقصة</strong>: يجلب البطاقات حسب مواضعها المتناقصة (رقم الاستحقاق #)، أي الأحدث إضافةً أولًا في العادة.</li>
+<li><strong>جلب الملحوظات عشوائيًا</strong>: يجلب البطاقات من ملحوظات مختارة عشوائيًا.</li>
+<li><strong>جلب البطاقات عشوائيًا</strong>: يجلب البطاقات بترتيب عشوائي.</li>
+</ul>
+<h3 id="new-card-sort-order">ترتيب فرز البطاقات الجديدة<a class="anchor" href="#new-card-sort-order" aria-hidden="true">#</a></h3>
+<p>يتحكم في كيفية فرز البطاقات الجديدة بعد جلبها. والخيارات هي:</p>
+<ul>
+<li><strong>نوع البطاقة</strong>: يعرض البطاقات بترتيب أرقام أنواعها. وتظهر البطاقات التي تشترك في رقم النوع بالترتيب الذي جُلبت به. وإذا كان دفن البطاقات الشقيقة غير مفعّل، يضمن ذلك أن ترى كل بطاقات أمام←خلف قبل أي بطاقة من بطاقات خلف←أمام. اختر هذا الخيار إذا كنت لا تريد أن تظهر البطاقات الشقيقة متقاربة جدًا.</li>
+<li><strong>ترتيب الجلب</strong>: يعرض البطاقات بالترتيب الذي جُلبت به تمامًا. وإذا كان دفن البطاقات الشقيقة غير مفعّل، فعادةً ما تظهر كل البطاقات الشقيقة واحدة تلو الأخرى.</li>
+<li><strong>نوع البطاقة، ثم عشوائي</strong>: يعرض البطاقات بترتيب أرقام أنواعها، لكنه يخلط البطاقات التي تشترك في رقم النوع. اختر هذا الخيار إذا أردت ترتيبًا عشوائيًا لا تتقارب فيه البطاقات الشقيقة كثيرًا.</li>
+<li><strong>فرز الملحوظات عشوائيًا، ثم نوع البطاقة</strong>: يختار الملحوظات عشوائيًا، ثم يعرض كل البطاقات الشقيقة لكل ملحوظة بالترتيب.</li>
+<li><strong>عشوائي</strong>: يخلط البطاقات المجلوبة خلطًا كاملًا.</li>
+</ul>
+<h3 id="newreview-order">ترتيب البطاقات الجديدة/المراجعات<a class="anchor" href="#newreview-order" aria-hidden="true">#</a></h3>
+<p>يحدد هل تُخلط البطاقات الجديدة مع بطاقات المراجعة أم تظهر قبلها أم بعدها.</p>
+<h3 id="interday-learningreview-order">ترتيب بطاقات التعلم ذات الخطوات التي تتجاوز اليوم الواحد والمراجعات<a class="anchor" href="#interday-learningreview-order" aria-hidden="true">#</a></h3>
+<p>يحدد هل تُخلط بطاقات التعلم وإعادة التعلم التي تتخطى الحد الفاصل بين يومين مع بطاقات المراجعة أم تظهر قبلها أم بعدها. ولأن بطاقات التعلم أصعب في الغالب من بطاقات المراجعة، يفضّل بعض المستخدمين رؤيتها في النهاية (لإنجاز السهل أولًا) أو في البداية (ليتسع الوقت لمراجعة ما نسوه منها).</p>
+<h3 id="review-sort-order">ترتيب فرز المراجعات<a class="anchor" href="#review-sort-order" aria-hidden="true">#</a></h3>
+<p>يتحكم في كيفية فرز بطاقات المراجعة. والخيارات هي:</p>
+<ul>
+<li><strong>تاريخ الاستحقاق، ثم عشوائي</strong>: الترتيب الافتراضي، ويعطي الأولوية للبطاقات التي انتظرت مدة أطول، وهو الترتيب الموصى به إذا لم تكن متأخرًا في مراجعاتك، أو لم يتراكم لديك منها إلا القليل. أما إذا انقطعت مدة طويلة أو تأخرت في مراجعاتك، فقد يكون من المفيد تغيير ترتيب الفرز مؤقتًا.</li>
+<li><strong>تاريخ الاستحقاق، ثم الرزمة</strong>: يعطي هذا أيضًا الأولوية للبطاقات التي انتظرت مدة أطول، ثم يعرض بطاقات المراجعة من كل رزمة فرعية على التوالي.</li>
+<li><strong>الرزمة، ثم تاريخ الاستحقاق</strong>: يعرض بطاقات المراجعة من كل رزمة فرعية على التوالي. ولا يُنصح بهذا الترتيب عمومًا، لأن ظهور المادة بالترتيب نفسه دائمًا يسهّل تخمين الإجابة من السياق، ويجعل التذكر أضعف.</li>
+<li><strong>فواصل متزايدة</strong>: يعرض البطاقات ذات الفواصل الأقصر أولًا.</li>
+<li><strong>فواصل متناقصة</strong>: يعرض البطاقات ذات الفواصل الأطول أولًا.</li>
+<li><strong>سهولة متصاعدة</strong>: يعرض البطاقات الأصعب أولًا.</li>
+<li><strong>سهولة متناقصة</strong>: يعرض البطاقات الأقل صعوبة أولًا.</li>
+<li><p><strong>التأخر النسبي</strong>: يعرض أولًا البطاقات التي يكون احتمال نسيانك لها أكبر. ويُنصح بهذا الترتيب عمومًا إذا تراكمت لديك مراجعات كثيرة قد يستغرق إنهاؤها بعض الوقت، وأردت تقليل احتمال نسيان مزيد من البطاقات.</p>
+<p>عند استخدام خوارزمية <bdi dir="ltr">SM-2</bdi>، يُحدَّد التأخر بالمقارنة بين مدة تأخر البطاقات وطول فاصلها الزمني. فمثلًا، إذا كان الفاصل الزمني الحالي لبطاقة 5 أيام وتأخرت يومين، فإنها تظهر قبل بطاقة فاصلها الزمني الحالي 10 أيام وتأخرت 3 أيام.</p>
+<p>عند تفعيل <bdi dir="ltr">FSRS</bdi>، يختفي ترتيب الفرز هذا؛ والخيار المقابل له في <bdi dir="ltr">FSRS</bdi> هو <strong>إمكانية الاسترجاع تصاعديًا</strong>، ويُحسب بناءً على إمكانية استرجاع كل بطاقة (احتمال تذكرها) وعلى معدل التذكر المرغوب فيه المضبوط في مجموعة الخيارات.</p>
+</li>
+</ul>
+<h2 id="burying">الدفن<a class="anchor" href="#burying" aria-hidden="true">#</a></h2>
+<p>عندما يجلب <bdi dir="ltr">Anki</bdi> البطاقات، يجلب أولًا بطاقات التعلم ذات الخطوات الصغيرة، ثم بطاقات التعلم التي تتجاوز خطواتها اليوم الواحد، ثم بطاقات المراجعة، وأخيرًا البطاقات الجديدة. ويؤثر هذا في كيفية عمل الدفن:</p>
+<ul>
+<li>إذا كانت كل خيارات الدفن مفعّلة، فستظهر من البطاقات الشقيقة تلك التي تأتي أولًا في هذا الترتيب. فمثلًا، تُفضَّل بطاقة المراجعة على البطاقة الجديدة.</li>
+<li>لا يمكن للبطاقات الشقيقة التي تأتي لاحقًا في هذا الترتيب أن تدفن أنواع البطاقات التي تسبقها. فمثلًا، إذا أوقفت دفن البطاقات الجديدة ودرست بطاقة جديدة، فلن تُدفن أي بطاقات مراجعة ولا أي بطاقات تعلم تتجاوز خطواتها اليوم الواحد، وقد ترى بطاقة مراجعة وشقيقتها الجديدة في الجلسة نفسها.</li>
+</ul>
+<p>الخيارات هي:</p>
+<ul>
+<li><strong>دفن البطاقات الشقيقة الجديدة حتى اليوم التالي</strong>: يحدد هل تؤجَّل إلى اليوم التالي البطاقات الجديدة الأخرى للملحوظة نفسها (مثل البطاقات المعكوسة والفراغات المتجاورة).</li>
+<li><strong>دفن بطاقات المراجعة الشقيقة حتى اليوم التالي</strong>: يحدد هل تؤجَّل إلى اليوم التالي بطاقات المراجعة الأخرى للملحوظة نفسها.</li>
+<li><strong>دفن بطاقات التعلم الشقيقة التي تتجاوز خطواتها اليوم</strong>: يحدد هل تؤجَّل إلى اليوم التالي بطاقات التعلم الأخرى للملحوظة نفسها التي تخطت الحد الفاصل بين يومين.</li>
+</ul>
+<p>لمزيد من المعلومات عن دفن البطاقات، انظر <a href="studying.html#siblings-and-burying">هذا القسم</a> من الدليل.</p>
+<h2 id="audio">الصوت<a class="anchor" href="#audio" aria-hidden="true">#</a></h2>
+<ul>
+<li><strong>لا تشغل الصوت تلقائيًا</strong>: افتراضيًا، يشغّل <bdi dir="ltr">Anki</bdi> تلقائيًا أي مقاطع صوتية في بطاقاتك. وإذا فعّلت هذا الخيار، فلن يشغّل الصوت إلى أن تضغط مفتاح إعادة تشغيل الصوت، <kbd><bdi dir="ltr">R</bdi></kbd> أو <kbd><bdi dir="ltr">F5</bdi></kbd>.</li>
+<li><strong>تجاهل أصوات جانب السؤال عند تشغيل أصوات جانب الجواب</strong>: يحدد هل تُشغَّل أصوات جانب السؤال عندما تعيد تشغيل الصوت في جانب الجواب. ولاحظ أن <bdi dir="ltr">Anki</bdi> <a href="templates/fields.html#special-fields">لا يشغّل تلقائيًا</a> أصوات الحقل <code>{{FrontSide}}</code>. ولا يؤثر هذا الخيار في التشغيل التلقائي.</li>
+</ul>
+<h2 id="timers">مؤقت<a class="anchor" href="#timers" aria-hidden="true">#</a></h2>
+<span id="timer"></span><p>يرصد <bdi dir="ltr">Anki</bdi> المدة التي تستغرقها في الإجابة عن كل بطاقة، ليتمكن من عرض الوقت الذي أمضيته في الدراسة كل يوم. ولا تؤثر هذه المدة في الجدولة.</p>
+<h3 id="internal-timer">المؤقت الداخلي<a class="anchor" href="#internal-timer" aria-hidden="true">#</a></h3>
+<ul>
+<li>المدة القصوى للإجابة بالثواني: الحد الافتراضي 60 ثانية. وإذا استغرقت أكثر من ذلك، يفترض <bdi dir="ltr">Anki</bdi> أنك ابتعدت عن حاسوبك أو انشغلت بشيء آخر، ولا يسجل أكثر من 60 ثانية، حتى لا تصبح إحصائياتك غير دقيقة.</li>
+<li>يعمل هذا المؤقت الداخلي من لحظة ظهور السؤال إلى أن تضغط زرًا لتقييم إجابتك. وإذا كنت تقضي باستمرار أكثر من 60 ثانية في البطاقة الواحدة، فمن المفيد أن ترفع هذا الحد، والأفضل من ذلك أن تبسّط بطاقاتك.</li>
+</ul>
+<h3 id="on-screen-timer">المؤقت الظاهر على الشاشة<a class="anchor" href="#on-screen-timer" aria-hidden="true">#</a></h3>
+<ul>
+<li>إظهار مؤقت الإجابة: يُظهر في شاشة المراجعة مؤقتًا يعدّ الوقت الذي تستغرقه في دراسة كل بطاقة. (يتوقف هذا المؤقت عند بلوغ «المدة القصوى للإجابة بالثواني» المضبوطة للمؤقت الداخلي.)</li>
+<li>إيقاف الموقت عند الإجابة: يحدد هل يتوقف المؤقت الظاهر على الشاشة عند إظهار الجواب أم يستمر إلى أن تضغط زرًا لتقييم إجابتك. ولا يؤثر هذا الخيار في الوقت المسجَّل لإحصائياتك.</li>
+</ul>
+<h2 id="auto-advance">تقديم تلقائي<a class="anchor" href="#auto-advance" aria-hidden="true">#</a></h2>
+<p>تتطلب ميزة «تقديم تلقائي» الإصدار 23.12 من <bdi dir="ltr">Anki</bdi> أو إصدارًا أحدث، وهي تتيح لك تنفيذ بعض الإجراءات تلقائيًا بعد مرور مدة معيّنة. ولاستخدامها، عليك أولًا ضبط قيمة غير الصفر في خيار <strong>عدد ثواني ظهور السؤال</strong> أو خيار <strong>عدد الثواني ظهور الجواب</strong> أو في كليهما. ثم اختر «تقديم تلقائي» من زر <strong>المزيد</strong> في شاشة المراجعة لبدء التقديم.</p>
+<h2 id="easy-days">الأيام السهلة<a class="anchor" href="#easy-days" aria-hidden="true">#</a></h2>
+<p>إذا أردت أن تخصص وقتًا أقل للدراسة في بعض أيام الأسبوع، مثل يوم الأحد، فاستخدم هذه الميزة. فبعد حساب الفاصل الزمني، يُعدَّل بمقدار صغير لتغيير تاريخ الاستحقاق. ولاحظ أن ضبط كل الأيام على «مخفض» أو «أدنى» يؤدي إلى عبء المراجعة نفسه الذي ينتج عن ضبط كل الأيام على «عادي». تعمل هذه الميزة مع <bdi dir="ltr">FSRS</bdi> ومع خوارزمية <bdi dir="ltr">SM-2</bdi> القديمة. ولا يؤدي تغيير إعداد «الأيام السهلة» إلى تغيير الفواصل الزمنية الحالية بأثر رجعي، بل يؤثر في الفواصل المستقبلية فقط. وباختصار، لن ترى تغيرًا فوريًا في عدد البطاقات المستحقة.</p>
+<h2 id="fsrs"><bdi dir="ltr">FSRS</bdi><a class="anchor" href="#fsrs" aria-hidden="true">#</a></h2>
+<p><a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki/ABC-of-FSRS" rel="noopener">المجدول الحر للتكرار المتباعد (<bdi dir="ltr">FSRS</bdi>)</a> (بالإنجليزية) بديل لخوارزمية <bdi dir="ltr">SuperMemo 2</bdi> (<bdi dir="ltr">SM-2</bdi>) القديمة في <bdi dir="ltr">Anki</bdi>. وهو أدق في تحديد مقدار ما يُحتمل أن تنساه من المعلومات، فيمكنه أن يساعدك على تذكر مزيد من المواد في المدة نفسها.</p>
+<p>عند تفعيل <bdi dir="ltr">FSRS</bdi>، تُتاح بعض الخيارات الجديدة، وتُخفى الخيارات الخاصة بـ <bdi dir="ltr">SM-2</bdi>، مثل خيار <strong>فاصل التخرج</strong> وخيار <strong>مكافأة البطاقات السهلة</strong>. ويسري تفعيل <bdi dir="ltr">FSRS</bdi> على كل مجموعات الخيارات.</p>
+<p><strong>قبل التفعيل</strong></p>
+<ul>
+<li>تحقق من أن كل تطبيقات <bdi dir="ltr">Anki</bdi> التي تستخدمها تدعم <bdi dir="ltr">FSRS</bdi>. يدعمه <bdi dir="ltr">Anki 23.10</bdi> و<bdi dir="ltr">AnkiMobile 23.10</bdi> و<bdi dir="ltr">AnkiWeb</bdi>، ويدعمه <bdi dir="ltr">AnkiDroid</bdi> بدءًا من الإصدار 2.17. وإذا كان أحد تطبيقاتك لا يدعمه، فلن تسير الأمور كما ينبغي.</li>
+<li>إذا سبق أن استخدمت نسخة <bdi dir="ltr">FSRS</bdi> التي تعمل عبر «جدولة مخصصة»، فأفرغ قسم «جدولة مخصصة» قبل تفعيل <bdi dir="ltr">FSRS</bdi>.</li>
+</ul>
+<h3 id="a-short-guide">دليل مختصر<a class="anchor" href="#a-short-guide" aria-hidden="true">#</a></h3>
+<ul>
+<li>فعّل <bdi dir="ltr">FSRS</bdi> من قسم «<bdi dir="ltr">FSRS</bdi>» في أسفل نافذة خيارات الرزمة. ولا يمكن تفعيل <bdi dir="ltr">FSRS</bdi> إلا لكل مجموعات الخيارات معًا؛ فلا يمكنك تفعيله لبعضها وتعطيله لغيرها.</li>
+<li>اجعل كل خطوات التعلم وإعادة التعلم أقصر من <bdi dir="ltr">1d</bdi>، على أن تستطيع إكمالها في اليوم نفسه. ولا يُنصح بخطوة <bdi dir="ltr">23h</bdi> مع أنها أقل من يوم واحد، لأنك لن تتمكن من إنهائها في يوم مراجعتك الأولى. أما الخطوات من قبيل <bdi dir="ltr">10m</bdi> أو <bdi dir="ltr">30m</bdi>، فهي جيدة.</li>
+<li>انقر زر «تحسين المجموعة الحالية» تحت حقل «عوامل <bdi dir="ltr">FSRS</bdi>». وإذا ظهرت رسالة تقول «يبدو أن عوامل <bdi dir="ltr">FSRS</bdi> محسنة بالفعل»، فلا بأس في ذلك. </li>
+<li>اختر قيمة لمعدل التذكر المرغوب فيه، وهو نسبة البطاقات التي تتذكرها بنجاح عند استحقاقها. <strong>هذا أهم إعداد في <bdi dir="ltr">FSRS</bdi>. وكلما ارتفع معدل التذكر، قصرت الفواصل الزمنية وزاد عدد المراجعات في اليوم.</strong> القيمة الافتراضية 90%، وهي توازن جيدًا بين التذكر وعبء المراجعة. فوق 90% يزداد عبء المراجعة بسرعة كبيرة، وفوق 97% قد يصبح مرهقًا للغاية. ويمكنك استخدام <a href="deck-options.html#compute-minimum-recommended-retention">«حساب معدل التذكر الأمثل»</a> ليساعدك على اختيار قيمة معدل التذكر المرغوب فيه.</li>
+</ul>
+<p>العوامل ومعدل التذكر المرغوب فيه خاصة بكل مجموعة خيارات، ولذلك يمكنك إنشاء عدة مجموعات خيارات بإعدادات مختلفة.</p>
+<p>يستطيع <bdi dir="ltr">FSRS</bdi> التكيف مع أي عادة تقريبًا، إلا واحدة: الضغط على «صعب» بدلًا من «مجددًا» عندما تنسى المعلومة. فعندما تضغط على «صعب»، يفترض <bdi dir="ltr">FSRS</bdi> أنك تذكرت المعلومة فعلًا (وإن كان ذلك بعد تردد وجهد ذهني كبير). وإذا ضغطت على «صعب» وأنت لم تتذكر المعلومة، فستصبح كل الفواصل الزمنية طويلة إلى حد غير معقول. فإذا كانت لديك هذه العادة، فغيّرها واضغط على «مجددًا» عندما تنسى المعلومة.</p>
+<p>أما عن توافق الإضافات، فالقاعدة العامة ألا تستخدم مع <bdi dir="ltr">FSRS</bdi> أي إضافة تؤثر بأي شكل في الفواصل الزمنية والجدولة.</p>
+<h3 id="desired-retention">معدل التذكر المرغوب فيه<a class="anchor" href="#desired-retention" aria-hidden="true">#</a></h3>
+<p>يحدد معدل التذكر المرغوب فيه مدى احتمال تذكرك للبطاقات عندما يحين موعد مراجعتها. وبالقيمة الافتراضية 90%، تُجدول البطاقات بحيث يكون احتمال تذكرك لها 90% عندما تظهر للمراجعة من جديد. ومعنى ذلك في الأحوال العادية أن تتذكر نحو 90% من البطاقات عند مراجعتها، وألا تخفق إلا في نحو 10% منها.</p>
+<p>يوضح الرسم البياني التالي كيف يتغير عبء المراجعة بتغير معدل التذكر المرغوب فيه:</p>
+<p><img src="../../media/FSRS_retention.webp" alt="رسم بياني يُظهر زيادة أسّية في عبء المراجعة كلما اقترب معدل التذكر المرغوب فيه من الواحد." loading="lazy"></p>
+<p>يختلف الشكل الدقيق للرسم البياني من شخص إلى آخر، لكن شكله العام متقارب لدى الجميع. وعمومًا، عندما يكون معدل التذكر المرغوب فيه أدنى، يقل عدد المراجعات المطلوبة منك في اليوم بقدر كبير، لكنك تنسى أيضًا بطاقات أكثر. وكلما اقترب معدل التذكر المرغوب فيه من 100%، ازداد عبء المراجعة زيادة حادة. ولهذا ننصحك بالحذر عند تعديل هذه القيمة، ونوصي بإبقائها دون 97%.</p>
+<p>في آخر إصدار من <bdi dir="ltr">Anki</bdi>، يمكنك ضبط معدل التذكر المرغوب فيه لكل رزمة على حدة، حتى إن كانت الرزم تستخدم مجموعة الخيارات نفسها.</p>
+<h3 id="help-me-decide">ساعدني في اتخاذ القرار<a class="anchor" href="#help-me-decide" aria-hidden="true">#</a></h3>
+<p>يتيح لك خيار <strong>ساعدني في اتخاذ القرار (تجريبي)</strong> محاكاة عبء المراجعة عند مستويات مختلفة من التذكر. وبعبارة أخرى، يمكنك أن تعرف كيف يبدو الرسم البياني الذي يربط بين التذكر وعبء المراجعة في حالتك أنت. وقد يساعدك ذلك على اختيار القيمة الأنسب لاحتياجاتك من معدل التذكر المرغوب فيه.</p>
+<p>إذا لم تعرف ماذا تفعل بهذه المعلومات، فاسأل نفسك: «كم مراجعة أستطيع إجراءها فعلًا في اليوم؟» أو «كم دقيقة أستطيع أن أخصصها فعلًا للمراجعة في اليوم؟»، ثم انظر إلى الرسم البياني المقابل لعبء المراجعة لتعرف أي قيمة لمعدل التذكر المرغوب فيه تعطيك عبئًا يمكنك تحمله.</p>
+<p>أو انظر إلى عدد المراجعات (أو الوقت) في اليوم عند معدل التذكر المرغوب فيه <em>الحالي</em> لديك، ثم انظر كيف سيتغير إذا غيّرت هذا المعدل، واسأل نفسك: «هل يستحق ما سأتذكره زيادةً أن أدرس كل هذا الوقت الإضافي؟» أو «هل يستحق الوقت الذي سأوفره أن أنسى هذا القدر الإضافي؟».</p>
+<p>لمزيد من المعلومات عن المحاكي، اقرأ <a href="deck-options.html#the-simulator">هذا القسم</a>.</p>
+<h3 id="fsrs-parameters">عوامل <bdi dir="ltr">FSRS</bdi><a class="anchor" href="#fsrs-parameters" aria-hidden="true">#</a></h3>
+<p>تؤثر عوامل <bdi dir="ltr">FSRS</bdi> في كيفية جدولة البطاقات. لا تغيّر العوامل يدويًا ولا تنسخها من شخص آخر.</p>
+<p><strong>تحسين عوامل <bdi dir="ltr">FSRS</bdi></strong></p>
+<p>تعتمد أداة التحسين في <bdi dir="ltr">FSRS</bdi> على التعلم الآلي لمعرفة أنماط ذاكرتك وإيجاد العوامل الأنسب لسجل مراجعاتك. ولهذا تحتاج إلى عدد من المراجعات لضبط العوامل بدقة.</p>
+<p>عندما تنقر زر <strong>تحسين المجموعة الحالية</strong>، يحلل <bdi dir="ltr">FSRS</bdi> سجل مراجعاتك، وينشئ عوامل مثلى لذاكرتك وللمحتوى الذي تدرسه. وإذا كانت رزمك تتفاوت كثيرًا في صعوبتها عليك، فيُنصح بتعيين مجموعات خيارات منفصلة لها، لأن عوامل الرزم الأسهل ستختلف عن عوامل الرزم الأصعب. ولا حاجة إلى تحسين العوامل على فترات متقاربة: تكفي مرة واحدة كل شهر.</p>
+<p>تُحسب العوامل افتراضيًا من سجل مراجعات كل الرزم التي تستخدم مجموعة الخيارات الحالية. وإذا أردت تغيير البطاقات المستخدمة في التحسين، فيمكنك <a href="searching.html">تعديل عبارة البحث</a> قبل تحسين العوامل.</p>
+<p>يمكنك أيضًا تحسين العوامل لكل مجموعات خياراتك دفعة واحدة بالنقر على خيار <strong>تحسين كل المجموعات</strong>.</p>
+<p><strong>فحص الدقة</strong></p>
+<p>يمكنك تفعيل خيار <strong>فحص الدقة عند التحسين (بطيء)</strong> للتحقق من مدى قدرة <bdi dir="ltr">FSRS</bdi> على التكيف مع سجل مراجعاتك. وهذه بعض الأسباب الشائعة التي قد تجعل أداء <bdi dir="ltr">FSRS</bdi> غير جيد:</p>
+<ul>
+<li>قلة عدد المراجعات (أقل من بضع مئات). ولأن <bdi dir="ltr">FSRS</bdi> خوارزمية تعلم آلي، فهو يحتاج إلى بيانات يتعلم منها.</li>
+<li><a href="studying.html#answer-buttons">إساءة استخدام «صعب»</a>. <strong>لا</strong> ينبغي استخدام «صعب» عندما تنسى الجواب؛ فهو تقييم نجاح لا تقييم فشل.</li>
+<li>عدم استخدام «مجددًا» عندما تنسى الجواب. يفترض <bdi dir="ltr">Anki</bdi> أنك ستضغط على «مجددًا» إذا نسيت الجواب، وعلى «صعب» أو «جيد» أو «سهل» إذا تذكرته.</li>
+</ul>
+<h3 id="reschedule-cards-on-change">إعادة جدولة البطاقات عند التغيير<a class="anchor" href="#reschedule-cards-on-change" aria-hidden="true">#</a></h3>
+<p>يحدد هذا الخيار هل تتغير تواريخ استحقاق البطاقات عندما تفعّل <bdi dir="ltr">FSRS</bdi> أو تغيّر معدل التذكر المرغوب فيه أو تغيّر العوامل. والوضع الافتراضي هو عدم إعادة جدولة البطاقات: تستخدم المراجعات المستقبلية الجدولة الجديدة، لكن لا يطرأ أي تغيير فوري على عبء المراجعة. أما إذا كانت إعادة الجدولة مفعّلة، فستتغير تواريخ استحقاق البطاقات. وبحسب معدل التذكر المرغوب فيه لديك، يؤدي ذلك في كثير من الأحيان إلى استحقاق عدد كبير من البطاقات، ولذلك <strong>لا يُنصح بهذا الخيار</strong> عند الانتقال من <bdi dir="ltr">SM-2</bdi> لأول مرة.</p>
+<p>لا تستخدم هذا الخيار إلا قليلًا وعند الحاجة، لأنه يضيف صفًا إلى سجل مراجعات كل بطاقة من بطاقاتك، ويزيد حجم مجموعتك.</p>
+<p>إذا كنت تنتقل من <bdi dir="ltr">SM-2</bdi> لأول مرة وأردت مع ذلك استخدام هذا الخيار، فننصحك بأن تنشئ نسخة احتياطية أولًا، ثم تفعّل <bdi dir="ltr">FSRS</bdi> مع إعادة الجدولة. وعند الحاجة، يمكنك بعد ذلك التراجع أو الاستعادة من النسخة الاحتياطية.</p>
+<h3 id="compute-minimum-recommended-retention">حساب معدل التذكر الأمثل (قبل 25.07)<a class="anchor" href="#compute-minimum-recommended-retention" aria-hidden="true">#</a></h3>
+<div class="callout callout-warning" role="note"><p><em><strong>ميزة محذوفة</strong></em></p>
+<p>حُذفت هذه الميزة بدءًا من الإصدار 25.07 من <bdi dir="ltr">Anki</bdi></p>
+</div>
+<p>تحاول ميزة «حساب معدل التذكر الأمثل» (<bdi dir="ltr">CMRR</bdi>، أي حساب معدل التذكر الأدنى المستحسن) إيجاد قيمة معدل التذكر المرغوب فيه التي تجعلك تتعلم أكبر قدر من المواد في أقل وقت. ويمكن أن تتخذ العدد المحسوب مرجعًا عند تحديد معدل التذكر المرغوب فيه. ويمكنك اختيار معدل أعلى منه إذا كنت مستعدًا لتخصيص وقت أطول للدراسة مقابل نسبة تذكر أكبر. لكن لا يُنصح بضبط معدل التذكر المرغوب فيه على قيمة أقل من هذا الحد الأدنى، لأنك ستمضي في الدراسة وقتًا أطول من اللازم بسبب زيادة النسيان.</p>
+<h3 id="the-simulator">المحاكي<a class="anchor" href="#the-simulator" aria-hidden="true">#</a></h3>
+<p>يمكنك استخدام المحاكي لتقدير عبء المراجعة، إما بعدد المراجعات في اليوم وإما بعدد دقائق الدراسة في اليوم.</p>
+<ul>
+<li>يحدد خيار <strong>عدد الأيام المطلوب محاكاتها</strong> عدد أيام الدراسة التي تشملها المحاكاة.</li>
+<li>يحدد خيار <strong>بطاقات جديدة إضافية للمحاكاة</strong> هل تشمل المحاكاة بطاقات أكثر مما تضمه مجموعة الخيارات هذه حاليًا. فمثلًا، إذا كانت لديك الآن 100 بطاقة تستخدم مجموعة الخيارات هذه، وضبطت خيار <strong>بطاقات جديدة إضافية للمحاكاة</strong> على 50، فستشمل المحاكاة 150 بطاقة في المجموع. وقد يفيدك ذلك إذا كنت تنوي إنشاء مزيد من البطاقات الجديدة في المستقبل.</li>
+<li>يتحكم خيار <strong>عدد البطاقات الجديدة في اليوم</strong> وخيار <strong>عدد المراجعات الأقصى في اليوم</strong> في عدد البطاقات الجديدة التي ستتعلمها كل يوم وفي العدد الأقصى للمراجعات في اليوم.</li>
+<li>يتحكم خيار <strong>الفاصل الأقصى</strong> في أقصى طول للفاصل الزمني (بالأيام).</li>
+</ul>
+<p>لتكون المحاكاة واقعية قدر الإمكان، يأخذ المحاكي في الحسبان حالات الذاكرة الفعلية لبطاقاتك (الصعوبة والاستقرار وإمكانية الاسترجاع). ويستخدم أيضًا عوامل <bdi dir="ltr">FSRS</bdi> وقيمة معدل التذكر المرغوب فيه لديك، ولذلك يؤثر تغييرهما في المحاكاة.</p>
+<h4 id="learning-and-relearning-steps">خطوات التعلم وخطوات إعادة التعلم<a class="anchor" href="#learning-and-relearning-steps" aria-hidden="true">#</a></h4>
+<p>لا يُنصح بخطوات تعلم أو إعادة تعلم مدتها يوم واحد أو أكثر عند استخدام <bdi dir="ltr">FSRS</bdi>. والسبب الرئيسي لشيوعها مع خوارزمية <bdi dir="ltr">SM-2</bdi> القديمة أن الإخفاق المتكرر في بطاقة بعد تخرجها من مرحلة التعلم كان يمكن أن يخفض سهولتها كثيرًا، فيؤدي إلى ما سماه بعضهم «جحيم السهولة». ولا يعاني <bdi dir="ltr">FSRS</bdi> من هذه المشكلة. وبإبقاء خطوات التعلم أقصر من يوم، تتيح لـ <bdi dir="ltr">FSRS</bdi> جدولة البطاقات في الأوقات المثلى لمادتك وذاكرتك وفق حساباته. وثمة سبب آخر لتجنب خطوات التعلم الأطول، وهو أن <bdi dir="ltr">FSRS</bdi> قد يجدول المراجعة الأولى بعد مدة أقصر من خطوة التعلم الأخيرة، فيعرض زر <strong>صعب</strong> مدة أطول مما يعرضه زر <strong>جيد</strong>.</p>
+<p>ننصحك أيضًا بإبقاء عدد خطوات التعلم عند أدنى حد. فالأدلة تُظهر أن تكرار البطاقة عدة مرات في يوم واحد لا يسهم كثيرًا في الذاكرة الطويلة الأمد، ولذلك من الأفضل أن تصرف وقتك في بطاقات أخرى أو أن تقصّر جلسة الدراسة.</p>
+<p>في آخر إصدار من <bdi dir="ltr">Anki</bdi>، يمكنك أن تترك لـ <bdi dir="ltr">FSRS</bdi> التحكم في الجدولة القصيرة الأمد بترك حقل خطوات التعلم أو حقل خطوات إعادة التعلم فارغًا. وهذه ميزة تجريبية. ولاحظ أن <bdi dir="ltr">FSRS-5</bdi> <em>يستطيع</em> أن يعطيك فواصل أقصر من يوم واحد، لكنه قد <em>لا يفعل</em>. فقد يكون فاصل زر <strong>مجددًا</strong> يومًا واحدًا، أو أطول من ذلك.</p>
+<h4 id="add-on-compatibility">توافق الإضافات<a class="anchor" href="#add-on-compatibility" aria-hidden="true">#</a></h4>
+<p>قد تتعارض بعض الإضافات مع <bdi dir="ltr">FSRS</bdi>. والقاعدة العامة أن أي إضافة تؤثر في الفواصل الزمنية للبطاقات ينبغي ألا تُستخدم مع <bdi dir="ltr">FSRS</bdi>. وتجد قائمة بالإضافات الشائعة ومدى توافقها مع <bdi dir="ltr">FSRS</bdi> في صفحة <a href="https://github.com/open-spaced-repetition/fsrs4anki#add-on-compatibility" rel="noopener">توافق الإضافات</a> (بالإنجليزية).</p>
+<h4 id="more">المزيد<a class="anchor" href="#more" aria-hidden="true">#</a></h4>
+<p>تجد إجابات عدد من الأسئلة المتكررة عن <bdi dir="ltr">FSRS</bdi> في <a href="../faqs/frequently-asked-questions-about-fsrs.html">صفحة الأسئلة الشائعة الخاصة به</a>.</p>
+<p>لمزيد من المعلومات عن <bdi dir="ltr">FSRS</bdi>، انظر:</p>
+<ul>
+<li><a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki" rel="noopener">ويكي <bdi dir="ltr">FSRS4Anki</bdi></a> (بالإنجليزية)</li>
+<li><a href="https://github.com/open-spaced-repetition/fsrs4anki" rel="noopener"><bdi dir="ltr">FSRS4Anki</bdi> على <bdi dir="ltr">GitHub</bdi></a> (بالإنجليزية)</li>
+</ul>
+<h2 id="advanced">متقدم<a class="anchor" href="#advanced" aria-hidden="true">#</a></h2>
+<h3 id="maximum-interval">الفاصل الأقصى<a class="anchor" href="#maximum-interval" aria-hidden="true">#</a></h3>
+<p>أقصى عدد من الأيام يمر قبل أن تظهر بطاقة المراجعة من جديد. وعندما يبلغ الفاصل الزمني لبطاقة هذا الحد، يعطي كل من زر <strong>صعب</strong> وزر <strong>جيد</strong> وزر <strong>سهل</strong> الفاصل نفسه. وكلما كان الحد أقصر، زاد عبء المراجعة. والقيمة الافتراضية 100 سنة؛ ويمكنك خفضها إلى عدد أصغر إذا كنت مستعدًا لتخصيص وقت إضافي للدراسة مقابل معدل تذكر أعلى.</p>
+<h3 id="historical-retention">معدل التذكر التاريخي<a class="anchor" href="#historical-retention" aria-hidden="true">#</a></h3>
+<p>يكون هذا الإعداد مخفيًا ما لم يكن <bdi dir="ltr">FSRS</bdi> مفعّلًا.</p>
+<p>عندما يكون جزء من سجل مراجعاتك مفقودًا، يحتاج <bdi dir="ltr">FSRS</bdi> إلى سد الثغرات. وما لم تغيّر هذا الخيار، فهو يفترض أنك تذكرت 90% من المواد عندما أجريت تلك المراجعات القديمة. وإذا كان معدل تذكرك القديم أعلى أو أقل من 90% بفارق ملحوظ، فإن ضبط هذا الخيار يتيح لـ <bdi dir="ltr">FSRS</bdi> تقدير المراجعات المفقودة بدقة أكبر.</p>
+<p>قد يكون سجل مراجعاتك ناقصًا لسببين:</p>
+<ul>
+<li>لأنك تستخدم خيار <strong>تجاهل المراجعات قبل</strong>.</li>
+<li>لأنك حذفت سابقًا سجلات مراجعة لتوفير مساحة، أو استوردت مواد من برنامج آخر للتكرار المتباعد.</li>
+</ul>
+<p>السبب الثاني نادر إلى حد كبير، ولذلك لن تحتاج على الأرجح إلى تعديل هذا الإعداد ما لم تكن تستخدم الخيار المذكور في السبب الأول.</p>
+<h3 id="ignore-cards-reviewed-before">تجاهل المراجعات قبل<a class="anchor" href="#ignore-cards-reviewed-before" aria-hidden="true">#</a></h3>
+<p>إذا ضبطت تاريخًا هنا، فستُتجاهل البطاقات التي رُوجعت قبله عند تحسين عوامل <bdi dir="ltr">FSRS</bdi>. وقد يفيدك ذلك إذا استوردت بيانات جدولة شخص آخر، أو غيّرت طريقة استخدامك لأزرار الإجابة.</p>
+<h3 id="starting-ease">السهولة الأولية<a class="anchor" href="#starting-ease" aria-hidden="true">#</a></h3>
+<p>يتحكم في السهولة التي تبدأ بها البطاقات. وتُضبط عندما تتخرج البطاقة من مرحلة التعلم لأول مرة. والقيمة الافتراضية 2.50، ومعنى ذلك أنك بعد أن تنتهي من تعلم بطاقة، سيؤدي اختيار زر <strong>جيد</strong> في المراجعات اللاحقة إلى ضرب الفاصل في 2.5 تقريبًا (فمثلًا، إذا كان الفاصل الأخير 10 أيام، فسيكون الفاصل التالي نحو 25 يومًا). وبحسب تقييمك للبطاقة في المراجعات اللاحقة، قد تزيد السهولة على قيمتها الأولية أو تنقص عنها.</p>
+<h3 id="easy-bonus">مكافأة البطاقات السهلة<a class="anchor" href="#easy-bonus" aria-hidden="true">#</a></h3>
+<p>مضاعف إضافي يُطبَّق على الفاصل الزمني عندما تجيب عن بطاقة مراجعة بزر <strong>سهل</strong>. وبالقيمة الافتراضية 1.30، يعطي زر <strong>سهل</strong> فاصلًا يساوي فاصل زر «جيد» مضروبًا في 1.3 (فمثلًا، إذا كان فاصل زر «جيد» 10 أيام، فسيكون فاصل زر «سهل» نحو 13 يومًا).</p>
+<h3 id="interval-modifier">مضاعف الفاصل<a class="anchor" href="#interval-modifier" aria-hidden="true">#</a></h3>
+<p>مضاعف إضافي يُطبَّق على كل المراجعات. وهو لا يغيّر شيئًا عند قيمته الافتراضية 1.00. وإذا ضبطته على 0.80، فستُحسب الفواصل بنسبة 80% من طولها المعتاد (فالفاصل الذي مدته 10 أيام يصبح 8 أيام). وبذلك يمكنك استخدام المضاعف للمباعدة بين مراجعاتك أو للمقاربة بينها.</p>
+<p>في المواد المتوسطة الصعوبة، من المتوقع أن يتذكر المستخدم العادي نحو 90% من البطاقات الناضجة عند ظهورها للمراجعة. ويمكنك معرفة أدائك أنت بفتح الرسوم البيانية/الإحصائيات لإحدى الرزم والنظر إلى الرسم البياني «أزرار الإجابة»: معدل تذكر البطاقات الناضجة هو النسبة المئوية للإجابات الصحيحة في قسم البطاقات الناضجة من الرسم. وإذا لم يمضِ وقت طويل على بدء دراستك، فقد لا تكون لديك بطاقات ناضجة بعد. ولأن الأداء مع البطاقات الجديدة والبطاقات اليافعة قد يتفاوت كثيرًا، من الأفضل أن تنتظر حتى يتجمع لديك عدد معقول من مراجعات البطاقات الناضجة قبل أن تبدأ باستخلاص النتائج عن معدل تذكرك.</p>
+<p>يذكر موقع <bdi dir="ltr">SuperMemo</bdi> أن بإمكانك إيجاد مضاعف مناسب لمعدل التذكر المرغوب فيه. والصيغة التي يقترحها الموقع هي باختصار:</p>
+<pre><code class="language-text">    log(<bdi dir="rtl">معدل التذكر المرغوب فيه%</bdi>) / log(<bdi dir="rtl">معدل التذكر الحالي%</bdi>)</code></pre>
+<p>لنتخيل أن معدل التذكر الحالي 85% وأننا نريد رفعه إلى 90%. نحسب المضاعف كما يلي:</p>
+<pre><code class="language-text">    log(90%) / log(85%) = 0.65</code></pre>
+<p>يمكنك استخدام أي <a href="https://duckduckgo.com/?q=log(0.90)+%2F+log(0.85)" rel="noopener">محرك بحث لحساب ذلك</a>.</p>
+<p>إذا أدخلت الناتج 0.65 (65%) في خيار «مضاعف الفاصل»، فمن المتوقع أن يقترب معدل تذكرك مع مرور الوقت من المعدل المرغوب فيه.</p>
+<p>لكن من المهم أن تعرف أن العلاقة بين الوقت الذي تمضيه في الدراسة ومعدل التذكر ليست خطية: فكما نرى هنا، لزيادة معدل التذكر بمقدار 5 نقاط مئوية، علينا أن ندرس بوتيرة أعلى بنسبة 35%. وإذا كانت المادة التي تتعلمها مهمة جدًا، فقد تستحق هذا الجهد الإضافي، وهذا بالطبع أمر عليك أن تقرره بنفسك. أما إذا كان كل ما يقلقك أنك تنسى أكثر مما ينبغي، فقد تستفيد أكثر وبجهد أقل إذا خصصت وقتًا أطول لمرحلة التعلم الأولى أو استخدمت مساعدات التذكر.</p>
+<p>وأخيرًا، يفرض <bdi dir="ltr">Anki</bdi> أن يكون الفاصل الجديد أطول من سابقه بيوم واحد على الأقل، حتى لا تبقى تراجع بالفاصل نفسه إلى الأبد. وإذا كان هدفك تكرار بطاقة مرة واحدة في اليوم لعدة أيام، فيمكنك ذلك بضبط مزيد من خطوات التعلم، لا بتعديل هذا المضاعف.</p>
+<h3 id="hard-interval">فاصل البطاقات الصعبة<a class="anchor" href="#hard-interval" aria-hidden="true">#</a></h3>
+<p>المضاعف المطبَّق عند استخدام زر <strong>صعب</strong>. وتُحسب النسبة من الفاصل السابق؛ فبالقيمة الافتراضية 1.20 مثلًا، تُعطى البطاقة التي فاصلها 10 أيام فاصلًا قدره 12 يومًا.</p>
+<h3 id="new-interval">الفاصل الجديد<a class="anchor" href="#new-interval" aria-hidden="true">#</a></h3>
+<p>المضاعف المطبَّق عند استخدام زر <strong>مجددًا</strong> على بطاقة مراجعة. والقيمة الافتراضية 0.00 تعني أن فاصل بطاقة المراجعة يعود إلى الصفر عندما تنساها (ثم يصبح يومًا واحدًا بعد تطبيق <a href="deck-options.html#minimum-interval">الفاصل الأصغر</a>).</p>
+<p>إذا غيّرت القيمة الافتراضية، فيمكن أن تحتفظ البطاقات المنسية بجزء من فاصلها السابق. فمثلًا، إذا كان فاصل بطاقة 100 يوم وضبطت خيار <strong>الفاصل الجديد</strong> على 0.20، فسيكون فاصلها التالي 20 يومًا.</p>
+<p>قد يبدو الاحتفاظ بجزء من الفاصل منطقيًا، لكن <bdi dir="ltr">SuperMemo</bdi> لاحظ أن ذلك قد <a href="https://supermemo.guru/wiki/Post-lapse_stability" rel="noopener">يأتي بنتائج عكسية</a> (بالإنجليزية) في الواقع. ولهذا ننصحك بترك الخيار على إعداده الافتراضي.</p>
+<h3 id="custom-scheduling">جدولة مخصصة<a class="anchor" href="#custom-scheduling" aria-hidden="true">#</a></h3>
+<p>يمكنك التحكم أكثر في جدولة <bdi dir="ltr">Anki</bdi> للبطاقات باستخدام شفرة <bdi dir="ltr">JavaScript</bdi> خاصة بك في حقل «جدولة مخصصة». وهذا خيار عام، ولذلك تنطبق الشفرة المُدخلة هنا على كل مجموعات الخيارات.</p>
+<p>فيما يلي مثال على نص برمجي للجدولة المخصصة. ولاحظ أن الشفرة تحتاج في إصدارات <bdi dir="ltr">Anki</bdi> المبنية على <bdi dir="ltr">Qt5</bdi> إلى تحويل برمجي (<bdi dir="ltr">transpiling</bdi>).</p>
+<pre><code class="language-javascript">// اطبع الحالات الموجودة
+console.log(JSON.stringify(states, null, 4));
+
+// شغّل مصحّح الأخطاء إذا كان فاحص الويب مفتوحًا
+debugger;
+
+// إذا كان زر «صعب» يؤدي إلى خطوة تعلم، فاجعل
+// فاصله 123 دقيقة
+if (states.hard.normal?.learning) {
+    states.hard.normal.learning.scheduledSecs = 123 * 60;
+}
+
+// طبّق التغيير نفسه في رزمة مفلترة تعيد الجدولة
+if (states.hard.filtered?.rescheduling?.originalState?.learning) {
+    states.hard.filtered.rescheduling.originalState.learning.scheduledSecs = 123 * 60;
+}
+
+// زد معامل السهولة بمقدار 0.2 عند استخدام «سهل» في مراجعة
+if (states.good.normal?.review) {
+    states.easy.normal.review.easeFactor = states.good.normal.review.easeFactor + 0.2;
+}</code></pre>
+<p>تجد مثالًا آخر في <a href="https://github.com/open-spaced-repetition/fsrs4anki/blob/main/fsrs4anki_scheduler.js" rel="noopener">شفرة الجدولة المخصصة لـ <bdi dir="ltr">FSRS</bdi></a> (بالإنجليزية).</p>
+<p>تجد وصفًا لحالات الجدولة المختلفة للبطاقات في <a href="https://github.com/ankitects/anki/blob/main/proto/anki/scheduler.proto" rel="noopener"><bdi dir="ltr">SchedulingStates</bdi></a> (بالإنجليزية).</p>
+
+</article>
+<div class="pager"><a class="prev" href="preferences.html">→ التفضيلات</a><a class="next" href="syncing.html">المزامنة مع <bdi dir="ltr">AnkiWeb</bdi> ←</a></div>
+</main>
+<nav class="toc" aria-label="في هذه الصفحة"><div class="toc-title">في هذه الصفحة</div><ul><li class="d2"><a href="#presets">مجموعات الخيارات</a></li><li class="d2"><a href="#subdecks">الرزم الفرعية</a></li><li class="d2"><a href="#daily-limits">الحدود اليومية</a></li><li class="d3"><a href="#new-cardsday">عدد البطاقات الجديدة في اليوم</a></li><li class="d3"><a href="#maximum-reviewsday">عدد المراجعات الأقصى في اليوم</a></li><li class="d3"><a href="#per-deck-daily-limits">الحدود اليومية لكل رزمة</a></li><li class="d3"><a href="#new-cards-ignore-review-limit">تتجاهل البطاقات الجديدة حد المراجعات</a></li><li class="d3"><a href="#limits-start-from-top">الحدود تبدأ من الأعلى</a></li><li class="d2"><a href="#new-cards">بطاقات جديدة</a></li><li class="d3"><a href="#learning-steps">خطوات التعلم</a></li><li class="d3"><a href="#graduating-interval">فاصل التخرج</a></li><li class="d3"><a href="#easy-interval">فاصل البطاقات السهلة</a></li><li class="d3"><a href="#insertion-order">ترتيب الإضافة</a></li><li class="d2"><a href="#lapses">سقطات</a></li><li class="d3"><a href="#relearning-steps">خطوات إعادة التعلم</a></li><li class="d3"><a href="#minimum-interval">الفاصل الأصغر</a></li><li class="d3"><a href="#leeches">البطاقات المستعصية</a></li><li class="d2"><a href="#display-order">ترتيب العرض</a></li><li class="d3"><a href="#new-card-gather-order">ترتيب جلب البطاقات الجديدة</a></li><li class="d3"><a href="#new-card-sort-order">ترتيب فرز البطاقات الجديدة</a></li><li class="d3"><a href="#newreview-order">ترتيب البطاقات الجديدة/المراجعات</a></li><li class="d3"><a href="#interday-learningreview-order">ترتيب بطاقات التعلم ذات الخطوات التي تتجاوز اليوم الواحد والمراجعات</a></li><li class="d3"><a href="#review-sort-order">ترتيب فرز المراجعات</a></li><li class="d2"><a href="#burying">الدفن</a></li><li class="d2"><a href="#audio">الصوت</a></li><li class="d2"><a href="#timers">مؤقت</a></li><li class="d3"><a href="#internal-timer">المؤقت الداخلي</a></li><li class="d3"><a href="#on-screen-timer">المؤقت الظاهر على الشاشة</a></li><li class="d2"><a href="#auto-advance">تقديم تلقائي</a></li><li class="d2"><a href="#easy-days">الأيام السهلة</a></li><li class="d2"><a href="#fsrs"><bdi dir="ltr">FSRS</bdi></a></li><li class="d3"><a href="#a-short-guide">دليل مختصر</a></li><li class="d3"><a href="#desired-retention">معدل التذكر المرغوب فيه</a></li><li class="d3"><a href="#help-me-decide">ساعدني في اتخاذ القرار</a></li><li class="d3"><a href="#fsrs-parameters">عوامل <bdi dir="ltr">FSRS</bdi></a></li><li class="d3"><a href="#reschedule-cards-on-change">إعادة جدولة البطاقات عند التغيير</a></li><li class="d3"><a href="#compute-minimum-recommended-retention">حساب معدل التذكر الأمثل (قبل 25.07)</a></li><li class="d3"><a href="#the-simulator">المحاكي</a></li><li class="d2"><a href="#advanced">متقدم</a></li><li class="d3"><a href="#maximum-interval">الفاصل الأقصى</a></li><li class="d3"><a href="#historical-retention">معدل التذكر التاريخي</a></li><li class="d3"><a href="#ignore-cards-reviewed-before">تجاهل المراجعات قبل</a></li><li class="d3"><a href="#starting-ease">السهولة الأولية</a></li><li class="d3"><a href="#easy-bonus">مكافأة البطاقات السهلة</a></li><li class="d3"><a href="#interval-modifier">مضاعف الفاصل</a></li><li class="d3"><a href="#hard-interval">فاصل البطاقات الصعبة</a></li><li class="d3"><a href="#new-interval">الفاصل الجديد</a></li><li class="d3"><a href="#custom-scheduling">جدولة مخصصة</a></li></ul></nav>
+</div>
+</body>
+</html>

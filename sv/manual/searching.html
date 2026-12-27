@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sökning · Inofficiell AI-översatt Anki-dokumentation</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/searching.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/searching">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/searching.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/searching.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/searching.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/searching.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/searching.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/searching.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/searching.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/searching.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/searching.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/searching.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/searching.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/searching.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/searching.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/searching.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/searching.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/searching.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/searching.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/searching.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/searching.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/searching">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/searching.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/searching.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/searching.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/searching.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="sv" data-stem="1" data-root="../../" data-noresults="Inga resultat" data-unmark="Sökord. Klicka på ett av dem eller tryck på Esc för att ta bort markeringen">
+<header class="top">
+<button class="menu" aria-label="Meny" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Meny">☰</a></noscript>
+<a class="brand" href="../index.html">Inofficiell AI-översatt Anki-dokumentation</a>
+<div class="search"><input type="search" placeholder="Sök" aria-label="Sök" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Språk" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/searching.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../ko/manual/searching.html" data-lang="ko" data-same>한국어</option><option value="../../vi/manual/searching.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../tr/manual/searching.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/searching.html" data-lang="cs" data-same>Čeština</option><option value="searching.html" data-lang="sv" data-same selected>Svenska</option><option value="../../hu/manual/searching.html" data-lang="hu" data-same>Magyar</option><option value="../../fi/manual/searching.html" data-lang="fi" data-same>Suomi</option><option value="../../ca/manual/searching.html" data-lang="ca" data-same>Català</option><option value="../../el/manual/searching.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/searching.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/searching.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/searching.html" data-lang="kk" data-same>Қазақша</option><option value="../../eo/manual/searching.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/searching.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/searching.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/searching.html" data-lang="ar" data-same>العربية</option><option value="../../fa/manual/searching.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/searching.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/searching.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/searching.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="Språk">Svenska</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/searching.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../ko/manual/searching.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../vi/manual/searching.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../tr/manual/searching.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/searching.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="searching.html" hreflang="sv" lang="sv" aria-current="true">Svenska</a></li><li><a href="../../hu/manual/searching.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../fi/manual/searching.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../ca/manual/searching.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../el/manual/searching.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/searching.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/searching.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/searching.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../eo/manual/searching.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/searching.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/searching.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/searching.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../fa/manual/searching.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/searching.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/searching.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/searching.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Ankis officiella dokumentation (på engelska)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Meny"><details class="tab" open><summary class="tab-title">Manual för Anki på datorn</summary><ul><li><a href="intro.html">Introduktion</a></li><li><a href="getting-started.html">Komma igång</a></li><li><a href="background.html">Bakgrund</a></li><li class="group"><details><summary>Plattformsspecifik information</summary><ul><li><a href="platform/intro.html">Plattformsspecifik information</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Installera och uppgradera</a></li><li><a href="platform/windows/installation-issues.html">Installationsproblem</a></li><li><a href="platform/windows/startup-issues.html">Startproblem</a></li><li><a href="platform/windows/display-issues.html">Visningsproblem</a></li><li><a href="platform/windows/copy-and-paste.html">Problem med att kopiera och klistra in</a></li><li><a href="platform/windows/text-size.html">Textstorlek</a></li><li><a href="platform/windows/permission-problems.html">Behörighetsproblem</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Installera och uppgradera</a></li><li><a href="platform/mac/display-issues.html">Visningsproblem</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Installera och uppgradera</a></li><li><a href="platform/linux/missing-libraries.html">Saknade bibliotek</a></li><li><a href="platform/linux/display-issues.html">Visningsproblem</a></li><li><a href="platform/linux/blank-window.html">Tomt huvudfönster</a></li><li><a href="platform/linux/distro-packages.html">Paket från Linux-distributioner</a></li><li><a href="platform/linux/gtk-theme.html">Fel GTK-tema</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Inmatningsmetoder</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Få hjälp</a></li><li><a href="studying.html">Studera</a></li><li><a href="editing.html">Lägga till och redigera</a></li><li class="group"><details><summary>Kortmallar</summary><ul><li><a href="templates/intro.html">Kortmallar</a></li><li><a href="templates/fields.html">Fältersättningar</a></li><li><a href="templates/generation.html">Generering av kort</a></li><li><a href="templates/styling.html">Formatering och HTML</a></li><li><a href="templates/errors.html">Kontroller och fel</a></li></ul></details></li><li><a href="preferences.html">Inställningar</a></li><li><a href="deck-options.html">Kortleksalternativ</a></li><li><a href="syncing.html">Synkronisera med AnkiWeb</a></li><li><a href="profiles.html">Profiler</a></li><li><a href="browsing.html">Bläddra</a></li><li><a href="filtered-decks.html">Filtrerade kortlekar</a></li><li><a href="searching.html" aria-current="page" class="current">Sökning</a></li><li class="group"><details><summary>Importera</summary><ul><li><a href="importing/intro.html">Importera</a></li><li><a href="importing/text-files.html">Textfiler</a></li><li><a href="importing/packaged-decks.html">Paketerade kortlekar</a></li></ul></details></li><li><a href="exporting.html">Exportera</a></li><li><a href="backups.html">Säkerhetskopior</a></li><li><a href="files.html">Hantera filer</a></li><li><a href="stats.html">Statistik</a></li><li><a href="media.html">Media</a></li><li><a href="math.html">Matematik och symboler</a></li><li><a href="leeches.html">Energislukare</a></li><li><a href="addons.html">Tillägg</a></li><li><a href="troubleshooting.html">Felsökning</a></li><li><a href="sync-server.html">Synkserver</a></li><li><a href="misc.html">Diverse</a></li><li><a href="contrib.html">Bidra</a></li><li><a href="resources.html">Resurser</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Introduktion</a></li><li><a href="../ankimobile/support.html">Support</a></li><li><a href="../ankimobile/interface-language.html">Språk för användargränssnittet</a></li><li><a href="../ankimobile/syncing.html">Molnsynkronisering</a></li><li><a href="../ankimobile/shared-decks.html">Delade kortlekar</a></li><li><a href="../ankimobile/deck-list.html">Kortlekslistan</a></li><li><a href="../ankimobile/study-screen.html">Repetitionsskärmen</a></li><li><a href="../ankimobile/study-tools.html">Studieverktyg</a></li><li><a href="../ankimobile/editing.html">Lägga till och redigera</a></li><li><a href="../ankimobile/preferences.html">Inställningar</a></li><li><a href="../ankimobile/collection-transfer.html">Överföra samlingen</a></li><li><a href="../ankimobile/tts.html">Text till tal</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Egna typsnitt</a></li><li><a href="../ankimobile/night-mode.html">Formatering i nattläge</a></li><li><a href="../ankimobile/url-schemes.html">URL-scheman</a></li><li><a href="../ankimobile/reinstalling.html">Installera AnkiMobile på flera enheter</a></li><li><a href="../ankimobile/beta-testing.html">Betatestning av AnkiMobile</a></li><li><a href="../ankimobile/more.html">Fler funktioner</a></li></ul></details><details class="tab"><summary class="tab-title">Vanliga frågor</summary><ul><li><a href="../faqs/intro.html">Introduktion</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Återställa en automatisk säkerhetskopia (vid dataförlust)</a></li><li class="group"><details><summary>Kort och noter</summary><ul><li><a href="../faqs/linking-cards-together.html">Kan jag länka ihop kort?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Kan jag visa delar av ett kort en i taget?</a></li><li><a href="../faqs/card-template-has-a-problem.html">Kortmallen har ett problem</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Kort visas omvända eller två gånger</a></li><li><a href="../faqs/characters-are-cut-off.html">Tecken klipps av</a></li><li><a href="../faqs/customizing-mathjax.html">Anpassa MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Fel vid inspelning</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Extra tecken visas på korten</a></li><li><a href="../faqs/multiple-choice-questions.html">Flervalsfrågor</a></li><li><a href="../faqs/no-cloze-found-on-card.html">Ingen lucktext hittades på kort</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Skriva ut korten i samlingen</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Ta bort dubbletter av nottyper</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">”Not uppdaterades ej, eftersom nottypen har ändrats sedan noten först importerades, och ’Sammanfoga nottyper’ ej var aktiverat”</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Mediafiler med ljud och bilder har försvunnit!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Dela upp ett fält i flera fält</a></li><li><a href="../faqs/text-to-speech-support.html">Stöd för text till tal</a></li><li><a href="../faqs/sticky-fields.html">Vissa fält töms inte när du lägger till ett nytt kort!</a></li></ul></details></li><li class="group"><details><summary>Kortlekar</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">En kortlek jag vill ha har försvunnit från AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">En delad kortlek visar inga bilder eller spelar inget ljud</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Kort hamnar i kortleken ”Förval”</a></li><li><a href="../faqs/hiding-decks.html">Gömma kortlekar</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Hur kan jag skapa en kortlek tillsammans med någon annan?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">Hur flyttar jag kort mellan kortlekar?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Sammanfoga eller slå ihop två kortlekar</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Delade kortlekar där JavaScript inte fungerar</a></li><li><a href="../faqs/timestamps-in-the-future.html">Import/export misslyckas på grund av tidsstämplar i framtiden</a></li></ul></details></li><li class="group"><details><summary>Schemaläggning</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki visar inte alla mina kort!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Kan jag studera korten i en viss ordning?</a></li><li><a href="../faqs/due-times-after-a-break.html">Förfallotider efter ett uppehåll</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Extra kopior av ett kort visas</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">Intervallet för ”Svårt”/”Bra” är längre än för ”Bra”/”Lätt”</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Jag ska på semester. Kan jag pausa schemaläggaren?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Inlärningssteg hoppas över eller upprepas</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Nollställa framstegen i en kortlek</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Inställningar för att använda Anki inför ett stort prov</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Schemaläggaren i Anki 2.1</a></li><li><a href="../faqs/the-2021-scheduler.html">Ankis v3-schemaläggare</a></li><li><a href="../faqs/timezone-handling-changes.html">Ändrad hantering av tidszoner</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Vilken algoritm för spridd repetition använder Anki?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Vanliga frågor om FSRS</a></li></ul></details></li><li class="group"><details><summary>Synkronisering och AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">Borttagning av AnkiWeb-konton</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Finns det gränser för filstorlekar på AnkiWeb?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Kan jag synkronisera bara vissa av mina kortlekar?</a></li><li><a href="../faqs/email-verification.html">Verifiering av e-postadress</a></li><li><a href="../faqs/emails-not-being-received.html">E-post kommer inte fram</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">Felet ”Ett nätverksfel uppstod.” vid synkronisering</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Det kan ta tid att synkronisera mediafiler</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com tar bort e-post utan förvarning</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Synkronisera flera profiler</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Felet ”Anslutningen bröts.” vid synkronisering</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Ljud eller bilder visas inte på AnkiWeb eller i mobilapparna</a></li></ul></details></li><li class="group"><details><summary>Anki på datorn</summary><ul><li><a href="../faqs/shortcut-not-working.html">Ett kortkommando fungerar inte</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki måste kunna ansluta till en lokal port</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki säger att min klocka går fel</a></li><li><a href="../faqs/changing-the-font.html">Byta typsnitt</a></li><li><a href="../faqs/changing-the-interface-language.html">Byta språk i gränssnittet</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">Mitt antivirusprogram säger att Anki är infekterat!</a></li><li><a href="../faqs/running-from-python.html">Köra Anki från Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Skärmavbilder blir stora och suddiga på Retina-skärmar</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Begära återbetalning för AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Hämta kraschloggar från AnkiMobile</a></li></ul></details></li><li class="group"><details><summary>Andra appar</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid har en egen supportwebbplats</a></li><li><a href="../faqs/anki-knockoffs.html">Kopior av Anki</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal får ingen support här</a></li><li><a href="../faqs/we-do-not-make-robots.html">Vi tillverkar inga robotar</a></li></ul></details></li><li class="group"><details><summary>Övrigt</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Stödet för Anki 2.0 har upphört</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Tillägg för Anki 2.0</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Kan jag använda Anki på ett företag eller i en skola?</a></li><li><a href="../faqs/how-can-i-donate.html">Hur kan jag donera?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">Om översättningarna</a></div></nav>
+<main>
+<article>
+<h1>Sökning</h1>
+
+<div class="callout callout-info" role="note"><p>Den här sidan är en inofficiell AI-översättning som Claude har gjort utifrån den <a href="https://docs.ankiweb.net/manual/searching" rel="noopener">engelska originalsidan</a> i Anki-dokumentationen (engelsk version 9bbf015de0). Den har ingen anknytning till Ankitects. Licens: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Om översättningarna och hur du rapporterar fel</a>.</p>
+</div>
+<p>I fönstret Bläddra och i filtrerade kortlekar söker du efter kort och noter på samma sätt. Samma sökningar kan du också använda för att avgränsa vad FSRS-optimeringen ska omfatta.</p>
+<h2 id="simple-searches">Enkla sökningar<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
+<p>När du skriver text i sökfältet hittar Anki noter som matchar och visar deras kort. Sökningen omfattar alla fält i noterna, men inte etiketterna (hur du söker efter etiketter beskrivs i avsnittet <a href="searching.html#tags-decks-cards-and-notes">Etiketter, kortlekar, kort och noter</a>). Några exempel:</p>
+<p><code>dog</code><br>
+söker efter ”dog” – hittar även ord som ”doggy” och ”underdog”.</p>
+<p><code>dog cat</code><br>
+hittar noter som innehåller både ”dog” och ”cat”, till exempel ”raining cats and dogs”.</p>
+<p><code>dog or cat</code><br>
+hittar noter som innehåller antingen ”dog” eller ”cat”.</p>
+<p><code>dog (cat or mouse)</code><br>
+hittar noter med ”dog” och ”cat”, eller ”dog” och ”mouse”.</p>
+<p><code>-cat</code><br>
+hittar noter utan ”cat”.</p>
+<p><code>-cat -mouse</code><br>
+hittar noter som varken innehåller ”cat” eller ”mouse”.</p>
+<p><code>-(cat or mouse)</code><br>
+samma som ovan.</p>
+<p><code>&quot;a dog&quot;</code><br>
+hittar noter som innehåller exakt teckenföljden ”a dog”, till exempel ”atta dog”, men inte ”dog a” eller ”adog”.</p>
+<p><code>-&quot;a dog&quot;</code><br>
+hittar noter som inte innehåller exakt teckenföljden ”a dog”.</p>
+<p><code>d_g</code><br>
+hittar noter med d, &lt;ett tecken&gt;, g, till exempel dog, dig och dug.</p>
+<p><code>d*g</code><br>
+hittar noter med d, &lt;noll eller flera tecken&gt;, g, till exempel dg, dog och dung.</p>
+<p><code>w:dog</code><br>
+söker efter ordet ”dog” i stället för en teckenföljd – hittar ”dog”, men inte ”doggy” eller ”underdog”. Kräver Anki 2.1.24+, AnkiMobile 2.1.61+ eller AnkiDroid 2.17+. Observera att formateringsändringar kan tolkas som ordgränser: en sökning efter <code>w:exam</code> hittar till exempel <strong>exam</strong>ple, eftersom delen ”exam” av example är i fetstil.</p>
+<p><code>w:dog*</code><br>
+hittar ”dog” och ”doggy”, men inte ”underdog”.</p>
+<p><code>w:*dog</code><br>
+hittar ”dog” och ”underdog”, men inte ”doggy”.</p>
+<p>Lägg märke till följande i exemplen ovan:</p>
+<ul>
+<li>Söktermer skiljs åt med mellanslag.</li>
+<li>När du anger flera söktermer letar Anki efter noter som matchar alla termerna – ett underförstått <code>and</code> läggs in mellan varje term. I Anki 2.1.24+, AnkiMobile 2.0.60+ och AnkiDroid 2.17+ kan du skriva ut det om du vill (<code>dog and cat</code> är samma sak som <code>dog cat</code>), men äldre Anki-versioner behandlar <code>and</code> som ett vanligt sökord.</li>
+<li>Du kan använda <code>or</code> om det räcker att en av termerna matchar.</li>
+<li>Du kan sätta ett minustecken (<code>-</code>) framför en term för att hitta noter som inte matchar termen.</li>
+<li>Du kan gruppera söktermer genom att sätta dem inom parentes, som i exemplet <code>dog (cat or mouse)</code>. Det blir viktigt när du kombinerar OR- och AND-sökningar: med parenteserna matchar exemplet antingen ”dog cat” eller ”dog mouse”, men utan dem skulle det matcha antingen ”dog and cat” eller ”mouse”.</li>
+<li>Anki kan bara söka inom formatering i det <a href="editing.html#customizing-fields">sorteringsfält</a> som du har ställt in. Om du till exempel skriver ”<strong>exa</strong>mple” i ett av dina fält, med delen ”exa” i fetstil, hittas det inte när du söker efter <code>example</code>, såvida inte fältet är sorteringsfältet. Om ett ord inte är formaterat, eller om formateringen inte ändras mitt i ordet, kan Anki hitta det i alla fält.</li>
+<li>Vanliga sökningar tar inte hänsyn till skiftläge för latinska bokstäver: a-z matchar A-Z och tvärtom. För andra tecken, till exempel kyrilliska, tar en vanlig sökning hänsyn till skiftläge, men det går att undvika genom att söka på ordgräns eller med ett reguljärt uttryck (<code>w:</code>, <code>re:</code>).</li>
+</ul>
+<h2 id="limiting-to-a-field">Begränsa till ett fält<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
+<p>Du kan också söka efter noter där ett bestämt fält innehåller viss text. Till skillnad från de tidigare exemplen måste texten i fältet stämma exakt med det du söker efter, om du inte anger något annat.</p>
+<div class="callout callout-note" role="note"><p>I sökningarna på den här sidan används de engelska namnen på Ankis inbyggda nottyp, fält och förinställning, till exempel Basic, Front och Default. När du själv söker måste du använda namnen i din egen samling. Om Anki skapade dem medan programmet var inställt på svenska är de på svenska, och då skriver du till exempel ”Framsida:dog” i stället för front:dog, ”note:Enkel” i stället för note:basic och ”preset:Förval” i stället för preset:&quot;Default&quot;. I en äldre samling heter nottypen Enkel fortfarande Grundläggande.</p>
+</div>
+<p><code>front:dog</code><br>
+hittar noter där fältet Front är exakt ”dog”. Ett fält med texten ”a dog” matchas inte.</p>
+<p><code>&quot;animal front:a dog&quot;</code><br>
+hittar noter där fältet ”Animal Front” är exakt ”a dog”. De dubbla citattecknen är obligatoriska: se avsnittet <a href="searching.html#matching-special-characters">Söka efter specialtecken</a>.</p>
+<p><code>front:*dog*</code><br>
+hittar noter där fältet Front innehåller dog någonstans.</p>
+<p><code>front:</code><br>
+hittar noter där fältet Front är tomt.</p>
+<p><code>front:_*</code><br>
+hittar noter där fältet Front inte är tomt.</p>
+<p><code>front:*</code><br>
+hittar noter som har ett fält som heter Front, tomt eller inte.</p>
+<p><code>fr*:text</code><br>
+hittar noter genom att söka i fält vars namn börjar på ”fr”. Kräver Anki 2.1.24+, AnkiMobile 2.1.60+ eller AnkiDroid 2.17+.</p>
+<h3 id="numeric-field-comparisons">Jämföra tal i fält<a class="anchor" href="#numeric-field-comparisons" aria-hidden="true">#</a></h3>
+<p><code>frequency&gt;500</code><br>
+hittar noter där talet i fältet Frequency är större än 500.</p>
+<p><code>frequency&lt;=1.5</code><br>
+hittar noter där talet i fältet Frequency är högst 1,5.</p>
+<p><code>frequency=3</code><br>
+hittar noter där talet i fältet Frequency är 3.</p>
+<p>Fältet måste innehålla ett tal och inget annat (mellanslag runt talet spelar ingen roll), annars matchas noten inte. I fältnamnet kan du använda jokertecken, precis som i andra sökningar i fält. Om ingen nottyp har ett fält med det namnet hittas ingenting.</p>
+<h2 id="tags-decks-cards-and-notes">Etiketter, kortlekar, kort och noter<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><code>tag:animal</code><br>
+hittar noter med etiketten ”animal” eller med underordnade etiketter som ”animal::mammal”.</p>
+<p><code>tag:none</code><br>
+hittar noter utan etiketter.</p>
+<p><code>tag:ani*</code><br>
+hittar noter med etiketter som börjar på ”ani”.</p>
+<p><code>deck:french</code><br>
+hittar kort i en kortlek som heter ”French” och ligger på översta nivån, eller i dess underkortlekar som ”French::Words”. Underkortlekar med det namnet, som ”Languages::French”, matchas inte.</p>
+<p><code>deck:french::words</code><br>
+hittar kort i underkortleken ”French::Words”.</p>
+<p><code>deck:french -deck:french::*</code><br>
+hittar kort i ”French”, men inte i dess underkortlekar.</p>
+<p><code>deck:&quot;french words&quot;</code><br>
+så söker du när kortleksnamnet innehåller ett mellanslag.</p>
+<p><code>&quot;deck:french words&quot;</code><br>
+samma som ovan.</p>
+<p><code>deck:filtered</code><br>
+bara filtrerade kortlekar.</p>
+<p><code>-deck:filtered</code><br>
+bara vanliga kortlekar.</p>
+<p><code>preset:&quot;Default&quot;</code><br>
+kort i alla kortlekar som använder förinställningen ”Default” för kortleksalternativ. Kräver Anki 23.10+, AnkiMobile 23.10+ eller AnkiDroid 2.17+.</p>
+<p><code>card:forward</code><br>
+hittar kort som har skapats av en korttyp som heter ”Forward”.</p>
+<p><code>card:1</code><br>
+söker efter kort utifrån korttypsnummer; om du till exempel vill hitta den andra textluckan i en not använder du <code>card:2</code>.</p>
+<p><code>note:basic</code><br>
+söker efter kort som har skapats med en nottyp som heter ”Basic”.</p>
+<h2 id="ignoring-accentscombining-characters">Ignorera diakritiska och kombinerande tecken<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
+<p>Kräver Anki 2.1.24+, AnkiMobile 2.0.60+ eller AnkiDroid 2.17+.</p>
+<p>Med <code>nc:</code> (nc står för ”no combining”, inga kombinerande tecken) kan du få Anki att ignorera kombinerande tecken. Till exempel:</p>
+<p><code>nc:uber</code><br>
+hittar noter med ”uber”, ”über”, ”Über” och så vidare.</p>
+<p><code>nc:は</code><br>
+hittar ”は”, ”ば” och ”ぱ”.</p>
+<p><code>nc:heisen</code> eller <code>nc:heißen</code><br>
+hittar noter med ”heißen” och med ”heisen”, eftersom ß behandlas som s (inte ss) och s som ß.</p>
+<p>Sökningar som ignorerar kombinerande tecken är långsammare än vanliga.</p>
+<h2 id="searching-in-cloze-deletions">Söka i textluckor<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
+<p>Kräver Anki 25.07+.</p>
+<p>Med <code>sc:</code> (sc står för ”strip clozes”, ta bort luckor) kan du söka i hela texten i noter med textluckor, utan hänsyn till lucktextmarkeringen. Till exempel:</p>
+<p><code>sc:mnemonic</code><br>
+hittar en not som innehåller <code>{{c1::mn}}{{c2::e}}monic</code>.</p>
+<p><code>sc:capital of France</code><br>
+hittar en not som innehåller <code>The {{c1::capital}} of {{c2::France}}</code>.</p>
+<p>Sökningar som rensar bort lucktextmarkeringen är långsammare än vanliga.</p>
+<h2 id="regular-expressions">Reguljära uttryck<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
+<p>Anki 2.1.24+, AnkiMobile 2.0.60+ och AnkiDroid 2.17+ kan söka i noter med ”reguljära uttryck”, ett standardiserat och kraftfullt sätt att söka i text.</p>
+<p>Börja sökningen med <code>re:</code> om du vill söka med reguljära uttryck. För enkelhetens skull behandlar Anki texten efter nyckelordet som <a href="searching.html#raw-input">rå inmatning</a>, så tänk på reglerna som beskrivs där.</p>
+<p>Några exempel:</p>
+<p><code>&quot;re:(some|another).*thing&quot;</code><br>
+hittar noter som innehåller ”some” eller ”another”, följt av 0 eller fler tecken och sedan ”thing”.</p>
+<p><code>re:\d{3}</code><br>
+hittar noter som innehåller 3 siffror i rad.</p>
+<p>Du kan också begränsa ett reguljärt uttryck till ett visst fält. Till skillnad från vanliga fältsökningar behöver det då inte matcha exakt:</p>
+<p><code>front:re:[a-c]1</code><br>
+hittar a1, B1 eller c1, med versaler eller gemener, var som helst i fältet ”Front”.</p>
+<p><code>front:re:^[a-c]1$</code><br>
+samma som föregående exempel, men matchar inte om det finns någon annan text före eller efter a1/b1/c1.</p>
+<p>Anki 2.1.50+ har stöd för reguljära uttryck i etiketter:</p>
+<p><code>tag:re:^parent$</code><br>
+hittar noter med exakt etiketten ”parent” och bortser från underordnade etiketter som ”parent::child”.</p>
+<p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
+hittar noter med etiketterna ”lesson-17” till och med ”lesson-25”.</p>
+<p>Mer information om reguljära uttryck finns på <a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">den här webbplatsen</a> (på engelska).</p>
+<p>Några saker att tänka på:</p>
+<ul>
+<li>Sökningen tar som förval inte hänsyn till skiftläge; skriv <code>(?-i)</code> i början om du vill att skiftläget ska spela roll.</li>
+<li>En del text, som mellanslag och radbrytningar, kan se annorlunda ut i HTML. När du redigerar en not kan du öppna HTML-redigeraren och se den underliggande HTML-koden.</li>
+<li>Detaljer om hur Anki hanterar reguljära uttryck finns i <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">dokumentationen för Rust-paketet regex</a> (på engelska).</li>
+</ul>
+<h2 id="card-state">Kortstatus<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
+<p><code>is:due</code><br>
+repetitionskort och inlärningskort som väntar på att studeras.</p>
+<p><code>is:new</code><br>
+nya kort.</p>
+<p><code>is:learn</code><br>
+kort under inlärning.</p>
+<p><code>is:review</code><br>
+repetitionskort (både förfallna och inte förfallna) och bortglömda kort.</p>
+<p><code>is:suspended</code><br>
+kort som har låsts <a href="leeches.html">automatiskt</a> eller manuellt.</p>
+<p><code>is:buried</code><br>
+kort som har dolts, antingen <a href="studying.html#siblings-and-burying">automatiskt</a> eller manuellt.</p>
+<p><code>is:buried-sibling</code><br>
+kort som har dolts automatiskt.</p>
+<p><code>is:buried-manually</code><br>
+kort som har dolts manuellt.</p>
+<p>Kort som du har <a href="deck-options.html#lapses">glömt bort</a> hamnar i flera av kategorierna ovan, så det kan vara bra att kombinera olika söktermer för att få mer exakta resultat:</p>
+<p><code>is:learn is:review</code><br>
+bortglömda kort som väntar på ominlärning.</p>
+<p><code>-is:learn is:review</code><br>
+repetitionskort, utom bortglömda kort.</p>
+<p><code>is:learn -is:review</code><br>
+kort som är under inlärning för första gången.</p>
+<h2 id="flags">Flaggor<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
+<p><code>flag:0</code><br>
+kort utan flagga.</p>
+<p><code>flag:1</code><br>
+kort med röd flagga.</p>
+<p><code>flag:2</code><br>
+kort med orange flagga.</p>
+<p><code>flag:3</code><br>
+kort med grön flagga.</p>
+<p><code>flag:4</code><br>
+kort med blå flagga.</p>
+<p><code>flag:5</code><br>
+kort med rosa flagga.</p>
+<p><code>flag:6</code><br>
+kort med turkos flagga.</p>
+<p><code>flag:7</code><br>
+kort med lila flagga.</p>
+<h2 id="card-properties">Kortegenskaper<a class="anchor" href="#card-properties" aria-hidden="true">#</a></h2>
+<p><code>prop:ivl&gt;=10</code><br>
+kort med ett intervall på 10 dagar eller mer.</p>
+<p><code>prop:due=1</code><br>
+kort som förfaller i morgon.</p>
+<p><code>prop:due=-1</code><br>
+kort som förföll i går och som inte har besvarats än.</p>
+<p><code>prop:due&gt;=1</code><br>
+alla kort som förfaller i framtiden, i morgon inräknat.</p>
+<p><code>prop:due&lt;=-1</code><br>
+alla försenade kort.</p>
+<p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
+kort med förfallodatum i går, i dag eller i morgon.</p>
+<p><code>prop:reps&lt;10</code><br>
+kort som har besvarats färre än 10 gånger.</p>
+<p><code>prop:lapses&gt;3</code><br>
+kort som du har glömt fler än 3 gånger.</p>
+<p><code>prop:ease!=2.5</code><br>
+kort vars lätthet är högre eller lägre än den förvalda.</p>
+<p><code>prop:pos&lt;=100</code><br>
+nya kort med en position i kön som är mindre än eller lika med 100.</p>
+<p>Följande sökningar kräver Anki 23.10+ och att FSRS är aktiverat:</p>
+<p><code>prop:s&gt;21</code><br>
+kort med en stabilitet på mer än 21 dagar.</p>
+<p><code>prop:d&gt;0.3</code><br>
+kort med en svårighetsgrad över 0,3.</p>
+<p><code>prop:r&lt;0.9</code><br>
+kort med en återkallbarhet under 0,9.</p>
+<h2 id="recent-events">Senaste händelser<a class="anchor" href="#recent-events" aria-hidden="true">#</a></h2>
+<h3 id="added">Tillagda<a class="anchor" href="#added" aria-hidden="true">#</a></h3>
+<p><code>added:1</code><br>
+kort som har lagts till i dag.</p>
+<p><code>added:7</code><br>
+kort som har lagts till under de senaste 7 dagarna.</p>
+<p>Det som räknas är när kortet skapades, inte noten, så kort som har genererats inom tidsramen kommer med även om deras noter lades till för länge sedan.</p>
+<h3 id="edited">Redigerade<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
+<p><code>edited:n</code><br>
+kort vars nottext har lagts till eller redigerats under de senaste n dagarna.</p>
+<p>Det här kräver Anki 2.1.28+ eller AnkiMobile 2.0.64+.</p>
+<h3 id="answered">Besvarade<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
+<p><code>rated:1</code><br>
+kort som har besvarats i dag.</p>
+<p><code>rated:1:2</code><br>
+kort som har besvarats med ”Svårt” (2) i dag.</p>
+<p><code>rated:7:1</code><br>
+kort som har besvarats med ”Igen” (1) under de senaste 7 dagarna.</p>
+<p><code>rated:31:4</code><br>
+kort som har besvarats med ”Lätt” (4) under de senaste 31 dagarna.</p>
+<p>Anki 2.1.39+ kan söka på betyg längre tillbaka än 31 dagar.</p>
+<p>Om du vill söka efter kort som besvarades en viss dag fungerar <code>rated:n -rated:(n-1)</code> kanske inte alltid. Använd i stället följande:</p>
+<p><code>prop:rated=0</code><br>
+kort som har besvarats i dag.</p>
+<p><code>prop:rated=-1</code><br>
+kort som besvarades för en dag sedan.</p>
+<p><code>prop:rated=-7</code><br>
+kort som besvarades för 7 dagar sedan.</p>
+<h3 id="first-answered">Först besvarade<a class="anchor" href="#first-answered" aria-hidden="true">#</a></h3>
+<p>Kräver Anki 2.1.45+.</p>
+<p><code>introduced:1</code><br>
+kort som har besvarats för första gången i dag.</p>
+<p><code>introduced:365</code><br>
+kort som har besvarats för första gången under de senaste 365 dagarna.</p>
+<h2 id="matching-special-characters">Söka efter specialtecken<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
+<p>Om du använder en äldre version än Anki 2.1.36 fungerar följande sökningar kanske inte.</p>
+<p>Som framgår ovan har vissa tecken, som <code>*</code>, <code>_</code> och <code>&quot;</code>, en särskild betydelse i sökningar. Om du vill söka efter just de tecknen måste du tala om för Anki att de inte ska behandlas på något särskilt sätt. Det kallas att maskera ett tecken och görs främst med dubbla citattecken och omvända snedstreck.</p>
+<ul>
+<li><em>Mellanslag</em><br>
+Om du vill hitta något som innehåller mellanslag sätter du hela termen inom dubbla citattecken (<code>&quot;entire term&quot;</code>). Vid en sökning med kolon kan du också välja att bara sätta delen efter kolonet inom citattecken (<code>part:&quot;after the colon&quot;</code>).</li>
+<li><code>And</code>/<code>Or</code><br>
+Om du vill söka efter de här orden sätter du dem inom dubbla citattecken. <code>dog &quot;and&quot; cat</code> söker till exempel efter ”dog”, ”cat” och ordet ”and”. Om du sätter hela söktermen inom citattecken, som i exemplet under Mellanslag ovan, behöver du inte maskera <code>and</code> eller <code>or</code>.</li>
+<li><code>&quot;</code>, <code>*</code> och <code>_</code><br>
+Sätt ett omvänt snedstreck före de här tecknen om du vill att de ska tolkas bokstavligt. <code>_</code> matchar till exempel vilket enskilt tecken som helst, men <code>\_</code> matchar bara ett riktigt understreck.</li>
+<li><code>\</code><br>
+Eftersom omvänt snedstreck används för att ta bort andra teckens särskilda betydelse behandlas det också speciellt. Om du behöver söka efter ett riktigt omvänt snedstreck skriver du <code>\\</code> i stället för <code>\</code>.</li>
+<li><code>(</code> och <code>)</code><br>
+Du kan söka efter parenteser genom att sätta hela termen inom citattecken, genom att använda ett omvänt snedstreck eller genom att göra båda samtidigt. <code>&quot;(text)&quot;</code>, <code>\(text\)</code> och <code>&quot;\(text\)&quot;</code> är till exempel likvärdiga: alla tre hittar <code>(text)</code>.</li>
+<li><code>-</code><br>
+Om en sökterm börjar med <code>-</code> vänds den oftast till sin motsats: <code>-dog</code> matchar till exempel allt utom dog. Om du i stället vill ha med ett riktigt bindestreck kan du antingen använda ett omvänt snedstreck eller sätta texten inom citattecken. <code>\-free</code> eller <code>&quot;-free&quot;</code> matchar till exempel ”guilt-free” och ”cruelty-free”.</li>
+<li><code>:</code><br>
+Kolon måste maskeras med omvända snedstreck, om de inte föregås av ett annat kolon som inte är maskerat. <code>w:3:30</code> söker till exempel efter ”3:30” som ett helt ord, och där behöver du inget omvänt snedstreck. Om söktermen däremot inte börjar med ett nyckelord och kolon måste kolonen maskeras så här: <code>3\:30</code>.</li>
+<li><code>&lt;</code>, <code>&gt;</code> och <code>=</code><br>
+När en text följs av något av de här jämförelsetecknen och ett tal, uppfattar Anki det som en jämförelse av tal i ett fält. Om du vill att texten ska tolkas bokstavligt maskerar du jämförelsetecknet, till exempel <code>x\&lt;5</code>. I övriga fall har tecknen ingen särskild betydelse, så <code>&lt;b&gt;</code> behöver inte maskeras.</li>
+<li><code>&amp;</code>, <code>&lt;</code> och <code>&gt;</code><br>
+<code>&amp;</code>, <code>&lt;</code> och <code>&gt;</code> behandlas som HTML när du söker i Anki, så sökningar som innehåller dem fungerar inte som väntat. Du kan däremot söka efter dem med deras HTML-entitetsnamn (<code>&amp;amp;</code> för <code>&amp;</code>, <code>&amp;lt;</code> för <code>&lt;</code> och <code>&amp;gt;</code> för <code>&gt;</code>). En sökning på <code>&amp;amp;text</code> hittar till exempel noter med <code>&amp;text</code> i ett fält.</li>
+</ul>
+<h3 id="raw-input">Rå inmatning<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
+<p>Text efter vissa nyckelord (som <code>re:</code>) behandlas som rå inmatning. Det betyder att tecknen ovan till stor del förlorar sin särskilda betydelse. Då behöver du bara maskera det allra nödvändigaste för att undvika tvetydighet:</p>
+<ul>
+<li>Dubbla citattecken (<code>&quot;</code>) måste maskeras.</li>
+<li>Om söktermen innehåller mellanslag eller parenteser som inte är maskerade måste den stå inom citattecken.</li>
+<li>Söktermen får inte sluta med ett udda antal omvända snedstreck.</li>
+</ul>
+<h2 id="object-ids">Objekt-ID<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
+<p><code>nid:123</code><br>
+noten med not-ID 123.</p>
+<p><code>cid:123,456,789</code><br>
+alla kort med kort-ID 123, 456 eller 789.</p>
+<p>Not- och kort-ID hittar du i <a href="stats.html">Kortinformation</a>, som du öppnar från fönstret Bläddra. De här sökningarna kan också vara användbara när du utvecklar tillägg eller på annat sätt arbetar direkt med databasen.</p>
+<h2 id="custom-data">Anpassade data<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
+<p>I Anki kan små mängder anpassade data sparas på korten, vilket gör det möjligt att använda dem på avancerade sätt, till exempel i egna schemaläggare. Ett känt exempel var tidigare implementeringar av FSRS. I Anki 23.10+ finns det några sätt att söka i dessa data:</p>
+<p><code>has-cd:v</code><br>
+kort som har egenskapen <code>v</code> i anpassade data.</p>
+<p><code>prop:cdn:d&gt;5</code><br>
+kort där värdet för <code>d</code> i anpassade data (som oftast står för svårighetsgrad i FSRS) är större än 5.</p>
+<p><code>prop:cds:v=reschedule</code><br>
+kort där strängen <code>v</code> i anpassade data är lika med <code>reschedule</code>.</p>
+<h2 id="other-searches">Andra sökningar<a class="anchor" href="#other-searches" aria-hidden="true">#</a></h2>
+<p><code>prop:due=1 is:learn</code><br>
+flerdagslöpande inlärningskort som förfaller i morgon.</p>
+<p><code>prop:due=0 is:learn -introduced:1</code><br>
+flerdagslöpande inlärningskort som förfaller i dag.</p>
+<p><code>prop:resched=0</code><br>
+kort som har omplanerats i dag, antingen med <strong>Sätt förfallodatum</strong> eller <strong>Omplanera kort vid ändring</strong>.</p>
+
+</article>
+<div class="pager"><a class="prev" href="filtered-decks.html">← Filtrerade kortlekar</a><a class="next" href="importing/intro.html">Importera →</a></div>
+</main>
+<nav class="toc" aria-label="På den här sidan"><div class="toc-title">På den här sidan</div><ul><li class="d2"><a href="#simple-searches">Enkla sökningar</a></li><li class="d2"><a href="#limiting-to-a-field">Begränsa till ett fält</a></li><li class="d3"><a href="#numeric-field-comparisons">Jämföra tal i fält</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">Etiketter, kortlekar, kort och noter</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">Ignorera diakritiska och kombinerande tecken</a></li><li class="d2"><a href="#searching-in-cloze-deletions">Söka i textluckor</a></li><li class="d2"><a href="#regular-expressions">Reguljära uttryck</a></li><li class="d2"><a href="#card-state">Kortstatus</a></li><li class="d2"><a href="#flags">Flaggor</a></li><li class="d2"><a href="#card-properties">Kortegenskaper</a></li><li class="d2"><a href="#recent-events">Senaste händelser</a></li><li class="d3"><a href="#added">Tillagda</a></li><li class="d3"><a href="#edited">Redigerade</a></li><li class="d3"><a href="#answered">Besvarade</a></li><li class="d3"><a href="#first-answered">Först besvarade</a></li><li class="d2"><a href="#matching-special-characters">Söka efter specialtecken</a></li><li class="d3"><a href="#raw-input">Rå inmatning</a></li><li class="d2"><a href="#object-ids">Objekt-ID</a></li><li class="d2"><a href="#custom-data">Anpassade data</a></li><li class="d2"><a href="#other-searches">Andra sökningar</a></li></ul></nav>
+</div>
+</body>
+</html>

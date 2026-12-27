@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keresés · Nem hivatalos, MI-vel fordított Anki-dokumentáció</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/searching.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/searching">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/searching.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/searching.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/searching.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/searching.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/searching.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/searching.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/searching.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/searching.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/searching.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/searching.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/searching.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/searching.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/searching.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/searching.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/searching.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/searching.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/searching.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/searching.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/searching.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/searching">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/searching.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/searching.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/searching.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/searching.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="hu" data-stem="1" data-root="../../" data-noresults="Nincs találat" data-unmark="Keresett szavak. A kiemelés eltüntetéséhez kattints az egyikre, vagy nyomd meg az Esc billentyűt">
+<header class="top">
+<button class="menu" aria-label="Menü" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menü">☰</a></noscript>
+<a class="brand" href="../index.html">Nem hivatalos, MI-vel fordított Anki-dokumentáció</a>
+<div class="search"><input type="search" placeholder="Keresés" aria-label="Keresés" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Nyelv" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/searching.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../ko/manual/searching.html" data-lang="ko" data-same>한국어</option><option value="../../vi/manual/searching.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../tr/manual/searching.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/searching.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/searching.html" data-lang="sv" data-same>Svenska</option><option value="searching.html" data-lang="hu" data-same selected>Magyar</option><option value="../../fi/manual/searching.html" data-lang="fi" data-same>Suomi</option><option value="../../ca/manual/searching.html" data-lang="ca" data-same>Català</option><option value="../../el/manual/searching.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/searching.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/searching.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/searching.html" data-lang="kk" data-same>Қазақша</option><option value="../../eo/manual/searching.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/searching.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/searching.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/searching.html" data-lang="ar" data-same>العربية</option><option value="../../fa/manual/searching.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/searching.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/searching.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/searching.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="Nyelv">Magyar</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/searching.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../ko/manual/searching.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../vi/manual/searching.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../tr/manual/searching.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/searching.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/searching.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="searching.html" hreflang="hu" lang="hu" aria-current="true">Magyar</a></li><li><a href="../../fi/manual/searching.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../ca/manual/searching.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../el/manual/searching.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/searching.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/searching.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/searching.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../eo/manual/searching.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/searching.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/searching.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/searching.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../fa/manual/searching.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/searching.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/searching.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/searching.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Az Anki hivatalos dokumentációja (angolul)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menü"><details class="tab" open><summary class="tab-title">A számítógépes Anki kézikönyve</summary><ul><li><a href="intro.html">Bevezetés</a></li><li><a href="getting-started.html">Első lépések</a></li><li><a href="background.html">Háttérismeretek</a></li><li class="group"><details><summary>Tudnivalók platformonként</summary><ul><li><a href="platform/intro.html">Tudnivalók platformonként</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Telepítés és frissítés</a></li><li><a href="platform/windows/installation-issues.html">Telepítési problémák</a></li><li><a href="platform/windows/startup-issues.html">Indítási problémák</a></li><li><a href="platform/windows/display-issues.html">Megjelenítési problémák</a></li><li><a href="platform/windows/copy-and-paste.html">Másolási és beillesztési problémák</a></li><li><a href="platform/windows/text-size.html">Szövegméret</a></li><li><a href="platform/windows/permission-problems.html">Engedélyekkel kapcsolatos problémák</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Telepítés és frissítés</a></li><li><a href="platform/mac/display-issues.html">Megjelenítési problémák</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Telepítés és frissítés</a></li><li><a href="platform/linux/missing-libraries.html">Hiányzó programkönyvtárak</a></li><li><a href="platform/linux/display-issues.html">Megjelenítési problémák</a></li><li><a href="platform/linux/blank-window.html">Üres főablak</a></li><li><a href="platform/linux/distro-packages.html">Linux-disztribúciók csomagjai</a></li><li><a href="platform/linux/gtk-theme.html">Hibás GTK-téma</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Beviteli módszerek</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Segítségkérés</a></li><li><a href="studying.html">Tanulás</a></li><li><a href="editing.html">Hozzáadás és szerkesztés</a></li><li class="group"><details><summary>Kártyasablonok</summary><ul><li><a href="templates/intro.html">Kártyasablonok</a></li><li><a href="templates/fields.html">Mezőhelyettesítések</a></li><li><a href="templates/generation.html">Kártyák létrehozása</a></li><li><a href="templates/styling.html">Stílus és HTML</a></li><li><a href="templates/errors.html">Ellenőrzések és hibák</a></li></ul></details></li><li><a href="preferences.html">Beállítások</a></li><li><a href="deck-options.html">Paklibeállítások</a></li><li><a href="syncing.html">Szinkronizálás az AnkiWebbel</a></li><li><a href="profiles.html">Profilok</a></li><li><a href="browsing.html">Böngészés</a></li><li><a href="filtered-decks.html">Szűrt paklik</a></li><li><a href="searching.html" aria-current="page" class="current">Keresés</a></li><li class="group"><details><summary>Importálás</summary><ul><li><a href="importing/intro.html">Importálás</a></li><li><a href="importing/text-files.html">Szövegfájlok</a></li><li><a href="importing/packaged-decks.html">Tömörített paklik</a></li></ul></details></li><li><a href="exporting.html">Exportálás</a></li><li><a href="backups.html">Biztonsági mentések</a></li><li><a href="files.html">Fájlok kezelése</a></li><li><a href="stats.html">Statisztika</a></li><li><a href="media.html">Média</a></li><li><a href="math.html">Matematika és szimbólumok</a></li><li><a href="leeches.html">Mumusok</a></li><li><a href="addons.html">Bővítmények</a></li><li><a href="troubleshooting.html">Hibaelhárítás</a></li><li><a href="sync-server.html">Szinkronizációs kiszolgáló</a></li><li><a href="misc.html">Vegyes tudnivalók</a></li><li><a href="contrib.html">Közreműködés</a></li><li><a href="resources.html">Segédanyagok</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Bevezetés</a></li><li><a href="../ankimobile/support.html">Terméktámogatás</a></li><li><a href="../ankimobile/interface-language.html">A felhasználói felület nyelve</a></li><li><a href="../ankimobile/syncing.html">Felhőalapú szinkronizálás</a></li><li><a href="../ankimobile/shared-decks.html">Megosztott paklik</a></li><li><a href="../ankimobile/deck-list.html">A paklilista</a></li><li><a href="../ankimobile/study-screen.html">A tanulási képernyő</a></li><li><a href="../ankimobile/study-tools.html">Tanulási eszközök</a></li><li><a href="../ankimobile/editing.html">Hozzáadás és szerkesztés</a></li><li><a href="../ankimobile/preferences.html">Beállítások</a></li><li><a href="../ankimobile/collection-transfer.html">A gyűjtemény átvitele</a></li><li><a href="../ankimobile/tts.html">Szövegfelolvasás (TTS)</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Egyéni betűtípusok</a></li><li><a href="../ankimobile/night-mode.html">A sötét mód stílusa</a></li><li><a href="../ankimobile/url-schemes.html">URL-sémák</a></li><li><a href="../ankimobile/reinstalling.html">Az AnkiMobile telepítése több eszközre</a></li><li><a href="../ankimobile/beta-testing.html">Az AnkiMobile bétatesztelése</a></li><li><a href="../ankimobile/more.html">További funkciók</a></li></ul></details><details class="tab"><summary class="tab-title">Gyakori kérdések</summary><ul><li><a href="../faqs/intro.html">Bevezetés</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Automatikus biztonsági mentés visszaállítása (helyreállítás adatvesztés után)</a></li><li class="group"><details><summary>Kártyák és jegyzetek</summary><ul><li><a href="../faqs/linking-cards-together.html">Összekapcsolhatok kártyákat egymással?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Megjeleníthetem egy kártya részeit egyenként?</a></li><li><a href="../faqs/card-template-has-a-problem.html">A kártyasablon hibás</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">A kártyák fordítva vagy kétszer jelennek meg</a></li><li><a href="../faqs/characters-are-cut-off.html">Levágódnak a karakterek</a></li><li><a href="../faqs/customizing-mathjax.html">A MathJax testreszabása</a></li><li><a href="../faqs/errors-when-recording.html">Hibák hangfelvételkor</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Felesleges karakterek jelennek meg a kártyákon</a></li><li><a href="../faqs/multiple-choice-questions.html">Feleletválasztós kérdések</a></li><li><a href="../faqs/no-cloze-found-on-card.html">„Nincs lyukas törlés a kártyán” (nem található lyuk a kártyán)</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">A gyűjteményedben lévő kártyák nyomtatása</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Megkettőződött jegyzettípusok eltávolítása</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">„Jegyzet nem lett frissítve, mivel az első importálás óta a típusa megváltozott és a »Jegyzettípusok egyesítése« beállítás nem volt engedélyezve”</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Eltűntek a hang- vagy képfájlok!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Egy mező szétválasztása több mezőre</a></li><li><a href="../faqs/text-to-speech-support.html">A szövegfelolvasás (TTS) támogatása</a></li><li><a href="../faqs/sticky-fields.html">Új kártya hozzáadásakor egyes mezők nem ürülnek ki!</a></li></ul></details></li><li class="group"><details><summary>Paklik</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Eltűnt az AnkiWebről egy pakli, amelyre szükségem van</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">Egy megosztott pakliban nem jelennek meg a képek, illetve nem szólnak a hangok</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">A kártyák az „Alapértelmezett” pakliba kerülnek</a></li><li><a href="../faqs/hiding-decks.html">Paklik elrejtése</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Hogyan készíthetek paklit valaki mással közösen?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">Hogyan helyezhetek át kártyákat egyik pakliból a másikba?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Két pakli egyesítése vagy összevonása</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Hibás JavaScript a megosztott paklikban</a></li><li><a href="../faqs/timestamps-in-the-future.html">Sikertelen importálás vagy exportálás jövőbeli időbélyegek miatt</a></li></ul></details></li><li class="group"><details><summary>Ütemezés</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Az Anki nem mutatja meg az összes kártyámat!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Tanulhatom a kártyáimat meghatározott sorrendben?</a></li><li><a href="../faqs/due-times-after-a-break.html">Esedékesség kihagyás után</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Egy kártya több példányban jelenik meg</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">A „Nehéz”/„Jó” időköz hosszabb, mint a „Jó”/„Könnyű”</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Nyaralni megyek. Szüneteltethetem az ütemezőt?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Kimaradnak vagy megismétlődnek a tanulási lépések</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Az előrehaladás alaphelyzetbe állítása egy pakliban</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Anki-beállítások nagy vizsgára készülőknek</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Az Anki 2.1 ütemezője</a></li><li><a href="../faqs/the-2021-scheduler.html">A V3 ütemező az Ankiban</a></li><li><a href="../faqs/timezone-handling-changes.html">Az időzóna-kezelés változásai</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Milyen elosztott ismétlésen alapuló algoritmust használ az Anki?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Gyakori kérdések az FSRS-ről</a></li></ul></details></li><li class="group"><details><summary>Szinkronizálás és AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb-fiókok törlése</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Van-e korlátja a fájlok méretének az AnkiWeben?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Szinkronizálhatom a paklijaimnak csak egy részét?</a></li><li><a href="../faqs/email-verification.html">Az e-mail-cím ellenőrzése</a></li><li><a href="../faqs/emails-not-being-received.html">Nem érkeznek meg az e-mailek</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">„Hálózati hiba történt.” szinkronizáláskor</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">A médiafájlok szinkronizálása időbe telhet</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Az Outlook.com értesítés nélkül eldobja az e-maileket</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Több profil szinkronizálása</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">„Időtúllépés.” hibák szinkronizáláskor</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">A hangok vagy a képek nem jelennek meg az AnkiWeben vagy a mobilalkalmazásokban</a></li></ul></details></li><li class="group"><details><summary>Számítógépes Anki</summary><ul><li><a href="../faqs/shortcut-not-working.html">Nem működik egy gyorsbillentyű</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Az Ankinak tudnia kell csatlakozni egy helyi porthoz</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Az Anki szerint rosszul jár az órám</a></li><li><a href="../faqs/changing-the-font.html">A betűtípus módosítása</a></li><li><a href="../faqs/changing-the-interface-language.html">A felület nyelvének módosítása</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">A vírusirtóm szerint az Anki fertőzött!</a></li><li><a href="../faqs/running-from-python.html">Futtatás Pythonból</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Nagy és homályos képernyőképek Retina kijelzőn</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Az AnkiMobile árának visszakérése</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Az AnkiMobile összeomlási naplóinak lekérése</a></li></ul></details></li><li class="group"><details><summary>Más alkalmazások</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">Az AnkiDroidnak külön terméktámogatási webhelye van</a></li><li><a href="../faqs/anki-knockoffs.html">Anki-utánzatok</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">Az AnkiUniversalhoz itt nem nyújtunk terméktámogatást</a></li><li><a href="../faqs/we-do-not-make-robots.html">Nem gyártunk robotokat</a></li></ul></details></li><li class="group"><details><summary>Egyéb</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Megszűnt az Anki 2.0 támogatása</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Az Anki 2.0 bővítményei</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Használhatom az Ankit cégnél vagy iskolában?</a></li><li><a href="../faqs/how-can-i-donate.html">Hogyan adományozhatok?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">A fordításokról</a></div></nav>
+<main>
+<article>
+<h1>Keresés</h1>
+
+<div class="callout callout-info" role="note"><p>Ez az oldal egy nem hivatalos MI-fordítás, amelyet a Claude készített az Anki-dokumentáció <a href="https://docs.ankiweb.net/manual/searching" rel="noopener">eredeti angol oldala</a> alapján (angol verzió: 9bbf015de0). Az Ankitects céggel nem áll kapcsolatban. Licenc: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">A fordításokról és a hibák bejelentéséről</a>.</p>
+</div>
+<p>Az Anki Böngésző ablakában és a szűrt pakliknál ugyanazzal a módszerrel kereshetsz meg bizonyos kártyákat, illetve jegyzeteket. Ugyanígy adhatod meg azt is, hogy az FSRS optimalizálása mely kártyákra terjedjen ki.</p>
+<h2 id="simple-searches">Egyszerű keresések<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
+<p>Ha szöveget írsz a keresőmezőbe, az Anki megkeresi az illeszkedő jegyzeteket, és megjeleníti a kártyáikat. A jegyzetek összes mezőjében keres, a címkékben viszont nem (a címkék kereséséhez lásd <a href="searching.html#tags-decks-cards-and-notes">az oldal egy későbbi részét</a>). Néhány példa:</p>
+<p><code>dog</code><br>
+a „dog” szövegre keres; olyan szavakat is megtalál, mint a „doggy” és az „underdog”.</p>
+<p><code>dog cat</code><br>
+olyan jegyzeteket talál, amelyekben a „dog” és a „cat” is szerepel, például „raining cats and dogs”.</p>
+<p><code>dog or cat</code><br>
+olyan jegyzeteket talál, amelyekben a „dog” vagy a „cat” szerepel.</p>
+<p><code>dog (cat or mouse)</code><br>
+olyan jegyzeteket talál, amelyekben a „dog” és a „cat” vagy a „dog” és a „mouse” szerepel.</p>
+<p><code>-cat</code><br>
+olyan jegyzeteket talál, amelyekben nem szerepel a „cat”.</p>
+<p><code>-cat -mouse</code><br>
+olyan jegyzeteket talál, amelyekben sem a „cat”, sem a „mouse” nem szerepel.</p>
+<p><code>-(cat or mouse)</code><br>
+ugyanaz, mint az előző.</p>
+<p><code>&quot;a dog&quot;</code><br>
+olyan jegyzeteket talál, amelyekben pontosan az „a dog” karaktersorozat szerepel, például „atta dog”, de nem „dog a” vagy „adog”.</p>
+<p><code>-&quot;a dog&quot;</code><br>
+olyan jegyzeteket talál, amelyekben nem szerepel pontosan az „a dog” karaktersorozat.</p>
+<p><code>d_g</code><br>
+olyan jegyzeteket talál, amelyekben ez a sorozat áll: d, &lt;egy karakter&gt;, g, például dog, dig vagy dug.</p>
+<p><code>d*g</code><br>
+olyan jegyzeteket talál, amelyekben ez a sorozat áll: d, &lt;nulla vagy több karakter&gt;, g, például dg, dog vagy dung.</p>
+<p><code>w:dog</code><br>
+a „dog” szóra keres, nem pedig egy karaktersorozatra: a „dog” szót megtalálja, a „doggy” és az „underdog” szót viszont nem. Legalább az Anki 2.1.24-es, az AnkiMobile 2.1.61-es vagy az AnkiDroid 2.17-es verziója szükséges hozzá. A formázás változása szóhatárnak számíthat: a <code>w:exam</code> keresés például megtalálja az <strong>exam</strong>ple szót, mert annak „exam” része félkövér.</p>
+<p><code>w:dog*</code><br>
+megtalálja a „dog” és a „doggy” szót, az „underdog” szót viszont nem.</p>
+<p><code>w:*dog</code><br>
+megtalálja a „dog” és az „underdog” szót, a „doggy” szót viszont nem.</p>
+<p>Tudnivalók a fentiekhez:</p>
+<ul>
+<li>A keresőkifejezéseket szóköz választja el egymástól.</li>
+<li>Ha több keresőkifejezést adsz meg, az Anki olyan jegyzeteket keres, amelyek mindegyikre illeszkednek: a kifejezések közé egy <code>and</code> (és) értendő. Az Anki 2.1.24-es, az AnkiMobile 2.0.60-as és az AnkiDroid 2.17-es verziójától kezdve ki is írhatod, ha szeretnéd (a <code>dog and cat</code> ugyanaz, mint a <code>dog cat</code>), a régebbi Anki-verziók viszont az <code>and</code> szót is csak egy keresendő szónak tekintik.</li>
+<li>Az <code>or</code> (vagy) szót akkor használhatod, ha elég, hogy a kifejezések egyike illeszkedjen.</li>
+<li>Egy kifejezés elé tett mínuszjellel (<code>-</code>) olyan jegyzeteket kereshetsz, amelyek nem illeszkednek a kifejezésre.</li>
+<li>A keresőkifejezéseket zárójelekkel csoportosíthatod, ahogy a <code>dog (cat or mouse)</code> példában. Ez akkor válik fontossá, ha OR és AND kereséseket kombinálsz: a példa a zárójelekkel a „dog cat” vagy a „dog mouse” kifejezésre illeszkedik, zárójelek nélkül viszont a „dog and cat” vagy a „mouse” kifejezésre illeszkedne.</li>
+<li>Azokat a szavakat, amelyeknek a közepén megváltozik a formázás, az Anki csak a beállított <a href="editing.html#customizing-fields">rendezési mezőben</a> találja meg. Ha például az egyik mezőbe azt írod, hogy „<strong>exa</strong>mple”, és az „exa” rész félkövér, az <code>example</code> keresés ezt nem találja meg, hacsak nem az a mező a rendezési mező. Ha egy szó nincs formázva, vagy a formázás nem változik meg a szó közepén, az Anki bármelyik mezőben meg tudja találni.</li>
+<li>A normál keresések a latin ábécé alapbetűinél nem különböztetik meg a kis- és nagybetűket: az a–z megtalálja az A–Z betűket, és fordítva. Más karaktereknél, például az á, az ő vagy a cirill betűknél a normál keresésben számít, hogy kis- vagy nagybetűről van-e szó, de ez megszüntethető, ha szóhatárra vagy reguláris kifejezéssel keresel (<code>w:</code>, <code>re:</code>).</li>
+</ul>
+<h2 id="limiting-to-a-field">Szűkítés egy mezőre<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
+<p>Azt is megadhatod, hogy az Anki csak egy adott mező szövegében keressen. A korábbi keresési példáktól eltérően a mezőkben való keresés alapértelmezés szerint pontos egyezést igényel.</p>
+<div class="callout callout-note" role="note"><p>Az oldalon szereplő keresések az Anki beépített jegyzettípusának, mezőinek és előbeállításának angol nevét használják (például Basic, Front és Default). A kereséseidben a saját gyűjteményedben szereplő neveket kell használnod: ha az Anki akkor hozta létre őket, amikor magyar nyelvre volt állítva, magyar nevük van, ezért azokkal keress, például így: „Előlap:dog” a front:dog helyett, „note:Alap” a note:basic helyett és „preset:Alapértelmezett” a preset:&quot;Default&quot; helyett.</p>
+</div>
+<p><code>front:dog</code><br>
+olyan jegyzeteket talál, amelyeknek a Front mezőjében pontosan „dog” áll. Arra a mezőre, amelyben „a dog” áll, nem illeszkedik.</p>
+<p><code>&quot;animal front:a dog&quot;</code><br>
+olyan jegyzeteket talál, amelyeknek az „Animal Front” mezőjében pontosan „a dog” áll. Az idézőjelek kötelezők: lásd <a href="searching.html#matching-special-characters">az oldal egy későbbi részét</a>.</p>
+<p><code>front:*dog*</code><br>
+olyan jegyzeteket talál, amelyeknek a Front mezőjében valahol szerepel a dog.</p>
+<p><code>front:</code><br>
+olyan jegyzeteket talál, amelyeknek üres a Front mezője.</p>
+<p><code>front:_*</code><br>
+olyan jegyzeteket talál, amelyeknek nem üres a Front mezője.</p>
+<p><code>front:*</code><br>
+olyan jegyzeteket talál, amelyeknek van Front mezőjük, akár üres, akár nem.</p>
+<p><code>fr*:text</code><br>
+olyan jegyzeteket talál, amelyeknek egy „fr” kezdetű mezőjében a megadott szöveg áll. Legalább az Anki 2.1.24-es, az AnkiMobile 2.1.60-as vagy az AnkiDroid 2.17-es verziója szükséges hozzá.</p>
+<h3 id="numeric-field-comparisons">Keresés egy mező számértéke szerint<a class="anchor" href="#numeric-field-comparisons" aria-hidden="true">#</a></h3>
+<p><code>frequency&gt;500</code><br>
+olyan jegyzeteket talál, amelyeknek a Frequency mezőjében 500-nál nagyobb szám áll.</p>
+<p><code>frequency&lt;=1.5</code><br>
+olyan jegyzeteket talál, amelyeknek a Frequency mezőjében 1,5 vagy annál kisebb szám áll.</p>
+<p><code>frequency=3</code><br>
+olyan jegyzeteket talál, amelyeknek a Frequency mezőjében a 3-as szám áll.</p>
+<p>A mezőben csak szám állhat, különben a keresés nem találja meg a jegyzetet; a szám körüli szóközök nem számítanak. A mezőnévben itt is használhatsz helyettesítő karaktereket, ahogy a mezőkre szűkített többi keresésben. Ha a megadott nevű mező egyik jegyzettípusban sincs meg, a keresés semmit sem talál.</p>
+<h2 id="tags-decks-cards-and-notes">Címkék, paklik, kártyák és jegyzetek<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><code>tag:animal</code><br>
+olyan jegyzeteket talál, amelyeken rajta van az „animal” címke vagy egy alcímkéje, például „animal::mammal”.</p>
+<p><code>tag:none</code><br>
+címke nélküli jegyzeteket talál.</p>
+<p><code>tag:ani*</code><br>
+olyan jegyzeteket talál, amelyeken „ani” kezdetű címke van.</p>
+<p><code>deck:french</code><br>
+a legfelső szintű, „French” nevű pakli és az alpaklijai (például „French::Words”) kártyáit találja meg. Az ilyen nevű alpaklikra, például a „Languages::French” paklira nem illeszkedik.</p>
+<p><code>deck:french::words</code><br>
+a „French::Words” alpakli kártyáit találja meg.</p>
+<p><code>deck:french -deck:french::*</code><br>
+a „French” pakli kártyáit találja meg, az alpaklijaiét viszont nem.</p>
+<p><code>deck:&quot;french words&quot;</code><br>
+így kereshetsz, ha a pakli nevében szóköz van.</p>
+<p><code>&quot;deck:french words&quot;</code><br>
+ugyanaz, mint az előző.</p>
+<p><code>deck:filtered</code><br>
+csak a szűrt paklik.</p>
+<p><code>-deck:filtered</code><br>
+csak a normál paklik.</p>
+<p><code>preset:&quot;Default&quot;</code><br>
+az összes olyan pakli kártyái, amely a „Default” nevű előbeállítást használja. Legalább az Anki 23.10-es, az AnkiMobile 23.10-es vagy az AnkiDroid 2.17-es verziója szükséges hozzá.</p>
+<p><code>card:forward</code><br>
+a „Forward” nevű kártyatípussal készült kártyákat találja meg.</p>
+<p><code>card:1</code><br>
+a kártyatípus sorszáma szerint keres kártyákat; egy jegyzet második lyukához tartozó kártyát például a <code>card:2</code> kereséssel találhatod meg</p>
+<p><code>note:basic</code><br>
+a „Basic” nevű jegyzettípussal készült kártyákat keresi.</p>
+<h2 id="ignoring-accentscombining-characters">Az ékezetek és a kombináló karakterek figyelmen kívül hagyása<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
+<p>Legalább az Anki 2.1.24-es, az AnkiMobile 2.0.60-as vagy az AnkiDroid 2.17-es verziója szükséges hozzá.</p>
+<p>Az <code>nc:</code> előtaggal (az nc az angol „no combining”, vagyis „kombinálás nélkül” rövidítése) elérheted, hogy az Anki figyelmen kívül hagyja a kombináló karaktereket. Például:</p>
+<p><code>nc:uber</code><br>
+az olyan jegyzetekre illeszkedik, amelyekben „uber”, „über”, „Über” stb. szerepel.</p>
+<p><code>nc:は</code><br>
+a „は”, a „ば” és a „ぱ” karakterre illeszkedik.</p>
+<p><code>nc:heisen</code> vagy <code>nc:heißen</code><br>
+az olyan jegyzetekre illeszkedik, amelyekben „heißen” vagy „heisen” szerepel, mert a ß s-nek (nem ss-nek), az s pedig ß-nek számít.</p>
+<p>A kombináló karaktereket figyelmen kívül hagyó keresések lassabbak a normál kereséseknél.</p>
+<h2 id="searching-in-cloze-deletions">Keresés a lyukas szövegekben<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
+<p>Legalább az Anki 25.07-es verziója szükséges hozzá.</p>
+<p>Az <code>sc:</code> előtaggal (az sc az angol „strip clozes”, vagyis „lyukak eltávolítása” rövidítése) a lyukas szövegű jegyzetek teljes szövegében kereshetsz, a lyukak jelölését figyelmen kívül hagyva. Például:</p>
+<p><code>sc:mnemonic</code><br>
+olyan jegyzetre illeszkedik, amelyben ez áll: <code>{{c1::mn}}{{c2::e}}monic</code>.</p>
+<p><code>sc:capital of France</code><br>
+olyan jegyzetre illeszkedik, amelyben ez áll: <code>The {{c1::capital}} of {{c2::France}}</code>.</p>
+<p>A lyukakat eltávolító keresések lassabbak a normál kereséseknél.</p>
+<h2 id="regular-expressions">Reguláris kifejezések<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
+<p>Az Anki 2.1.24-es, az AnkiMobile 2.0.60-as és az AnkiDroid 2.17-es verziójától kezdve „reguláris kifejezésekkel” is kereshetsz a jegyzetekben. Ez a szövegben való keresés szabványos és hatékony módja.</p>
+<p>Ha reguláris kifejezésekkel szeretnél keresni, kezdd a keresést azzal, hogy <code>re:</code>. Hogy könnyebb dolgod legyen, az Anki az utána következő részt <a href="searching.html#raw-input">nyers bevitelként</a> kezeli, ezért tartsd szem előtt az ott felsorolt szabályokat.</p>
+<p>Néhány példa:</p>
+<p><code>&quot;re:(some|another).*thing&quot;</code><br>
+olyan jegyzeteket talál, amelyekben a „some” vagy az „another” szerepel, utána 0 vagy több karakter, majd a „thing” áll.</p>
+<p><code>re:\d{3}</code><br>
+olyan jegyzeteket talál, amelyekben 3 számjegy áll egymás után.</p>
+<p>A reguláris kifejezések is korlátozhatók egy adott mezőre. A mezőkben végzett normál kereséssel ellentétben itt nem kell, hogy a kifejezés a mező teljes tartalmára illeszkedjen:</p>
+<p><code>front:re:[a-c]1</code><br>
+a „Front” mezőben bárhol előforduló, kis- vagy nagybetűs a1, B1 vagy c1 szövegre illeszkedik.</p>
+<p><code>front:re:^[a-c]1$</code><br>
+ugyanaz, mint az előző példa, de nem illeszkedik, ha az a1/b1/c1 előtt vagy után bármilyen más szöveg áll.</p>
+<p>Az Anki 2.1.50-es és újabb verziói a címkéknél is támogatják a reguláris kifejezéseket:</p>
+<p><code>tag:re:^parent$</code><br>
+olyan jegyzeteket talál, amelyeken pontosan a „parent” címke van; az alcímkéket, például a „parent::child” címkét, nem veszi figyelembe.</p>
+<p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
+a „lesson-17”-től „lesson-25”-ig terjedő címkékkel ellátott jegyzeteket találja meg.</p>
+<p>A reguláris kifejezésekről bővebben <a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">ezen a webhelyen</a> (angolul) olvashatsz.</p>
+<p>Néhány tudnivaló:</p>
+<ul>
+<li>A keresés alapértelmezés szerint nem különbözteti meg a kis- és nagybetűket; ha azt szeretnéd, hogy megkülönböztesse őket, írd az elejére, hogy <code>(?-i)</code>.</li>
+<li>Egyes szövegelemek, például a szóközök és a sortörések, másképp szerepelhetnek a HTML-ben. A mögöttes HTML-kódot a szerkesztőben, a HTML-szerkesztővel nézheted meg.</li>
+<li>Az Anki regex-támogatásának részleteiről lásd a <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">regex crate dokumentációját</a> (angolul).</li>
+</ul>
+<h2 id="card-state">Kártyaállapot<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
+<p><code>is:due</code><br>
+tanulásra váró ismétlőkártyák és tanulókártyák.</p>
+<p><code>is:new</code><br>
+új kártyák.</p>
+<p><code>is:learn</code><br>
+tanulás alatt álló kártyák.</p>
+<p><code>is:review</code><br>
+ismétlőkártyák (az esedékesek és a nem esedékesek is) és elakadt kártyák.</p>
+<p><code>is:suspended</code><br>
+<a href="leeches.html">automatikusan</a> vagy kézzel felfüggesztett kártyák.</p>
+<p><code>is:buried</code><br>
+<a href="studying.html#siblings-and-burying">automatikusan</a> vagy kézzel félretett kártyák.</p>
+<p><code>is:buried-sibling</code><br>
+automatikusan félretett kártyák.</p>
+<p><code>is:buried-manually</code><br>
+kézzel félretett kártyák.</p>
+<p>Az <a href="deck-options.html#lapses">elakadt</a> kártyák a fenti kategóriák közül többe is beletartoznak, ezért a pontosabb találatokhoz hasznos lehet több keresőkifejezést kombinálni:</p>
+<p><code>is:learn is:review</code><br>
+elakadt, újratanulásra váró kártyák.</p>
+<p><code>-is:learn is:review</code><br>
+ismétlőkártyák, az elakadt kártyák nélkül.</p>
+<p><code>is:learn -is:review</code><br>
+olyan kártyák, amelyek először állnak tanulás alatt.</p>
+<h2 id="flags">Jelölők<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
+<p><code>flag:0</code><br>
+jelölő nélküli kártyák.</p>
+<p><code>flag:1</code><br>
+piros jelölővel ellátott kártyák.</p>
+<p><code>flag:2</code><br>
+narancssárga jelölővel ellátott kártyák.</p>
+<p><code>flag:3</code><br>
+zöld jelölővel ellátott kártyák.</p>
+<p><code>flag:4</code><br>
+kék jelölővel ellátott kártyák.</p>
+<p><code>flag:5</code><br>
+rózsaszín jelölővel ellátott kártyák.</p>
+<p><code>flag:6</code><br>
+türkiz jelölővel ellátott kártyák.</p>
+<p><code>flag:7</code><br>
+lila jelölővel ellátott kártyák.</p>
+<h2 id="card-properties">Kártyatulajdonságok<a class="anchor" href="#card-properties" aria-hidden="true">#</a></h2>
+<p><code>prop:ivl&gt;=10</code><br>
+legalább 10 napos időközű kártyák.</p>
+<p><code>prop:due=1</code><br>
+holnap esedékes kártyák.</p>
+<p><code>prop:due=-1</code><br>
+tegnap esedékes kártyák, amelyekre még nem válaszoltál.</p>
+<p><code>prop:due&gt;=1</code><br>
+az összes jövőben esedékes kártya, a holnapiakkal együtt.</p>
+<p><code>prop:due&lt;=-1</code><br>
+az összes késedelmes kártya.</p>
+<p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
+a tegnap, a ma és a holnap esedékes kártyák.</p>
+<p><code>prop:reps&lt;10</code><br>
+olyan kártyák, amelyekre 10-nél kevesebbszer válaszoltál.</p>
+<p><code>prop:lapses&gt;3</code><br>
+olyan kártyák, amelyek 3-nál többször elakadtak.</p>
+<p><code>prop:ease!=2.5</code><br>
+az alapértelmezett könnyűségnél könnyebb vagy nehezebb kártyák.</p>
+<p><code>prop:pos&lt;=100</code><br>
+olyan új kártyák, amelyek legfeljebb a 100. helyen állnak a sorban.</p>
+<p>A következő keresésekhez legalább az Anki 23.10-es verziója és bekapcsolt FSRS szükséges:</p>
+<p><code>prop:s&gt;21</code><br>
+21 napnál nagyobb stabilitású kártyák.</p>
+<p><code>prop:d&gt;0.3</code><br>
+0,3-nál nagyobb nehézségű kártyák.</p>
+<p><code>prop:r&lt;0.9</code><br>
+olyan kártyák, amelyeknél az előhívás értéke kisebb 0,9-nél.</p>
+<h2 id="recent-events">Legutóbbi események<a class="anchor" href="#recent-events" aria-hidden="true">#</a></h2>
+<h3 id="added">Hozzáadva<a class="anchor" href="#added" aria-hidden="true">#</a></h3>
+<p><code>added:1</code><br>
+ma hozzáadott kártyák.</p>
+<p><code>added:7</code><br>
+az elmúlt 7 napban hozzáadott kártyák.</p>
+<p>A keresés a kártya létrehozásának idejét veszi alapul, nem a jegyzetét, így az adott időszakban létrejött kártyák akkor is szerepelnek a találatok között, ha a jegyzetüket már régen hozzáadtad.</p>
+<h3 id="edited">Szerkesztve<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
+<p><code>edited:n</code><br>
+olyan kártyák, amelyeknél a jegyzet szövegét az elmúlt n napban adtad hozzá vagy szerkesztetted.</p>
+<p>Legalább az Anki 2.1.28-as vagy az AnkiMobile 2.0.64-es verziója szükséges hozzá.</p>
+<h3 id="answered">Megválaszolva<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
+<p><code>rated:1</code><br>
+olyan kártyák, amelyekre ma válaszoltál.</p>
+<p><code>rated:1:2</code><br>
+olyan kártyák, amelyekre ma „Nehéz” (2) választ adtál.</p>
+<p><code>rated:7:1</code><br>
+olyan kártyák, amelyekre az elmúlt 7 napban „Újra” (1) választ adtál.</p>
+<p><code>rated:31:4</code><br>
+olyan kártyák, amelyekre az elmúlt 31 napban „Könnyű” (4) választ adtál.</p>
+<p>Az Anki 2.1.39-es verziójától 31 napnál régebbi értékelésekre is kereshetsz.</p>
+<p>Ha olyan kártyákra keresel, amelyekre egy bizonyos napon válaszoltál, a <code>rated:n -rated:(n-1)</code> nem mindig működik. Használd helyette a következőt:</p>
+<p><code>prop:rated=0</code><br>
+olyan kártyák, amelyekre ma válaszoltál.</p>
+<p><code>prop:rated=-1</code><br>
+olyan kártyák, amelyekre egy napja válaszoltál.</p>
+<p><code>prop:rated=-7</code><br>
+olyan kártyák, amelyekre 7 napja válaszoltál.</p>
+<h3 id="first-answered">Először megválaszolva<a class="anchor" href="#first-answered" aria-hidden="true">#</a></h3>
+<p>Legalább az Anki 2.1.45-ös verziója szükséges hozzá.</p>
+<p><code>introduced:1</code><br>
+olyan kártyák, amelyekre ma válaszoltál először.</p>
+<p><code>introduced:365</code><br>
+olyan kártyák, amelyekre az elmúlt 365 napban válaszoltál először.</p>
+<h2 id="matching-special-characters">Különleges karakterek keresése<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
+<p>Ha az Anki 2.1.36-osnál korábbi verzióját használod, előfordulhat, hogy a következő keresések nem működnek.</p>
+<p>Ahogy fentebb látható, egyes karaktereknek, például a <code>*</code>, a <code>_</code> és a <code>&quot;</code> karakternek, különleges jelentésük van a keresésben. Ha ezekre a karakterekre szeretnél keresni, jelezned kell az Ankinak, hogy közönséges karakterként kezelje őket. Ezt a karakter „levédésének” nevezzük; elsősorban idézőjellel vagy fordított perjellel teheted meg.</p>
+<ul>
+<li><em>Szóköz</em><br>
+Ha olyasmire szeretnél keresni, amiben szóköz van, tedd idézőjelek közé a teljes kifejezést: <code>&quot;entire term&quot;</code>. Kettőspontos keresésnél azt is megteheted, hogy csak a kettőspont utáni részt teszed idézőjelek közé: <code>part:&quot;after the colon&quot;</code>.</li>
+<li><code>And</code>/<code>Or</code><br>
+Ha ezekre a szavakra szeretnél keresni, tedd őket idézőjelek közé. A <code>dog &quot;and&quot; cat</code> például a „dog”, a „cat” és az „and” szóra keres. Ha a teljes keresőkifejezést idézőjelek közé teszed, ahogy a szóközről szóló fenti példában, az <code>and</code> és az <code>or</code> szót nem kell levédened.</li>
+<li><code>&quot;</code>, <code>*</code> és <code>_</code><br>
+Ha magukra ezekre a karakterekre szeretnél keresni, tegyél eléjük fordított perjelet. A <code>_</code> például bármilyen egyetlen karakterre illeszkedik, a <code>\_</code> viszont csak egy tényleges aláhúzásjelre.</li>
+<li><code>\</code><br>
+Mivel a fordított perjel más karakterek különleges jelentését szünteti meg, az Anki ezt is különlegesen kezeli. Ha tényleges fordított perjelre szeretnél keresni, <code>\</code> helyett írd azt, hogy <code>\\</code>.</li>
+<li><code>(</code> és <code>)</code><br>
+Zárójelekre úgy kereshetsz, hogy a teljes kifejezést idézőjelek közé teszed, fordított perjelet használsz, vagy a kettőt egyszerre alkalmazod. A <code>&quot;(text)&quot;</code>, a <code>\(text\)</code> és a <code>&quot;\(text\)&quot;</code> például egyenértékű: mindhárom a <code>(text)</code> szövegre keres.</li>
+<li><code>-</code><br>
+Ha egy keresőkifejezés elején <code>-</code> áll, az általában megfordítja a kifejezés jelentését: a <code>-dog</code> például a „dog” kivételével mindenre illeszkedik. Ha viszont magára a kötőjelre szeretnél keresni, használhatsz fordított perjelet, vagy idézőjelek közé teheted a szöveget. A <code>\-free</code> vagy a <code>&quot;-free&quot;</code> például a „guilt-free” és a „cruelty-free” kifejezésre is illeszkedik.</li>
+<li><code>:</code><br>
+A kettőspontokat fordított perjellel kell levédeni, hacsak nem áll előttük egy másik, le nem védett kettőspont. A <code>w:3:30</code> például a „3:30” szövegre keres szóhatárok között, és nem kell hozzá fordított perjel. Ha viszont a keresett szöveg előtt nem áll kettőspontos kulcsszó (mint a „w:”), a kettőspontokat le kell védened, így: <code>3\:30</code>.</li>
+<li><code>&lt;</code>, <code>&gt;</code> és <code>=</code><br>
+Ha egy szöveg után ilyen összehasonlító jelet és egy számot írsz, az Anki egy mező számértéke szerint keres. Ha viszont pontosan erre a karaktersorozatra szeretnél keresni, tegyél az összehasonlító jel elé fordított perjelet, például így: <code>x\&lt;5</code>. Minden más esetben ezek a jelek közönséges karakternek számítanak, ezért a <code>&lt;b&gt;</code> keresésben nem kell levédened őket.</li>
+<li><code>&amp;</code>, <code>&lt;</code> és <code>&gt;</code><br>
+Az <code>&amp;</code>, a <code>&lt;</code> és a <code>&gt;</code> karaktert az Anki kereséskor HTML-ként kezeli, ezért az ezeket tartalmazó keresések nem a várt módon működnek. A megfelelő HTML-entitásnevekkel azonban rájuk kereshetsz (az <code>&amp;</code> helyett <code>&amp;amp;</code>, a <code>&lt;</code> helyett <code>&amp;lt;</code>, a <code>&gt;</code> helyett <code>&amp;gt;</code>). Az <code>&amp;amp;text</code> keresés például azokat a jegyzeteket találja meg, amelyeknek valamelyik mezőjében <code>&amp;text</code> áll.</li>
+</ul>
+<h3 id="raw-input">Nyers bevitel<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
+<p>Bizonyos kulcsszavak (például a <code>re:</code>) után álló szöveget az Anki nyers bevitelként kezel. Ez azt jelenti, hogy a fent felsorolt karakterek nagyrészt elveszítik különleges jelentésüket. Ilyenkor csak azt kell levédened, ami félreérthető lenne:</p>
+<ul>
+<li>Az idézőjeleket (<code>&quot;</code>) le kell védeni.</li>
+<li>Ha szóköz vagy le nem védett zárójel van a keresőkifejezésben, a kifejezést idézőjelek közé kell tenni.</li>
+<li>A keresőkifejezés nem végződhet páratlan számú fordított perjelre.</li>
+</ul>
+<h2 id="object-ids">Objektumazonosítók<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
+<p><code>nid:123</code><br>
+a 123-as azonosítójú jegyzet.</p>
+<p><code>cid:123,456,789</code><br>
+az összes 123-as, 456-os vagy 789-es azonosítójú kártya.</p>
+<p>A jegyzetek és a kártyák azonosítói a Böngésző <a href="stats.html">„Kártya információ”</a> ablakában találhatók. Ezek a keresések akkor is hasznosak lehetnek, ha bővítményt fejlesztesz, vagy más okból közvetlenül az adatbázissal dolgozol.</p>
+<h2 id="custom-data">Egyedi adatok<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
+<p>Az Ankiban kis mennyiségű egyedi adatot is lehet tárolni a kártyákon, ami olyan haladó felhasználási módokhoz jó, mint az egyéni ütemezők. Az egyik említésre méltó példa az FSRS: a korábbi változatai ezt a funkciót használták. Az Anki 23.10-es és újabb verzióiban több módon is kereshetsz ezekben az adatokban:</p>
+<p><code>has-cd:v</code><br>
+olyan kártyák, amelyeknek az egyedi adatai között szerepel a <code>v</code> tulajdonság.</p>
+<p><code>prop:cdn:d&gt;5</code><br>
+olyan kártyák, amelyeknek az egyedi adataiban a <code>d</code> értéke (az FSRS-ben ez általában a nehézség) nagyobb 5-nél.</p>
+<p><code>prop:cds:v=reschedule</code><br>
+olyan kártyák, amelyeknek az egyedi adataiban a <code>v</code> tulajdonság értéke a <code>reschedule</code> szöveg.</p>
+<h2 id="other-searches">Egyéb keresések<a class="anchor" href="#other-searches" aria-hidden="true">#</a></h2>
+<p><code>prop:due=1 is:learn</code><br>
+holnap esedékes, napok közötti tanulókártyák.</p>
+<p><code>prop:due=0 is:learn -introduced:1</code><br>
+ma esedékes, napok közötti tanulókártyák.</p>
+<p><code>prop:resched=0</code><br>
+ma átütemezett kártyák, akár <strong>Az esedékesség beállítása</strong>, akár a <strong>Kártyák átütemezése</strong> funkcióval.</p>
+
+</article>
+<div class="pager"><a class="prev" href="filtered-decks.html">← Szűrt paklik</a><a class="next" href="importing/intro.html">Importálás →</a></div>
+</main>
+<nav class="toc" aria-label="Ezen az oldalon"><div class="toc-title">Ezen az oldalon</div><ul><li class="d2"><a href="#simple-searches">Egyszerű keresések</a></li><li class="d2"><a href="#limiting-to-a-field">Szűkítés egy mezőre</a></li><li class="d3"><a href="#numeric-field-comparisons">Keresés egy mező számértéke szerint</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">Címkék, paklik, kártyák és jegyzetek</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">Az ékezetek és a kombináló karakterek figyelmen kívül hagyása</a></li><li class="d2"><a href="#searching-in-cloze-deletions">Keresés a lyukas szövegekben</a></li><li class="d2"><a href="#regular-expressions">Reguláris kifejezések</a></li><li class="d2"><a href="#card-state">Kártyaállapot</a></li><li class="d2"><a href="#flags">Jelölők</a></li><li class="d2"><a href="#card-properties">Kártyatulajdonságok</a></li><li class="d2"><a href="#recent-events">Legutóbbi események</a></li><li class="d3"><a href="#added">Hozzáadva</a></li><li class="d3"><a href="#edited">Szerkesztve</a></li><li class="d3"><a href="#answered">Megválaszolva</a></li><li class="d3"><a href="#first-answered">Először megválaszolva</a></li><li class="d2"><a href="#matching-special-characters">Különleges karakterek keresése</a></li><li class="d3"><a href="#raw-input">Nyers bevitel</a></li><li class="d2"><a href="#object-ids">Objektumazonosítók</a></li><li class="d2"><a href="#custom-data">Egyedi adatok</a></li><li class="d2"><a href="#other-searches">Egyéb keresések</a></li></ul></nav>
+</div>
+</body>
+</html>

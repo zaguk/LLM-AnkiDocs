@@ -9,14 +9,36 @@
   const lang = body.dataset.lang || "en";
   const root = body.dataset.root || "";
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  // --- pure search helpers (run by tests/test_static.py; they use only `body.dataset`) ---
   const cjk = (s) => /[぀-ヿ㐀-鿿豈-﫿]/.test(s);
-  const flat = (s) => s.toLowerCase().replace(/\s+/g, "");
+  // Lower case for comparing. Turkish: JavaScript turns İ into i + a combining dot and I into i, and a reader may
+  // type i for ı, so every i is alike here (GAP-511). Harmless elsewhere: other languages have neither letter.
+  // Arabic, Persian, Uyghur, Hebrew and Yiddish: vowel points, tatweel and joiners are left out, and letters that
+  // readers type either way are one (أ إ آ ا; ي ى ی; ك ک; ة ه). Greek: accents are left out (πώς, πως), ς is σ (H4).
+  const SAME = { "ا": "اأإآٱ", "ي": "يىیئ", "ك": "كک", "ه": "هةۀ", "و": "وؤ",
+    "α": "αά", "ε": "εέ", "η": "ηή", "ι": "ιίϊΐ", "ο": "οό", "υ": "υύϋΰ", "ω": "ωώ", "σ": "σς" };
+  const ONE = {};
+  for (const [k, v] of Object.entries(SAME)) for (const c of v) ONE[c] = k;
+  const MARKS = "\\u0591-\\u05bd\\u05bf\\u05c1\\u05c2\\u05c4\\u05c5\\u05c7\\u064b-\\u065f\\u0670\\u0640\\u200c-\\u200f\\u2066-\\u2069";
+  const MARKS_RE = new RegExp(`[${MARKS}]`, "g");
+  const POINTED = /[\u0370-\u03ff\u0590-\u06ff]/;
+  // Uzbek: the pages have the new letters (ö ğ ş ç, D94); readers type either the old ones (oʻ gʻ sh ch) or these, or
+  // leave the sign out, so all are one.
+  const UZ = body.dataset.lang === "uz";
+  const LATIN = { "ö": "o", "ğ": "g", "ş": "sh", "ç": "ch" };
+  const low = (s) => {
+    s = s.toLowerCase().replace(/i\u0307/g, "i").replace(/\u0131/g, "i");
+    if (UZ) return s.replace(/([og])[ʻʼ'‘’`]/g, "$1").replace(/[öğşç]/g, (c) => LATIN[c]);
+    return POINTED.test(s) ? s.replace(MARKS_RE, "").replace(/[\u0370-\u06ff]/g, (c) => ONE[c] || c) : s;
+  };
+  const flat = (s) => low(s).replace(/\s+/g, "");
 
   function terms(q) {
-    q = q.trim().toLowerCase();
+    q = low(q.trim());
     if (!q) return [];
     if (cjk(q)) return [q.replace(/\s+/g, "")];
-    const words = q.split(/\s+/).filter(Boolean);
+    // Arabic: the article (and a conjunction or preposition before it) is left off: البطاقة finds بطاقة
+    const words = q.split(/\s+/).filter(Boolean).map((w) => w.replace(/^(?:[وفبك]?ال|لل)(?=[\u0620-\u064a]{3})/, ""));
     // Languages that inflect or take suffixes (config search_stem: ru, pt-BR, id) match the stem
     // (колода/колоды, sincronizar/sincronização, tambahkan/tambahan)
     return body.dataset.stem ? words.map((w) => (w.length >= 6 ? w.slice(0, -2) : w.length >= 5 ? w.slice(0, -1) : w)) : words;
@@ -27,8 +49,16 @@
     const e = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     const sorted = [...ts].sort((a, b) => b.length - a.length);
     if (cjk(ts[0])) return new RegExp(sorted.map((t) => [...t].map(e).join("\\s*")).join("|"), "giu");
-    return new RegExp("(?:" + sorted.map(e).join("|") + ")[\\p{L}\\p{M}\\p{N}]*", "giu");
+    // an i of the query marks i, I, ı and İ on the page (GAP-511)
+    const anyI = (t) => e(t).replace(/i/g, "(?:i\\u0307?|\\u0131|\\u0130)");
+    // and a letter of the scripts above marks each of its forms, with the marks that may stand between two letters
+    // Uzbek: either spelling; a stem may end in the middle of sh or ch
+    const anyUz = (t) => anyI(t).replace(/sh/g, "(?:sh|ş)").replace(/ch/g, "(?:ch|ç)").replace(/s$/, "[sş]").replace(/c$/, "[cç]")
+      .replace(/o/g, "(?:ö|o[ʻʼ'‘’`]?)").replace(/g/g, "(?:ğ|g[ʻʼ'‘’`]?)");
+    const anyForm = (t) => (POINTED.test(t) ? [...t].map((c) => (SAME[c] ? `[${SAME[c]}]` : e(c)) + `[${MARKS}]*`).join("") : UZ ? anyUz(t) : anyI(t));
+    return new RegExp("(?:" + sorted.map(anyForm).join("|") + ")[\\p{L}\\p{M}\\p{N}\\u200c]*", "giu");
   }
+  // --- end of the pure search helpers ---
 
   // ------------------------------------------------------------ marking the search words on an opened page
   function highlight() {
@@ -40,7 +70,7 @@
     // text nodes grouped by their block, so a match may span <strong>, <code> or a link inside one paragraph
     const runs = new Map();
     const walker = document.createTreeWalker(art, NodeFilter.SHOW_TEXT, {
-      acceptNode: (n) => (n.parentElement.closest("script,style,abbr.en-tag,a.anchor") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),
+      acceptNode: (n) => (n.parentElement.closest("script,style,abbr.en-tag,a.anchor,.katex") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),
     });
     for (let n; (n = walker.nextNode()); ) {
       const block = n.parentElement.closest("p,li,h1,h2,h3,h4,h5,h6,td,th,pre,dt,dd,figcaption,blockquote,div") || art;
@@ -172,8 +202,8 @@
   let index = null;
   let loading = null;
   const prep = (d) => ({
-    u: d.u, t: d.t, tl: d.t.toLowerCase(), tf: flat(d.t),
-    s: d.s.map(([id, label, text]) => ({ id, label, text, ll: label.toLowerCase(), lf: flat(label), xl: text.toLowerCase(), xf: flat(text) })),
+    u: d.u, t: d.t, tl: low(d.t), tf: flat(d.t),
+    s: d.s.map(([id, label, text]) => ({ id, label, text, ll: low(label), lf: flat(label), xl: low(text), xf: flat(text) })),
   });
   const load = () =>
     loading ||

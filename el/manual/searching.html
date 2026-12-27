@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Αναζήτηση · Ανεπίσημη τεκμηρίωση του Anki σε μετάφραση ΤΝ</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/searching.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/searching">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/searching.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/searching.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/searching.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/searching.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/searching.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/searching.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/searching.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/searching.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/searching.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/searching.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/searching.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/searching.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/searching.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/searching.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/searching.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/searching.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/searching.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/searching.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/searching.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/searching">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/searching.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/searching.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/searching.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/searching.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="el" data-stem="1" data-root="../../" data-noresults="Δεν βρέθηκαν αποτελέσματα" data-unmark="Λέξεις αναζήτησης. Κάντε κλικ σε μία από αυτές ή πατήστε Esc για να αφαιρεθεί η επισήμανση">
+<header class="top">
+<button class="menu" aria-label="Μενού" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Μενού">☰</a></noscript>
+<a class="brand" href="../index.html">Ανεπίσημη τεκμηρίωση του Anki σε μετάφραση ΤΝ</a>
+<div class="search"><input type="search" placeholder="Αναζήτηση" aria-label="Αναζήτηση" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Γλώσσα" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/searching.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../ko/manual/searching.html" data-lang="ko" data-same>한국어</option><option value="../../vi/manual/searching.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../tr/manual/searching.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/searching.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/searching.html" data-lang="sv" data-same>Svenska</option><option value="../../hu/manual/searching.html" data-lang="hu" data-same>Magyar</option><option value="../../fi/manual/searching.html" data-lang="fi" data-same>Suomi</option><option value="../../ca/manual/searching.html" data-lang="ca" data-same>Català</option><option value="searching.html" data-lang="el" data-same selected>Ελληνικά</option><option value="../../hr/manual/searching.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/searching.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/searching.html" data-lang="kk" data-same>Қазақша</option><option value="../../eo/manual/searching.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/searching.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/searching.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/searching.html" data-lang="ar" data-same>العربية</option><option value="../../fa/manual/searching.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/searching.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/searching.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/searching.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="Γλώσσα">Ελληνικά</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/searching.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../ko/manual/searching.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../vi/manual/searching.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../tr/manual/searching.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/searching.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/searching.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../hu/manual/searching.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../fi/manual/searching.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../ca/manual/searching.html" hreflang="ca" lang="ca">Català</a></li><li><a href="searching.html" hreflang="el" lang="el" aria-current="true">Ελληνικά</a></li><li><a href="../../hr/manual/searching.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/searching.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/searching.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../eo/manual/searching.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/searching.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/searching.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/searching.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../fa/manual/searching.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/searching.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/searching.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/searching.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Επίσημη τεκμηρίωση του Anki (στα αγγλικά)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Μενού"><details class="tab" open><summary class="tab-title">Εγχειρίδιο του Anki για υπολογιστή</summary><ul><li><a href="intro.html">Εισαγωγή</a></li><li><a href="getting-started.html">Πρώτα βήματα</a></li><li><a href="background.html">Θεωρητικό υπόβαθρο</a></li><li class="group"><details><summary>Πληροφορίες ανά πλατφόρμα</summary><ul><li><a href="platform/intro.html">Πληροφορίες ανά πλατφόρμα</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Εγκατάσταση και αναβάθμιση</a></li><li><a href="platform/windows/installation-issues.html">Προβλήματα εγκατάστασης</a></li><li><a href="platform/windows/startup-issues.html">Προβλήματα εκκίνησης</a></li><li><a href="platform/windows/display-issues.html">Προβλήματα εμφάνισης</a></li><li><a href="platform/windows/copy-and-paste.html">Προβλήματα αντιγραφής και επικόλλησης</a></li><li><a href="platform/windows/text-size.html">Μέγεθος κειμένου</a></li><li><a href="platform/windows/permission-problems.html">Προβλήματα δικαιωμάτων</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Εγκατάσταση και αναβάθμιση</a></li><li><a href="platform/mac/display-issues.html">Προβλήματα εμφάνισης</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Εγκατάσταση και αναβάθμιση</a></li><li><a href="platform/linux/missing-libraries.html">Βιβλιοθήκες που λείπουν</a></li><li><a href="platform/linux/display-issues.html">Προβλήματα εμφάνισης</a></li><li><a href="platform/linux/blank-window.html">Κενό κύριο παράθυρο</a></li><li><a href="platform/linux/distro-packages.html">Πακέτα των διανομών Linux</a></li><li><a href="platform/linux/gtk-theme.html">Λανθασμένο θέμα GTK</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Μέθοδοι εισαγωγής</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Αναζήτηση βοήθειας</a></li><li><a href="studying.html">Μελέτη</a></li><li><a href="editing.html">Προσθήκη και επεξεργασία</a></li><li class="group"><details><summary>Πρότυπα καρτών</summary><ul><li><a href="templates/intro.html">Πρότυπα καρτών</a></li><li><a href="templates/fields.html">Αντικαταστάσεις πεδίων</a></li><li><a href="templates/generation.html">Δημιουργία καρτών</a></li><li><a href="templates/styling.html">Μορφοποίηση και HTML</a></li><li><a href="templates/errors.html">Έλεγχοι και σφάλματα</a></li></ul></details></li><li><a href="preferences.html">Προτιμήσεις</a></li><li><a href="deck-options.html">Επιλογές τράπουλας</a></li><li><a href="syncing.html">Συγχρονισμός με το AnkiWeb</a></li><li><a href="profiles.html">Προφίλ</a></li><li><a href="browsing.html">Περιήγηση</a></li><li><a href="filtered-decks.html">Φιλτραρισμένες τράπουλες</a></li><li><a href="searching.html" aria-current="page" class="current">Αναζήτηση</a></li><li class="group"><details><summary>Εισαγωγή αρχείων</summary><ul><li><a href="importing/intro.html">Εισαγωγή αρχείων</a></li><li><a href="importing/text-files.html">Αρχεία κειμένου</a></li><li><a href="importing/packaged-decks.html">Πακεταρισμένες τράπουλες</a></li></ul></details></li><li><a href="exporting.html">Εξαγωγή</a></li><li><a href="backups.html">Αντίγραφα ασφαλείας</a></li><li><a href="files.html">Διαχείριση αρχείων</a></li><li><a href="stats.html">Στατιστικά</a></li><li><a href="media.html">Πολυμέσα</a></li><li><a href="math.html">Μαθηματικά και σύμβολα</a></li><li><a href="leeches.html">Κάρτες leech</a></li><li><a href="addons.html">Πρόσθετα</a></li><li><a href="troubleshooting.html">Επίλυση προβλημάτων</a></li><li><a href="sync-server.html">Διακομιστής συγχρονισμού</a></li><li><a href="misc.html">Διάφορα</a></li><li><a href="contrib.html">Συνεισφορά</a></li><li><a href="resources.html">Πόροι</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Εισαγωγή</a></li><li><a href="../ankimobile/support.html">Υποστήριξη</a></li><li><a href="../ankimobile/interface-language.html">Γλώσσα της διεπαφής</a></li><li><a href="../ankimobile/syncing.html">Συγχρονισμός μέσω cloud</a></li><li><a href="../ankimobile/shared-decks.html">Κοινόχρηστες τράπουλες</a></li><li><a href="../ankimobile/deck-list.html">Η λίστα τραπουλών</a></li><li><a href="../ankimobile/study-screen.html">Η οθόνη μελέτης</a></li><li><a href="../ankimobile/study-tools.html">Εργαλεία μελέτης</a></li><li><a href="../ankimobile/editing.html">Προσθήκη και επεξεργασία</a></li><li><a href="../ankimobile/preferences.html">Προτιμήσεις</a></li><li><a href="../ankimobile/collection-transfer.html">Μεταφορά συλλογής</a></li><li><a href="../ankimobile/tts.html">Μετατροπή κειμένου σε ομιλία</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Επιπλέον γραμματοσειρές</a></li><li><a href="../ankimobile/night-mode.html">Μορφοποίηση για τη λειτουργία νύχτας</a></li><li><a href="../ankimobile/url-schemes.html">Σχήματα URL</a></li><li><a href="../ankimobile/reinstalling.html">Εγκατάσταση του AnkiMobile σε πολλές συσκευές</a></li><li><a href="../ankimobile/beta-testing.html">Δοκιμές beta του AnkiMobile</a></li><li><a href="../ankimobile/more.html">Περισσότερες δυνατότητες</a></li></ul></details><details class="tab"><summary class="tab-title">Συχνές ερωτήσεις</summary><ul><li><a href="../faqs/intro.html">Εισαγωγή</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Επαναφορά αυτόματου αντιγράφου ασφαλείας (ανάκτηση μετά από απώλεια δεδομένων)</a></li><li class="group"><details><summary>Κάρτες και σημειώσεις</summary><ul><li><a href="../faqs/linking-cards-together.html">Μπορώ να συνδέσω κάρτες μεταξύ τους;</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Μπορώ να εμφανίζω ένα ένα τα μέρη μιας κάρτας;</a></li><li><a href="../faqs/card-template-has-a-problem.html">Το πρότυπο της κάρτας έχει πρόβλημα</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Οι κάρτες είναι αντεστραμμένες ή εμφανίζονται δύο φορές</a></li><li><a href="../faqs/characters-are-cut-off.html">Οι χαρακτήρες εμφανίζονται κομμένοι</a></li><li><a href="../faqs/customizing-mathjax.html">Προσαρμογή του MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Σφάλματα κατά την εγγραφή ήχου</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Στις κάρτες εμφανίζονται επιπλέον χαρακτήρες</a></li><li><a href="../faqs/multiple-choice-questions.html">Ερωτήσεις πολλαπλής επιλογής</a></li><li><a href="../faqs/no-cloze-found-on-card.html">Δεν βρέθηκε κενό στην κάρτα</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Εκτύπωση των καρτών της συλλογής σας</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Αφαίρεση διπλών τύπων σημειώσεων</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">«Η σημείωση δεν ενημερώθηκε, καθώς ο τύπος σημείωσης τροποποιήθηκε από την τελευταία φορά που εισήγατε την σημείωση και η λειτουργία “Συγχώνευση τύπων σημειώσεων” δεν ήταν ενεργοποιημένη»</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Χάθηκαν αρχεία πολυμέσων (ήχοι ή εικόνες)!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Διαχωρισμός ενός πεδίου σε πολλά πεδία</a></li><li><a href="../faqs/text-to-speech-support.html">Υποστήριξη μετατροπής κειμένου σε ομιλία (TTS)</a></li><li><a href="../faqs/sticky-fields.html">Όταν προσθέτω μια νέα κάρτα, ορισμένα πεδία δεν αδειάζουν!</a></li></ul></details></li><li class="group"><details><summary>Τράπουλες</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Μια τράπουλα που θέλω εξαφανίστηκε από το AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">Μια κοινόχρηστη τράπουλα δεν εμφανίζει τις εικόνες ή δεν αναπαράγει τον ήχο</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Οι κάρτες τοποθετούνται στην τράπουλα «Προεπιλογή»</a></li><li><a href="../faqs/hiding-decks.html">Απόκρυψη τραπουλών</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Πώς μπορώ να δημιουργήσω μια τράπουλα μαζί με άλλο άτομο;</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">Πώς μεταφέρω κάρτες από μια τράπουλα σε άλλη;</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Συγχώνευση ή συνδυασμός δύο τραπουλών</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Κοινόχρηστες τράπουλες με σφάλματα Javascript</a></li><li><a href="../faqs/timestamps-in-the-future.html">Η εισαγωγή ή η εξαγωγή αποτυγχάνει, επειδή η τράπουλα περιέχει «χρονικά σημεία στο μέλλον»</a></li></ul></details></li><li class="group"><details><summary>Προγραμματισμός</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Το Anki δεν μου εμφανίζει όλες τις κάρτες μου!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Μπορώ να μελετήσω τις κάρτες μου με συγκεκριμένη σειρά;</a></li><li><a href="../faqs/due-times-after-a-break.html">Προθεσμίες των καρτών μετά από διακοπή της μελέτης</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Εμφανίζονται επιπλέον αντίγραφα μιας κάρτας</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">Το διάστημα του «Δύσκολο»/«Καλά» είναι μεγαλύτερο από το διάστημα του «Καλά»/«Εύκολο»</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Φεύγω για διακοπές. Μπορώ να σταματήσω προσωρινά τον προγραμματιστή επαναλήψεων;</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Τα βήματα εκμάθησης παραλείπονται ή επαναλαμβάνονται</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Μηδενισμός της προόδου σε μια τράπουλα</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Ρυθμίσεις του Anki όταν προετοιμάζεστε για μεγάλες εξετάσεις</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Ο προγραμματιστής επαναλήψεων του Anki 2.1</a></li><li><a href="../faqs/the-2021-scheduler.html">Ο προγραμματιστής επαναλήψεων V3 του Anki</a></li><li><a href="../faqs/timezone-handling-changes.html">Αλλαγές στον χειρισμό της ζώνης ώρας</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Ποιον αλγόριθμο επανάληψης ανά διαστήματα χρησιμοποιεί το Anki;</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Συχνές ερωτήσεις για το FSRS</a></li></ul></details></li><li class="group"><details><summary>Συγχρονισμός και AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">Διαγραφή λογαριασμών AnkiWeb</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Υπάρχουν όρια στο μέγεθος των αρχείων στο AnkiWeb;</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Μπορώ να συγχρονίζω μόνο μερικές από τις τράπουλές μου;</a></li><li><a href="../faqs/email-verification.html">Επαλήθευση της διεύθυνσης email</a></li><li><a href="../faqs/emails-not-being-received.html">Τα email δεν παραδίδονται</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">Μήνυμα «Προέκυψε ένα σφάλμα δικτύου.» κατά τον συγχρονισμό</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Τα αρχεία πολυμέσων μπορεί να χρειαστούν χρόνο για να συγχρονιστούν</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Το Outlook.com απορρίπτει email χωρίς ειδοποίηση</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Συγχρονισμός πολλών προφίλ</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Σφάλματα «Η σύνδεση έληξε.» κατά τον συγχρονισμό</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Δεν ακούγονται ήχοι ή δεν εμφανίζονται εικόνες στο AnkiWeb ή στις εφαρμογές για κινητές συσκευές</a></li></ul></details></li><li class="group"><details><summary>Anki για υπολογιστή</summary><ul><li><a href="../faqs/shortcut-not-working.html">Ένα πλήκτρο συντόμευσης δεν λειτουργεί</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Το Anki πρέπει να μπορεί να συνδεθεί σε μια τοπική θύρα</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Το Anki λέει ότι το ρολόι μου είναι λάθος</a></li><li><a href="../faqs/changing-the-font.html">Αλλαγή της γραμματοσειράς</a></li><li><a href="../faqs/changing-the-interface-language.html">Αλλαγή της γλώσσας της διεπαφής</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">Το πρόγραμμα προστασίας από ιούς λέει ότι το Anki είναι μολυσμένο!</a></li><li><a href="../faqs/running-from-python.html">Εκτέλεση του Anki μέσω της Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Μεγάλα και θολά στιγμιότυπα οθόνης σε οθόνες Retina</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Αίτημα επιστροφής χρημάτων για το AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Ανάκτηση αρχείων καταγραφής μετά από απότομο τερματισμό του AnkiMobile</a></li></ul></details></li><li class="group"><details><summary>Άλλες εφαρμογές</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">Το AnkiDroid έχει ξεχωριστό ιστότοπο υποστήριξης</a></li><li><a href="../faqs/anki-knockoffs.html">Απομιμήσεις του Anki</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">Το AnkiUniversal δεν υποστηρίζεται εδώ</a></li><li><a href="../faqs/we-do-not-make-robots.html">Δεν φτιάχνουμε ρομπότ</a></li></ul></details></li><li class="group"><details><summary>Διάφορα</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Η υποστήριξη του Anki 2.0 έχει λήξει</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Πρόσθετα του Anki 2.0</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Μπορώ να χρησιμοποιώ το Anki σε εταιρεία ή σχολείο;</a></li><li><a href="../faqs/how-can-i-donate.html">Πώς μπορώ να κάνω δωρεά;</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">Σχετικά με τις μεταφράσεις</a></div></nav>
+<main>
+<article>
+<h1>Αναζήτηση</h1>
+
+<div class="callout callout-info" role="note"><p>Αυτή η σελίδα είναι ανεπίσημη μετάφραση με τεχνητή νοημοσύνη (ΤΝ): τη μετέφρασε το Claude από την <a href="https://docs.ankiweb.net/manual/searching" rel="noopener">πρωτότυπη αγγλική σελίδα</a> της τεκμηρίωσης του Anki (αγγλική έκδοση 9bbf015de0). Δεν συνδέεται με την Ankitects. Άδεια χρήσης: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Σχετικά με τις μεταφράσεις και αναφορά λαθών</a>.</p>
+</div>
+<p>Στο παράθυρο Περιήγηση και στις φιλτραρισμένες τράπουλες, οι αναζητήσεις για συγκεκριμένες κάρτες/σημειώσεις γίνονται με την ίδια μέθοδο. Με τη μέθοδο αυτή μπορείτε επίσης να προσαρμόσετε το εύρος της βελτιστοποίησης του FSRS.</p>
+<h2 id="simple-searches">Απλές αναζητήσεις<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
+<p>Όταν πληκτρολογείτε κείμενο στο πλαίσιο αναζήτησης, το Anki βρίσκει τις σημειώσεις που ταιριάζουν και εμφανίζει τις κάρτες τους. Η αναζήτηση γίνεται σε όλα τα πεδία των σημειώσεων, αλλά όχι στις ετικέτες (για αναζήτηση ετικετών, δείτε <a href="searching.html#tags-decks-cards-and-notes">πιο κάτω σε αυτή την ενότητα</a>). Μερικά παραδείγματα:</p>
+<p><code>dog</code><br>
+αναζητά το «dog»· βρίσκει και λέξεις όπως «doggy» και «underdog».</p>
+<p><code>dog cat</code><br>
+βρίσκει σημειώσεις που περιέχουν και το «dog» και το «cat», όπως «raining cats and dogs».</p>
+<p><code>dog or cat</code><br>
+βρίσκει σημειώσεις που περιέχουν είτε το «dog» είτε το «cat».</p>
+<p><code>dog (cat or mouse)</code><br>
+βρίσκει σημειώσεις που περιέχουν το «dog» και το «cat» ή το «dog» και το «mouse».</p>
+<p><code>-cat</code><br>
+βρίσκει σημειώσεις που δεν περιέχουν το «cat».</p>
+<p><code>-cat -mouse</code><br>
+βρίσκει σημειώσεις που δεν περιέχουν ούτε το «cat» ούτε το «mouse».</p>
+<p><code>-(cat or mouse)</code><br>
+το ίδιο με το παραπάνω.</p>
+<p><code>&quot;a dog&quot;</code><br>
+βρίσκει σημειώσεις που περιέχουν αυτούσια την ακολουθία χαρακτήρων «a dog», όπως «atta dog», αλλά όχι «dog a» ή «adog».</p>
+<p><code>-&quot;a dog&quot;</code><br>
+βρίσκει σημειώσεις που δεν περιέχουν αυτούσια την ακολουθία χαρακτήρων «a dog».</p>
+<p><code>d_g</code><br>
+βρίσκει σημειώσεις με d, &lt;έναν χαρακτήρα&gt;, g, όπως dog, dig, dug κ.ο.κ.</p>
+<p><code>d*g</code><br>
+βρίσκει σημειώσεις με d, &lt;μηδέν ή περισσότερους χαρακτήρες&gt;, g, όπως dg, dog, dung κ.λπ.</p>
+<p><code>w:dog</code><br>
+αναζητά τη λέξη «dog» και όχι απλώς μια ακολουθία χαρακτήρων· βρίσκει το «dog», αλλά όχι το «doggy» ή το «underdog». Απαιτείται το Anki 2.1.24+, το AnkiMobile 2.1.61+ ή το AnkiDroid 2.17+. Έχετε υπόψη ότι οι αλλαγές στη μορφοποίηση μπορεί να θεωρηθούν όρια λέξεων· π.χ. η αναζήτηση <code>w:exam</code> βρίσκει το <strong>exam</strong>ple, επειδή το τμήμα «exam» της λέξης example είναι με έντονα γράμματα.</p>
+<p><code>w:dog*</code><br>
+βρίσκει το «dog» και το «doggy», αλλά όχι το «underdog».</p>
+<p><code>w:*dog</code><br>
+βρίσκει το «dog» και το «underdog», αλλά όχι το «doggy».</p>
+<p>Για τα παραπάνω παραδείγματα, έχετε υπόψη τα εξής:</p>
+<ul>
+<li>Οι όροι αναζήτησης χωρίζονται με κενά.</li>
+<li>Όταν δίνετε πολλούς όρους αναζήτησης, το Anki αναζητά σημειώσεις που ταιριάζουν με όλους τους όρους: ανάμεσα στους όρους εννοείται ένα <code>and</code>. Στο Anki 2.1.24+, στο AnkiMobile 2.0.60+ και στο AnkiDroid 2.17+ μπορείτε, αν θέλετε, να το γράψετε ρητά (το <code>dog and cat</code> είναι το ίδιο με το <code>dog cat</code>), αλλά οι παλαιότερες εκδόσεις του Anki θα θεωρήσουν το <code>and</code> άλλη μια λέξη προς αναζήτηση.</li>
+<li>Μπορείτε να χρησιμοποιήσετε το <code>or</code>, αν αρκεί να ταιριάζει ένας από τους όρους.</li>
+<li>Μπορείτε να βάλετε ένα μείον (<code>-</code>) μπροστά από έναν όρο, για να βρείτε σημειώσεις που δεν ταιριάζουν με αυτόν.</li>
+<li>Μπορείτε να ομαδοποιήσετε όρους αναζήτησης βάζοντάς τους σε παρενθέσεις, όπως στο παράδειγμα <code>dog (cat or mouse)</code>. Αυτό έχει σημασία όταν συνδυάζετε αναζητήσεις OR και AND: στο παράδειγμα, με τις παρενθέσεις η αναζήτηση βρίσκει είτε «dog cat» είτε «dog mouse», ενώ χωρίς αυτές θα έβρισκε είτε «dog and cat» είτε «mouse».</li>
+<li>Το Anki μπορεί να κάνει αναζήτηση μέσα σε μορφοποιημένο κείμενο μόνο στο <a href="editing.html#customizing-fields">πεδίο ταξινόμησης</a> που έχετε ορίσει. Αν, για παράδειγμα, προσθέσετε το «<strong>exa</strong>mple» σε ένα από τα πεδία σας, με το «exa» σε έντονα γράμματα, η αναζήτηση <code>example</code> δεν θα το βρει, εκτός αν το πεδίο αυτό είναι το πεδίο ταξινόμησης. Αν μια λέξη δεν είναι μορφοποιημένη ή αν η μορφοποίηση δεν αλλάζει στη μέση της λέξης, το Anki μπορεί να τη βρει σε οποιοδήποτε πεδίο.</li>
+<li>Οι τυπικές αναζητήσεις δεν κάνουν διάκριση πεζών και κεφαλαίων για τους λατινικούς χαρακτήρες: το a-z ταιριάζει με το A-Z και αντίστροφα. Για άλλους χαρακτήρες, όπως οι ελληνικοί ή οι κυριλλικοί, η τυπική αναζήτηση κάνει διάκριση· αυτό δεν ισχύει, αν αναζητήσετε ολόκληρη λέξη (<code>w:</code>) ή χρησιμοποιήσετε κανονική έκφραση (<code>re:</code>).</li>
+</ul>
+<h2 id="limiting-to-a-field">Περιορισμός σε ένα πεδίο<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
+<p>Μπορείτε επίσης να αναζητήσετε ένα κείμενο μόνο σε ένα συγκεκριμένο πεδίο των σημειώσεων. Σε αντίθεση με τα προηγούμενα παραδείγματα, η αναζήτηση σε πεδία απαιτεί από προεπιλογή ακριβή αντιστοιχία.</p>
+<div class="callout callout-note" role="note"><p>Οι αναζητήσεις αυτής της σελίδας χρησιμοποιούν τα αγγλικά ονόματα που έχουν ο ενσωματωμένος τύπος σημείωσης, τα πεδία και η προεπιλογή ρυθμίσεων του Anki, όπως Basic, Front και Default. Σε μια αναζήτηση πρέπει να γράφετε τα ονόματα που υπάρχουν στη δική σας συλλογή: αν το Anki τα δημιούργησε ενώ ήταν στα ελληνικά, τα ονόματα είναι ελληνικά, οπότε αναζητήστε με αυτά, για παράδειγμα «Μπροστά:dog» αντί για front:dog, «note:Βασικό» αντί για note:basic και «preset:Προεπιλογή» αντί για preset:&quot;Default&quot;.</p>
+</div>
+<p><code>front:dog</code><br>
+βρίσκει σημειώσεις στις οποίες το πεδίο Front είναι ακριβώς «dog». Αν το πεδίο γράφει «a dog», δεν ταιριάζει.</p>
+<p><code>&quot;animal front:a dog&quot;</code><br>
+βρίσκει σημειώσεις στις οποίες το πεδίο «Animal Front» είναι ακριβώς «a dog». Τα διπλά εισαγωγικά είναι υποχρεωτικά: δείτε <a href="searching.html#matching-special-characters">πιο κάτω σε αυτή την ενότητα</a>.</p>
+<p><code>front:*dog*</code><br>
+βρίσκει σημειώσεις στις οποίες το πεδίο Front περιέχει κάπου το dog.</p>
+<p><code>front:</code><br>
+βρίσκει σημειώσεις στις οποίες το πεδίο Front είναι κενό.</p>
+<p><code>front:_*</code><br>
+βρίσκει σημειώσεις στις οποίες το πεδίο Front δεν είναι κενό.</p>
+<p><code>front:*</code><br>
+βρίσκει σημειώσεις που έχουν πεδίο Front, κενό ή μη.</p>
+<p><code>fr*:text</code><br>
+βρίσκει σημειώσεις με βάση το περιεχόμενο ενός πεδίου που το όνομά του αρχίζει από «fr». Απαιτείται το Anki 2.1.24+, το AnkiMobile 2.1.60+ ή το AnkiDroid 2.17+.</p>
+<h3 id="numeric-field-comparisons">Αριθμητικές συγκρίσεις σε πεδία<a class="anchor" href="#numeric-field-comparisons" aria-hidden="true">#</a></h3>
+<p><code>frequency&gt;500</code><br>
+βρίσκει σημειώσεις που έχουν στο πεδίο Frequency αριθμό μεγαλύτερο από 500.</p>
+<p><code>frequency&lt;=1.5</code><br>
+βρίσκει σημειώσεις που έχουν στο πεδίο Frequency αριθμό μικρότερο ή ίσο με 1,5.</p>
+<p><code>frequency=3</code><br>
+βρίσκει σημειώσεις που έχουν στο πεδίο Frequency τον αριθμό 3.</p>
+<p>Στο πεδίο πρέπει να υπάρχει ένας αριθμός και τίποτε άλλο (τα κενά πριν και μετά δεν μετρούν)· αλλιώς η αναζήτηση δεν βρίσκει τη σημείωση. Στο όνομα του πεδίου μπορείτε να χρησιμοποιήσετε χαρακτήρες μπαλαντέρ, όπως και στις άλλες αναζητήσεις σε πεδία. Αν κανένας τύπος σημείωσης δεν έχει πεδίο με αυτό το όνομα, η αναζήτηση δεν βρίσκει τίποτα.</p>
+<h2 id="tags-decks-cards-and-notes">Ετικέτες, τράπουλες, κάρτες και σημειώσεις<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><code>tag:animal</code><br>
+βρίσκει σημειώσεις με την ετικέτα «animal» ή με υποετικέτες όπως «animal::mammal».</p>
+<p><code>tag:none</code><br>
+βρίσκει σημειώσεις χωρίς ετικέτες.</p>
+<p><code>tag:ani*</code><br>
+βρίσκει σημειώσεις με ετικέτες που αρχίζουν από «ani».</p>
+<p><code>deck:french</code><br>
+βρίσκει κάρτες σε μια τράπουλα ανώτατου επιπέδου με το όνομα «French» ή στις υποτράπουλές της, όπως «French::Words». Δεν βρίσκει υποτράπουλες με αυτό το όνομα, όπως «Languages::French».</p>
+<p><code>deck:french::words</code><br>
+βρίσκει κάρτες στην υποτράπουλα «French::Words».</p>
+<p><code>deck:french -deck:french::*</code><br>
+βρίσκει κάρτες στην τράπουλα «French», αλλά όχι στις υποτράπουλές της.</p>
+<p><code>deck:&quot;french words&quot;</code><br>
+αναζήτηση όταν το όνομα της τράπουλας περιέχει κενό.</p>
+<p><code>&quot;deck:french words&quot;</code><br>
+το ίδιο με το προηγούμενο.</p>
+<p><code>deck:filtered</code><br>
+μόνο φιλτραρισμένες τράπουλες.</p>
+<p><code>-deck:filtered</code><br>
+μόνο κανονικές τράπουλες.</p>
+<p><code>preset:&quot;Default&quot;</code><br>
+κάρτες σε όλες τις τράπουλες που χρησιμοποιούν την προεπιλογή ρυθμίσεων «Default». Απαιτείται το Anki 23.10+, το AnkiMobile 23.10+ ή το AnkiDroid 2.17+.</p>
+<p><code>card:forward</code><br>
+βρίσκει κάρτες που δημιουργήθηκαν από έναν τύπο κάρτας με το όνομα «Forward».</p>
+<p><code>card:1</code><br>
+αναζητά κάρτες με βάση τον αριθμό του τύπου κάρτας· π.χ. για να βρείτε τη δεύτερη συμπλήρωση κενού μιας σημείωσης, χρησιμοποιήστε το <code>card:2</code></p>
+<p><code>note:basic</code><br>
+αναζητά κάρτες που δημιουργήθηκαν με έναν τύπο σημείωσης με το όνομα «Basic».</p>
+<h2 id="ignoring-accentscombining-characters">Παράβλεψη τόνων/συνδυαστικών χαρακτήρων<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
+<p>Απαιτείται το Anki 2.1.24+, το AnkiMobile 2.0.60+ ή το AnkiDroid 2.17+.</p>
+<p>Με το <code>nc:</code> (από το αγγλικό «no combining», δηλαδή «χωρίς συνδυαστικούς») το Anki αγνοεί τους συνδυαστικούς χαρακτήρες. Για παράδειγμα:</p>
+<p><code>nc:uber</code><br>
+βρίσκει σημειώσεις με «uber», «über», «Über» κ.ο.κ.</p>
+<p><code>nc:は</code><br>
+βρίσκει τα «は», «ば» και «ぱ».</p>
+<p><code>nc:heisen</code> ή <code>nc:heißen</code><br>
+βρίσκει σημειώσεις με «heißen» και με «heisen», επειδή το ß θεωρείται s (όχι ss) και το s θεωρείται ß.</p>
+<p>Οι αναζητήσεις που αγνοούν τους συνδυαστικούς χαρακτήρες είναι πιο αργές από τις συνηθισμένες.</p>
+<h2 id="searching-in-cloze-deletions">Αναζήτηση σε σημειώσεις με συμπλήρωση κενού<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
+<p>Απαιτείται το Anki 25.07+.</p>
+<p>Με το <code>sc:</code> (από το αγγλικό «strip clozes», δηλαδή «αφαίρεση της συμπλήρωσης κενού») μπορείτε να αναζητήσετε σε ολόκληρο το κείμενο των σημειώσεων με συμπλήρωση κενού, χωρίς να λαμβάνεται υπόψη ο σχετικός κώδικας. Για παράδειγμα:</p>
+<p><code>sc:mnemonic</code><br>
+βρίσκει μια σημείωση που περιέχει <code>{{c1::mn}}{{c2::e}}monic</code>.</p>
+<p><code>sc:capital of France</code><br>
+βρίσκει μια σημείωση που περιέχει <code>The {{c1::capital}} of {{c2::France}}</code>.</p>
+<p>Οι αναζητήσεις που αφαιρούν τον κώδικα της συμπλήρωσης κενού είναι πιο αργές από τις συνηθισμένες.</p>
+<h2 id="regular-expressions">Κανονικές εκφράσεις<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
+<p>Το Anki 2.1.24+, το AnkiMobile 2.0.60+ και το AnkiDroid 2.17+ υποστηρίζουν την αναζήτηση στις σημειώσεις με «κανονικές εκφράσεις» (regular expressions), έναν τυποποιημένο και ισχυρό τρόπο αναζήτησης σε κείμενο.</p>
+<p>Για να αναζητήσετε με κανονικές εκφράσεις, αρχίστε την αναζήτηση με <code>re:</code>. Για να σας διευκολύνει, το Anki αντιμετωπίζει ό,τι ακολουθεί ως <a href="searching.html#raw-input">ακατέργαστο κείμενο</a>, οπότε λάβετε υπόψη τους κανόνες που αναφέρονται εκεί.</p>
+<p>Μερικά παραδείγματα:</p>
+<p><code>&quot;re:(some|another).*thing&quot;</code><br>
+βρίσκει σημειώσεις που περιέχουν το «some» ή το «another», έπειτα 0 ή περισσότερους χαρακτήρες και μετά το «thing».</p>
+<p><code>re:\d{3}</code><br>
+βρίσκει σημειώσεις με 3 ψηφία στη σειρά.</p>
+<p>Μπορείτε επίσης να περιορίσετε τις κανονικές εκφράσεις σε συγκεκριμένο πεδίο. Έχετε υπόψη ότι, σε αντίθεση με τις συνηθισμένες αναζητήσεις σε συγκεκριμένο πεδίο, οι κανονικές εκφράσεις δεν απαιτούν ακριβή αντιστοιχία:</p>
+<p><code>front:re:[a-c]1</code><br>
+βρίσκει το a1, το B1 ή το c1, με πεζά ή κεφαλαία, σε οποιοδήποτε σημείο του πεδίου «Front».</p>
+<p><code>front:re:^[a-c]1$</code><br>
+όπως το προηγούμενο παράδειγμα, αλλά δεν ταιριάζει αν υπάρχει οποιοδήποτε άλλο κείμενο πριν ή μετά το a1/b1/c1.</p>
+<p>Το Anki 2.1.50+ υποστηρίζει κανονικές εκφράσεις για ετικέτες:</p>
+<p><code>tag:re:^parent$</code><br>
+βρίσκει σημειώσεις που έχουν ακριβώς την ετικέτα «parent», αγνοώντας τυχόν υποετικέτες όπως «parent::child».</p>
+<p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
+βρίσκει σημειώσεις με ετικέτες από «lesson-17» έως «lesson-25».</p>
+<p>Για περισσότερες πληροφορίες σχετικά με τις κανονικές εκφράσεις, δείτε <a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">αυτόν τον ιστότοπο</a> (στα αγγλικά).</p>
+<p>Έχετε υπόψη τα εξής:</p>
+<ul>
+<li>Από προεπιλογή, η αναζήτηση δεν κάνει διάκριση πεζών και κεφαλαίων· για να ενεργοποιήσετε τη διάκριση, βάλτε στην αρχή το <code>(?-i)</code>.</li>
+<li>Ορισμένα στοιχεία του κειμένου, όπως τα κενά και οι αλλαγές γραμμής, μπορεί να αναπαρίστανται διαφορετικά στην HTML. Για να δείτε τον κώδικα HTML πίσω από το κείμενο, μπορείτε να χρησιμοποιήσετε τον επεξεργαστή HTML στο παράθυρο επεξεργασίας.</li>
+<li>Για τις λεπτομέρειες της υποστήριξης κανονικών εκφράσεων στο Anki, δείτε την <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">τεκμηρίωση του crate regex</a> (στα αγγλικά).</li>
+</ul>
+<h2 id="card-state">Κατάσταση κάρτας<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
+<p><code>is:due</code><br>
+κάρτες προς επανάληψη και κάρτες σε εκμάθηση που περιμένουν να τις μελετήσετε.</p>
+<p><code>is:new</code><br>
+νέες κάρτες.</p>
+<p><code>is:learn</code><br>
+κάρτες σε εκμάθηση.</p>
+<p><code>is:review</code><br>
+κάρτες προς επανάληψη (είτε έχει έρθει η προθεσμία τους είτε όχι) και κάρτες που είχαν ολίσθημα.</p>
+<p><code>is:suspended</code><br>
+κάρτες που έχουν τεθεί σε αναστολή, <a href="leeches.html">αυτόματα</a> ή χειροκίνητα.</p>
+<p><code>is:buried</code><br>
+κάρτες που έχουν τεθεί σε αναβολή, είτε <a href="studying.html#siblings-and-burying">αυτόματα</a> είτε χειροκίνητα.</p>
+<p><code>is:buried-sibling</code><br>
+κάρτες που έχουν τεθεί αυτόματα σε αναβολή.</p>
+<p><code>is:buried-manually</code><br>
+κάρτες που έχουν τεθεί χειροκίνητα σε αναβολή.</p>
+<p>Οι κάρτες που είχαν <a href="deck-options.html#lapses">ολίσθημα</a> ανήκουν σε αρκετές από τις παραπάνω κατηγορίες, οπότε μπορεί να είναι χρήσιμο να συνδυάσετε διαφορετικούς όρους αναζήτησης, για να έχετε πιο ακριβή αποτελέσματα:</p>
+<p><code>is:learn is:review</code><br>
+κάρτες που είχαν ολίσθημα και περιμένουν επανεκμάθηση.</p>
+<p><code>-is:learn is:review</code><br>
+κάρτες προς επανάληψη, χωρίς όσες είχαν ολίσθημα.</p>
+<p><code>is:learn -is:review</code><br>
+κάρτες που βρίσκονται σε εκμάθηση για πρώτη φορά.</p>
+<h2 id="flags">Σημάνσεις<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
+<p><code>flag:0</code><br>
+κάρτες χωρίς σήμανση.</p>
+<p><code>flag:1</code><br>
+κάρτες με κόκκινη σήμανση.</p>
+<p><code>flag:2</code><br>
+κάρτες με πορτοκαλί σήμανση.</p>
+<p><code>flag:3</code><br>
+κάρτες με πράσινη σήμανση.</p>
+<p><code>flag:4</code><br>
+κάρτες με μπλε σήμανση.</p>
+<p><code>flag:5</code><br>
+κάρτες με ροζ σήμανση.</p>
+<p><code>flag:6</code><br>
+κάρτες με τυρκουάζ σήμανση.</p>
+<p><code>flag:7</code><br>
+κάρτες με μοβ σήμανση.</p>
+<h2 id="card-properties">Ιδιότητες καρτών<a class="anchor" href="#card-properties" aria-hidden="true">#</a></h2>
+<p><code>prop:ivl&gt;=10</code><br>
+κάρτες με διάστημα 10 ημερών ή μεγαλύτερο.</p>
+<p><code>prop:due=1</code><br>
+κάρτες προγραμματισμένες για αύριο.</p>
+<p><code>prop:due=-1</code><br>
+κάρτες που ήταν προγραμματισμένες για χθες και δεν έχετε απαντήσει ακόμα σε αυτές.</p>
+<p><code>prop:due&gt;=1</code><br>
+όλες οι κάρτες που είναι προγραμματισμένες για το μέλλον, μαζί με τις αυριανές.</p>
+<p><code>prop:due&lt;=-1</code><br>
+όλες οι εκπρόθεσμες κάρτες.</p>
+<p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
+κάρτες προγραμματισμένες για χθες, σήμερα και αύριο.</p>
+<p><code>prop:reps&lt;10</code><br>
+κάρτες στις οποίες έχετε απαντήσει λιγότερες από 10 φορές.</p>
+<p><code>prop:lapses&gt;3</code><br>
+κάρτες που είχαν περισσότερα από 3 ολισθήματα.</p>
+<p><code>prop:ease!=2.5</code><br>
+κάρτες με ευκολία μεγαλύτερη ή μικρότερη από την προεπιλεγμένη.</p>
+<p><code>prop:pos&lt;=100</code><br>
+νέες κάρτες με θέση στην ουρά μικρότερη ή ίση με 100.</p>
+<p>Για τις παρακάτω αναζητήσεις απαιτείται το Anki 23.10+ και πρέπει να είναι ενεργοποιημένο το FSRS:</p>
+<p><code>prop:s&gt;21</code><br>
+κάρτες με σταθερότητα μεγαλύτερη από 21 ημέρες.</p>
+<p><code>prop:d&gt;0.3</code><br>
+κάρτες με δυσκολία μεγαλύτερη από 0,3.</p>
+<p><code>prop:r&lt;0.9</code><br>
+κάρτες με ανακτησιμότητα μικρότερη από 0,9.</p>
+<h2 id="recent-events">Πρόσφατα συμβάντα<a class="anchor" href="#recent-events" aria-hidden="true">#</a></h2>
+<h3 id="added">Κάρτες που προστέθηκαν<a class="anchor" href="#added" aria-hidden="true">#</a></h3>
+<p><code>added:1</code><br>
+κάρτες που προστέθηκαν σήμερα.</p>
+<p><code>added:7</code><br>
+κάρτες που προστέθηκαν τις τελευταίες 7 ημέρες.</p>
+<p>Ο έλεγχος γίνεται με βάση τον χρόνο δημιουργίας της κάρτας και όχι της σημείωσης. Έτσι περιλαμβάνονται και κάρτες που δημιουργήθηκαν μέσα στη συγκεκριμένη χρονική περίοδο από σημειώσεις που είχαν προστεθεί πριν από πολύ καιρό.</p>
+<h3 id="edited">Κάρτες που τροποποιήθηκαν<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
+<p><code>edited:n</code><br>
+κάρτες από σημειώσεις των οποίων το κείμενο προστέθηκε/τροποποιήθηκε τις τελευταίες n ημέρες.</p>
+<p>Απαιτείται το Anki 2.1.28+ ή το AnkiMobile 2.0.64+.</p>
+<h3 id="answered">Κάρτες που απαντήθηκαν<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
+<p><code>rated:1</code><br>
+κάρτες που απαντήθηκαν σήμερα.</p>
+<p><code>rated:1:2</code><br>
+κάρτες που απαντήθηκαν σήμερα με «Δύσκολο» (2).</p>
+<p><code>rated:7:1</code><br>
+κάρτες που απαντήθηκαν με «Ξανά» (1) τις τελευταίες 7 ημέρες.</p>
+<p><code>rated:31:4</code><br>
+κάρτες που απαντήθηκαν με «Εύκολο» (4) τις τελευταίες 31 ημέρες.</p>
+<p>Στο Anki 2.1.39+, η αναζήτηση με βάση την απάντηση μπορεί να καλύπτει πάνω από 31 ημέρες.</p>
+<p>Έχετε υπόψη ότι η αναζήτηση <code>rated:n -rated:(n-1)</code> ενδέχεται να μη βρίσκει πάντα τις κάρτες που απαντήθηκαν μια συγκεκριμένη ημέρα. Χρησιμοποιήστε στη θέση της τα εξής:</p>
+<p><code>prop:rated=0</code><br>
+κάρτες που απαντήθηκαν σήμερα.</p>
+<p><code>prop:rated=-1</code><br>
+κάρτες που απαντήθηκαν πριν από μία ημέρα.</p>
+<p><code>prop:rated=-7</code><br>
+κάρτες που απαντήθηκαν πριν από 7 ημέρες.</p>
+<h3 id="first-answered">Κάρτες που απαντήθηκαν για πρώτη φορά<a class="anchor" href="#first-answered" aria-hidden="true">#</a></h3>
+<p>Απαιτείται το Anki 2.1.45+.</p>
+<p><code>introduced:1</code><br>
+κάρτες που απαντήθηκαν για πρώτη φορά σήμερα.</p>
+<p><code>introduced:365</code><br>
+κάρτες που απαντήθηκαν για πρώτη φορά μέσα στις τελευταίες 365 ημέρες.</p>
+<h2 id="matching-special-characters">Αναζήτηση ειδικών χαρακτήρων<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
+<p>Αν χρησιμοποιείτε έκδοση του Anki παλαιότερη από τη 2.1.36, οι παρακάτω αναζητήσεις ενδέχεται να μη λειτουργούν.</p>
+<p>Όπως είδαμε παραπάνω, ορισμένοι χαρακτήρες, όπως οι <code>*</code>, <code>_</code> και <code>&quot;</code>, έχουν ειδική σημασία στην αναζήτηση. Αν χρειάζεται να αναζητήσετε έναν τέτοιο χαρακτήρα, πρέπει να δηλώσετε στο Anki ότι πρόκειται για απλό χαρακτήρα, χωρίς ειδική σημασία. Αυτό λέγεται «διαφυγή χαρακτήρα» (escaping) και γίνεται κυρίως με διπλά εισαγωγικά και ανάστροφες καθέτους.</p>
+<ul>
+<li><em>Κενό</em><br>
+Για να βρείτε κάτι που περιέχει κενά, βάλτε ολόκληρο τον όρο σε διπλά εισαγωγικά (<code>&quot;entire term&quot;</code>). Αν πρόκειται για αναζήτηση με άνω και κάτω τελεία, μπορείτε επίσης να βάλετε σε εισαγωγικά μόνο το κομμάτι που ακολουθεί (<code>part:&quot;after the colon&quot;</code>).</li>
+<li><code>And</code>/<code>Or</code><br>
+Για να αναζητήσετε αυτές τις λέξεις, βάλτε τες σε διπλά εισαγωγικά. Για παράδειγμα, το <code>dog &quot;and&quot; cat</code> αναζητά το «dog», το «cat» και τη λέξη «and». Αν βάλετε σε εισαγωγικά ολόκληρο τον όρο αναζήτησης, όπως στο παράδειγμα για το κενό παραπάνω, το <code>and</code> και το <code>or</code> δεν χρειάζονται διαφυγή.</li>
+<li><code>&quot;</code>, <code>*</code> και <code>_</code><br>
+Προσθέστε μια ανάστροφη κάθετο πριν από αυτούς τους χαρακτήρες, για να αναζητηθούν ως απλοί χαρακτήρες. Για παράδειγμα, το <code>_</code> ταιριάζει με έναν οποιονδήποτε χαρακτήρα, ενώ το <code>\_</code> μόνο με την ίδια την κάτω παύλα.</li>
+<li><code>\</code><br>
+Επειδή η ανάστροφη κάθετος αφαιρεί την ειδική σημασία άλλων χαρακτήρων, έχει και η ίδια ειδική σημασία για το Anki. Αν χρειάζεται να αναζητήσετε την ίδια την ανάστροφη κάθετο, χρησιμοποιήστε το <code>\\</code> αντί για το <code>\</code>.</li>
+<li><code>(</code> και <code>)</code><br>
+Για να αναζητήσετε παρενθέσεις, βάλτε ολόκληρο τον όρο σε εισαγωγικά, προσθέστε ανάστροφη κάθετο πριν από κάθε παρένθεση ή κάντε και τα δύο. Για παράδειγμα, τα <code>&quot;(text)&quot;</code>, <code>\(text\)</code> και <code>&quot;\(text\)&quot;</code> είναι ισοδύναμα: όλα αναζητούν το <code>(text)</code>.</li>
+<li><code>-</code><br>
+Το <code>-</code> στην αρχή ενός όρου αναζήτησης συνήθως αντιστρέφει τη σημασία του: το <code>-dog</code>, για παράδειγμα, βρίσκει τα πάντα εκτός από το dog. Αν θέλετε να αναζητήσετε την ίδια την παύλα, μπορείτε είτε να χρησιμοποιήσετε ανάστροφη κάθετο είτε να βάλετε το κείμενο σε εισαγωγικά. Για παράδειγμα, το <code>\-free</code> ή το <code>&quot;-free&quot;</code> βρίσκει το «guilt-free» και το «cruelty-free».</li>
+<li><code>:</code><br>
+Η άνω και κάτω τελεία χρειάζεται διαφυγή με ανάστροφη κάθετο, εκτός αν προηγείται άλλη άνω και κάτω τελεία χωρίς διαφυγή. Για παράδειγμα, το <code>w:3:30</code> αναζητά το «3:30» ως ολόκληρη λέξη και δεν απαιτεί ανάστροφη κάθετο. Αν όμως γράψετε μόνο το κείμενο, χωρίς άλλη άνω και κάτω τελεία μπροστά του, πρέπει να προσθέσετε την ανάστροφη κάθετο, ως εξής: <code>3\:30</code>.</li>
+<li><code>&lt;</code>, <code>&gt;</code> και <code>=</code><br>
+Αν μετά από ένα κείμενο γράψετε ένα από αυτά τα σύμβολα και έναν αριθμό, το Anki το θεωρεί αριθμητική σύγκριση σε πεδίο. Για να αναζητήσετε αυτούσιο το κείμενο, βάλτε μια ανάστροφη κάθετο πριν από το σύμβολο, για παράδειγμα <code>x\&lt;5</code>. Σε κάθε άλλη περίπτωση, αυτά τα σύμβολα είναι απλοί χαρακτήρες, οπότε το <code>&lt;b&gt;</code> δεν χρειάζεται διαφυγή.</li>
+<li><code>&amp;</code>, <code>&lt;</code> και <code>&gt;</code><br>
+Κατά την αναζήτηση στο Anki, τα <code>&amp;</code>, <code>&lt;</code> και <code>&gt;</code> θεωρούνται HTML, και γι’ αυτό οι αναζητήσεις που τα περιέχουν δεν λειτουργούν όπως θα περίμενε κανείς. Μπορείτε όμως να τα αναζητήσετε με τα ονόματα των αντίστοιχων οντοτήτων HTML (<code>&amp;amp;</code> για το <code>&amp;</code>, <code>&amp;lt;</code> για το <code>&lt;</code> και <code>&amp;gt;</code> για το <code>&gt;</code>). Για παράδειγμα, το <code>&amp;amp;text</code> αναζητά σημειώσεις που έχουν το <code>&amp;text</code> σε κάποιο πεδίο.</li>
+</ul>
+<h3 id="raw-input">Ακατέργαστο κείμενο<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
+<p>Το κείμενο που ακολουθεί ορισμένες λέξεις-κλειδιά (όπως το <code>re:</code>) θεωρείται ακατέργαστο. Αυτό σημαίνει ότι οι χαρακτήρες που αναφέρονται παραπάνω χάνουν σε μεγάλο βαθμό την ειδική σημασία τους. Σε αυτή την περίπτωση χρειάζεται διαφυγή μόνο όπου αλλιώς θα υπήρχε ασάφεια:</p>
+<ul>
+<li>Τα διπλά εισαγωγικά (<code>&quot;</code>) χρειάζονται οπωσδήποτε διαφυγή.</li>
+<li>Αν ο όρος αναζήτησης έχει κενά ή παρενθέσεις χωρίς διαφυγή, πρέπει να μπει σε εισαγωγικά.</li>
+<li>Ο όρος αναζήτησης δεν πρέπει να τελειώνει σε περιττό αριθμό ανάστροφων καθέτων.</li>
+</ul>
+<h2 id="object-ids">Αναγνωριστικά (ID)<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
+<p><code>nid:123</code><br>
+η σημείωση με ID σημείωσης 123.</p>
+<p><code>cid:123,456,789</code><br>
+όλες οι κάρτες με ID κάρτας 123, 456 ή 789.</p>
+<p>Θα βρείτε τα ID των σημειώσεων και των καρτών στο παράθυρο με τις <a href="stats.html">πληροφορίες κάρτας</a>, που ανοίγει από το παράθυρο Περιήγηση. Αυτές οι αναζητήσεις μπορεί να είναι χρήσιμες και όταν αναπτύσσετε πρόσθετα ή δουλεύετε με άλλον τρόπο απευθείας με τη βάση δεδομένων.</p>
+<h2 id="custom-data">Προσαρμοσμένα δεδομένα<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
+<p>Στις κάρτες του Anki μπορούν να αποθηκευτούν μικρές ποσότητες προσαρμοσμένων δεδομένων, και σε αυτά βασίζονται προχωρημένες χρήσεις, όπως οι προσαρμοσμένοι προγραμματιστές επαναλήψεων. Γνωστό παράδειγμα είναι οι παλαιότερες υλοποιήσεις του FSRS, που αξιοποιούσαν αυτή τη δυνατότητα. Στο Anki 23.10+, υπάρχουν ορισμένοι τρόποι να αναζητήσετε σε αυτά τα δεδομένα:</p>
+<p><code>has-cd:v</code><br>
+κάρτες που έχουν την ιδιότητα <code>v</code> στα προσαρμοσμένα δεδομένα.</p>
+<p><code>prop:cdn:d&gt;5</code><br>
+κάρτες στις οποίες η τιμή του <code>d</code> στα προσαρμοσμένα δεδομένα (συνήθως αφορά τη δυσκολία στο FSRS) είναι μεγαλύτερη από 5.</p>
+<p><code>prop:cds:v=reschedule</code><br>
+κάρτες στις οποίες η συμβολοσειρά <code>v</code> στα προσαρμοσμένα δεδομένα είναι ίση με <code>reschedule</code>.</p>
+<h2 id="other-searches">Άλλες αναζητήσεις<a class="anchor" href="#other-searches" aria-hidden="true">#</a></h2>
+<p><code>prop:due=1 is:learn</code><br>
+κάρτες σε εκμάθηση μεταξύ ημερών, προγραμματισμένες για αύριο.</p>
+<p><code>prop:due=0 is:learn -introduced:1</code><br>
+κάρτες σε εκμάθηση μεταξύ ημερών, προγραμματισμένες για σήμερα.</p>
+<p><code>prop:resched=0</code><br>
+κάρτες που επαναπρογραμματίστηκαν σήμερα, είτε με την ενέργεια <strong>Ορισμός Προθεσμίας</strong> είτε με την επιλογή <strong>Επαναπρογραμματισμός καρτών σε αλλαγή</strong>.</p>
+
+</article>
+<div class="pager"><a class="prev" href="filtered-decks.html">← Φιλτραρισμένες τράπουλες</a><a class="next" href="importing/intro.html">Εισαγωγή αρχείων →</a></div>
+</main>
+<nav class="toc" aria-label="Σε αυτή τη σελίδα"><div class="toc-title">Σε αυτή τη σελίδα</div><ul><li class="d2"><a href="#simple-searches">Απλές αναζητήσεις</a></li><li class="d2"><a href="#limiting-to-a-field">Περιορισμός σε ένα πεδίο</a></li><li class="d3"><a href="#numeric-field-comparisons">Αριθμητικές συγκρίσεις σε πεδία</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">Ετικέτες, τράπουλες, κάρτες και σημειώσεις</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">Παράβλεψη τόνων/συνδυαστικών χαρακτήρων</a></li><li class="d2"><a href="#searching-in-cloze-deletions">Αναζήτηση σε σημειώσεις με συμπλήρωση κενού</a></li><li class="d2"><a href="#regular-expressions">Κανονικές εκφράσεις</a></li><li class="d2"><a href="#card-state">Κατάσταση κάρτας</a></li><li class="d2"><a href="#flags">Σημάνσεις</a></li><li class="d2"><a href="#card-properties">Ιδιότητες καρτών</a></li><li class="d2"><a href="#recent-events">Πρόσφατα συμβάντα</a></li><li class="d3"><a href="#added">Κάρτες που προστέθηκαν</a></li><li class="d3"><a href="#edited">Κάρτες που τροποποιήθηκαν</a></li><li class="d3"><a href="#answered">Κάρτες που απαντήθηκαν</a></li><li class="d3"><a href="#first-answered">Κάρτες που απαντήθηκαν για πρώτη φορά</a></li><li class="d2"><a href="#matching-special-characters">Αναζήτηση ειδικών χαρακτήρων</a></li><li class="d3"><a href="#raw-input">Ακατέργαστο κείμενο</a></li><li class="d2"><a href="#object-ids">Αναγνωριστικά (ID)</a></li><li class="d2"><a href="#custom-data">Προσαρμοσμένα δεδομένα</a></li><li class="d2"><a href="#other-searches">Άλλες αναζητήσεις</a></li></ul></nav>
+</div>
+</body>
+</html>

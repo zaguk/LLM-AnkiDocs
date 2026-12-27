@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>搜尋 · 非官方 AI 翻譯版 Anki 說明文件</title>
+<title>搜尋 · Anki 說明文件（非官方 AI 翻譯版）</title>
 
 <link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
 <link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
-<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/searching.html">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/searching">
 <link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
 <link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
@@ -19,6 +19,26 @@
 <link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
 <link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
 <link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/searching.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/searching.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/searching.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/searching.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/searching.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/searching.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/searching.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/searching.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/searching.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/searching.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/searching.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/searching.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/searching.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/searching.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/searching.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/searching">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/searching.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/searching.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/searching.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/searching.html">
 <link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
 <link rel="icon" href="../../favicon.svg">
 <link rel="stylesheet" href="../../assets/style.css">
@@ -29,22 +49,22 @@
 <header class="top">
 <button class="menu" aria-label="選單" onclick="document.body.classList.toggle('nav-open')">☰</button>
 <noscript><a class="menu" href="#site-nav" aria-label="選單">☰</a></noscript>
-<a class="brand" href="../index.html">非官方 AI 翻譯版 Anki 說明文件</a>
+<a class="brand" href="../index.html">Anki 說明文件（非官方 AI 翻譯版）</a>
 <div class="search"><input type="search" placeholder="搜尋" aria-label="搜尋" autocomplete="off"><div class="results" hidden></div></div>
-<select class="lang" aria-label="語言" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="searching.html" data-lang="zh-Hant" data-same selected>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="語言">繁體中文</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="searching.html" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li></ul></details></noscript>
+<select class="lang" aria-label="語言" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="searching.html" data-lang="zh-Hant" data-same selected>繁體中文</option><option value="../../ko/manual/searching.html" data-lang="ko" data-same>한국어</option><option value="../../vi/manual/searching.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../tr/manual/searching.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/searching.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/searching.html" data-lang="sv" data-same>Svenska</option><option value="../../hu/manual/searching.html" data-lang="hu" data-same>Magyar</option><option value="../../fi/manual/searching.html" data-lang="fi" data-same>Suomi</option><option value="../../ca/manual/searching.html" data-lang="ca" data-same>Català</option><option value="../../el/manual/searching.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/searching.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/searching.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/searching.html" data-lang="kk" data-same>Қазақша</option><option value="../../eo/manual/searching.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/searching.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/searching.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/searching.html" data-lang="ar" data-same>العربية</option><option value="../../fa/manual/searching.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/searching.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/searching.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/searching.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="語言">繁體中文</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="searching.html" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li><li><a href="../../ko/manual/searching.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../vi/manual/searching.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../tr/manual/searching.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/searching.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/searching.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../hu/manual/searching.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../fi/manual/searching.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../ca/manual/searching.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../el/manual/searching.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/searching.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/searching.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/searching.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../eo/manual/searching.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/searching.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/searching.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/searching.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../fa/manual/searching.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/searching.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/searching.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/searching.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
 <a class="official" href="https://docs.ankiweb.net" rel="noopener">Anki 官方文件（英文）</a>
 </header>
 <div class="layout">
-<nav class="side" id="site-nav" aria-label="選單"><details class="tab" open><summary class="tab-title">電腦版使用手冊</summary><ul><li><a href="intro.html">簡介</a></li><li><a href="getting-started.html">入門指南</a></li><li><a href="background.html">背景知識</a></li><li class="group"><details><summary>各平台說明</summary><ul><li><a href="platform/intro.html">各平台說明</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">安裝與升級</a></li><li><a href="platform/windows/installation-issues.html">安裝問題</a></li><li><a href="platform/windows/startup-issues.html">啟動問題</a></li><li><a href="platform/windows/display-issues.html">顯示問題</a></li><li><a href="platform/windows/copy-and-paste.html">複製與貼上問題</a></li><li><a href="platform/windows/text-size.html">文字大小</a></li><li><a href="platform/windows/permission-problems.html">權限問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">安裝與升級</a></li><li><a href="platform/mac/display-issues.html">顯示問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">安裝與升級</a></li><li><a href="platform/linux/missing-libraries.html">缺少程式庫</a></li><li><a href="platform/linux/display-issues.html">顯示問題</a></li><li><a href="platform/linux/blank-window.html">主視窗空白</a></li><li><a href="platform/linux/distro-packages.html">Linux 發行版套件</a></li><li><a href="platform/linux/gtk-theme.html">GTK 佈景主題不正確</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">輸入法</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">取得協助</a></li><li><a href="studying.html">學習</a></li><li><a href="editing.html">新增/編輯</a></li><li class="group"><details><summary>卡片模板</summary><ul><li><a href="templates/intro.html">卡片模板</a></li><li><a href="templates/fields.html">欄位取代</a></li><li><a href="templates/generation.html">產生卡片</a></li><li><a href="templates/styling.html">樣式與 HTML</a></li><li><a href="templates/errors.html">檢查與錯誤</a></li></ul></details></li><li><a href="preferences.html">偏好設定</a></li><li><a href="deck-options.html">牌組選項</a></li><li><a href="syncing.html">與 AnkiWeb 同步</a></li><li><a href="profiles.html">設定檔</a></li><li><a href="browsing.html">瀏覽</a></li><li><a href="filtered-decks.html">篩選牌組</a></li><li><a href="searching.html" aria-current="page" class="current">搜尋</a></li><li class="group"><details><summary>匯入</summary><ul><li><a href="importing/intro.html">匯入</a></li><li><a href="importing/text-files.html">文字檔</a></li><li><a href="importing/packaged-decks.html">封裝牌組</a></li></ul></details></li><li><a href="exporting.html">匯出</a></li><li><a href="backups.html">備份</a></li><li><a href="files.html">管理檔案</a></li><li><a href="stats.html">統計資料</a></li><li><a href="media.html">媒體</a></li><li><a href="math.html">數學與符號</a></li><li><a href="leeches.html">低效卡</a></li><li><a href="addons.html">附加元件</a></li><li><a href="troubleshooting.html">疑難排解</a></li><li><a href="sync-server.html">同步伺服器</a></li><li><a href="misc.html">其他</a></li><li><a href="contrib.html">參與貢獻</a></li><li><a href="resources.html">資源</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">簡介</a></li><li><a href="../ankimobile/support.html">技術支援</a></li><li><a href="../ankimobile/interface-language.html">使用者介面語言</a></li><li><a href="../ankimobile/syncing.html">雲端同步</a></li><li><a href="../ankimobile/shared-decks.html">共享牌組</a></li><li><a href="../ankimobile/deck-list.html">牌組清單</a></li><li><a href="../ankimobile/study-screen.html">學習畫面</a></li><li><a href="../ankimobile/study-tools.html">學習工具</a></li><li><a href="../ankimobile/editing.html">新增與編輯</a></li><li><a href="../ankimobile/preferences.html">偏好設定</a></li><li><a href="../ankimobile/collection-transfer.html">集合傳輸</a></li><li><a href="../ankimobile/tts.html">文字轉語音</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">自訂字型</a></li><li><a href="../ankimobile/night-mode.html">夜間模式樣式</a></li><li><a href="../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../ankimobile/reinstalling.html">在多部裝置上安裝 AnkiMobile</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile Beta 測試</a></li><li><a href="../ankimobile/more.html">更多功能</a></li></ul></details><details class="tab"><summary class="tab-title">常見問題</summary><ul><li><a href="../faqs/intro.html">簡介</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">回復自動備份（救回遺失的資料）</a></li><li class="group"><details><summary>卡片與筆記</summary><ul><li><a href="../faqs/linking-cards-together.html">可以把卡片連結在一起嗎？</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">可以逐一顯示卡片的各個部分嗎？</a></li><li><a href="../faqs/card-template-has-a-problem.html">卡片模板有問題</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">卡片正反顛倒／出現兩次</a></li><li><a href="../faqs/characters-are-cut-off.html">字元顯示不完整</a></li><li><a href="../faqs/customizing-mathjax.html">自訂 MathJax</a></li><li><a href="../faqs/errors-when-recording.html">錄音時發生錯誤</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">卡片上出現多餘的字元</a></li><li><a href="../faqs/multiple-choice-questions.html">選擇題</a></li><li><a href="../faqs/no-cloze-found-on-card.html">卡片上找不到克漏字</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">列印集合中的卡片</a></li><li><a href="../faqs/removing-duplicate-note-types.html">移除重複的筆記類型</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「由於首次匯入筆記後修改過筆記類型，且未啟用『合併筆記類型』，因此筆記未被更新」</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">音訊/影像媒體檔不見了！</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">將一個欄位拆分成多個欄位</a></li><li><a href="../faqs/text-to-speech-support.html">文字轉語音支援</a></li><li><a href="../faqs/sticky-fields.html">新增卡片時，有些欄位沒有清空！</a></li></ul></details></li><li class="group"><details><summary>牌組</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">我想要的牌組從 AnkiWeb 上消失了</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共享牌組沒有顯示影像或播放音訊</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">卡片被放進「預設」牌組</a></li><li><a href="../faqs/hiding-decks.html">隱藏牌組</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">如何與他人合作製作牌組？</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">如何在牌組之間移動卡片？</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">合併/整合兩個牌組</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Javascript 無法正常運作的共享牌組</a></li><li><a href="../faqs/timestamps-in-the-future.html">匯入/匯出因未來的時間戳記而失敗</a></li></ul></details></li><li class="group"><details><summary>排程</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki 沒有顯示我所有的卡片！</a></li><li><a href="../faqs/study-in-a-particular-order.html">可以依照特定順序學習卡片嗎？</a></li><li><a href="../faqs/due-times-after-a-break.html">中斷學習後的到期時間</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">同一張卡片出現了多餘的副本</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">「困難」/「良好」的間隔比「良好」/「簡單」更長</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">我要去度假了，可以暫停排程器嗎？</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">學習階段被略過或重複</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">重置牌組的學習進度</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">使用 Anki 準備大型考試的設定</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 排程器</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki V3 排程器</a></li><li><a href="../faqs/timezone-handling-changes.html">時區處理方式的變更</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki 使用哪種間隔重複演算法？</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS 常見問題</a></li></ul></details></li><li class="group"><details><summary>同步與 AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb 帳號刪除</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb 對檔案大小有上限嗎？</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">可以只同步部分牌組嗎？</a></li><li><a href="../faqs/email-verification.html">電子郵件驗證</a></li><li><a href="../faqs/emails-not-being-received.html">收不到電子郵件</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">同步時出現「發生網路錯誤。」</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">媒體檔可能需要一段時間才能同步完成</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com 會悄悄丟棄電子郵件</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">同步多個設定檔</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同步時出現「連線逾時。」錯誤</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">音訊/影像無法在 AnkiWeb 或行動版應用程式上顯示</a></li></ul></details></li><li class="group"><details><summary>Anki 電腦版</summary><ul><li><a href="../faqs/shortcut-not-working.html">快速鍵沒有作用</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki 必須能連線到本機連接埠</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki 顯示我的時鐘有誤</a></li><li><a href="../faqs/changing-the-font.html">更改字型</a></li><li><a href="../faqs/changing-the-interface-language.html">更改介面語言</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">防毒軟體說 Anki 感染了病毒！</a></li><li><a href="../faqs/running-from-python.html">從 Python 執行 Anki</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina 顯示器上的螢幕截圖又大又模糊</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">申請 AnkiMobile 退款</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">取得 AnkiMobile 的當機記錄</a></li></ul></details></li><li class="group"><details><summary>其他應用程式</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid 有獨立的支援網站</a></li><li><a href="../faqs/anki-knockoffs.html">Anki 仿冒應用程式</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">這裡不提供 AnkiUniversal 的支援</a></li><li><a href="../faqs/we-do-not-make-robots.html">我們不製造機器人</a></li></ul></details></li><li class="group"><details><summary>其他問題</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 已停止支援</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 附加元件</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">可以在公司或學校中使用 Anki 嗎？</a></li><li><a href="../faqs/how-can-i-donate.html">如何捐款？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">關於本站翻譯</a></div></nav>
+<nav class="side" id="site-nav" aria-label="選單"><details class="tab" open><summary class="tab-title">電腦版使用手冊</summary><ul><li><a href="intro.html">簡介</a></li><li><a href="getting-started.html">入門指南</a></li><li><a href="background.html">背景知識</a></li><li class="group"><details><summary>各平台說明</summary><ul><li><a href="platform/intro.html">各平台說明</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">安裝與升級</a></li><li><a href="platform/windows/installation-issues.html">安裝問題</a></li><li><a href="platform/windows/startup-issues.html">啟動問題</a></li><li><a href="platform/windows/display-issues.html">顯示問題</a></li><li><a href="platform/windows/copy-and-paste.html">複製與貼上問題</a></li><li><a href="platform/windows/text-size.html">文字大小</a></li><li><a href="platform/windows/permission-problems.html">權限問題</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">安裝與升級</a></li><li><a href="platform/mac/display-issues.html">顯示問題</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">安裝與升級</a></li><li><a href="platform/linux/missing-libraries.html">缺少程式庫</a></li><li><a href="platform/linux/display-issues.html">顯示問題</a></li><li><a href="platform/linux/blank-window.html">主視窗空白</a></li><li><a href="platform/linux/distro-packages.html">Linux 發行版套件</a></li><li><a href="platform/linux/gtk-theme.html">GTK 佈景主題不正確</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">輸入法</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">取得協助</a></li><li><a href="studying.html">學習</a></li><li><a href="editing.html">新增/編輯</a></li><li class="group"><details><summary>卡片模板</summary><ul><li><a href="templates/intro.html">卡片模板</a></li><li><a href="templates/fields.html">欄位取代</a></li><li><a href="templates/generation.html">產生卡片</a></li><li><a href="templates/styling.html">樣式與 HTML</a></li><li><a href="templates/errors.html">檢查與錯誤</a></li></ul></details></li><li><a href="preferences.html">偏好設定</a></li><li><a href="deck-options.html">牌組選項</a></li><li><a href="syncing.html">與 AnkiWeb 同步</a></li><li><a href="profiles.html">設定檔</a></li><li><a href="browsing.html">瀏覽</a></li><li><a href="filtered-decks.html">篩選牌組</a></li><li><a href="searching.html" aria-current="page" class="current">搜尋</a></li><li class="group"><details><summary>匯入</summary><ul><li><a href="importing/intro.html">匯入</a></li><li><a href="importing/text-files.html">文字檔</a></li><li><a href="importing/packaged-decks.html">封裝牌組</a></li></ul></details></li><li><a href="exporting.html">匯出</a></li><li><a href="backups.html">備份</a></li><li><a href="files.html">管理檔案</a></li><li><a href="stats.html">統計資料</a></li><li><a href="media.html">媒體</a></li><li><a href="math.html">數學與符號</a></li><li><a href="leeches.html">低效卡</a></li><li><a href="addons.html">附加元件</a></li><li><a href="troubleshooting.html">疑難排解</a></li><li><a href="sync-server.html">同步伺服器</a></li><li><a href="misc.html">其他</a></li><li><a href="contrib.html">參與貢獻</a></li><li><a href="resources.html">資源</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">簡介</a></li><li><a href="../ankimobile/support.html">技術支援</a></li><li><a href="../ankimobile/interface-language.html">使用者介面語言</a></li><li><a href="../ankimobile/syncing.html">雲端同步</a></li><li><a href="../ankimobile/shared-decks.html">共享牌組</a></li><li><a href="../ankimobile/deck-list.html">牌組清單</a></li><li><a href="../ankimobile/study-screen.html">學習畫面</a></li><li><a href="../ankimobile/study-tools.html">學習工具</a></li><li><a href="../ankimobile/editing.html">新增與編輯</a></li><li><a href="../ankimobile/preferences.html">偏好設定</a></li><li><a href="../ankimobile/collection-transfer.html">集合傳輸</a></li><li><a href="../ankimobile/tts.html">文字轉語音</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">自訂字型</a></li><li><a href="../ankimobile/night-mode.html">夜間模式樣式</a></li><li><a href="../ankimobile/url-schemes.html">URL Schemes</a></li><li><a href="../ankimobile/reinstalling.html">在多部裝置上安裝 AnkiMobile</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile Beta 測試</a></li><li><a href="../ankimobile/more.html">更多功能</a></li></ul></details><details class="tab"><summary class="tab-title">常見問題</summary><ul><li><a href="../faqs/intro.html">簡介</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">回復自動備份（救回遺失的資料）</a></li><li class="group"><details><summary>卡片與筆記</summary><ul><li><a href="../faqs/linking-cards-together.html">可以把卡片連結在一起嗎？</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">可以逐一顯示卡片的各個部分嗎？</a></li><li><a href="../faqs/card-template-has-a-problem.html">卡片模板有問題</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">卡片正反顛倒／出現兩次</a></li><li><a href="../faqs/characters-are-cut-off.html">字元顯示不完整</a></li><li><a href="../faqs/customizing-mathjax.html">自訂 MathJax</a></li><li><a href="../faqs/errors-when-recording.html">錄音時發生錯誤</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">卡片上出現多餘的字元</a></li><li><a href="../faqs/multiple-choice-questions.html">選擇題</a></li><li><a href="../faqs/no-cloze-found-on-card.html">卡片上找不到克漏字</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">列印集合中的卡片</a></li><li><a href="../faqs/removing-duplicate-note-types.html">移除重複的筆記類型</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">「由於首次匯入筆記後修改過筆記類型，且未啟用『合併筆記類型』，因此筆記未被更新」</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">音訊/影像媒體檔不見了！</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">將一個欄位拆分成多個欄位</a></li><li><a href="../faqs/text-to-speech-support.html">文字轉語音支援</a></li><li><a href="../faqs/sticky-fields.html">新增卡片時，有些欄位沒有清空！</a></li></ul></details></li><li class="group"><details><summary>牌組</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">我想要的牌組從 AnkiWeb 上消失了</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">共享牌組沒有顯示影像或播放音訊</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">卡片被放進「預設」牌組</a></li><li><a href="../faqs/hiding-decks.html">隱藏牌組</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">如何與他人合作製作牌組？</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">如何在牌組之間移動卡片？</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">合併/整合兩個牌組</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Javascript 無法正常運作的共享牌組</a></li><li><a href="../faqs/timestamps-in-the-future.html">匯入/匯出因未來的時間戳記而失敗</a></li></ul></details></li><li class="group"><details><summary>排程</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki 沒有顯示我所有的卡片！</a></li><li><a href="../faqs/study-in-a-particular-order.html">可以依照特定順序學習卡片嗎？</a></li><li><a href="../faqs/due-times-after-a-break.html">中斷學習後的到期時間</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">同一張卡片出現了多餘的副本</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">「困難」/「良好」的間隔比「良好」/「簡單」更長</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">我要去度假了，可以暫停排程器嗎？</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">學習階段被略過或重複</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">重置牌組的學習進度</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">使用 Anki 準備大型考試的設定</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 排程器</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki V3 排程器</a></li><li><a href="../faqs/timezone-handling-changes.html">時區處理方式的變更</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki 使用哪種間隔重複演算法？</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS 常見問題</a></li></ul></details></li><li class="group"><details><summary>同步與 AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb 帳號刪除</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb 對檔案大小有上限嗎？</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">可以只同步部分牌組嗎？</a></li><li><a href="../faqs/email-verification.html">電子郵件驗證</a></li><li><a href="../faqs/emails-not-being-received.html">收不到電子郵件</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">同步時出現「發生網路錯誤。」</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">媒體檔可能需要一段時間才能同步完成</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com 會悄悄丟棄電子郵件</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">同步多個設定檔</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">同步時出現「連線逾時。」錯誤</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">AnkiWeb 或行動版應用程式無法播放音訊或顯示影像</a></li></ul></details></li><li class="group"><details><summary>Anki 電腦版</summary><ul><li><a href="../faqs/shortcut-not-working.html">快速鍵沒有作用</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki 必須能連線到本機連接埠</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki 顯示我的時鐘有誤</a></li><li><a href="../faqs/changing-the-font.html">更改字型</a></li><li><a href="../faqs/changing-the-interface-language.html">更改介面語言</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">防毒軟體說 Anki 感染了病毒！</a></li><li><a href="../faqs/running-from-python.html">從 Python 執行 Anki</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina 顯示器上的螢幕截圖又大又模糊</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">申請 AnkiMobile 退款</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">取得 AnkiMobile 的當機記錄</a></li></ul></details></li><li class="group"><details><summary>其他應用程式</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid 有獨立的支援網站</a></li><li><a href="../faqs/anki-knockoffs.html">Anki 仿冒應用程式</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">這裡不提供 AnkiUniversal 的支援</a></li><li><a href="../faqs/we-do-not-make-robots.html">我們不製造機器人</a></li></ul></details></li><li class="group"><details><summary>其他問題</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 已停止支援</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 附加元件</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">可以在公司或學校中使用 Anki 嗎？</a></li><li><a href="../faqs/how-can-i-donate.html">如何捐款？</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">關於本站翻譯</a></div></nav>
 <main>
 <article>
 <h1>搜尋</h1>
 
-<div class="callout callout-info" role="note"><p>本頁是非官方的 AI 翻譯，由 Claude 根據 Anki 說明文件的<a href="https://docs.ankiweb.net/manual/searching" rel="noopener">英文原始頁面</a>（英文版本 db1458ced9）製作而成，與 Ankitects 沒有隸屬關係。授權條款：<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>。<a href="../about.html">關於本站翻譯及錯誤回報</a>。</p>
+<div class="callout callout-info" role="note"><p>本頁是非官方的 AI 翻譯，由 Claude 譯自 Anki 說明文件的<a href="https://docs.ankiweb.net/manual/searching" rel="noopener">英文原始頁面</a>（英文版本 9bbf015de0）。本站與 Ankitects 沒有隸屬關係，內容採用 <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a> 授權條款。想進一步了解本站的翻譯或回報錯誤，請參閱<a href="../about.html">關於本站翻譯</a>。</p>
 </div>
-<p>Anki 的「瀏覽」視窗和篩選牌組功能，使用同一種方法來搜尋特定的卡片/筆記。這種方法也可以用來調整 FSRS 最佳化的範圍。</p>
+<p>不論是「瀏覽」視窗還是篩選牌組，Anki 搜尋特定卡片/筆記的方法都一樣。要調整 FSRS 最佳化的範圍時，也可以使用這種方法。</p>
 <h2 id="simple-searches">簡單搜尋<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
-<p>在搜尋框中輸入文字後，Anki 會找出符合的筆記，並顯示這些筆記的卡片。搜尋時會查找筆記的所有欄位，但不包括標籤（如要搜尋標籤，請參閱後面的<a href="searching.html#tags-decks-cards-and-notes">「標籤、牌組、卡片和筆記」一節</a>）。以下是一些例子：</p>
+<p>在搜尋框中輸入文字，Anki 就會找出符合的筆記，並顯示這些筆記的卡片。搜尋範圍是筆記的所有欄位，但不包括標籤（標籤的搜尋方法，請參閱後面的<a href="searching.html#tags-decks-cards-and-notes">「標籤、牌組、卡片和筆記」一節</a>）。以下是一些例子：</p>
 <p><code>dog</code><br>
 搜尋「dog」，也會找到「doggy」和「underdog」等字。</p>
 <p><code>dog cat</code><br>
@@ -60,15 +80,15 @@
 <p><code>-(cat or mouse)</code><br>
 與上一個例子相同。</p>
 <p><code>&quot;a dog&quot;</code><br>
-找出含有完全相同字元序列「a dog」的筆記，例如「atta dog」，但不會找到「dog a」或「adog」。</p>
+找出含有「a dog」這一整串字元的筆記，例如「atta dog」，但不會找到「dog a」或「adog」。</p>
 <p><code>-&quot;a dog&quot;</code><br>
-找出不含完全相同字元序列「a dog」的筆記。</p>
+找出不含「a dog」這一整串字元的筆記。</p>
 <p><code>d_g</code><br>
 找出含有 d、&lt;一個字元&gt;、g 的筆記，例如 dog、dig、dug 等。</p>
 <p><code>d*g</code><br>
 找出含有 d、&lt;零個或多個字元&gt;、g 的筆記，例如 dg、dog、dung 等。</p>
 <p><code>w:dog</code><br>
-搜尋單字「dog」，而不是字元序列：會找到「dog」，但不會找到「doggy」或「underdog」。需要 Anki 2.1.24 以上、AnkiMobile 2.1.61 以上或 AnkiDroid 2.17 以上版本。請注意，Anki 可能會把格式的變化視為單字邊界，例如搜尋 <code>w:exam</code> 會找到 <strong>exam</strong>ple，因為 example 中的「exam」部分是粗體。</p>
+把「dog」當成完整的單字來搜尋，而不是一串字元：會找到「dog」，但不會找到「doggy」或「underdog」。需要 Anki 2.1.24 以上、AnkiMobile 2.1.61 以上或 AnkiDroid 2.17 以上版本。請注意，格式有變化的地方，Anki 可能會當成單字的邊界。例如 example 的「exam」部分是粗體時，搜尋 <code>w:exam</code> 會找到 <strong>exam</strong>ple。</p>
 <p><code>w:dog*</code><br>
 會找到「dog」和「doggy」，但不會找到「underdog」。</p>
 <p><code>w:*dog</code><br>
@@ -76,46 +96,54 @@
 <p>上述例子有幾點要注意：</p>
 <ul>
 <li>搜尋字詞之間以空格分隔。</li>
-<li>輸入多個搜尋字詞時，Anki 會尋找符合所有字詞的筆記，也就是在每個字詞之間隱含了一個 <code>and</code>。在 Anki 2.1.24 以上、AnkiMobile 2.0.60 以上和 AnkiDroid 2.17 以上版本中，也可以視需要明確寫出來（<code>dog and cat</code> 等同於 <code>dog cat</code>），但舊版 Anki 會把 <code>and</code> 當成另一個要搜尋的字。</li>
-<li>如果只需要符合其中一個字詞，可以使用 <code>or</code>。</li>
+<li>輸入多個搜尋字詞時，Anki 會尋找符合所有字詞的筆記，就像每個字詞之間都有一個沒寫出來的 <code>and</code>。在 Anki 2.1.24 以上、AnkiMobile 2.0.60 以上和 AnkiDroid 2.17 以上版本中，想明確寫出來也可以（<code>dog and cat</code> 等同於 <code>dog cat</code>），但舊版 Anki 會把 <code>and</code> 當成另一個要搜尋的字。</li>
+<li>如果只要符合其中一個字詞就好，可以使用 <code>or</code>。</li>
 <li>在字詞前面加上減號（<code>-</code>），可以找出不符合該字詞的筆記。</li>
-<li>可以用括號將搜尋字詞分組，如 <code>dog (cat or mouse)</code> 這個例子所示。組合 OR 和 AND 搜尋時，這一點很重要：在這個例子中，有括號時會找到「dog cat」或「dog mouse」；沒有括號時，則會找到「dog and cat」或「mouse」。</li>
-<li>只有在你設定的<a href="editing.html#customizing-fields">排序欄位</a>中，Anki 才能搜尋到含有格式變化的文字。例如，如果在某個欄位中加入「<strong>exa</strong>mple」，其中「exa」部分為粗體，那麼除非該欄位就是排序欄位，否則搜尋 <code>example</code> 時不會找到這段文字。如果單字沒有格式，或格式沒有在單字中間改變，Anki 就能在任何欄位中找到這個單字。</li>
-<li>一般搜尋對拉丁字母不區分大小寫：a-z 會符合 A-Z，反之亦然。西里爾字母等其他字元在一般搜尋中會區分大小寫，但改用單字邊界或正規表達式搜尋（<code>w:</code>、<code>re:</code>）時，就可以不區分大小寫。</li>
+<li>搜尋字詞可以用括號分組，例如上面的 <code>dog (cat or mouse)</code>。同時使用 OR 和 AND 搜尋時，括號很重要：以這個例子來說，加上括號會找到「dog cat」或「dog mouse」，不加括號則會找到「dog and cat」或「mouse」。</li>
+<li>文字中間如果有格式變化，Anki 只有在你設定的<a href="editing.html#customizing-fields">排序欄位</a>中才搜尋得到。例如，在某個欄位中加入「<strong>exa</strong>mple」，其中「exa」部分是粗體，那麼搜尋 <code>example</code> 時，除非那個欄位就是排序欄位，否則不會找到這段文字。如果單字沒有格式，或格式沒有在單字中間改變，不論在哪個欄位，Anki 都能找到。</li>
+<li>一般搜尋不區分拉丁字母的大小寫：a-z 會符合 A-Z，反過來也一樣。西里爾字母等其他字元在一般搜尋中會區分大小寫，但改用完整單字或正規表達式搜尋（<code>w:</code>、<code>re:</code>）時，就可以不區分大小寫。</li>
 </ul>
 <h2 id="limiting-to-a-field">限定在特定欄位<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
-<p>也可以讓 Anki 只在特定欄位含有某些文字時才算符合。與前面的搜尋例子不同，在欄位中搜尋時，預設需要完全符合。</p>
-<div class="callout callout-note" role="note"><p>本頁的搜尋範例使用的是 Anki 內建筆記類型、欄位和選項預設組的英文名稱，例如 Basic、Front 和 Default。搜尋時必須使用你自己集合中的名稱：如果這些項目是在 Anki 介面設為繁體中文時建立的，名稱就會是中文，請改用中文名稱搜尋，例如以「正面:dog」代替 front:dog，以「note:基本型」代替 note:basic，以「preset:預設」代替 preset:&quot;Default&quot;。</p>
+<p>也可以限定 Anki 只搜尋特定的欄位。與前面的例子不同，在特定欄位中搜尋時，預設必須完全相符才算符合。</p>
+<div class="callout callout-note" role="note"><p>本頁的搜尋範例用的是 Anki 內建筆記類型、欄位和選項預設組的英文名稱，例如 Basic、Front 和 Default。實際搜尋時，必須使用你自己集合中的名稱。如果這些項目是在 Anki 介面設為繁體中文時建立的，名稱就會是中文，搜尋時也要改用中文名稱，例如 front:dog 要改成「正面:dog」，note:basic 要改成「note:基本型」，preset:&quot;Default&quot; 要改成「preset:預設」。</p>
 </div>
 <p><code>front:dog</code><br>
-找出 Front 欄位內容恰好是「dog」的筆記。內容為「a dog」的欄位不會符合。</p>
+找出 Front 欄位內容恰好是「dog」的筆記。欄位內容如果是「a dog」，就不符合。</p>
 <p><code>&quot;animal front:a dog&quot;</code><br>
-找出「Animal Front」欄位內容恰好是「a dog」的筆記。雙引號是必要的，詳情請參閱後面的<a href="searching.html#matching-special-characters">「比對特殊字元」一節</a>。</p>
+找出「Animal Front」欄位內容恰好是「a dog」的筆記。這裡的雙引號不能省略，詳情請參閱後面的<a href="searching.html#matching-special-characters">「比對特殊字元」一節</a>。</p>
 <p><code>front:*dog*</code><br>
-找出 Front 欄位中某處含有 dog 的筆記。</p>
+找出 Front 欄位中任何位置含有 dog 的筆記。</p>
 <p><code>front:</code><br>
-找出 Front 欄位為空的筆記。</p>
+找出 Front 欄位空白的筆記。</p>
 <p><code>front:_*</code><br>
-找出 Front 欄位不為空的筆記。</p>
+找出 Front 欄位不是空白的筆記。</p>
 <p><code>front:*</code><br>
-找出含有 Front 欄位的筆記，不論該欄位是否為空。</p>
+找出有 Front 欄位的筆記，不論欄位是否空白。</p>
 <p><code>fr*:text</code><br>
 在名稱以「fr」開頭的欄位中搜尋筆記。需要 Anki 2.1.24 以上、AnkiMobile 2.1.60 以上或 AnkiDroid 2.17 以上版本。</p>
+<h3 id="numeric-field-comparisons">欄位數值比較<a class="anchor" href="#numeric-field-comparisons" aria-hidden="true">#</a></h3>
+<p><code>frequency&gt;500</code><br>
+找出 Frequency 欄位數值大於 500 的筆記。</p>
+<p><code>frequency&lt;=1.5</code><br>
+找出 Frequency 欄位數值小於或等於 1.5 的筆記。</p>
+<p><code>frequency=3</code><br>
+找出 Frequency 欄位數值等於 3 的筆記。</p>
+<p>欄位內容必須是數字（前後的空白不計），否則不會找到該筆記。和其他欄位搜尋一樣，欄位名稱也可以使用萬用字元。如果沒有任何筆記類型含有這個名稱的欄位，就不會有任何搜尋結果。</p>
 <h2 id="tags-decks-cards-and-notes">標籤、牌組、卡片和筆記<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
 <p><code>tag:animal</code><br>
-找出帶有「animal」標籤，或帶有「animal::mammal」等子標籤的筆記。</p>
+找出帶有「animal」標籤或其子標籤（例如「animal::mammal」）的筆記。</p>
 <p><code>tag:none</code><br>
 找出沒有任何標籤的筆記。</p>
 <p><code>tag:ani*</code><br>
 找出標籤以「ani」開頭的筆記。</p>
 <p><code>deck:french</code><br>
-找出名為「French」的頂層牌組及其「French::Words」等子牌組中的卡片。但不會找到同名的子牌組，例如「Languages::French」。</p>
+找出頂層牌組「French」及其子牌組（例如「French::Words」）中的卡片，但不會找到同名子牌組（例如「Languages::French」）中的卡片。</p>
 <p><code>deck:french::words</code><br>
 找出「French::Words」子牌組中的卡片。</p>
 <p><code>deck:french -deck:french::*</code><br>
-找出「French」牌組中的卡片，但不包括其子牌組。</p>
+找出「French」牌組中的卡片，不包括子牌組中的卡片。</p>
 <p><code>deck:&quot;french words&quot;</code><br>
-牌組名稱含有空格時的搜尋方式。</p>
+牌組名稱含有空格時，要這樣搜尋。</p>
 <p><code>&quot;deck:french words&quot;</code><br>
 與上一個例子相同。</p>
 <p><code>deck:filtered</code><br>
@@ -123,65 +151,65 @@
 <p><code>-deck:filtered</code><br>
 只限一般牌組。</p>
 <p><code>preset:&quot;Default&quot;</code><br>
-找出牌組套用「Default」牌組選項預設組的所有卡片。需要 Anki 23.10 以上、AnkiMobile 23.10 以上或 AnkiDroid 2.17 以上版本。</p>
+只要牌組使用「Default」這個牌組選項預設組，就找出其中的所有卡片。需要 Anki 23.10 以上、AnkiMobile 23.10 以上或 AnkiDroid 2.17 以上版本。</p>
 <p><code>card:forward</code><br>
-找出由名為「Forward」的卡片類型所產生的卡片。</p>
+找出用「Forward」這個卡片類型產生的卡片。</p>
 <p><code>card:1</code><br>
-依卡片類型的序號搜尋卡片，例如要找出某則筆記的第二個克漏字空格，可以使用 <code>card:2</code></p>
+依卡片類型的序號搜尋卡片。例如要找出筆記的第二個克漏字空格，可以使用 <code>card:2</code>。</p>
 <p><code>note:basic</code><br>
-搜尋以名為「Basic」的筆記類型所建立的卡片。</p>
+找出用「Basic」這個筆記類型建立的卡片。</p>
 <h2 id="ignoring-accentscombining-characters">忽略變音符號/組合字元<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
 <p>需要 Anki 2.1.24 以上、AnkiMobile 2.0.60 以上或 AnkiDroid 2.17 以上版本。</p>
-<p>可以使用 <code>nc:</code>（nc 是「no combining」的縮寫）讓 Anki 忽略組合字元。例如：</p>
+<p>加上 <code>nc:</code>（nc 是「no combining」的縮寫），搜尋時就會忽略組合字元。例如：</p>
 <p><code>nc:uber</code><br>
-會找到含有「uber」、「über」、「Über」等的筆記。</p>
+會找到含有「uber」、「über」、「Über」等字的筆記。</p>
 <p><code>nc:は</code><br>
 會找到「は」、「ば」和「ぱ」。</p>
 <p><code>nc:heisen</code> 或 <code>nc:heißen</code><br>
-會找到含有「heißen」和含有「heisen」的筆記，因為搜尋時 ß 等同於 s（而不是 ss），s 也等同於 ß。</p>
+含有「heißen」和含有「heisen」的筆記都會找到，因為搜尋時 ß 和 s（而不是 ss）會當成同一個字元。</p>
 <p>忽略組合字元的搜尋，速度會比一般搜尋慢。</p>
 <h2 id="searching-in-cloze-deletions">在克漏字空格中搜尋<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
 <p>需要 Anki 25.07 以上版本。</p>
-<p>可以使用 <code>sc:</code>（sc 是「strip clozes」的縮寫）搜尋含有克漏字空格的筆記全文，搜尋時會忽略克漏字標記。例如：</p>
+<p>加上 <code>sc:</code>（sc 是「strip clozes」的縮寫），就可以搜尋含有克漏字空格的筆記全文，搜尋時會忽略克漏字標記。例如：</p>
 <p><code>sc:mnemonic</code><br>
 會找到含有 <code>{{c1::mn}}{{c2::e}}monic</code> 的筆記。</p>
 <p><code>sc:capital of France</code><br>
 會找到含有 <code>The {{c1::capital}} of {{c2::France}}</code> 的筆記。</p>
-<p>去除克漏字空格的搜尋，速度會比一般搜尋慢。</p>
+<p>忽略克漏字空格的標記時，搜尋速度會比一般搜尋慢。</p>
 <h2 id="regular-expressions">正規表達式<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
-<p>Anki 2.1.24 以上、AnkiMobile 2.0.60 以上和 AnkiDroid 2.17 以上版本支援用「正規表達式」搜尋筆記。正規表達式是一種標準且功能強大的文字搜尋方式。</p>
-<p>在搜尋開頭加上 <code>re:</code>，即可使用正規表達式搜尋。為了方便起見，Anki 會將後面的內容視為<a href="searching.html#raw-input">原始輸入</a>，因此請留意該節列出的規則。</p>
+<p>在 Anki 2.1.24 以上、AnkiMobile 2.0.60 以上和 AnkiDroid 2.17 以上版本中，可以用「正規表達式」搜尋筆記。這是一種標準的文字搜尋方式，功能很強大。</p>
+<p>在搜尋開頭加上 <code>re:</code>，就會使用正規表達式搜尋。為了方便起見，Anki 會把後面的內容當成<a href="searching.html#raw-input">原始輸入</a>，因此請留意「原始輸入」一節列出的規則。</p>
 <p>以下是一些例子：</p>
 <p><code>&quot;re:(some|another).*thing&quot;</code><br>
-找出含有「some」或「another」，後面接著 0 個或多個字元，再接著「thing」的筆記。</p>
+找出含有這種文字的筆記：先是「some」或「another」，接著是 0 個或多個字元，最後是「thing」。</p>
 <p><code>re:\d{3}</code><br>
-找出含有 3 個連續數字的筆記。</p>
-<p>正規表達式也可以限定在特定欄位中。請注意，與一般的特定欄位搜尋不同，在欄位中使用正規表達式時不需要完全符合：</p>
+找出含有連續 3 個數字的筆記。</p>
+<p>正規表達式也可以限定在特定欄位中。請注意，在欄位中使用正規表達式時，欄位內容不必像一般的欄位搜尋那樣完全相符：</p>
 <p><code>front:re:[a-c]1</code><br>
-會找到出現在「Front」欄位中任何位置的大寫或小寫 a1、B1 或 c1。</p>
+只要「Front」欄位中任何位置出現大寫或小寫的 a1、B1 或 c1，都會找到。</p>
 <p><code>front:re:^[a-c]1$</code><br>
 與上一個例子相同，但如果 a1/b1/c1 的前後還有其他文字，就不會符合。</p>
-<p>Anki 2.1.50 以上版本支援對標籤使用正規表達式：</p>
+<p>在 Anki 2.1.50 以上版本中，也可以對標籤使用正規表達式：</p>
 <p><code>tag:re:^parent$</code><br>
-找出帶有「parent」這個標籤本身的筆記，「parent::child」等子標籤不算在內。</p>
+找出帶有「parent」這個標籤本身的筆記，不包括只有「parent::child」等子標籤的筆記。</p>
 <p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
 找出帶有「lesson-17」到「lesson-25」標籤的筆記。</p>
-<p>關於正規表達式的更多資訊，請參閱<a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">這個網站</a>（英文）。</p>
-<p>需要注意的幾點：</p>
+<p>想進一步了解正規表達式，請參閱<a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">這個網站</a>（英文）。</p>
+<p>有幾點需要注意：</p>
 <ul>
-<li>搜尋預設不區分大小寫；如要區分大小寫，請在開頭加上 <code>(?-i)</code>。</li>
-<li>空格、換行等部分文字在 HTML 中的表示方式可能不同。編輯筆記時，可以使用 HTML 編輯器查看底層的 HTML 內容。</li>
-<li>關於 Anki 正規表達式支援的細節，請參閱 <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">regex crate 說明文件</a>（英文）。</li>
+<li>搜尋預設不區分大小寫；如要區分大小寫，請在表達式開頭加上 <code>(?-i)</code>。</li>
+<li>有些文字（例如空格和換行）在 HTML 中的寫法可能不同。編輯筆記時，可以用 HTML 編輯器查看實際的 HTML 內容。</li>
+<li>Anki 支援的正規表達式語法，詳情請參閱 <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">regex crate 說明文件</a>（英文）。</li>
 </ul>
 <h2 id="card-state">卡片狀態<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
 <p><code>is:due</code><br>
-已到期的複習卡，以及已到期、學習中的卡片。</p>
+已到期的複習卡，以及已到期的學習中卡片。</p>
 <p><code>is:new</code><br>
 新卡片。</p>
 <p><code>is:learn</code><br>
 學習中的卡片。</p>
 <p><code>is:review</code><br>
-複習卡（包括已到期和未到期的）以及被遺忘的卡片。</p>
+複習卡（不論是否到期），以及被遺忘的卡片。</p>
 <p><code>is:suspended</code><br>
 <a href="leeches.html">自動</a>或手動擱置的卡片。</p>
 <p><code>is:buried</code><br>
@@ -190,13 +218,13 @@
 自動推遲的卡片。</p>
 <p><code>is:buried-manually</code><br>
 手動推遲的卡片。</p>
-<p>被<a href="deck-options.html#lapses">遺忘</a>的卡片會同時屬於上述幾個類別，因此不妨結合不同的搜尋字詞，取得更精確的結果：</p>
+<p>被<a href="deck-options.html#lapses">遺忘</a>的卡片會同時屬於上述幾個類別，因此不妨搭配使用不同的搜尋字詞，讓結果更精確：</p>
 <p><code>is:learn is:review</code><br>
 被遺忘、正在等待重新學習的卡片。</p>
 <p><code>-is:learn is:review</code><br>
 複習卡，不包括被遺忘的卡片。</p>
 <p><code>is:learn -is:review</code><br>
-首次學習中的卡片。</p>
+正在第一次學習的卡片。</p>
 <h2 id="flags">旗標<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
 <p><code>flag:0</code><br>
 沒有旗標的卡片。</p>
@@ -222,7 +250,7 @@
 <p><code>prop:due=-1</code><br>
 昨天到期但還沒有回答的卡片。</p>
 <p><code>prop:due&gt;=1</code><br>
-未來到期的所有卡片，包括明天。</p>
+明天或之後到期的所有卡片。</p>
 <p><code>prop:due&lt;=-1</code><br>
 所有逾期的卡片。</p>
 <p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
@@ -235,7 +263,7 @@
 輕鬆度高於或低於預設值的卡片。</p>
 <p><code>prop:pos&lt;=100</code><br>
 佇列中順序小於或等於 100 的新卡片。</p>
-<p>以下搜尋需要 Anki 23.10 以上版本，並啟用 FSRS：</p>
+<p>以下搜尋需要 Anki 23.10 以上版本，而且必須啟用 FSRS：</p>
 <p><code>prop:s&gt;21</code><br>
 穩固期大於 21 天的卡片。</p>
 <p><code>prop:d&gt;0.3</code><br>
@@ -251,7 +279,7 @@
 <p>判斷依據是卡片的建立時間，而不是筆記的建立時間。因此，即使筆記是很久以前新增的，只要卡片是在這段期間內產生的，也會包括在內。</p>
 <h3 id="edited">編輯<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
 <p><code>edited:n</code><br>
-筆記文字在過去 n 天內新增或編輯過的卡片。</p>
+過去 n 天內新增或編輯過筆記文字的卡片。</p>
 <p>需要 Anki 2.1.28 以上或 AnkiMobile 2.0.64 以上版本。</p>
 <h3 id="answered">回答<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
 <p><code>rated:1</code><br>
@@ -263,7 +291,7 @@
 <p><code>rated:31:4</code><br>
 過去 31 天內回答「簡單」（4）的卡片。</p>
 <p>在 Anki 2.1.39 以上版本中，搜尋回答評等時，範圍可以超過 31 天。</p>
-<p>請注意，如要搜尋在特定某一天回答的卡片，<code>rated:n -rated:(n-1)</code> 不一定每次都有效。請改用以下方式：</p>
+<p>請注意，想搜尋某一天回答過的卡片時，<code>rated:n -rated:(n-1)</code> 不一定每次都有效。請改用以下方式：</p>
 <p><code>prop:rated=0</code><br>
 今天回答過的卡片。</p>
 <p><code>prop:rated=-1</code><br>
@@ -278,30 +306,32 @@
 過去 365 天內首次回答的卡片。</p>
 <h2 id="matching-special-characters">比對特殊字元<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
 <p>如果使用的是 Anki 2.1.36 之前的版本，以下搜尋可能無法運作。</p>
-<p>如上一節所示，<code>*</code>、<code>_</code>、<code>&quot;</code> 等字元在搜尋中具有特殊意義。如果要搜尋這些字元本身，就必須讓 Anki 照一般字元來處理。這稱為「字元逸出」，主要是透過雙引號和反斜線來達成。</p>
+<p>從前面的例子可以看到，<code>*</code>、<code>_</code>、<code>&quot;</code> 等字元在搜尋中有特殊意義。如果要搜尋的就是這些字元，必須讓 Anki 當成一般字元來處理。這種做法稱為「字元逸出」，主要是用雙引號和反斜線來達成。</p>
 <ul>
 <li><em>空格</em><br>
-如要搜尋含有空格的內容，請用雙引號括住整個字詞：<code>&quot;entire term&quot;</code>。如果搜尋用的是冒號語法，也可以只將冒號後面的部分加上引號：<code>part:&quot;after the colon&quot;</code>。</li>
+要搜尋的內容含有空格時，請用雙引號把整個字詞括起來：<code>&quot;entire term&quot;</code>。如果使用的是冒號語法，也可以只把冒號後面的部分括起來：<code>part:&quot;after the colon&quot;</code>。</li>
 <li><code>And</code>/<code>Or</code><br>
-如要搜尋這兩個字，請在字的前後加上雙引號。例如，<code>dog &quot;and&quot; cat</code> 會搜尋「dog」、「cat」和「and」這個字。如果像上一個例子那樣用引號括住整個搜尋字詞，就不需要逸出 <code>and</code> 或 <code>or</code>。</li>
+要搜尋的就是這兩個字時，請用雙引號括起來。例如，<code>dog &quot;and&quot; cat</code> 會搜尋「dog」、「cat」和「and」這個字。如果像本節開頭「空格」的例子那樣，已經用引號把整個搜尋字詞括起來，就不需要逸出 <code>and</code> 或 <code>or</code>。</li>
 <li><code>&quot;</code>、<code>*</code> 和 <code>_</code><br>
-在這些字元前面加上反斜線，就能當作一般字元來搜尋。例如，<code>_</code> 會符合任何單一字元，但 <code>\_</code> 只會符合真正的底線。</li>
+在這些字元前面加上反斜線，就會當成一般字元來搜尋。例如，<code>_</code> 會符合任何一個字元，<code>\_</code> 則只會符合底線本身。</li>
 <li><code>\</code><br>
-反斜線用來取消其他字元的特殊意義，所以本身也算是特殊字元。如果需要搜尋真正的反斜線，請使用 <code>\\</code> 而不是 <code>\</code>。</li>
+反斜線用來取消其他字元的特殊意義，所以本身也算是特殊字元。如果需要搜尋反斜線本身，請使用 <code>\\</code> 而不是 <code>\</code>。</li>
 <li><code>(</code> 和 <code>)</code><br>
-如要搜尋括號，可以用引號括住整個字詞、使用反斜線，或兩者同時使用。例如，<code>&quot;(text)&quot;</code>、<code>\(text\)</code> 和 <code>&quot;\(text\)&quot;</code> 的效果都一樣，都會找出 <code>(text)</code>。</li>
+要搜尋括號時，可以用引號把整個字詞括起來、使用反斜線，或兩種方法一起用。例如，<code>&quot;(text)&quot;</code>、<code>\(text\)</code> 和 <code>&quot;\(text\)&quot;</code> 的效果都一樣，都會找到 <code>(text)</code>。</li>
 <li><code>-</code><br>
-搜尋字詞以 <code>-</code> 開頭時，通常表示排除，例如 <code>-dog</code> 會找到 dog 以外的所有內容。如果想搜尋的是真正的連字號，可以使用反斜線，或將文字放在引號中。例如，<code>\-free</code> 或 <code>&quot;-free&quot;</code> 會找到「guilt-free」和「cruelty-free」。</li>
+搜尋字詞以 <code>-</code> 開頭時，通常表示排除，例如 <code>-dog</code> 會找到 dog 以外的所有內容。如果要搜尋的就是連字號，可以使用反斜線，或用引號把文字括起來。例如，<code>\-free</code> 或 <code>&quot;-free&quot;</code> 會找到「guilt-free」和「cruelty-free」。</li>
 <li><code>:</code><br>
-除非冒號前面已經有另一個未逸出的冒號，否則冒號必須用反斜線逸出。例如，<code>w:3:30</code> 會以單字邊界搜尋「3:30」，不需要使用反斜線。但如果沒有使用冒號語法，就必須像這樣逸出冒號：<code>3\:30</code>。</li>
+冒號必須用反斜線逸出，除非前面已經有另一個未逸出的冒號。例如，<code>w:3:30</code> 會把「3:30」當成完整的單字來搜尋，不需要使用反斜線；但如果要搜尋的文字前面沒有「w:」這類帶冒號的關鍵字，就必須像這樣逸出冒號：<code>3\:30</code>。</li>
+<li><code>&lt;</code>、<code>&gt;</code> 和 <code>=</code><br>
+文字後面如果接著比較符號和數字，就會當成欄位數值比較。如果要搜尋的就是輸入的整段文字，請將比較符號逸出，例如 <code>x\&lt;5</code>。在其他情況下，這些字元不會當成比較符號，而是照原樣搜尋，因此 <code>&lt;b&gt;</code> 不需要逸出。</li>
 <li><code>&amp;</code>、<code>&lt;</code> 和 <code>&gt;</code><br>
-搜尋時，Anki 會將 <code>&amp;</code>、<code>&lt;</code> 和 <code>&gt;</code> 視為 HTML，因此含有這些字元的搜尋無法如預期運作。不過，可以改用對應的 HTML 實體名稱來搜尋（<code>&amp;amp;</code> 代表 <code>&amp;</code>，<code>&amp;lt;</code> 代表 <code>&lt;</code>，<code>&amp;gt;</code> 代表 <code>&gt;</code>）。例如，搜尋 <code>&amp;amp;text</code> 會找到某個欄位中含有 <code>&amp;text</code> 的筆記。</li>
+Anki 搜尋時會把 <code>&amp;</code>、<code>&lt;</code> 和 <code>&gt;</code> 當成 HTML 來處理，所以直接搜尋這些字元，不會得到預期的結果。不過，可以改用對應的 HTML 實體名稱來搜尋（<code>&amp;amp;</code> 代表 <code>&amp;</code>，<code>&amp;lt;</code> 代表 <code>&lt;</code>，<code>&amp;gt;</code> 代表 <code>&gt;</code>）。例如，搜尋 <code>&amp;amp;text</code> 會找到某個欄位中含有 <code>&amp;text</code> 的筆記。</li>
 </ul>
 <h3 id="raw-input">原始輸入<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
-<p>Anki 會把 <code>re:</code> 等特定關鍵字後面的文字視為原始輸入。也就是說，上面列出的字元大多會失去特殊意義。在這種情況下，只需要最少量的逸出，以避免歧義：</p>
+<p><code>re:</code> 等特定關鍵字後面的文字，Anki 會當成原始輸入，也就是說，上面列出的字元大多會失去特殊意義。這時只有少數情況需要逸出，以免產生歧義：</p>
 <ul>
 <li>雙引號（<code>&quot;</code>）必須逸出。</li>
-<li>如果有空格或未逸出的括號，搜尋字詞就必須加上引號。</li>
+<li>搜尋字詞中如果有空格或未逸出的括號，就必須加上引號。</li>
 <li>搜尋字詞的結尾不能是奇數個反斜線。</li>
 </ul>
 <h2 id="object-ids">物件 ID<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
@@ -311,7 +341,7 @@
 卡片 ID 為 123、456 或 789 的所有卡片。</p>
 <p>筆記和卡片的 ID 可以在「瀏覽」視窗的<a href="stats.html">卡片資訊</a>對話方塊中找到。開發附加元件，或以其他方式直接操作資料庫時，這些搜尋可能也派得上用場。</p>
 <h2 id="custom-data">自訂資料<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
-<p>卡片上可以儲存少量自訂資料，可用於自訂排程器等進階用途。早期的 FSRS 實作就是運用這項功能的著名例子。在 Anki 23.10 以上版本中，可以用以下幾種方式搜尋這些資料：</p>
+<p>卡片上可以儲存少量的自訂資料，供自訂排程器等進階用途使用，早期的 FSRS 就是著名的例子。在 Anki 23.10 以上版本中，可以用以下幾種方式搜尋這些資料：</p>
 <p><code>has-cd:v</code><br>
 自訂資料中含有 <code>v</code> 屬性的卡片。</p>
 <p><code>prop:cdn:d&gt;5</code><br>
@@ -329,7 +359,7 @@
 </article>
 <div class="pager"><a class="prev" href="filtered-decks.html">← 篩選牌組</a><a class="next" href="importing/intro.html">匯入 →</a></div>
 </main>
-<nav class="toc" aria-label="本頁內容"><div class="toc-title">本頁內容</div><ul><li class="d2"><a href="#simple-searches">簡單搜尋</a></li><li class="d2"><a href="#limiting-to-a-field">限定在特定欄位</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">標籤、牌組、卡片和筆記</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">忽略變音符號/組合字元</a></li><li class="d2"><a href="#searching-in-cloze-deletions">在克漏字空格中搜尋</a></li><li class="d2"><a href="#regular-expressions">正規表達式</a></li><li class="d2"><a href="#card-state">卡片狀態</a></li><li class="d2"><a href="#flags">旗標</a></li><li class="d2"><a href="#card-properties">卡片屬性</a></li><li class="d2"><a href="#recent-events">近期事件</a></li><li class="d3"><a href="#added">新增</a></li><li class="d3"><a href="#edited">編輯</a></li><li class="d3"><a href="#answered">回答</a></li><li class="d3"><a href="#first-answered">首次回答</a></li><li class="d2"><a href="#matching-special-characters">比對特殊字元</a></li><li class="d3"><a href="#raw-input">原始輸入</a></li><li class="d2"><a href="#object-ids">物件 ID</a></li><li class="d2"><a href="#custom-data">自訂資料</a></li><li class="d2"><a href="#other-searches">其他搜尋</a></li></ul></nav>
+<nav class="toc" aria-label="本頁內容"><div class="toc-title">本頁內容</div><ul><li class="d2"><a href="#simple-searches">簡單搜尋</a></li><li class="d2"><a href="#limiting-to-a-field">限定在特定欄位</a></li><li class="d3"><a href="#numeric-field-comparisons">欄位數值比較</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">標籤、牌組、卡片和筆記</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">忽略變音符號/組合字元</a></li><li class="d2"><a href="#searching-in-cloze-deletions">在克漏字空格中搜尋</a></li><li class="d2"><a href="#regular-expressions">正規表達式</a></li><li class="d2"><a href="#card-state">卡片狀態</a></li><li class="d2"><a href="#flags">旗標</a></li><li class="d2"><a href="#card-properties">卡片屬性</a></li><li class="d2"><a href="#recent-events">近期事件</a></li><li class="d3"><a href="#added">新增</a></li><li class="d3"><a href="#edited">編輯</a></li><li class="d3"><a href="#answered">回答</a></li><li class="d3"><a href="#first-answered">首次回答</a></li><li class="d2"><a href="#matching-special-characters">比對特殊字元</a></li><li class="d3"><a href="#raw-input">原始輸入</a></li><li class="d2"><a href="#object-ids">物件 ID</a></li><li class="d2"><a href="#custom-data">自訂資料</a></li><li class="d2"><a href="#other-searches">其他搜尋</a></li></ul></nav>
 </div>
 </body>
 </html>

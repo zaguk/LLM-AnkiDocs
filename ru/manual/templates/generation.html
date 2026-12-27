@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Создание карточек · Неофициальная документация Anki в переводе ИИ</title>
+<title>Создание карточек · Документация Anki в неофициальном переводе ИИ</title>
 
 <link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/templates/generation.html">
 <link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/templates/generation">
-<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/templates/generation.html">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/templates/generation">
 <link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/templates/generation.html">
 <link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/templates/generation.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/templates/generation.html">
@@ -19,6 +19,26 @@
 <link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/templates/generation.html">
 <link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/templates/generation.html">
 <link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/templates/generation.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/templates/generation.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/templates/generation.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/templates/generation.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/templates/generation.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/templates/generation.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/templates/generation.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/templates/generation.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/templates/generation.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/templates/generation.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/templates/generation.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/templates/generation.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/templates/generation.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/templates/generation.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/templates/generation.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/templates/generation.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/templates/generation">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/templates/generation.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/templates/generation.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/templates/generation.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/templates/generation.html">
 <link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/templates/generation">
 <link rel="icon" href="../../../favicon.svg">
 <link rel="stylesheet" href="../../../assets/style.css">
@@ -29,9 +49,9 @@
 <header class="top">
 <button class="menu" aria-label="Меню" onclick="document.body.classList.toggle('nav-open')">☰</button>
 <noscript><a class="menu" href="#site-nav" aria-label="Меню">☰</a></noscript>
-<a class="brand" href="../../index.html">Неофициальная документация Anki в переводе ИИ</a>
+<a class="brand" href="../../index.html">Документация Anki в неофициальном переводе ИИ</a>
 <div class="search"><input type="search" placeholder="Поиск" aria-label="Поиск" autocomplete="off"><div class="results" hidden></div></div>
-<select class="lang" aria-label="Язык" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../../manual/templates/generation.html" data-lang="en" data-same>English</option><option value="../../../ja/manual/templates/generation.html" data-lang="ja" data-same>日本語</option><option value="../../../pt-BR/manual/templates/generation.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="generation.html" data-lang="ru" data-same selected>Русский</option><option value="../../../zh-Hans/manual/templates/generation.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../../id/manual/templates/generation.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../../de/manual/templates/generation.html" data-lang="de" data-same>Deutsch</option><option value="../../../es/manual/templates/generation.html" data-lang="es" data-same>Español</option><option value="../../../fr/manual/templates/generation.html" data-lang="fr" data-same>Français</option><option value="../../../uk/manual/templates/generation.html" data-lang="uk" data-same>Українська</option><option value="../../../it/manual/templates/generation.html" data-lang="it" data-same>Italiano</option><option value="../../../pl/manual/templates/generation.html" data-lang="pl" data-same>Polski</option><option value="../../../zh-Hant/manual/templates/generation.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Язык">Русский</summary><ul><li><a href="../../../manual/templates/generation.html" hreflang="en" lang="en">English</a></li><li><a href="../../../ja/manual/templates/generation.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../../pt-BR/manual/templates/generation.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="generation.html" hreflang="ru" lang="ru" aria-current="true">Русский</a></li><li><a href="../../../zh-Hans/manual/templates/generation.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../id/manual/templates/generation.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../de/manual/templates/generation.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../es/manual/templates/generation.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/manual/templates/generation.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../uk/manual/templates/generation.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../../it/manual/templates/generation.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../../pl/manual/templates/generation.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../../zh-Hant/manual/templates/generation.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<select class="lang" aria-label="Язык" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../../manual/templates/generation.html" data-lang="en" data-same>English</option><option value="../../../ja/manual/templates/generation.html" data-lang="ja" data-same>日本語</option><option value="../../../pt-BR/manual/templates/generation.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="generation.html" data-lang="ru" data-same selected>Русский</option><option value="../../../zh-Hans/manual/templates/generation.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../../id/manual/templates/generation.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../../de/manual/templates/generation.html" data-lang="de" data-same>Deutsch</option><option value="../../../es/manual/templates/generation.html" data-lang="es" data-same>Español</option><option value="../../../fr/manual/templates/generation.html" data-lang="fr" data-same>Français</option><option value="../../../uk/manual/templates/generation.html" data-lang="uk" data-same>Українська</option><option value="../../../it/manual/templates/generation.html" data-lang="it" data-same>Italiano</option><option value="../../../pl/manual/templates/generation.html" data-lang="pl" data-same>Polski</option><option value="../../../zh-Hant/manual/templates/generation.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../../ko/manual/templates/generation.html" data-lang="ko" data-same>한국어</option><option value="../../../vi/manual/templates/generation.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../../tr/manual/templates/generation.html" data-lang="tr" data-same>Türkçe</option><option value="../../../cs/manual/templates/generation.html" data-lang="cs" data-same>Čeština</option><option value="../../../sv/manual/templates/generation.html" data-lang="sv" data-same>Svenska</option><option value="../../../hu/manual/templates/generation.html" data-lang="hu" data-same>Magyar</option><option value="../../../fi/manual/templates/generation.html" data-lang="fi" data-same>Suomi</option><option value="../../../ca/manual/templates/generation.html" data-lang="ca" data-same>Català</option><option value="../../../el/manual/templates/generation.html" data-lang="el" data-same>Ελληνικά</option><option value="../../../hr/manual/templates/generation.html" data-lang="hr" data-same>Hrvatski</option><option value="../../../uz/manual/templates/generation.html" data-lang="uz" data-same>Özbekça</option><option value="../../../kk/manual/templates/generation.html" data-lang="kk" data-same>Қазақша</option><option value="../../../eo/manual/templates/generation.html" data-lang="eo" data-same>Esperanto</option><option value="../../../gl/manual/templates/generation.html" data-lang="gl" data-same>Galego</option><option value="../../../be/manual/templates/generation.html" data-lang="be" data-same>Беларуская</option><option value="../../../ar/manual/templates/generation.html" data-lang="ar" data-same>العربية</option><option value="../../../fa/manual/templates/generation.html" data-lang="fa" data-same>فارسی</option><option value="../../../he/manual/templates/generation.html" data-lang="he" data-same>עברית</option><option value="../../../yi/manual/templates/generation.html" data-lang="yi" data-same>ייִדיש</option><option value="../../../ug/manual/templates/generation.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="Язык">Русский</summary><ul><li><a href="../../../manual/templates/generation.html" hreflang="en" lang="en">English</a></li><li><a href="../../../ja/manual/templates/generation.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../../pt-BR/manual/templates/generation.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="generation.html" hreflang="ru" lang="ru" aria-current="true">Русский</a></li><li><a href="../../../zh-Hans/manual/templates/generation.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../id/manual/templates/generation.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../de/manual/templates/generation.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../es/manual/templates/generation.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/manual/templates/generation.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../uk/manual/templates/generation.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../../it/manual/templates/generation.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../../pl/manual/templates/generation.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../../zh-Hant/manual/templates/generation.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../../ko/manual/templates/generation.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../../vi/manual/templates/generation.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../../tr/manual/templates/generation.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../../cs/manual/templates/generation.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../../sv/manual/templates/generation.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../../hu/manual/templates/generation.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../../fi/manual/templates/generation.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../../ca/manual/templates/generation.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../../el/manual/templates/generation.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../../hr/manual/templates/generation.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../../uz/manual/templates/generation.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../../kk/manual/templates/generation.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../../eo/manual/templates/generation.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../../gl/manual/templates/generation.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../../be/manual/templates/generation.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../../ar/manual/templates/generation.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../../fa/manual/templates/generation.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../../he/manual/templates/generation.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../../yi/manual/templates/generation.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../../ug/manual/templates/generation.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
 <a class="official" href="https://docs.ankiweb.net" rel="noopener">Официальная документация Anki (англ.)</a>
 </header>
 <div class="layout">
@@ -40,22 +60,22 @@
 <article>
 <h1>Создание карточек</h1>
 
-<div class="callout callout-info" role="note"><p>Эта страница — неофициальный перевод <a href="https://docs.ankiweb.net/manual/templates/generation" rel="noopener">английской страницы</a> документации Anki (версия db1458ced9), выполненный ИИ Claude. Перевод не связан с Ankitects. Лицензия: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../../about.html">Об этих переводах и о том, как сообщить об ошибке</a>.</p>
+<div class="callout callout-info" role="note"><p>Вы читаете неофициальный перевод <a href="https://docs.ankiweb.net/manual/templates/generation" rel="noopener">английской страницы</a> документации Anki (версия 9bbf015de0). Его сделал ИИ Claude; компания Ankitects, разработчик Anki, к переводу отношения не имеет. Лицензия: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../../about.html">Что это за переводы и как сообщить об ошибке</a>.</p>
 </div>
-<div class="callout callout-note" role="note"><p>Названия с пометкой <abbr class="en-tag" title="Название на английском">EN</abbr> даны так, как их показывает английская версия приложения. Причина в том, что либо их официальный русский перевод подтвердить не удалось (например, тексты интерфейса самого AnkiMobile не опубликованы), либо само приложение показывает их по-английски. Иногда для удобства после названия в скобках дан перевод. В вашем приложении они могут называться иначе.</p>
+<div class="callout callout-note" role="note"><p>Названия с пометкой <abbr class="en-tag" title="Название на английском">EN</abbr> приведены так, как они выглядят в английской версии приложения. Причина одна из двух: либо официальный русский перевод названия подтвердить не удалось (например, тексты интерфейса самого AnkiMobile не опубликованы), либо само приложение показывает это название по-английски. Иногда после названия для удобства дан перевод в скобках. У вас в приложении такие названия могут выглядеть иначе.</p>
 </div>
 <h2 id="reverse-cards">Обратные карточки<a class="anchor" href="#reverse-cards" aria-hidden="true">#</a></h2>
 <p><a href="http://www.youtube.com/watch?v=DnbKwHEQ1mA&amp;yt:cc=on" rel="noopener">Видео о создании обратных карточек</a> (на английском) можно посмотреть на YouTube.</p>
-<p>Если вы хотите создавать карточки в обоих направлениях (например, и «ookii»→«большой», и «большой»→«ookii»), есть несколько вариантов. Проще всего выбрать встроенный тип записи «Простая (с обратной карточкой)». Он создаёт две карточки, по одной в каждом направлении.</p>
-<p>Если обратные карточки нужны только для части материала, выберите тип записи «Простая (с обратной по выбору)». Возможно, вы готовы тратить на них время только ради самого важного, или некоторые карточки в обратную сторону не имеют смысла. Если заполнить только первые два поля, этот тип записи создаёт только прямую карточку; если же ввести что-нибудь ещё и в поле «Добавить обратную» (например, «y»), Anki создаст и обратную карточку. Содержимое этого поля никогда не показывается на карточке.</p>
+<p>Если вам нужны карточки в обоих направлениях (например, и «ookii»→«большой», и «большой»→«ookii»), есть несколько вариантов. Проще всего выбрать встроенный тип записи «Простая (с обратной карточкой)»: с ним создаются две карточки, по одной в каждом направлении.</p>
+<p>Бывает, что обратные карточки нужны только для части материала: например, вы готовы тратить на них время только ради самого важного или некоторые карточки в обратную сторону не имеют смысла. Тогда выберите тип записи «Простая (с обратной по выбору)». Если заполнить в нём только первые два поля, получится только прямая карточка, а если ввести что-нибудь ещё и в поле «Добавить обратную» (например, «y»), Anki создаст и обратную карточку. Содержимое этого поля на карточке никогда не показывается.</p>
 <h2 id="card-generation--deletion">Создание и удаление карточек<a class="anchor" href="#card-generation--deletion" aria-hidden="true">#</a></h2>
-<p>Anki не создаёт карточки с пустой лицевой стороной. Поэтому если поле «My Field» пустое, а шаблон лица одной из карточек содержит только это поле, такая карточка создана не будет.</p>
-<p>Когда вы редактируете ранее добавленную запись, Anki автоматически создаёт дополнительные карточки, если раньше они были пустыми, а теперь нет. Однако если после ваших правок некоторые карточки стали пустыми, хотя раньше такими не были, Anki не удалит их сразу, так как это могло бы привести к случайной потере данных. Чтобы убрать пустые карточки, выберите в главном окне «Инструменты → Пустые карточки». Вы увидите список пустых карточек, и вам предложат их удалить.</p>
-<p>Из-за того, как Anki создаёт карточки, удалить отдельную карточку вручную нельзя: при следующем редактировании записи она просто появится снова. Вместо этого очистите соответствующие поля условной замены, а затем воспользуйтесь функцией «Пустые карточки».</p>
-<p>При создании карточек Anki не учитывает специальные поля и текст вне полей. Поэтому если шаблон лица выглядит так, как показано ниже, то при пустом поле «Страна» карточка создана не будет:</p>
+<p>Anki не создаёт карточки с пустой лицевой стороной. Поэтому, если в шаблоне лица одной из карточек есть только поле «My Field», а оно пустое, такая карточка создана не будет.</p>
+<p>Когда вы редактируете ранее добавленную запись, Anki автоматически создаёт дополнительные карточки, если раньше они были пустыми, а теперь нет. Если же какие-то карточки после ваших правок, наоборот, стали пустыми, Anki не удалит их сразу, чтобы вы случайно не потеряли данные. Чтобы убрать пустые карточки, выберите в главном окне «Инструменты → Пустые карточки»: вы увидите их список, и Anki предложит их удалить.</p>
+<p>Удалить отдельную карточку вручную нельзя: Anki создаёт карточки так, что при следующем редактировании записи она просто появится снова. Вместо этого очистите соответствующие поля условной замены, а затем воспользуйтесь функцией «Пустые карточки».</p>
+<p>При создании карточек не учитываются специальные поля и текст вне полей. Поэтому с таким шаблоном лица, как ниже, карточка не будет создана, если поле «Страна» пустое:</p>
 <pre><code class="language-text">    Где на карте находится страна {{Страна}}?</code></pre>
 <h2 id="selective-card-generation">Выборочное создание карточек<a class="anchor" href="#selective-card-generation" aria-hidden="true">#</a></h2>
-<p>Иногда может понадобиться создавать дополнительные карточки только для части материала, например чтобы проверять, помните ли вы самые важные слова из набора. Для этого добавьте в запись дополнительное поле и введите в него какой-нибудь текст (например, «1») в тех записях, для которых нужна дополнительная карточка. Затем в шаблоне карточки можно сделать так, чтобы карточка создавалась, только если это поле не пустое. Подробнее см. ниже в разделе об условной замене.</p>
+<p>Иногда дополнительные карточки нужны только для части материала, например чтобы проверять, помните ли вы самые важные слова из набора. Для этого добавьте в запись дополнительное поле и в тех записях, для которых нужна ещё одна карточка, введите в него какой-нибудь текст (например, «1»). Затем в шаблоне карточки можно сделать так, чтобы карточка создавалась, только если это поле не пустое. Подробнее см. ниже, в разделе «Условная замена».</p>
 <h2 id="conditional-replacement">Условная замена<a class="anchor" href="#conditional-replacement" aria-hidden="true">#</a></h2>
 <p>Можно сделать так, чтобы определённый текст, поля или HTML появлялись на карточке, только если некоторое поле пустое или, наоборот, заполнено. Пример:</p>
 <pre><code class="language-text">    Этот текст показывается всегда.
@@ -67,7 +87,7 @@
     {{^FieldName}}
         Этот текст показывается, только если поле FieldName пустое
     {{/FieldName}}</code></pre>
-<p>Пример из жизни — показывать подпись, только если поле не пустое:</p>
+<p>Например, так можно показывать подпись, только если поле не пустое:</p>
 <pre><code class="language-text">    {{#Tags}}
         Метки: {{Tags}}
     {{/Tags}}</code></pre>
@@ -84,7 +104,7 @@
 <p>С помощью условной замены можно также управлять тем, какие карточки создаются. Дело в том, что Anki не создаёт карточки с пустой лицевой стороной. Например, возьмём карточку с двумя полями на лицевой стороне:</p>
 <pre><code class="language-text">    {{Выражение}}
     {{Примечания}}</code></pre>
-<p>Обычно карточка создаётся, если текст есть хотя бы в одном из полей «Выражение» и «Примечания». Если вы хотите, чтобы карточка создавалась, только когда поле «Выражение» не пустое, шаблон можно изменить так:</p>
+<p>Обычно карточка создаётся, если текст есть хотя бы в одном из полей «Выражение» и «Примечания». Чтобы она создавалась, только когда поле «Выражение» не пустое, шаблон можно изменить так:</p>
 <pre><code class="language-text">    {{#Выражение}}
         {{Выражение}}
         {{Примечания}}
@@ -96,7 +116,7 @@
             {{Примечания}}
         {{/Примечания}}
     {{/Выражение}}</code></pre>
-<p>Помните, что это работает, только если код условной замены находится на <em>лицевой</em> стороне карточки; если сделать так на обороте, получатся просто карточки с пустой оборотной стороной. Кроме того, поскольку проверяется, будет ли лицевая сторона пустой, важно заключить в условную замену лицевую сторону целиком; например, такой вариант поведёт себя не так, как ожидается:</p>
+<p>Помните, что это работает, только если условная замена стоит на <em>лицевой</em> стороне карточки: на обороте она даст просто карточки с пустой оборотной стороной. Кроме того, проверяется, пуста ли лицевая сторона, поэтому в условную замену важно заключить её целиком. Например, такой вариант поведёт себя не так, как ожидается:</p>
 <pre><code class="language-text">    {{#Выражение}}
         {{Выражение}}
     {{/Выражение}}
@@ -107,24 +127,24 @@
 <p>а шаблон оборота такой:</p>
 <pre><code class="language-text">    {{Field 2}}</code></pre>
 <p>то карточка будет создана, если поле Field 1 не пустое. Если в поле Field 2 ничего нет, карточка всё равно будет создана, но её оборот окажется пустым.</p>
-<p>Чтобы оборот не оказывался пустым, нужно добавить в шаблон лица условие на обязательное поле, вот так:</p>
+<p>Чтобы не получались карточки с пустым оборотом, добавьте в шаблон лица условие на обязательное поле, вот так:</p>
 <pre><code class="language-text">    {{#Field 2}}
         {{Field 1}}
     {{/Field 2}}</code></pre>
 <p>Тогда карточка будет создаваться, только если заполнены оба поля: и Field 2, и Field 1.</p>
 <h2 id="adding-empty-notes">Добавление пустых записей<a class="anchor" href="#adding-empty-notes" aria-hidden="true">#</a></h2>
-<p>Если при добавлении новой записи её поля не дают по шаблонам ни одной карточки, Anki создаст пустую карточку по первому шаблону. Это позволяет добавлять материал, даже если он неполный, а позже исправить его или шаблон. Если вы не хотите оставлять пустую запись, её можно удалить с помощью функции «Пустые карточки».</p>
+<p>Если вы добавляете новую запись, а по её полям и шаблонам не получается ни одной карточки, Anki создаст пустую карточку по первому шаблону. Благодаря этому можно добавить даже неполный материал, а исправить его или шаблон позже. Если вы не хотите оставлять пустую запись, удалите её с помощью функции «Пустые карточки».</p>
 <h2 id="cloze-templates">Шаблоны с пропусками<a class="anchor" href="#cloze-templates" aria-hidden="true">#</a></h2>
 <p>Общие сведения см. в разделе <a href="../editing.html#cloze-deletion">Пропуски</a>.</p>
-<p>Тип записи с пропусками работает иначе, чем обычные типы записей. Число типов карточек в нём не настраивается: тип только один, общий для всех пропусков записи.</p>
-<p>Как говорилось выше в разделе о создании карточек, обычная карточка появляется, только если хотя бы одно поле на стороне вопроса не пустое. С типами записей с пропусками всё иначе:</p>
+<p>Тип записи с пропусками устроен иначе, чем обычные типы записей. Число типов карточек в нём не настраивается: тип карточки там только один, общий для всех пропусков записи.</p>
+<p>Как говорилось выше, в разделе «Создание и удаление карточек», обычная карточка появляется, только если хотя бы одно поле на лицевой стороне не пустое. С типами записей с пропусками всё иначе:</p>
 <ul>
-<li>Anki ищет в шаблоне лица одну или несколько замен с пропусками вида {{cloze:FieldName}}.</li>
+<li>Anki ищет в шаблоне лица один или несколько тегов вида {{cloze:FieldName}}.</li>
 <li>Затем Anki ищет в поле FieldName все пропуски вида {{c1::text}}.</li>
-<li>Для каждого номера создаётся своя карточка.</li>
+<li>Для каждого номера пропуска Anki создаёт отдельную карточку.</li>
 </ul>
 <p>Поскольку карточки с пропусками создаются по-другому, теги {{cloze:…​}} нельзя использовать в обычном типе записи: правильно они работают только в типе записи с пропусками.</p>
-<p>Для условного создания есть специальное поле: с его помощью можно проверить, какая карточка сейчас отображается. Например, если вы хотите показывать поле «Подсказка1» на первом пропуске, а поле «Подсказка2» — на втором, можно использовать такой шаблон:</p>
+<p>Для условной замены есть и специальное поле, по которому можно проверить, какая карточка сейчас отображается. Например, чтобы поле «Подсказка1» показывалось на карточке первого пропуска, а поле «Подсказка2» — на карточке второго, можно использовать такой шаблон:</p>
 <pre><code class="language-text">    {{cloze:Текст}}
 
     {{#c1}}
@@ -134,7 +154,7 @@
     {{#c2}}
         {{Подсказка2}}
     {{/c2}}</code></pre>
-<div class="callout callout-note" role="note"><p>Имена полей в этих примерах — такие же, как во встроенных типах записей, которые Anki создаёт при русском языке интерфейса: Front <abbr class="en-tag" title="Название на английском">EN</abbr> и Back <abbr class="en-tag" title="Название на английском">EN</abbr> остаются английскими, а поле Text называется «Текст». В типах записей, созданных при другом языке интерфейса Anki (например, в старой коллекции или в общей колоде), имена полей могут отличаться: скажем, английское Text вместо «Текст». Используйте те имена полей, которые есть в вашем типе записи.</p>
+<div class="callout callout-note" role="note"><p>Поля в этих примерах называются так же, как во встроенных типах записей, которые Anki создаёт с русским интерфейсом: Front <abbr class="en-tag" title="Название на английском">EN</abbr> и Back <abbr class="en-tag" title="Название на английском">EN</abbr> остаются английскими, а поле Text называется «Текст». Если тип записи создан, когда в Anki был другой язык интерфейса (например, в старой коллекции или в общей колоде), имена полей могут отличаться: скажем, английское Text вместо «Текст». Используйте те имена полей, которые есть в вашем типе записи.</p>
 </div>
 
 </article>

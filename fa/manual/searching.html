@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>جست‌وجو · مستندات Anki: ترجمهٔ غیررسمی با هوش مصنوعی</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/searching.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/searching">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/searching.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/searching.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/searching.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/searching.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/searching.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/searching.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/searching.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/searching.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/searching.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/searching.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/searching.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/searching.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/searching.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/searching.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/searching.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/searching.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/searching.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/searching.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/searching.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/searching">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/searching.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/searching.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/searching.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/searching.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="fa" data-stem="1" data-root="../../" data-noresults="نتیجه‌ای پیدا نشد" data-unmark="واژه‌های جست‌وجوشده. برای برداشتن برجسته‌سازی، روی یکی از آن‌ها کلیک کنید یا کلید Esc را بزنید">
+<header class="top">
+<button class="menu" aria-label="منو" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="منو">☰</a></noscript>
+<a class="brand" href="../index.html">مستندات <bdi dir="ltr">Anki</bdi>: ترجمهٔ غیررسمی با هوش مصنوعی</a>
+<div class="search"><input type="search" placeholder="جست‌وجو" aria-label="جست‌وجو" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="زبان" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/searching.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../ko/manual/searching.html" data-lang="ko" data-same>한국어</option><option value="../../vi/manual/searching.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../tr/manual/searching.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/searching.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/searching.html" data-lang="sv" data-same>Svenska</option><option value="../../hu/manual/searching.html" data-lang="hu" data-same>Magyar</option><option value="../../fi/manual/searching.html" data-lang="fi" data-same>Suomi</option><option value="../../ca/manual/searching.html" data-lang="ca" data-same>Català</option><option value="../../el/manual/searching.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/searching.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/searching.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/searching.html" data-lang="kk" data-same>Қазақша</option><option value="../../eo/manual/searching.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/searching.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/searching.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/searching.html" data-lang="ar" data-same>العربية</option><option value="searching.html" data-lang="fa" data-same selected>فارسی</option><option value="../../he/manual/searching.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/searching.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/searching.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="زبان">فارسی</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/searching.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../ko/manual/searching.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../vi/manual/searching.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../tr/manual/searching.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/searching.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/searching.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../hu/manual/searching.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../fi/manual/searching.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../ca/manual/searching.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../el/manual/searching.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/searching.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/searching.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/searching.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../eo/manual/searching.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/searching.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/searching.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/searching.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="searching.html" hreflang="fa" lang="fa" aria-current="true">فارسی</a></li><li><a href="../../he/manual/searching.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/searching.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/searching.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">مستندات رسمی Anki (به انگلیسی)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="منو"><details class="tab" open><summary class="tab-title">راهنمای Anki برای رایانه</summary><ul><li><a href="intro.html">مقدمه</a></li><li><a href="getting-started.html">شروع به کار</a></li><li><a href="background.html">پیش‌زمینه</a></li><li class="group"><details><summary>نکته‌های ویژهٔ هر سیستم‌عامل</summary><ul><li><a href="platform/intro.html">نکته‌های ویژهٔ هر سیستم‌عامل</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html"><bdi dir="ltr">Windows</bdi></a></li><li><a href="platform/windows/installing.html">نصب و ارتقا</a></li><li><a href="platform/windows/installation-issues.html">مشکلات نصب</a></li><li><a href="platform/windows/startup-issues.html">مشکلات شروع برنامه</a></li><li><a href="platform/windows/display-issues.html">مشکلات نمایش</a></li><li><a href="platform/windows/copy-and-paste.html">مشکلات کپی و جاگذاری</a></li><li><a href="platform/windows/text-size.html">اندازهٔ متن</a></li><li><a href="platform/windows/permission-problems.html">مشکلات مجوزها</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html"><bdi dir="ltr">macOS</bdi></a></li><li><a href="platform/mac/installing.html">نصب و ارتقا</a></li><li><a href="platform/mac/display-issues.html">مشکلات نمایش</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html"><bdi dir="ltr">Linux</bdi></a></li><li><a href="platform/linux/installing.html">نصب و ارتقا</a></li><li><a href="platform/linux/missing-libraries.html">کتابخانه‌های ناموجود</a></li><li><a href="platform/linux/display-issues.html">مشکلات نمایش</a></li><li><a href="platform/linux/blank-window.html">خالی بودن پنجرهٔ اصلی</a></li><li><a href="platform/linux/distro-packages.html">بسته‌های توزیع‌های <bdi dir="ltr">Linux</bdi></a></li><li><a href="platform/linux/gtk-theme.html">تم نادرست <bdi dir="ltr">GTK</bdi></a></li><li><a href="platform/linux/wayland.html"><bdi dir="ltr">Wayland</bdi></a></li><li><a href="platform/linux/input-methods.html">روش‌های ورودی</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">کمک گرفتن</a></li><li><a href="studying.html">مطالعه</a></li><li><a href="editing.html">افزودن و ویرایش</a></li><li class="group"><details><summary>قالب‌های کارت</summary><ul><li><a href="templates/intro.html">قالب‌های کارت</a></li><li><a href="templates/fields.html">جایگذاری فیلدها</a></li><li><a href="templates/generation.html">ساخت کارت</a></li><li><a href="templates/styling.html">ظاهر کارت و <bdi dir="ltr">HTML</bdi></a></li><li><a href="templates/errors.html">بررسی‌ها و خطاها</a></li></ul></details></li><li><a href="preferences.html">تنظیمات برنامه</a></li><li><a href="deck-options.html">تنظیمات دسته</a></li><li><a href="syncing.html">همگام‌سازی با <bdi dir="ltr">AnkiWeb</bdi></a></li><li><a href="profiles.html">پروفایل‌ها</a></li><li><a href="browsing.html">پنجرهٔ جستجو (<bdi dir="ltr">Browse</bdi>)</a></li><li><a href="filtered-decks.html">دسته‌های فیلترشده</a></li><li><a href="searching.html" aria-current="page" class="current">جست‌وجو</a></li><li class="group"><details><summary>وارد کردن</summary><ul><li><a href="importing/intro.html">وارد کردن</a></li><li><a href="importing/text-files.html">فایل‌های متنی</a></li><li><a href="importing/packaged-decks.html">دسته‌های بسته‌بندی‌شده</a></li></ul></details></li><li><a href="exporting.html">صادر کردن</a></li><li><a href="backups.html">پشتیبان‌ها</a></li><li><a href="files.html">مدیریت فایل‌ها</a></li><li><a href="stats.html">آمار</a></li><li><a href="media.html">رسانه</a></li><li><a href="math.html">ریاضیات و نمادها</a></li><li><a href="leeches.html">کارت‌های سخت (<bdi dir="ltr">leech</bdi>)</a></li><li><a href="addons.html">افزونه‌ها</a></li><li><a href="troubleshooting.html">عیب‌یابی</a></li><li><a href="sync-server.html">سرور همگام‌سازی</a></li><li><a href="misc.html">مطالب متفرقه</a></li><li><a href="contrib.html">مشارکت</a></li><li><a href="resources.html">منابع</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">مقدمه</a></li><li><a href="../ankimobile/support.html">پشتیبانی</a></li><li><a href="../ankimobile/interface-language.html">زبان رابط کاربری</a></li><li><a href="../ankimobile/syncing.html">همگام‌سازی ابری</a></li><li><a href="../ankimobile/shared-decks.html">دسته‌های اشتراکی</a></li><li><a href="../ankimobile/deck-list.html">فهرست دسته‌ها</a></li><li><a href="../ankimobile/study-screen.html">صفحهٔ مرور</a></li><li><a href="../ankimobile/study-tools.html">ابزارهای مطالعه</a></li><li><a href="../ankimobile/editing.html">افزودن و ویرایش</a></li><li><a href="../ankimobile/preferences.html">تنظیمات برنامه</a></li><li><a href="../ankimobile/collection-transfer.html">انتقال مجموعه</a></li><li><a href="../ankimobile/tts.html">تبدیل متن به گفتار</a></li><li><a href="../ankimobile/mathjax.html"><bdi dir="ltr">MathJax</bdi></a></li><li><a href="../ankimobile/custom-fonts.html">فونت‌های دلخواه</a></li><li><a href="../ankimobile/night-mode.html">ظاهر کارت‌ها در حالت شب</a></li><li><a href="../ankimobile/url-schemes.html">الگوهای <bdi dir="ltr">URL</bdi></a></li><li><a href="../ankimobile/reinstalling.html">نصب <bdi dir="ltr">AnkiMobile</bdi> در چند دستگاه</a></li><li><a href="../ankimobile/beta-testing.html">آزمایش نسخه‌های بتای <bdi dir="ltr">AnkiMobile</bdi></a></li><li><a href="../ankimobile/more.html">امکانات بیشتر</a></li></ul></details><details class="tab"><summary class="tab-title">پرسش‌های متداول</summary><ul><li><a href="../faqs/intro.html">مقدمه</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">بازیابی از پشتیبان خودکار (برگرداندن داده‌های ازدست‌رفته)</a></li><li class="group"><details><summary>کارت‌ها و یادداشت‌ها</summary><ul><li><a href="../faqs/linking-cards-together.html">آیا می‌توانم کارت‌ها را به هم پیوند بدهم؟</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">آیا می‌توانم بخش‌های یک کارت را یکی‌یکی آشکار کنم؟</a></li><li><a href="../faqs/card-template-has-a-problem.html">قالب کارت مشکل دارد</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">کارت‌ها وارونه‌اند یا دو بار نمایش داده می‌شوند</a></li><li><a href="../faqs/characters-are-cut-off.html">نویسه‌ها بریده نمایش داده می‌شوند</a></li><li><a href="../faqs/customizing-mathjax.html">شخصی‌سازی <bdi dir="ltr">MathJax</bdi></a></li><li><a href="../faqs/errors-when-recording.html">خطا هنگام ضبط صدا</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">ظاهر شدن نویسه‌های اضافی روی کارت‌ها</a></li><li><a href="../faqs/multiple-choice-questions.html">سؤال‌های چندگزینه‌ای</a></li><li><a href="../faqs/no-cloze-found-on-card.html">هیچ جای خالی‌ای روی کارت یافت نشد</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">چاپ کردن کارت‌های مجموعه‌تان</a></li><li><a href="../faqs/removing-duplicate-note-types.html">حذف انواع یادداشت تکراری</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">«<bdi dir="ltr">Note not updated, as note type has been modified since you first imported the note, and 'Merge note types' was not enabled</bdi>» (یادداشت به‌روزرسانی نشد، چون نوع آن پس از نخستین وارد کردن یادداشت تغییر کرده و گزینهٔ «یادداشت ها را ادغام کنید» فعال نبوده است)</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">فایل‌های صدا/تصویر ناپدید شده‌اند!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">تقسیم یک فیلد به چند فیلد</a></li><li><a href="../faqs/text-to-speech-support.html">پشتیبانی از تبدیل متن به گفتار</a></li><li><a href="../faqs/sticky-fields.html">وقتی کارت جدیدی اضافه می‌کنم، بعضی از فیلدها پاک نمی‌شوند!</a></li></ul></details></li><li class="group"><details><summary>دسته‌ها</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">دسته‌ای که می‌خواهم دیگر در <bdi dir="ltr">AnkiWeb</bdi> نیست</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">دستهٔ اشتراکی تصویرها را نشان نمی‌دهد یا صداها را پخش نمی‌کند</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">کارت‌ها در دستهٔ «پیش‌فرض» قرار می‌گیرند</a></li><li><a href="../faqs/hiding-decks.html">پنهان کردن دسته‌ها</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">چگونه می‌توانم با شخص دیگری برای ساختن یک دسته همکاری کنم؟</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">چگونه کارت‌ها را بین دسته‌ها جابه‌جا کنم؟</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">ادغام یا ترکیب دو دسته</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">دسته‌های اشتراکی با <bdi dir="ltr">JavaScript</bdi> خراب</a></li><li><a href="../faqs/timestamps-in-the-future.html">وارد کردن یا صادر کردن به دلیل تاریخ‌های مربوط به آینده انجام نمی‌شود</a></li></ul></details></li><li class="group"><details><summary>زمان‌بندی</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html"><bdi dir="ltr">Anki</bdi> بعضی از کارت‌هایم را نشان نمی‌دهد!</a></li><li><a href="../faqs/study-in-a-particular-order.html">آیا می‌توانم کارت‌هایم را به ترتیب خاصی مطالعه کنم؟</a></li><li><a href="../faqs/due-times-after-a-break.html">موعد مرورها پس از یک وقفه</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">نسخه‌های اضافی یک کارت نمایش داده می‌شوند</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">بازهٔ زمانی «سخت» از «خوب»، یا «خوب» از «آسان»، طولانی‌تر است</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">به تعطیلات می‌روم. آیا می‌توانم سیستم زمان‌بندی را موقتاً متوقف کنم؟</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">جا افتادن یا تکرار شدن مراحل یادگیری</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">بازنشانی پیشرفت یک دسته</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">تنظیمات <bdi dir="ltr">Anki</bdi> هنگام آماده شدن برای یک امتحان بزرگ</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">سیستم زمان‌بندی <bdi dir="ltr">Anki 2.1</bdi></a></li><li><a href="../faqs/the-2021-scheduler.html">سیستم زمان‌بندی <bdi dir="ltr">V3</bdi> در <bdi dir="ltr">Anki</bdi></a></li><li><a href="../faqs/timezone-handling-changes.html">تغییرات در نحوهٔ کار با منطقهٔ زمانی</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html"><bdi dir="ltr">Anki</bdi> از چه الگوریتم تکرار فاصله‌داری استفاده می‌کند؟</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">پرسش‌های متداول دربارهٔ <bdi dir="ltr">FSRS</bdi></a></li></ul></details></li><li class="group"><details><summary>همگام‌سازی و AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">حذف حساب <bdi dir="ltr">AnkiWeb</bdi></a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">آیا حجم فایل‌ها در <bdi dir="ltr">AnkiWeb</bdi> محدودیت دارد؟</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">آیا می‌توانم فقط بعضی از دسته‌هایم را همگام‌سازی کنم؟</a></li><li><a href="../faqs/email-verification.html">تأیید نشانی ایمیل</a></li><li><a href="../faqs/emails-not-being-received.html">نرسیدن ایمیل‌ها</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">پیام «خطای شبکه رخ داد.» هنگام همگام‌سازی</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">همگام‌سازی فایل‌های رسانه ممکن است زمان ببرد</a></li><li><a href="../faqs/outlook-silently-discards-email.html"><bdi dir="ltr">Outlook.com</bdi> بی‌آنکه خبر دهد ایمیل‌ها را حذف می‌کند</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">همگام‌سازی چند پروفایل</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">پیام «اتصال متوقف شد.» هنگام همگام‌سازی</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">صداها/تصویرها در <bdi dir="ltr">AnkiWeb</bdi> یا برنامه‌های موبایل پخش یا نمایش داده نمی‌شوند</a></li></ul></details></li><li class="group"><details><summary>Anki برای رایانه</summary><ul><li><a href="../faqs/shortcut-not-working.html">یک کلید میان‌بر کار نمی‌کند</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html"><bdi dir="ltr">Anki</bdi> باید بتواند به یک پورت محلی وصل شود</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html"><bdi dir="ltr">Anki</bdi> می‌گوید ساعت دستگاهم درست نیست</a></li><li><a href="../faqs/changing-the-font.html">تغییر فونت</a></li><li><a href="../faqs/changing-the-interface-language.html">تغییر زبان رابط کاربری</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">برنامهٔ ضدویروسم می‌گوید <bdi dir="ltr">Anki</bdi> آلوده است!</a></li><li><a href="../faqs/running-from-python.html">اجرا از <bdi dir="ltr">Python</bdi></a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">بزرگ و تار بودن اسکرین‌شات‌ها در نمایشگرهای <bdi dir="ltr">Retina</bdi></a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">درخواست بازگرداندن پول <bdi dir="ltr">AnkiMobile</bdi></a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">دریافت گزارش‌های خرابی <bdi dir="ltr">AnkiMobile</bdi></a></li></ul></details></li><li class="group"><details><summary>برنامه‌های دیگر</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html"><bdi dir="ltr">AnkiDroid</bdi> وب‌سایت پشتیبانی جداگانه‌ای دارد</a></li><li><a href="../faqs/anki-knockoffs.html">برنامه‌های تقلیدی <bdi dir="ltr">Anki</bdi></a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">اینجا از <bdi dir="ltr">AnkiUniversal</bdi> پشتیبانی نمی‌کنیم</a></li><li><a href="../faqs/we-do-not-make-robots.html">ما ربات نمی‌سازیم</a></li></ul></details></li><li class="group"><details><summary>متفرقه</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">پشتیبانی از <bdi dir="ltr">Anki 2.0</bdi> پایان یافته است</a></li><li><a href="../faqs/anki-2.0-add-ons.html">افزونه‌های <bdi dir="ltr">Anki 2.0</bdi></a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">آیا می‌توانم از <bdi dir="ltr">Anki</bdi> در شرکت یا مدرسه استفاده کنم؟</a></li><li><a href="../faqs/how-can-i-donate.html">چگونه می‌توانم کمک مالی کنم؟</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">دربارهٔ این ترجمه‌ها</a></div></nav>
+<main>
+<article>
+<h1>جست‌وجو</h1>
+
+<div class="callout callout-info" role="note"><p>این صفحه ترجمه‌ای غیررسمی با هوش مصنوعی است که <bdi dir="ltr">Claude</bdi> آن را از روی <a href="https://docs.ankiweb.net/manual/searching" rel="noopener">متن اصلی انگلیسی</a> در مستندات <bdi dir="ltr">Anki</bdi> (نسخهٔ انگلیسی <bdi dir="ltr">9bbf015de0</bdi>) انجام داده است. این ترجمه هیچ وابستگی‌ای به <bdi dir="ltr">Ankitects</bdi> ندارد. مجوز: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener"><bdi dir="ltr">CC BY-SA 4.0</bdi></a>. <a href="../about.html">دربارهٔ این ترجمه‌ها و گزارش اشتباه‌ها</a>.</p>
+</div>
+<div class="callout callout-note" role="note"><p>عبارت‌هایی که با <abbr class="en-tag" title="عبارتی که به انگلیسی مانده است">EN</abbr> مشخص شده‌اند به انگلیسی آمده‌اند، همان‌طور که در نسخهٔ انگلیسی برنامه دیده می‌شوند؛ زیرا یا نتوانسته‌ایم از ترجمهٔ رسمی فارسی آن‌ها مطمئن شویم (برای نمونه، متن‌های رابط کاربری خود <bdi dir="ltr">AnkiMobile</bdi> در دسترس عموم نیستند) یا خود برنامه آن‌ها را به انگلیسی نشان می‌دهد. هر جا که مفید باشد، ترجمه در پرانتز پس از آن‌ها می‌آید. ممکن است این عبارت‌ها در برنامهٔ شما به شکل دیگری نوشته شده باشند.</p>
+</div>
+<p>پنجرهٔ «جستجو» (<bdi dir="ltr">Browse</bdi>) و دسته‌های فیلترشده در <bdi dir="ltr">Anki</bdi> برای پیدا کردن کارت‌ها و یادداشت‌ها از روش جست‌وجوی یکسانی استفاده می‌کنند. با همین روش می‌توانید محدودهٔ بهینه‌سازی <bdi dir="ltr">FSRS</bdi> را هم تعیین کنید.</p>
+<h2 id="simple-searches">جست‌وجوهای ساده<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
+<p>وقتی متنی را در کادر جست‌وجو تایپ می‌کنید، <bdi dir="ltr">Anki</bdi> یادداشت‌هایی را که با آن مطابقت دارند پیدا می‌کند و کارت‌هایشان را نمایش می‌دهد. <bdi dir="ltr">Anki</bdi> در همهٔ فیلدهای یادداشت‌ها جست‌وجو می‌کند، ولی برچسب‌ها را نمی‌گردد (برای جست‌وجوی برچسب‌ها، <a href="searching.html#tags-decks-cards-and-notes">ادامهٔ همین صفحه</a> را ببینید). چند مثال:</p>
+<p><code>dog</code><br>
+«<bdi dir="ltr">dog</bdi>» را جست‌وجو می‌کند. کلمه‌هایی مانند «<bdi dir="ltr">doggy</bdi>» و «<bdi dir="ltr">underdog</bdi>» را هم پیدا می‌کند.</p>
+<p><code>dog cat</code><br>
+یادداشت‌هایی را پیدا می‌کند که هم «<bdi dir="ltr">dog</bdi>» دارند و هم «<bdi dir="ltr">cat</bdi>»، مانند «<bdi dir="ltr">raining cats and dogs</bdi>».</p>
+<p><code>dog or cat</code><br>
+یادداشت‌هایی را پیدا می‌کند که «<bdi dir="ltr">dog</bdi>» یا «<bdi dir="ltr">cat</bdi>» دارند.</p>
+<p><code>dog (cat or mouse)</code><br>
+یادداشت‌هایی را پیدا می‌کند که «<bdi dir="ltr">dog</bdi>» و «<bdi dir="ltr">cat</bdi>»، یا «<bdi dir="ltr">dog</bdi>» و «<bdi dir="ltr">mouse</bdi>» دارند.</p>
+<p><code>-cat</code><br>
+یادداشت‌هایی را پیدا می‌کند که «<bdi dir="ltr">cat</bdi>» ندارند.</p>
+<p><code>-cat -mouse</code><br>
+یادداشت‌هایی را پیدا می‌کند که نه «<bdi dir="ltr">cat</bdi>» دارند و نه «<bdi dir="ltr">mouse</bdi>».</p>
+<p><code>-(cat or mouse)</code><br>
+همان نتیجهٔ مثال بالا را می‌دهد.</p>
+<p><code>&quot;a dog&quot;</code><br>
+یادداشت‌هایی را پیدا می‌کند که درست همین نویسه‌ها، یعنی «<bdi dir="ltr">a dog</bdi>»، پشت سر هم در آن‌ها آمده باشد، مانند «<bdi dir="ltr">atta dog</bdi>»، ولی نه «<bdi dir="ltr">dog a</bdi>» یا «<bdi dir="ltr">adog</bdi>».</p>
+<p><code>-&quot;a dog&quot;</code><br>
+یادداشت‌هایی را پیدا می‌کند که نویسه‌های «<bdi dir="ltr">a dog</bdi>» درست به همین ترتیب در آن‌ها نیامده باشد.</p>
+<p><code>d_g</code><br>
+یادداشت‌هایی را پیدا می‌کند که در آن‌ها <bdi dir="ltr">d</bdi>، &lt;یک نویسه&gt; و <bdi dir="ltr">g</bdi> پشت سر هم آمده باشد، مانند <bdi dir="ltr">dog</bdi>، <bdi dir="ltr">dig</bdi> و <bdi dir="ltr">dug</bdi>.</p>
+<p><code>d*g</code><br>
+یادداشت‌هایی را پیدا می‌کند که در آن‌ها <bdi dir="ltr">d</bdi>، &lt;صفر یا چند نویسه&gt; و <bdi dir="ltr">g</bdi> پشت سر هم آمده باشد، مانند <bdi dir="ltr">dg</bdi>، <bdi dir="ltr">dog</bdi> و <bdi dir="ltr">dung</bdi>.</p>
+<p><code>w:dog</code><br>
+کلمهٔ «<bdi dir="ltr">dog</bdi>» را جست‌وجو می‌کند، نه هر جا را که این نویسه‌ها پشت سر هم آمده باشند: «<bdi dir="ltr">dog</bdi>» را پیدا می‌کند، ولی «<bdi dir="ltr">doggy</bdi>» یا «<bdi dir="ltr">underdog</bdi>» را نه. به <bdi dir="ltr">Anki 2.1.24</bdi>، <bdi dir="ltr">AnkiMobile 2.1.61</bdi> یا <bdi dir="ltr">AnkiDroid 2.17</bdi>، یا نسخه‌های بالاتر آن‌ها، نیاز دارد. توجه کنید که تغییر قالب‌بندی ممکن است مرز کلمه به حساب بیاید؛ مثلاً جست‌وجوی <code>w:exam</code> کلمهٔ <strong><bdi dir="ltr">exam</bdi></strong><bdi dir="ltr">ple</bdi> را پیدا می‌کند، چون بخش «<bdi dir="ltr">exam</bdi>» در آن پررنگ است.</p>
+<p><code>w:dog*</code><br>
+«<bdi dir="ltr">dog</bdi>» و «<bdi dir="ltr">doggy</bdi>» را پیدا می‌کند، ولی «<bdi dir="ltr">underdog</bdi>» را نه.</p>
+<p><code>w:*dog</code><br>
+«<bdi dir="ltr">dog</bdi>» و «<bdi dir="ltr">underdog</bdi>» را پیدا می‌کند، ولی «<bdi dir="ltr">doggy</bdi>» را نه.</p>
+<p>چند نکته دربارهٔ مثال‌های بالا:</p>
+<ul>
+<li>عبارت‌های جست‌وجو با فاصله از هم جدا می‌شوند.</li>
+<li>وقتی چند عبارت جست‌وجو بنویسید، <bdi dir="ltr">Anki</bdi> یادداشت‌هایی را پیدا می‌کند که با همهٔ آن‌ها مطابقت داشته باشند، انگار میان هر دو عبارت یک <code>and</code> نوشته شده باشد. در <bdi dir="ltr">Anki 2.1.24</bdi>، <bdi dir="ltr">AnkiMobile 2.0.60</bdi> و <bdi dir="ltr">AnkiDroid 2.17</bdi> و نسخه‌های بالاتر آن‌ها، اگر بخواهید می‌توانید خودتان هم آن را بنویسید (<code>dog and cat</code> با <code>dog cat</code> یکی است)، ولی نسخه‌های قدیمی‌تر <bdi dir="ltr">Anki</bdi> <code>and</code> را هم مثل بقیهٔ کلمه‌ها جست‌وجو می‌کنند.</li>
+<li>اگر کافی است فقط یکی از عبارت‌ها مطابقت داشته باشد، می‌توانید <code>or</code> را به کار ببرید.</li>
+<li>اگر پیش از یک عبارت علامت منفی (<code>-</code>) بگذارید، یادداشت‌هایی پیدا می‌شوند که با آن عبارت مطابقت ندارند.</li>
+<li>می‌توانید عبارت‌های جست‌وجو را با پرانتز گروه‌بندی کنید، مانند مثال <code>dog (cat or mouse)</code>. این کار وقتی مهم می‌شود که جست‌وجوهای <bdi dir="ltr">OR</bdi> و <bdi dir="ltr">AND</bdi> را با هم ترکیب می‌کنید. در این مثال، جست‌وجو با پرانتز «<bdi dir="ltr">dog cat</bdi>» یا «<bdi dir="ltr">dog mouse</bdi>» را پیدا می‌کند، ولی بدون پرانتز «<bdi dir="ltr">dog and cat</bdi>» یا «<bdi dir="ltr">mouse</bdi>» را پیدا می‌کرد.</li>
+<li><bdi dir="ltr">Anki</bdi> فقط در فیلدی که به‌عنوان <a href="editing.html#customizing-fields">فیلد مرتب‌سازی</a> تعیین کرده‌اید می‌تواند متن قالب‌بندی‌شده را جست‌وجو کند. برای مثال، اگر «<strong><bdi dir="ltr">exa</bdi></strong><bdi dir="ltr">mple</bdi>» را که بخش «<bdi dir="ltr">exa</bdi>» آن پررنگ است به یکی از فیلدهایتان اضافه کنید، با جست‌وجوی <code>example</code> پیدا نمی‌شود، مگر اینکه آن فیلد همان فیلد مرتب‌سازی باشد. اگر کلمه‌ای قالب‌بندی نداشته باشد، یا قالب‌بندی در وسط کلمه تغییر نکند، <bdi dir="ltr">Anki</bdi> می‌تواند آن را در هر فیلدی پیدا کند.</li>
+<li>در جست‌وجوی معمولی، بزرگی و کوچکی حروف لاتین <bdi dir="ltr">a</bdi> تا <bdi dir="ltr">z</bdi> اهمیتی ندارد: <bdi dir="ltr">a-z</bdi> با <bdi dir="ltr">A-Z</bdi> مطابقت دارد و برعکس. ولی در حروف دیگر، مانند حروف سیریلیک، بزرگی و کوچکی مهم است، مگر اینکه بر اساس مرز کلمه (<code>w:</code>) یا با عبارت منظم (<code>re:</code>) جست‌وجو کنید.</li>
+</ul>
+<h2 id="limiting-to-a-field">محدود کردن جست‌وجو به یک فیلد<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
+<p>همچنین می‌توانید فقط یادداشت‌هایی را پیدا کنید که متن خاصی در فیلد معینی از آن‌ها آمده است. برخلاف مثال‌های قبلی، در جست‌وجوی فیلدها به‌طور پیش‌فرض باید کل متن فیلد دقیقاً همان متنی باشد که جست‌وجو می‌کنید.</p>
+<div class="callout callout-note" role="note"><p>در جست‌وجوهای این صفحه، نام انگلیسی نوع یادداشت، فیلدها و پیش‌تنظیمی به کار رفته است که خود <bdi dir="ltr">Anki</bdi> می‌سازد، مانند <bdi dir="ltr">Basic</bdi>، <bdi dir="ltr">Front</bdi> و <bdi dir="ltr">Default</bdi>. در جست‌وجو باید نام‌هایی را بنویسید که در مجموعهٔ خودتان هست. اگر هنگام ساخته شدن آن‌ها زبان <bdi dir="ltr">Anki</bdi> فارسی بوده باشد، نامشان هم فارسی است؛ پس با همین نام‌ها جست‌وجو کنید، مثلاً «جلو:<bdi dir="ltr">dog</bdi>» به‌جای <bdi dir="ltr">front:dog</bdi>، «<bdi dir="ltr">note</bdi>:پایه» به‌جای <bdi dir="ltr">note:basic</bdi> و «<bdi dir="ltr">preset</bdi>:پیش‌فرض» به‌جای <bdi dir="ltr">preset</bdi>:&quot;<bdi dir="ltr">Default</bdi>&quot;.</p>
+</div>
+<p><code>front:dog</code><br>
+یادداشت‌هایی را پیدا می‌کند که محتوای فیلد <bdi dir="ltr">Front</bdi> آن‌ها دقیقاً «<bdi dir="ltr">dog</bdi>» است. فیلدی که در آن «<bdi dir="ltr">a dog</bdi>» نوشته شده باشد پیدا نمی‌شود.</p>
+<p><code>&quot;animal front:a dog&quot;</code><br>
+یادداشت‌هایی را پیدا می‌کند که محتوای فیلد «<bdi dir="ltr">Animal Front</bdi>» آن‌ها دقیقاً «<bdi dir="ltr">a dog</bdi>» است. علامت‌های نقل‌قول دوتایی در اینجا لازم‌اند: <a href="searching.html#matching-special-characters">ادامهٔ همین صفحه</a> را ببینید.</p>
+<p><code>front:*dog*</code><br>
+یادداشت‌هایی را پیدا می‌کند که در جایی از فیلد <bdi dir="ltr">Front</bdi> آن‌ها <bdi dir="ltr">dog</bdi> آمده باشد.</p>
+<p><code>front:</code><br>
+یادداشت‌هایی را پیدا می‌کند که فیلد <bdi dir="ltr">Front</bdi> آن‌ها خالی است.</p>
+<p><code>front:_*</code><br>
+یادداشت‌هایی را پیدا می‌کند که فیلد <bdi dir="ltr">Front</bdi> آن‌ها خالی نیست.</p>
+<p><code>front:*</code><br>
+یادداشت‌هایی را پیدا می‌کند که فیلد <bdi dir="ltr">Front</bdi> دارند، چه خالی باشد چه نباشد.</p>
+<p><code>fr*:text</code><br>
+در فیلدهایی که نامشان با «<bdi dir="ltr">fr</bdi>» شروع می‌شود دنبال «<bdi dir="ltr">text</bdi>» می‌گردد. به <bdi dir="ltr">Anki 2.1.24</bdi>، <bdi dir="ltr">AnkiMobile 2.1.60</bdi> یا <bdi dir="ltr">AnkiDroid 2.17</bdi>، یا نسخه‌های بالاتر آن‌ها، نیاز دارد.</p>
+<h3 id="numeric-field-comparisons">مقایسهٔ عددی در فیلدها<a class="anchor" href="#numeric-field-comparisons" aria-hidden="true">#</a></h3>
+<p><code>frequency&gt;500</code><br>
+یادداشت‌هایی را پیدا می‌کند که عدد فیلد <bdi dir="ltr">Frequency</bdi> آن‌ها بیشتر از 500 است.</p>
+<p><code>frequency&lt;=1.5</code><br>
+یادداشت‌هایی را پیدا می‌کند که عدد فیلد <bdi dir="ltr">Frequency</bdi> آن‌ها 1.5 یا کمتر است.</p>
+<p><code>frequency=3</code><br>
+یادداشت‌هایی را پیدا می‌کند که عدد فیلد <bdi dir="ltr">Frequency</bdi> آن‌ها 3 است.</p>
+<p>محتوای فیلد باید فقط یک عدد باشد، وگرنه یادداشت پیدا نمی‌شود؛ البته فاصلهٔ پیش یا پس از عدد اشکالی ندارد. مانند جست‌وجوهای دیگر در فیلدها، می‌توانید در نام فیلد نویسه‌های عام (<bdi dir="ltr">wildcard</bdi>) به کار ببرید. اگر هیچ نوع یادداشتی فیلدی به این نام نداشته باشد، چیزی پیدا نمی‌شود.</p>
+<h2 id="tags-decks-cards-and-notes">برچسب‌ها، دسته‌ها، کارت‌ها و یادداشت‌ها<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><code>tag:animal</code><br>
+یادداشت‌هایی را پیدا می‌کند که برچسب «<bdi dir="ltr">animal</bdi>» یا زیربرچسب‌هایی مانند «<bdi dir="ltr">animal::mammal</bdi>» دارند.</p>
+<p><code>tag:none</code><br>
+یادداشت‌هایی را پیدا می‌کند که هیچ برچسبی ندارند.</p>
+<p><code>tag:ani*</code><br>
+یادداشت‌هایی را پیدا می‌کند که برچسبشان با «<bdi dir="ltr">ani</bdi>» شروع می‌شود.</p>
+<p><code>deck:french</code><br>
+کارت‌های دستهٔ سطح‌بالای «<bdi dir="ltr">French</bdi>» (یعنی دسته‌ای که درون دستهٔ دیگری نیست) و زیردسته‌هایش، مانند «<bdi dir="ltr">French::Words</bdi>»، را پیدا می‌کند. زیردسته‌هایی را که همین نام را دارند، مانند «<bdi dir="ltr">Languages::French</bdi>»، پیدا نمی‌کند.</p>
+<p><code>deck:french::words</code><br>
+کارت‌های زیردستهٔ «<bdi dir="ltr">French::Words</bdi>» را پیدا می‌کند.</p>
+<p><code>deck:french -deck:french::*</code><br>
+کارت‌های «<bdi dir="ltr">French</bdi>» را بدون زیردسته‌هایش پیدا می‌کند.</p>
+<p><code>deck:&quot;french words&quot;</code><br>
+برای جست‌وجو وقتی که نام دسته فاصله دارد.</p>
+<p><code>&quot;deck:french words&quot;</code><br>
+مانند مثال قبلی.</p>
+<p><code>deck:filtered</code><br>
+فقط دسته‌های فیلترشده.</p>
+<p><code>-deck:filtered</code><br>
+فقط دسته‌های معمولی.</p>
+<p><code>preset:&quot;Default&quot;</code><br>
+کارت‌های همهٔ دسته‌هایی که از پیش‌تنظیم «<bdi dir="ltr">Default</bdi>» استفاده می‌کنند. به <bdi dir="ltr">Anki 23.10</bdi>، <bdi dir="ltr">AnkiMobile 23.10</bdi> یا <bdi dir="ltr">AnkiDroid 2.17</bdi>، یا نسخه‌های بالاتر آن‌ها، نیاز دارد.</p>
+<p><code>card:forward</code><br>
+کارت‌هایی را پیدا می‌کند که با نوع کارتی به نام «<bdi dir="ltr">Forward</bdi>» ساخته شده‌اند.</p>
+<p><code>card:1</code><br>
+کارت‌ها را بر اساس شمارهٔ نوع کارت جست‌وجو می‌کند. برای مثال، برای پیدا کردن دومین جای خالی یک یادداشت، <code>card:2</code> را به کار می‌برید.</p>
+<p><code>note:basic</code><br>
+کارت‌هایی را پیدا می‌کند که با نوع یادداشتی به نام «<bdi dir="ltr">Basic</bdi>» ساخته شده‌اند.</p>
+<h2 id="ignoring-accentscombining-characters">نادیده گرفتن اکسان‌ها و نویسه‌های ترکیبی<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
+<p>این قابلیت در <bdi dir="ltr">Anki 2.1.24</bdi>، <bdi dir="ltr">AnkiMobile 2.0.60</bdi> و <bdi dir="ltr">AnkiDroid 2.17</bdi> و نسخه‌های بالاتر آن‌ها کار می‌کند.</p>
+<p>با <code>nc:</code> (کوتاه‌شدهٔ «<bdi dir="ltr">no combining</bdi>») می‌توانید از <bdi dir="ltr">Anki</bdi> بخواهید نویسه‌های ترکیبی را نادیده بگیرد. برای مثال:</p>
+<p><code>nc:uber</code><br>
+یادداشت‌هایی را پیدا می‌کند که «<bdi dir="ltr">uber</bdi>»، «<bdi dir="ltr">über</bdi>»، «<bdi dir="ltr">Über</bdi>» و مانند آن‌ها را دارند.</p>
+<p><code>nc:は</code><br>
+«は»، «ば» و «ぱ» را پیدا می‌کند.</p>
+<p><code>nc:heisen</code> یا <code>nc:heißen</code><br>
+هم یادداشت‌هایی را پیدا می‌کند که «<bdi dir="ltr">heißen</bdi>» دارند و هم یادداشت‌هایی را که «<bdi dir="ltr">heisen</bdi>» دارند، چون <bdi dir="ltr">ß</bdi> مانند <bdi dir="ltr">s</bdi> (نه <bdi dir="ltr">ss</bdi>) و <bdi dir="ltr">s</bdi> مانند <bdi dir="ltr">ß</bdi> در نظر گرفته می‌شود.</p>
+<p>جست‌وجوهایی که نویسه‌های ترکیبی را نادیده می‌گیرند کندتر از جست‌وجوهای معمولی‌اند.</p>
+<h2 id="searching-in-cloze-deletions">جست‌وجو در جاهای خالی<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
+<p>این قابلیت در <bdi dir="ltr">Anki 25.07</bdi> و بالاتر کار می‌کند.</p>
+<p>با <code>sc:</code> (کوتاه‌شدهٔ «<bdi dir="ltr">strip clozes</bdi>») می‌توانید در متن کامل یادداشت‌هایی که جای خالی دارند جست‌وجو کنید و کدهای جای خالی را نادیده بگیرید. برای مثال:</p>
+<p><code>sc:mnemonic</code><br>
+یادداشتی را پیدا می‌کند که <code>{{c1::mn}}{{c2::e}}monic</code> در آن آمده است.</p>
+<p><code>sc:capital of France</code><br>
+یادداشتی را پیدا می‌کند که <code>The {{c1::capital}} of {{c2::France}}</code> در آن آمده است.</p>
+<p>جست‌وجوهایی که کدهای جای خالی را حذف می‌کنند کندتر از جست‌وجوهای معمولی‌اند.</p>
+<h2 id="regular-expressions">عبارت‌های منظم<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
+<p>در <bdi dir="ltr">Anki 2.1.24</bdi>، <bdi dir="ltr">AnkiMobile 2.0.60</bdi> و <bdi dir="ltr">AnkiDroid 2.17</bdi> و نسخه‌های بالاتر آن‌ها می‌توانید یادداشت‌ها را با «عبارت‌های منظم» (<bdi dir="ltr">regular expressions</bdi>) جست‌وجو کنید که روشی استاندارد و قدرتمند برای جست‌وجو در متن است.</p>
+<p>برای جست‌وجو با عبارت‌های منظم، جست‌وجو را با <code>re:</code> شروع کنید. برای ساده‌تر شدن کار، <bdi dir="ltr">Anki</bdi> آنچه را پس از آن می‌آید <a href="searching.html#raw-input">ورودی خام</a> به حساب می‌آورد؛ پس قاعده‌هایی را که در آن بخش آمده است در نظر داشته باشید.</p>
+<p>چند مثال:</p>
+<p><code>&quot;re:(some|another).*thing&quot;</code><br>
+یادداشت‌هایی را پیدا می‌کند که در آن‌ها «<bdi dir="ltr">some</bdi>» یا «<bdi dir="ltr">another</bdi>»، پس از آن صفر یا چند نویسه و سپس «<bdi dir="ltr">thing</bdi>» آمده باشد.</p>
+<p><code>re:\d{3}</code><br>
+یادداشت‌هایی را پیدا می‌کند که 3 رقم پشت سر هم دارند.</p>
+<p>عبارت‌های منظم را هم می‌توان به یک فیلد معین محدود کرد. توجه کنید که برخلاف جست‌وجوی معمولی در یک فیلد معین، در اینجا لازم نیست کل متن فیلد با عبارت منظم مطابقت داشته باشد:</p>
+<p><code>front:re:[a-c]1</code><br>
+<bdi dir="ltr">a1</bdi>، <bdi dir="ltr">B1</bdi> یا <bdi dir="ltr">c1</bdi> را با حروف بزرگ یا کوچک در هر جای فیلد «<bdi dir="ltr">Front</bdi>» پیدا می‌کند.</p>
+<p><code>front:re:^[a-c]1$</code><br>
+مانند مثال قبلی است، ولی اگر متن دیگری پیش یا پس از <bdi dir="ltr">a1/b1/c1</bdi> آمده باشد، آن را پیدا نمی‌کند.</p>
+<p>در <bdi dir="ltr">Anki 2.1.50</bdi> و بالاتر می‌توانید عبارت‌های منظم را برای برچسب‌ها هم به کار ببرید:</p>
+<p><code>tag:re:^parent$</code><br>
+یادداشت‌هایی را پیدا می‌کند که دقیقاً برچسب «<bdi dir="ltr">parent</bdi>» را دارند و زیربرچسب‌هایی مانند «<bdi dir="ltr">parent::child</bdi>» را نادیده می‌گیرد.</p>
+<p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
+یادداشت‌هایی را پیدا می‌کند که یکی از برچسب‌های «<bdi dir="ltr">lesson-17</bdi>» تا «<bdi dir="ltr">lesson-25</bdi>» را دارند.</p>
+<p>برای اطلاعات بیشتر دربارهٔ عبارت‌های منظم، <a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">این وب‌سایت</a> (به انگلیسی) را ببینید.</p>
+<p>چند نکته که باید به آن‌ها توجه کنید:</p>
+<ul>
+<li>جست‌وجو با عبارت منظم به‌طور پیش‌فرض به بزرگی و کوچکی حروف حساس نیست؛ اگر می‌خواهید حساس باشد، <code>(?-i)</code> را در ابتدای آن بگذارید.</li>
+<li>بعضی از بخش‌های متن، مانند فاصله و خط جدید، ممکن است در <bdi dir="ltr">HTML</bdi> به شکل دیگری نوشته شده باشند. با ویرایشگر <bdi dir="ltr">HTML</bdi> در پنجرهٔ ویرایش می‌توانید محتوای <bdi dir="ltr">HTML</bdi> فیلد را ببینید.</li>
+<li>برای جزئیات پشتیبانی <bdi dir="ltr">Anki</bdi> از عبارت‌های منظم، <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">مستندات کتابخانهٔ <bdi dir="ltr">regex</bdi></a> (به انگلیسی) را ببینید.</li>
+</ul>
+<h2 id="card-state">وضعیت کارت<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
+<p><code>is:due</code><br>
+کارت‌های مرور و کارت‌های یادگیری که منتظر مطالعه‌اند.</p>
+<p><code>is:new</code><br>
+کارت‌های جدید.</p>
+<p><code>is:learn</code><br>
+کارت‌های در حال یادگیری.</p>
+<p><code>is:review</code><br>
+کارت‌های مرور (چه موعدشان رسیده باشد چه نرسیده باشد) و کارت‌های فراموش‌شده.</p>
+<p><code>is:suspended</code><br>
+کارت‌هایی که <a href="leeches.html">خودکار</a> یا دستی معلق شده‌اند.</p>
+<p><code>is:buried</code><br>
+کارت‌هایی که <a href="studying.html#siblings-and-burying">خودکار</a> یا دستی دفن شده‌اند (یعنی تا روز بعد پنهان‌اند).</p>
+<p><code>is:buried-sibling</code><br>
+کارت‌هایی که خودکار دفن شده‌اند.</p>
+<p><code>is:buried-manually</code><br>
+کارت‌هایی که دستی دفن شده‌اند.</p>
+<p>کارت‌هایی که <a href="deck-options.html#lapses">فراموششان کرده‌اید</a> در چند گروه از گروه‌های بالا جا می‌گیرند؛ به همین دلیل، برای نتیجهٔ دقیق‌تر می‌توانید چند عبارت جست‌وجو را با هم ترکیب کنید:</p>
+<p><code>is:learn is:review</code><br>
+کارت‌هایی که فراموششان کرده‌اید و منتظر یادگیری مجددند.</p>
+<p><code>-is:learn is:review</code><br>
+کارت‌های مرور، بدون کارت‌های فراموش‌شده.</p>
+<p><code>is:learn -is:review</code><br>
+کارت‌هایی که برای نخستین بار در حال یادگیری‌اند.</p>
+<h2 id="flags">نشانه‌ها<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
+<p><code>flag:0</code><br>
+کارت‌های بدون نشانه.</p>
+<p><code>flag:1</code><br>
+کارت‌هایی که نشانهٔ قرمز دارند.</p>
+<p><code>flag:2</code><br>
+کارت‌هایی که نشانهٔ نارنجی دارند.</p>
+<p><code>flag:3</code><br>
+کارت‌هایی که نشانهٔ سبز دارند.</p>
+<p><code>flag:4</code><br>
+کارت‌هایی که نشانهٔ آبی دارند.</p>
+<p><code>flag:5</code><br>
+کارت‌هایی که نشانهٔ صورتی دارند.</p>
+<p><code>flag:6</code><br>
+کارت‌هایی که نشانهٔ فیروزه‌ای دارند.</p>
+<p><code>flag:7</code><br>
+کارت‌هایی که نشانهٔ بنفش دارند.</p>
+<h2 id="card-properties">ویژگی‌های کارت<a class="anchor" href="#card-properties" aria-hidden="true">#</a></h2>
+<p><code>prop:ivl&gt;=10</code><br>
+کارت‌هایی که بازهٔ زمانی آن‌ها 10 روز یا بیشتر است.</p>
+<p><code>prop:due=1</code><br>
+کارت‌هایی که موعد مرورشان فرداست.</p>
+<p><code>prop:due=-1</code><br>
+کارت‌هایی که موعد مرورشان دیروز بوده و هنوز به آن‌ها پاسخ نداده‌اید.</p>
+<p><code>prop:due&gt;=1</code><br>
+همهٔ کارت‌هایی که موعد مرورشان در آینده است، از جمله فردا.</p>
+<p><code>prop:due&lt;=-1</code><br>
+همهٔ کارت‌های عقب‌افتاده.</p>
+<p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
+کارت‌هایی که موعد مرورشان دیروز، امروز یا فرداست.</p>
+<p><code>prop:reps&lt;10</code><br>
+کارت‌هایی که کمتر از 10 بار به آن‌ها پاسخ داده‌اید.</p>
+<p><code>prop:lapses&gt;3</code><br>
+کارت‌هایی که بیشتر از 3 بار فراموششان کرده‌اید.</p>
+<p><code>prop:ease!=2.5</code><br>
+کارت‌هایی که میزان آسانی‌شان از مقدار پیش‌فرض بیشتر یا کمتر است.</p>
+<p><code>prop:pos&lt;=100</code><br>
+کارت‌های جدیدی که موقعیتشان در صف 100 یا کمتر است.</p>
+<p>جست‌وجوهای زیر به <bdi dir="ltr">Anki 23.10</bdi> یا بالاتر نیاز دارند و <bdi dir="ltr">FSRS</bdi> هم باید فعال باشد:</p>
+<p><code>prop:s&gt;21</code><br>
+کارت‌هایی که پایداری آن‌ها بیشتر از 21 روز است.</p>
+<p><code>prop:d&gt;0.3</code><br>
+کارت‌هایی که سختی آن‌ها بیشتر از 0.3 است.</p>
+<p><code>prop:r&lt;0.9</code><br>
+کارت‌هایی که بازیابی‌پذیری آن‌ها کمتر از 0.9 است.</p>
+<h2 id="recent-events">رویدادهای اخیر<a class="anchor" href="#recent-events" aria-hidden="true">#</a></h2>
+<h3 id="added">اضافه‌شده<a class="anchor" href="#added" aria-hidden="true">#</a></h3>
+<p><code>added:1</code><br>
+کارت‌هایی که امروز اضافه شده‌اند.</p>
+<p><code>added:7</code><br>
+کارت‌هایی که در 7 روز گذشته اضافه شده‌اند.</p>
+<p>در این جست‌وجو زمان ایجاد کارت در نظر گرفته می‌شود، نه زمان ایجاد یادداشت؛ بنابراین کارت‌هایی که در این مدت ساخته شده‌اند پیدا می‌شوند، حتی اگر یادداشتشان مدت‌ها پیش اضافه شده باشد.</p>
+<h3 id="edited">ویرایش‌شده<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
+<p><code>edited:n</code><br>
+کارت‌هایی که متن یادداشتشان در <bdi dir="ltr">n</bdi> روز گذشته اضافه یا ویرایش شده است.</p>
+<p>به <bdi dir="ltr">Anki 2.1.28</bdi> یا <bdi dir="ltr">AnkiMobile 2.0.64</bdi>، یا نسخه‌های بالاتر آن‌ها، نیاز دارد.</p>
+<h3 id="answered">پاسخ‌داده‌شده<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
+<p><code>rated:1</code><br>
+کارت‌هایی که امروز به آن‌ها پاسخ داده‌اید.</p>
+<p><code>rated:1:2</code><br>
+کارت‌هایی که امروز به آن‌ها پاسخ «سخت» (2) داده‌اید.</p>
+<p><code>rated:7:1</code><br>
+کارت‌هایی که در 7 روز گذشته به آن‌ها پاسخ «دوباره» (1) داده‌اید.</p>
+<p><code>rated:31:4</code><br>
+کارت‌هایی که در 31 روز گذشته به آن‌ها پاسخ «آسان» (4) داده‌اید.</p>
+<p>در <bdi dir="ltr">Anki 2.1.39</bdi> و بالاتر می‌توانید پاسخ‌های پیش از 31 روز گذشته را هم جست‌وجو کنید.</p>
+<p>توجه کنید که برای پیدا کردن کارت‌هایی که در روز معینی به آن‌ها پاسخ داده‌اید، <code>rated:n -rated:(n-1)</code> گاهی درست کار نمی‌کند. به‌جای آن از این جست‌وجوها استفاده کنید:</p>
+<p><code>prop:rated=0</code><br>
+کارت‌هایی که امروز به آن‌ها پاسخ داده‌اید.</p>
+<p><code>prop:rated=-1</code><br>
+کارت‌هایی که یک روز پیش به آن‌ها پاسخ داده‌اید.</p>
+<p><code>prop:rated=-7</code><br>
+کارت‌هایی که 7 روز پیش به آن‌ها پاسخ داده‌اید.</p>
+<h3 id="first-answered">نخستین پاسخ<a class="anchor" href="#first-answered" aria-hidden="true">#</a></h3>
+<p>این جست‌وجو در <bdi dir="ltr">Anki 2.1.45</bdi> و بالاتر کار می‌کند.</p>
+<p><code>introduced:1</code><br>
+کارت‌هایی که امروز برای نخستین بار به آن‌ها پاسخ داده‌اید.</p>
+<p><code>introduced:365</code><br>
+کارت‌هایی که در 365 روز گذشته برای نخستین بار به آن‌ها پاسخ داده‌اید.</p>
+<h2 id="matching-special-characters">جست‌وجوی نویسه‌های خاص<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
+<p>اگر از نسخه‌ای قدیمی‌تر از <bdi dir="ltr">Anki 2.1.36</bdi> استفاده می‌کنید، ممکن است جست‌وجوهای زیر کار نکنند.</p>
+<p>همان‌طور که در بالا دیدید، بعضی از نویسه‌ها مانند <code>*</code>، <code>_</code> و <code>&quot;</code> در جست‌وجو معنای ویژه‌ای دارند. اگر می‌خواهید خود این نویسه‌ها را پیدا کنید، باید به <bdi dir="ltr">Anki</bdi> بگویید که آن‌ها را نویسهٔ معمولی به حساب بیاورد. این کار را «خنثی کردن نقش ویژهٔ نویسه» (<bdi dir="ltr">escaping a character</bdi>) می‌نامند و بیشتر با علامت نقل‌قول دوتایی و بک‌اسلش انجام می‌شود.</p>
+<ul>
+<li><em>فاصله</em><br>
+برای پیدا کردن متنی که فاصله دارد، کل عبارت را بین دو علامت نقل‌قول دوتایی بگذارید: <code>&quot;entire term&quot;</code>. اگر جست‌وجویتان دونقطه‌دار است، می‌توانید فقط بخش پس از دونقطه را بین دو علامت نقل‌قول بگذارید: <code>part:&quot;after the colon&quot;</code>.</li>
+<li><code>And</code>/<code>Or</code><br>
+برای جست‌وجوی خود این کلمه‌ها، آن‌ها را بین دو علامت نقل‌قول دوتایی بگذارید. برای مثال، <code>dog &quot;and&quot; cat</code> کلمه‌های «<bdi dir="ltr">dog</bdi>»، «<bdi dir="ltr">cat</bdi>» و خود کلمهٔ «<bdi dir="ltr">and</bdi>» را جست‌وجو می‌کند. اگر کل عبارت جست‌وجو را بین دو علامت نقل‌قول گذاشته باشید، همان‌طور که در بالا دربارهٔ فاصله گفته شد، لازم نیست <code>and</code> یا <code>or</code> را جداگانه خنثی کنید.</li>
+<li><code>&quot;</code>، <code>*</code> و <code>_</code><br>
+پیش از این نویسه‌ها یک بک‌اسلش بگذارید تا نویسهٔ معمولی به حساب بیایند. برای مثال، <code>_</code> با هر نویسه‌ای (فقط یک نویسه) مطابقت دارد، ولی <code>\_</code> فقط با خود زیرخط مطابقت دارد.</li>
+<li><code>\</code><br>
+چون بک‌اسلش معنای ویژهٔ نویسه‌های دیگر را از بین می‌برد، خودش هم معنای ویژه‌ای دارد. اگر می‌خواهید خود بک‌اسلش را جست‌وجو کنید، به‌جای <code>\</code> بنویسید <code>\\</code>.</li>
+<li><code>(</code> و <code>)</code><br>
+برای جست‌وجوی پرانتز، می‌توانید کل عبارت را بین دو علامت نقل‌قول بگذارید، از بک‌اسلش استفاده کنید یا هر دو کار را با هم انجام دهید. برای مثال، <code>&quot;(text)&quot;</code>، <code>\(text\)</code> و <code>&quot;\(text\)&quot;</code> جست‌وجوهای یکسانی هستند و <code>(text)</code> را پیدا می‌کنند.</li>
+<li><code>-</code><br>
+اگر عبارت جست‌وجو با <code>-</code> شروع شود، معمولاً نتیجهٔ آن برعکس می‌شود؛ مثلاً <code>-dog</code> هر چیزی جز <bdi dir="ltr">dog</bdi> را پیدا می‌کند. اگر می‌خواهید خود خط تیره را جست‌وجو کنید، می‌توانید از بک‌اسلش استفاده کنید یا متن را بین دو علامت نقل‌قول بگذارید. برای مثال، <code>\-free</code> یا <code>&quot;-free&quot;</code> کلمه‌های «<bdi dir="ltr">guilt-free</bdi>» و «<bdi dir="ltr">cruelty-free</bdi>» را پیدا می‌کند.</li>
+<li><code>:</code><br>
+نقش ویژهٔ دونقطه را باید با بک‌اسلش خنثی کنید، مگر اینکه پیش از آن دونقطهٔ دیگری آمده باشد که خنثی نشده است. برای مثال، <code>w:3:30</code> متن «3:30» را بر اساس مرز کلمه جست‌وجو می‌کند و در آن به بک‌اسلش نیازی نیست. ولی اگر پیش از متن کلیدواژهٔ دونقطه‌داری نیامده باشد، باید دونقطه را این‌گونه خنثی کنید: <code>3\:30</code>.</li>
+<li><code>&lt;</code>، <code>&gt;</code> و <code>=</code><br>
+اگر پس از یک متن، یکی از این نمادهای مقایسه و سپس یک عدد بنویسید، <bdi dir="ltr">Anki</bdi> کل عبارت را مقایسهٔ عددی در فیلد به حساب می‌آورد. اگر می‌خواهید خود این عبارت را جست‌وجو کنید، نقش ویژهٔ نماد مقایسه را خنثی کنید، مثلاً <code>x\&lt;5</code>. در جاهای دیگر، این نمادها نویسهٔ معمولی‌اند؛ پس در <code>&lt;b&gt;</code> لازم نیست چیزی را خنثی کنید.</li>
+<li><code>&amp;</code>، <code>&lt;</code> و <code>&gt;</code><br>
+هنگام جست‌وجو در <bdi dir="ltr">Anki</bdi>، <code>&amp;</code>، <code>&lt;</code> و <code>&gt;</code> جزو کد <bdi dir="ltr">HTML</bdi> به حساب می‌آیند؛ به همین دلیل، جست‌وجوهایی که این نویسه‌ها را دارند آن‌طور که انتظار می‌رود کار نمی‌کنند. ولی می‌توانید آن‌ها را با نامشان در <bdi dir="ltr">HTML</bdi> جست‌وجو کنید (<code>&amp;amp;</code> برای <code>&amp;</code>، <code>&amp;lt;</code> برای <code>&lt;</code> و <code>&amp;gt;</code> برای <code>&gt;</code>). برای مثال، با جست‌وجوی <code>&amp;amp;text</code> یادداشتی پیدا می‌شود که در یکی از فیلدهایش <code>&amp;text</code> آمده است.</li>
+</ul>
+<h3 id="raw-input">ورودی خام<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
+<p>متنی که پس از بعضی از کلیدواژه‌ها (مانند <code>re:</code>) می‌آید ورودی خام به حساب می‌آید، یعنی نویسه‌هایی که در بالا گفته شد تا حد زیادی معنای ویژه‌شان را از دست می‌دهند. در چنین حالتی فقط چند مورد را باید خنثی کنید تا ابهامی پیش نیاید:</p>
+<ul>
+<li>نقش ویژهٔ علامت نقل‌قول دوتایی (<code>&quot;</code>) را باید خنثی کنید.</li>
+<li>اگر عبارت جست‌وجو فاصله یا پرانتز خنثی‌نشده دارد، باید آن را بین دو علامت نقل‌قول بگذارید.</li>
+<li>تعداد بک‌اسلش‌های پایان عبارت جست‌وجو نباید فرد باشد.</li>
+</ul>
+<h2 id="object-ids">شناسه‌ها<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
+<p><code>nid:123</code><br>
+یادداشتی که شناسه‌اش 123 است.</p>
+<p><code>cid:123,456,789</code><br>
+همهٔ کارت‌هایی که شناسه‌شان 123، 456 یا 789 است.</p>
+<p>شناسهٔ یادداشت و کارت را می‌توانید در پنجرهٔ <a href="stats.html">اطلاعات کارت</a> ببینید که از پنجرهٔ «جستجو» باز می‌شود. این جست‌وجوها شاید برای ساختن افزونه یا کارهای دیگری که مستقیم با پایگاه داده سر و کار دارند هم مفید باشند.</p>
+<h2 id="custom-data">داده‌های سفارشی<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
+<p>در <bdi dir="ltr">Anki</bdi> می‌توان مقدار کمی دادهٔ سفارشی (در پنجرهٔ اطلاعات کارت: «داده‌های شخصی») در کارت‌ها ذخیره کرد تا کارهای پیشرفته‌ای مانند استفاده از زمان‌بندهای سفارشی ممکن شود. یکی از کاربردهای مهم این قابلیت در نسخه‌های اولیهٔ <bdi dir="ltr">FSRS</bdi> بود. در <bdi dir="ltr">Anki 23.10</bdi> و بالاتر، چند راه برای جست‌وجوی این داده‌ها هست:</p>
+<p><code>has-cd:v</code><br>
+کارت‌هایی که در داده‌های سفارشی‌شان ویژگی <code>v</code> هست.</p>
+<p><code>prop:cdn:d&gt;5</code><br>
+کارت‌هایی که مقدار <code>d</code> در داده‌های سفارشی‌شان (که معمولاً همان سختی در <bdi dir="ltr">FSRS</bdi> است) بیشتر از 5 است.</p>
+<p><code>prop:cds:v=reschedule</code><br>
+کارت‌هایی که رشتهٔ <code>v</code> در داده‌های سفارشی‌شان برابر با <code>reschedule</code> است.</p>
+<h2 id="other-searches">جست‌وجوهای دیگر<a class="anchor" href="#other-searches" aria-hidden="true">#</a></h2>
+<p><code>prop:due=1 is:learn</code><br>
+کارت‌های یادگیری بین‌روزی که موعدشان فرداست.</p>
+<p><code>prop:due=0 is:learn -introduced:1</code><br>
+کارت‌های یادگیری بین‌روزی که موعدشان امروز است.</p>
+<p><code>prop:resched=0</code><br>
+کارت‌هایی که امروز با <strong>تعیین زمان مرور</strong> یا <strong><bdi dir="ltr">Reschedule cards on change</bdi></strong> <abbr class="en-tag" title="عبارتی که به انگلیسی مانده است">EN</abbr> (زمان‌بندی مجدد کارت‌ها هنگام تغییر) دوباره زمان‌بندی شده‌اند.</p>
+
+</article>
+<div class="pager"><a class="prev" href="filtered-decks.html">→ دسته‌های فیلترشده</a><a class="next" href="importing/intro.html">وارد کردن ←</a></div>
+</main>
+<nav class="toc" aria-label="در این صفحه"><div class="toc-title">در این صفحه</div><ul><li class="d2"><a href="#simple-searches">جست‌وجوهای ساده</a></li><li class="d2"><a href="#limiting-to-a-field">محدود کردن جست‌وجو به یک فیلد</a></li><li class="d3"><a href="#numeric-field-comparisons">مقایسهٔ عددی در فیلدها</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">برچسب‌ها، دسته‌ها، کارت‌ها و یادداشت‌ها</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">نادیده گرفتن اکسان‌ها و نویسه‌های ترکیبی</a></li><li class="d2"><a href="#searching-in-cloze-deletions">جست‌وجو در جاهای خالی</a></li><li class="d2"><a href="#regular-expressions">عبارت‌های منظم</a></li><li class="d2"><a href="#card-state">وضعیت کارت</a></li><li class="d2"><a href="#flags">نشانه‌ها</a></li><li class="d2"><a href="#card-properties">ویژگی‌های کارت</a></li><li class="d2"><a href="#recent-events">رویدادهای اخیر</a></li><li class="d3"><a href="#added">اضافه‌شده</a></li><li class="d3"><a href="#edited">ویرایش‌شده</a></li><li class="d3"><a href="#answered">پاسخ‌داده‌شده</a></li><li class="d3"><a href="#first-answered">نخستین پاسخ</a></li><li class="d2"><a href="#matching-special-characters">جست‌وجوی نویسه‌های خاص</a></li><li class="d3"><a href="#raw-input">ورودی خام</a></li><li class="d2"><a href="#object-ids">شناسه‌ها</a></li><li class="d2"><a href="#custom-data">داده‌های سفارشی</a></li><li class="d2"><a href="#other-searches">جست‌وجوهای دیگر</a></li></ul></nav>
+</div>
+</body>
+</html>

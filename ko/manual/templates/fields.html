@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>교체 필드 · AI가 번역한 비공식 Anki 문서</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/templates/fields.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/templates/fields">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/templates/fields">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/templates/fields.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/templates/fields.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/templates/fields.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/templates/fields.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/templates/fields.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/templates/fields.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/templates/fields.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/templates/fields.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/templates/fields.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/templates/fields.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/templates/fields.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/templates/fields.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/templates/fields.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/templates/fields.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/templates/fields.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/templates/fields.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/templates/fields.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/templates/fields.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/templates/fields.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/templates/fields.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/templates/fields.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/templates/fields.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/templates/fields.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/templates/fields.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/templates/fields.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/templates/fields.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/templates/fields">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/templates/fields.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/templates/fields.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/templates/fields.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/templates/fields.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/templates/fields">
+<link rel="icon" href="../../../favicon.svg">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ko" data-root="../../../" data-noresults="결과 없음" data-unmark="검색한 단어입니다. 강조 표시를 지우려면 단어를 클릭하거나 Esc 키를 누르세요">
+<header class="top">
+<button class="menu" aria-label="메뉴" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="메뉴">☰</a></noscript>
+<a class="brand" href="../../index.html">AI가 번역한 비공식 Anki 문서</a>
+<div class="search"><input type="search" placeholder="검색" aria-label="검색" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="언어" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../../manual/templates/fields.html" data-lang="en" data-same>English</option><option value="../../../ja/manual/templates/fields.html" data-lang="ja" data-same>日本語</option><option value="../../../pt-BR/manual/templates/fields.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../../ru/manual/templates/fields.html" data-lang="ru" data-same>Русский</option><option value="../../../zh-Hans/manual/templates/fields.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../../id/manual/templates/fields.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../../de/manual/templates/fields.html" data-lang="de" data-same>Deutsch</option><option value="../../../es/manual/templates/fields.html" data-lang="es" data-same>Español</option><option value="../../../fr/manual/templates/fields.html" data-lang="fr" data-same>Français</option><option value="../../../uk/manual/templates/fields.html" data-lang="uk" data-same>Українська</option><option value="../../../it/manual/templates/fields.html" data-lang="it" data-same>Italiano</option><option value="../../../pl/manual/templates/fields.html" data-lang="pl" data-same>Polski</option><option value="../../../zh-Hant/manual/templates/fields.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="fields.html" data-lang="ko" data-same selected>한국어</option><option value="../../../vi/manual/templates/fields.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../../tr/manual/templates/fields.html" data-lang="tr" data-same>Türkçe</option><option value="../../../cs/manual/templates/fields.html" data-lang="cs" data-same>Čeština</option><option value="../../../sv/manual/templates/fields.html" data-lang="sv" data-same>Svenska</option><option value="../../../hu/manual/templates/fields.html" data-lang="hu" data-same>Magyar</option><option value="../../../fi/manual/templates/fields.html" data-lang="fi" data-same>Suomi</option><option value="../../../ca/manual/templates/fields.html" data-lang="ca" data-same>Català</option><option value="../../../el/manual/templates/fields.html" data-lang="el" data-same>Ελληνικά</option><option value="../../../hr/manual/templates/fields.html" data-lang="hr" data-same>Hrvatski</option><option value="../../../uz/manual/templates/fields.html" data-lang="uz" data-same>Özbekça</option><option value="../../../kk/manual/templates/fields.html" data-lang="kk" data-same>Қазақша</option><option value="../../../eo/manual/templates/fields.html" data-lang="eo" data-same>Esperanto</option><option value="../../../gl/manual/templates/fields.html" data-lang="gl" data-same>Galego</option><option value="../../../be/manual/templates/fields.html" data-lang="be" data-same>Беларуская</option><option value="../../../ar/manual/templates/fields.html" data-lang="ar" data-same>العربية</option><option value="../../../fa/manual/templates/fields.html" data-lang="fa" data-same>فارسی</option><option value="../../../he/manual/templates/fields.html" data-lang="he" data-same>עברית</option><option value="../../../yi/manual/templates/fields.html" data-lang="yi" data-same>ייִדיש</option><option value="../../../ug/manual/templates/fields.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="언어">한국어</summary><ul><li><a href="../../../manual/templates/fields.html" hreflang="en" lang="en">English</a></li><li><a href="../../../ja/manual/templates/fields.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../../pt-BR/manual/templates/fields.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../../ru/manual/templates/fields.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../../zh-Hans/manual/templates/fields.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../id/manual/templates/fields.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../de/manual/templates/fields.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../es/manual/templates/fields.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/manual/templates/fields.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../uk/manual/templates/fields.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../../it/manual/templates/fields.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../../pl/manual/templates/fields.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../../zh-Hant/manual/templates/fields.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="fields.html" hreflang="ko" lang="ko" aria-current="true">한국어</a></li><li><a href="../../../vi/manual/templates/fields.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../../tr/manual/templates/fields.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../../cs/manual/templates/fields.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../../sv/manual/templates/fields.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../../hu/manual/templates/fields.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../../fi/manual/templates/fields.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../../ca/manual/templates/fields.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../../el/manual/templates/fields.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../../hr/manual/templates/fields.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../../uz/manual/templates/fields.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../../kk/manual/templates/fields.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../../eo/manual/templates/fields.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../../gl/manual/templates/fields.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../../be/manual/templates/fields.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../../ar/manual/templates/fields.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../../fa/manual/templates/fields.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../../he/manual/templates/fields.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../../yi/manual/templates/fields.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../../ug/manual/templates/fields.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">공식 Anki 문서(영어)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="메뉴"><details class="tab" open><summary class="tab-title">데스크톱용 Anki 설명서</summary><ul><li><a href="../intro.html">소개</a></li><li><a href="../getting-started.html">시작하기</a></li><li><a href="../background.html">배경 지식</a></li><li class="group"><details><summary>플랫폼별 참고 사항</summary><ul><li><a href="../platform/intro.html">플랫폼별 참고 사항</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html">Windows</a></li><li><a href="../platform/windows/installing.html">설치와 업그레이드</a></li><li><a href="../platform/windows/installation-issues.html">설치 문제</a></li><li><a href="../platform/windows/startup-issues.html">시작 문제</a></li><li><a href="../platform/windows/display-issues.html">화면 표시 문제</a></li><li><a href="../platform/windows/copy-and-paste.html">복사와 붙여 넣기 문제</a></li><li><a href="../platform/windows/text-size.html">글자 크기</a></li><li><a href="../platform/windows/permission-problems.html">권한 문제</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="../platform/mac/intro.html">macOS</a></li><li><a href="../platform/mac/installing.html">설치와 업그레이드</a></li><li><a href="../platform/mac/display-issues.html">화면 표시 문제</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html">Linux</a></li><li><a href="../platform/linux/installing.html">설치와 업그레이드</a></li><li><a href="../platform/linux/missing-libraries.html">누락된 라이브러리</a></li><li><a href="../platform/linux/display-issues.html">화면 표시 문제</a></li><li><a href="../platform/linux/blank-window.html">메인 창이 비어 있을 때</a></li><li><a href="../platform/linux/distro-packages.html">Linux 배포판 패키지</a></li><li><a href="../platform/linux/gtk-theme.html">잘못된 GTK 테마</a></li><li><a href="../platform/linux/wayland.html">Wayland</a></li><li><a href="../platform/linux/input-methods.html">입력 방식</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">도움 받기</a></li><li><a href="../studying.html">공부하기</a></li><li><a href="../editing.html">추가와 편집</a></li><li class="group"><details open><summary>카드 템플릿</summary><ul><li><a href="intro.html">카드 템플릿</a></li><li><a href="fields.html" aria-current="page" class="current">교체 필드</a></li><li><a href="generation.html">카드 생성</a></li><li><a href="styling.html">스타일과 HTML</a></li><li><a href="errors.html">검사와 오류</a></li></ul></details></li><li><a href="../preferences.html">환경 설정</a></li><li><a href="../deck-options.html">덱 옵션</a></li><li><a href="../syncing.html">AnkiWeb과 동기화하기</a></li><li><a href="../profiles.html">프로필</a></li><li><a href="../browsing.html">탐색</a></li><li><a href="../filtered-decks.html">필터된 덱</a></li><li><a href="../searching.html">검색</a></li><li class="group"><details><summary>가져오기</summary><ul><li><a href="../importing/intro.html">가져오기</a></li><li><a href="../importing/text-files.html">텍스트 파일</a></li><li><a href="../importing/packaged-decks.html">압축된 덱</a></li></ul></details></li><li><a href="../exporting.html">내보내기</a></li><li><a href="../backups.html">백업</a></li><li><a href="../files.html">파일 관리</a></li><li><a href="../stats.html">통계</a></li><li><a href="../media.html">미디어</a></li><li><a href="../math.html">수식과 기호</a></li><li><a href="../leeches.html">Leech</a></li><li><a href="../addons.html">확장 프로그램</a></li><li><a href="../troubleshooting.html">문제 해결</a></li><li><a href="../sync-server.html">동기화 서버</a></li><li><a href="../misc.html">기타</a></li><li><a href="../contrib.html">기여하기</a></li><li><a href="../resources.html">자료</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">소개</a></li><li><a href="../../ankimobile/support.html">지원</a></li><li><a href="../../ankimobile/interface-language.html">사용자 인터페이스 언어</a></li><li><a href="../../ankimobile/syncing.html">클라우드 동기화</a></li><li><a href="../../ankimobile/shared-decks.html">공유 덱</a></li><li><a href="../../ankimobile/deck-list.html">덱 목록</a></li><li><a href="../../ankimobile/study-screen.html">학습 화면</a></li><li><a href="../../ankimobile/study-tools.html">학습 도구</a></li><li><a href="../../ankimobile/editing.html">추가와 편집</a></li><li><a href="../../ankimobile/preferences.html">환경 설정</a></li><li><a href="../../ankimobile/collection-transfer.html">컬렉션 전송</a></li><li><a href="../../ankimobile/tts.html">텍스트 읽어 주기(TTS)</a></li><li><a href="../../ankimobile/mathjax.html">MathJax</a></li><li><a href="../../ankimobile/custom-fonts.html">사용자 지정 글꼴</a></li><li><a href="../../ankimobile/night-mode.html">야간 모드 스타일</a></li><li><a href="../../ankimobile/url-schemes.html">URL 스킴</a></li><li><a href="../../ankimobile/reinstalling.html">여러 기기에 AnkiMobile 설치하기</a></li><li><a href="../../ankimobile/beta-testing.html">AnkiMobile 베타 테스트</a></li><li><a href="../../ankimobile/more.html">기타 기능</a></li></ul></details><details class="tab"><summary class="tab-title">자주 묻는 질문</summary><ul><li><a href="../../faqs/intro.html">소개</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">자동 백업 복원하기(잃어버린 데이터 복구하기)</a></li><li class="group"><details><summary>카드와 노트</summary><ul><li><a href="../../faqs/linking-cards-together.html">카드끼리 연결할 수 있나요?</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">카드 내용을 한 부분씩 차례로 보여 줄 수 있나요?</a></li><li><a href="../../faqs/card-template-has-a-problem.html">카드 템플릿에 오류가 있습니다</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">카드가 뒤집혀 나오거나 두 번 나타납니다</a></li><li><a href="../../faqs/characters-are-cut-off.html">글자가 잘려 보입니다</a></li><li><a href="../../faqs/customizing-mathjax.html">MathJax 맞춤 설정</a></li><li><a href="../../faqs/errors-when-recording.html">녹음할 때 생기는 오류</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">카드에 불필요한 글자가 나타납니다</a></li><li><a href="../../faqs/multiple-choice-questions.html">객관식 문제</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">카드에 빈칸이 없습니다</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">컬렉션의 카드 인쇄하기</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">중복된 노트 유형 삭제하기</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">“Note not updated, as note type has been modified since you first imported the note, and 'Merge note types' was not enabled”(노트를 처음 가져온 뒤 노트 유형이 수정되었고 ‘노트 타입 병합’을 켜지 않아 노트를 업데이트하지 않음)</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">소리/이미지 미디어 파일이 사라졌습니다!</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">필드 하나를 여러 필드로 나누기</a></li><li><a href="../../faqs/text-to-speech-support.html">텍스트 읽어 주기(TTS) 지원</a></li><li><a href="../../faqs/sticky-fields.html">새 카드를 추가할 때 일부 필드가 비워지지 않습니다!</a></li></ul></details></li><li class="group"><details><summary>덱</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">원하는 덱이 AnkiWeb에서 사라졌습니다</a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">공유 덱에서 이미지가 표시되지 않거나 오디오가 재생되지 않습니다</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">카드가 “기본” 덱에 들어갑니다</a></li><li><a href="../../faqs/hiding-decks.html">덱 숨기기</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">다른 사람과 함께 덱을 만들려면 어떻게 해야 하나요?</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">카드를 다른 덱으로 옮기려면 어떻게 해야 하나요?</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">두 덱 병합하기/합치기</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">JavaScript가 제대로 작동하지 않는 공유 덱</a></li><li><a href="../../faqs/timestamps-in-the-future.html">미래 시점의 타임스탬프 때문에 가져오기/내보내기가 실패합니다</a></li></ul></details></li><li class="group"><details><summary>일정</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html">Anki가 카드를 모두 보여 주지 않습니다!</a></li><li><a href="../../faqs/study-in-a-particular-order.html">카드를 특정한 순서로 공부할 수 있나요?</a></li><li><a href="../../faqs/due-times-after-a-break.html">공부를 쉰 뒤의 만기</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">같은 카드가 중복으로 나옵니다</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">“어려움”/“알맞음”의 복습간격이 “알맞음”/“쉬움”보다 깁니다</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">휴가를 떠납니다. 스케줄러를 잠시 멈출 수 있나요?</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">학습 단계가 생략되거나 반복됩니다</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">덱의 학습 진도 초기화하기</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">큰 시험을 준비할 때 쓰는 Anki 설정</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">Anki 2.1 스케줄러</a></li><li><a href="../../faqs/the-2021-scheduler.html">Anki V3 스케줄러</a></li><li><a href="../../faqs/timezone-handling-changes.html">시간대 처리 방식 변경</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">Anki는 어떤 간격 반복 알고리즘을 사용하나요?</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">FSRS 자주 묻는 질문</a></li></ul></details></li><li class="group"><details><summary>동기화와 AnkiWeb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">AnkiWeb 계정 삭제</a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb에 파일 크기 제한이 있나요?</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">일부 덱만 동기화할 수 있나요?</a></li><li><a href="../../faqs/email-verification.html">이메일 인증</a></li><li><a href="../../faqs/emails-not-being-received.html">이메일이 오지 않습니다</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">동기화 중에 나타나는 “네트워크 오류가 발생함.” 메시지</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">미디어 파일은 동기화하는 데 시간이 걸릴 수 있습니다</a></li><li><a href="../../faqs/outlook-silently-discards-email.html">Outlook.com이 이메일을 아무 알림 없이 버립니다</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">여러 프로필 동기화하기</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">동기화 중에 나타나는 “접속 시간이 초과되었습니다.” 오류</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">AnkiWeb이나 모바일 앱에서 소리/이미지가 나오지 않습니다</a></li></ul></details></li><li class="group"><details><summary>데스크톱용 Anki</summary><ul><li><a href="../../faqs/shortcut-not-working.html">단축키가 작동하지 않습니다</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki가 로컬 포트에 연결할 수 있어야 합니다</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">Anki가 시계가 맞지 않는다고 합니다</a></li><li><a href="../../faqs/changing-the-font.html">글꼴 바꾸기</a></li><li><a href="../../faqs/changing-the-interface-language.html">인터페이스 언어 바꾸기</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">백신 프로그램에서 Anki가 감염되었다고 나옵니다!</a></li><li><a href="../../faqs/running-from-python.html">Python에서 Anki 실행하기</a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina 디스플레이에서 스크린샷이 크고 흐릿하게 보입니다</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">AnkiMobile 환불 요청하기</a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">AnkiMobile 충돌 로그 수집하기</a></li></ul></details></li><li class="group"><details><summary>다른 앱</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid에는 별도의 지원 사이트가 있습니다</a></li><li><a href="../../faqs/anki-knockoffs.html">Anki 모방 앱</a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal은 여기서 지원하지 않습니다</a></li><li><a href="../../faqs/we-do-not-make-robots.html">저희는 로봇을 만들지 않습니다</a></li></ul></details></li><li class="group"><details><summary>기타</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">Anki 2.0 지원이 종료되었습니다</a></li><li><a href="../../faqs/anki-2.0-add-ons.html">Anki 2.0 확장 프로그램</a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">회사나 학교에서 Anki를 사용할 수 있나요?</a></li><li><a href="../../faqs/how-can-i-donate.html">어떻게 기부할 수 있나요?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">이 번역에 대하여</a></div></nav>
+<main>
+<article>
+<h1>교체 필드</h1>
+
+<div class="callout callout-info" role="note"><p>이 페이지는 Anki 문서의 <a href="https://docs.ankiweb.net/manual/templates/fields" rel="noopener">영어 원문 페이지</a>를 Claude가 옮긴 비공식 AI 번역입니다(영어판 9bbf015de0). Ankitects와는 관련이 없습니다. 라이선스: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../../about.html">이 번역에 대한 안내와 오류 신고</a>.</p>
+</div>
+<div class="callout callout-note" role="note"><p><abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 표시가 있는 레이블은 영어판에 표시되는 그대로 영어로 적었습니다. 한국어 공식 번역을 확인할 수 없었거나(예: 공개되어 있지 않은 AnkiMobile 자체 인터페이스 문구) 앱에서도 영어로 표시되기 때문입니다. 도움이 되는 경우에는 괄호 안에 번역을 덧붙였습니다. 사용 중인 앱에서는 표현이 다를 수 있습니다.</p>
+</div>
+<h2 id="basic-replacements">기본 교체 필드<a class="anchor" href="#basic-replacements" aria-hidden="true">#</a></h2>
+<p>가장 기본적인 템플릿은 대략 다음과 같습니다.</p>
+<pre><code class="language-text">    {{Front}}</code></pre>
+<div class="callout callout-note" role="note"><p>Front <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr>, Back <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr>, Text <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 같은 필드 이름은 Anki가 기본 노트 유형을 만들 때 붙입니다. 이 필드들은 한국어 Anki에서도 이름이 영어 그대로이므로, 예시를 적힌 그대로 쓰면 됩니다. 다만 Anki가 다른 언어로 설정되어 있을 때 만든 노트 유형(예: 오래된 컬렉션이나 공유 덱의 노트 유형)은 필드 이름이 다를 수 있습니다. 사용하는 노트 유형에 표시되는 필드 이름을 쓰세요.</p>
+</div>
+<p>텍스트를 중괄호로 감싸면 Anki는 그 이름의 필드를 찾아 텍스트를 그 필드의 실제 내용으로 바꿉니다.</p>
+<p>필드 이름은 대소문자를 구분합니다. 필드 이름이 <code>Front</code>라면 <code>{{front}}</code>라고 써서는 제대로 작동하지 않습니다.</p>
+<p>템플릿에는 필드뿐 아니라 원하는 텍스트도 넣을 수 있습니다. 예를 들어 각국의 수도를 공부하면서 “국가” 필드가 있는 노트 유형을 만들었다면, 앞면 템플릿을 다음과 같이 만들 수 있습니다.</p>
+<pre><code class="language-text">    {{국가}}의 수도는 어디입니까?</code></pre>
+<p>기본 뒷면 템플릿은 대략 다음과 같습니다.</p>
+<pre><code class="language-text">    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{Back}}</code></pre>
+<p>이 템플릿은 “앞면의 텍스트를 표시한 뒤 구분선을 넣고, 그 아래에 Back <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 필드를 표시하라”는 뜻입니다.</p>
+<p>“id=answer” 부분은 질문과 답의 경계가 어디인지 나타냅니다. 이 덕분에 긴 카드에서 <strong>정답 보기</strong> 버튼을 누르면 답이 시작되는 위치까지 자동으로 스크롤됩니다(화면이 작은 모바일 기기에서 특히 유용합니다). 답 앞에 가로줄을 두고 싶지 않다면 문단이나 div 같은 다른 HTML 요소를 대신 사용할 수 있습니다.</p>
+<h2 id="newlines">줄 바꿈<a class="anchor" href="#newlines" aria-hidden="true">#</a></h2>
+<p>카드 템플릿은 웹 페이지와 비슷해서, 줄을 바꾸려면 특별한 명령이 필요합니다. 예를 들어 템플릿에 다음과 같이 썼다고 해 봅시다.</p>
+<pre><code class="language-text">    하나
+    둘</code></pre>
+<p>미리 보기에서는 실제로 다음과 같이 보입니다.</p>
+<pre><code class="language-text">    하나 둘</code></pre>
+<p>줄을 바꾸려면 다음과 같이 줄 끝에 &lt;br&gt; 코드를 넣어야 합니다.</p>
+<pre><code class="language-text">    하나&lt;br&gt;
+    둘</code></pre>
+<p>br 코드는 줄 바꿈을 뜻하는 “(line) br(eak)”의 줄임말입니다.</p>
+<p>필드도 마찬가지입니다. 필드 두 개를 한 줄에 하나씩 표시하려면 다음과 같이 씁니다.</p>
+<pre><code class="language-text">    {{Field 1}}&lt;br&gt;
+    {{Field 2}}</code></pre>
+<h2 id="text-to-speech-for-individual-fields">개별 필드 읽어 주기(TTS)<a class="anchor" href="#text-to-speech-for-individual-fields" aria-hidden="true">#</a></h2>
+<p>이 기능을 쓰려면 Anki 2.1.20, AnkiMobile 2.0.56 또는 AnkiDroid 2.17이 필요합니다.</p>
+<p>Anki가 Front <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 필드를 미국 영어 음성으로 읽게 하려면 카드 템플릿에 다음을 넣으면 됩니다.</p>
+<pre><code class="language-text">    {{tts en_US:Front}}</code></pre>
+<p>Windows, macOS, iOS에서는 Anki가 운영 체제에 내장된 음성을 사용합니다.</p>
+<p>Linux용 Anki에는 TTS 엔진이 들어 있지 않습니다. TTS 확장 프로그램을 설치하기 전까지는 <code>{{tts}}</code> 태그가 있는 카드에 <code>no players found for TTSTag(...)</code>라는 메시지가 표시됩니다. 샘플로 제공되는 <a href="https://ankiweb.net/shared/info/391644525" rel="noopener">gTTS text to speech support</a> (영어) 확장 프로그램만으로도 충분한 사람이 많습니다. 설치 방법은 다음과 같습니다.</p>
+<ol>
+<li><strong>도구 → 확장 프로그램 → 확장 프로그램 가져오기…</strong></li>
+<li><code>391644525</code>를 붙여 넣고 확인 버튼을 클릭하세요.</li>
+<li>Anki를 재시작하세요.</li>
+</ol>
+<p>확장 프로그램을 설치한 뒤 Anki를 재시작하세요. 그러면 TTS 태그에서 그 확장 프로그램이 지원하는 언어를 사용할 수 있습니다.</p>
+<p>사용할 수 있는 언어/음성의 전체 목록을 보려면 카드 템플릿에 다음을 넣으세요.</p>
+<pre><code class="language-text">    {{tts-voices:}}</code></pre>
+<p>선택한 언어를 지원하는 음성이 여러 개라면 원하는 음성을 목록으로 지정할 수 있습니다. 그러면 Anki가 그중 사용할 수 있는 첫 번째 음성을 고릅니다. 예를 들면 다음과 같습니다.</p>
+<pre><code class="language-text">    {{tts ja_JP voices=Apple_Otoya,Microsoft_Haruka:Field}}</code></pre>
+<p>이렇게 하면 Apple 기기에서는 Otoya를, Windows PC에서는 Haruka를 사용합니다.</p>
+<p>일부 TTS 엔진에서는 다음과 같이 속도를 바꿔 지정할 수 있습니다.</p>
+<pre><code class="language-text">    {{tts fr_FR speed=0.8:SomeField}}</code></pre>
+<p>속도와 음성은 생략할 수 있지만, 언어는 반드시 넣어야 합니다.</p>
+<p>Mac에서는 사용할 수 있는 음성을 다음과 같이 직접 설정할 수 있습니다.</p>
+<ul>
+<li>“시스템 설정”(이전 버전의 macOS에서는 “시스템 환경설정”)을 여세요. </li>
+<li>“손쉬운 사용”을 클릭하세요.</li>
+<li>“읽기 및 말하기”(이전 버전의 macOS에서는 “콘텐츠 말하기”)를 클릭하세요. </li>
+<li>“시스템 음성” 옆의 “정보” 버튼을 클릭하세요. (이전 버전의 macOS에서는 “시스템 음성” 메뉴에서 “음성 관리” 또는 “사용자화”를 선택하세요.) </li>
+</ul>
+<p>음성마다 듣기 좋은 정도가 다르므로 여러 음성을 시험해 보고 마음에 드는 것을 고르세요. Siri 음성은 Apple 앱에서만 사용할 수 있습니다. 새 음성을 설치한 뒤에는 Anki를 재시작해야 새 음성을 사용할 수 있습니다.</p>
+<p>Windows에서는 Cortana 같은 일부 음성을 선택할 수 없습니다. Microsoft가 이런 음성을 다른 앱에서 쓸 수 없게 해 두었기 때문입니다.</p>
+<p>빈칸 뚫기 노트 유형에서는 다음과 같이 <code>cloze-only</code> 필터를 사용해 빈칸으로 가린 부분만 Anki가 읽게 할 수 있습니다.</p>
+<pre><code class="language-text">    {{tts en_US:cloze-only:Text}}</code></pre>
+<p>cloze-only 필터는 Anki 2.1.29 이상, AnkiMobile 2.0.65 이상, AnkiDroid 2.17 이상에서 지원됩니다.</p>
+<h2 id="text-to-speech-for-multiple-fields-and-static-text">여러 필드와 고정 텍스트 읽어 주기(TTS)<a class="anchor" href="#text-to-speech-for-multiple-fields-and-static-text" aria-hidden="true">#</a></h2>
+<p>이 기능을 쓰려면 Anki 2.1.50 이상, AnkiMobile 2.0.84 이상 또는 AnkiDroid 2.17 이상이 필요합니다.</p>
+<p>템플릿에 직접 쓴 고정 텍스트나 여러 필드를 TTS로 읽게 하려면 다음과 같이 쓰면 됩니다.</p>
+<pre><code>[anki:tts lang=ko_KR] 이 텍스트는 소리 내어 읽힙니다. 다음은 {{Field1}}, {{Field2}}입니다[/anki:tts]
+
+이것은 템플릿의 다른 텍스트입니다. 태그 밖에 있으므로 읽히지 않습니다.</code></pre>
+<h2 id="special-fields">특수 필드<a class="anchor" href="#special-fields" aria-hidden="true">#</a></h2>
+<p>템플릿에 넣을 수 있는 특수 필드가 몇 가지 있습니다.</p>
+<pre><code class="language-text">    노트의 태그: {{Tags}}
+
+    노트 유형: {{Type}}
+
+    카드의 덱: {{Deck}}
+
+    카드의 하위 덱: {{Subdeck}}
+
+    카드의 플래그: {{CardFlag}}
+
+    카드 유형(&quot;카드 1&quot; 등): {{Card}}
+
+    앞면 템플릿의 내용
+    (뒷면 템플릿에서만 사용 가능): {{FrontSide}}</code></pre>
+<p>FrontSide는 카드 앞면에 있던 오디오를 자동으로 재생하지 않습니다. 같은 오디오를 카드 앞면과 뒷면에서 모두 자동으로 재생하려면, 뒷면에도 오디오 필드를 직접 넣어야 합니다.</p>
+<p>다른 필드와 마찬가지로 특수 필드의 이름도 대소문자를 구분합니다. 예를 들어 <code>{{tags}}</code>가 아니라 <code>{{Tags}}</code>라고 써야 합니다.</p>
+<h2 id="hint-fields">힌트 필드<a class="anchor" href="#hint-fields" aria-hidden="true">#</a></h2>
+<p>카드 앞면이나 뒷면에 필드를 넣되, 직접 펼치기 전까지는 숨겨 둘 수 있습니다. 이런 필드를 <em>힌트 필드</em>라고 합니다. 힌트를 넣기에 앞서, Anki에서 질문에 답하기 쉽게 만들수록 실제 생활에서 그 질문을 만났을 때 기억해 낼 가능성은 낮아진다는 점을 염두에 두세요. 진행하기 전에 <a href="https://super-memory.com/articles/20rules.htm" rel="noopener">https://super-memory.com/articles/20rules.htm</a> (영어)에서 “최소 정보 원칙(minimum information principle)”에 관한 글을 읽어 보세요.</p>
+<p>먼저, 힌트를 넣어 둘 필드가 아직 없다면 필드를 하나 추가해야 합니다. 방법을 잘 모르겠다면 <a href="../editing.html#customizing-fields">필드 맞춤 설정</a> 섹션을 참고하세요.</p>
+<p>MyField라는 필드를 만들었다면, 템플릿에 다음을 넣어 그 필드를 카드에 포함하되 기본적으로는 숨기게 할 수 있습니다.</p>
+<pre><code class="language-text">    {{hint:MyField}}</code></pre>
+<p>이렇게 하면 필드 이름(여기서는 MyField)이 적힌 링크가 나타나고, 이 링크를 클릭하면 카드에 필드의 내용이 표시됩니다. (MyField가 비어 있으면 아무것도 나타나지 않습니다.) </p>
+<p>질문에서 힌트를 펼친 다음 답을 표시하면 힌트는 다시 숨겨집니다. 답이 표시될 때 힌트가 항상 펼쳐져 있게 하려면, 뒷면 템플릿에서 <code>{{FrontSide}}</code>를 지우고 표시하고 싶은 필드를 직접 넣어야 합니다.</p>
+<p>현재는 오디오에 힌트 필드를 사용할 수 없습니다. 힌트 링크를 클릭했는지와 관계없이 오디오가 재생됩니다.</p>
+<p>모양이나 동작을 바꾸고 싶다면 힌트 필드를 직접 만들어야 합니다. 이 작업은 지원해 드릴 수 없지만, 다음 코드를 출발점으로 삼아 보세요.</p>
+<pre><code class="language-text">    {{#Back}}
+    &lt;a class=hint href=&quot;#&quot;
+    onclick=&quot;this.style.display='none';document.getElementById('hint4753594160').style.display='inline-block';return false;&quot;&gt;
+    뒷면 보기&lt;/a&gt;&lt;div id=&quot;hint4753594160&quot; class=hint style=&quot;display: none&quot;&gt;{{Back}}&lt;/div&gt;
+    {{/Back}}</code></pre>
+<h2 id="dictionary-links">사전 링크<a class="anchor" href="#dictionary-links" aria-hidden="true">#</a></h2>
+<p>교체 필드를 사용해 사전 링크를 만들 수도 있습니다. 어떤 언어를 공부하고 있고, 즐겨 쓰는 온라인 사전에서 다음과 같은 웹 URL로 텍스트를 검색할 수 있다고 해 봅시다.</p>
+<pre><code class="language-text">    http://example.com/search?q=myword</code></pre>
+<p>템플릿에 다음과 같이 쓰면 자동으로 링크를 추가할 수 있습니다.</p>
+<pre><code class="language-text">    {{표현}}
+
+    &lt;a href=&quot;http://example.com/search?q={{표현}}&quot;&gt;사전에서 찾기&lt;/a&gt;</code></pre>
+<p>위 템플릿을 쓰면 복습할 때 링크를 클릭해 각 노트의 표현을 검색할 수 있습니다. 다만 주의할 점이 있으니 다음 섹션을 참고하세요.</p>
+<h2 id="html-stripping">HTML 제거<a class="anchor" href="#html-stripping" aria-hidden="true">#</a></h2>
+<p>템플릿과 마찬가지로 필드도 HTML로 저장됩니다. 위의 사전 링크 예에서 표현 필드에 서식 없이 “myword”라는 단어만 들어 있다면 HTML도 똑같이 “myword”입니다. 하지만 필드에 서식을 넣으면 HTML이 추가로 들어갑니다. 예를 들어 “myword”를 굵게 했다면 실제 HTML은 “&lt;b&gt;myword&lt;/b&gt;”가 됩니다.</p>
+<p>이런 HTML은 사전 링크 같은 경우에 문제가 될 수 있습니다. 위 예의 사전 링크는 결국 다음과 같이 됩니다.</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q=&lt;b&gt;myword&lt;/b&gt;&quot;&gt;사전에서 찾기&lt;/a&gt;</code></pre>
+<p>링크에 덧붙은 문자 때문에 사전 사이트가 검색어를 제대로 알아보지 못해, 일치하는 결과가 하나도 나오지 않을 가능성이 큽니다.</p>
+<p>이 문제를 해결하기 위해 Anki에는 필드를 교체할 때 서식을 제거하는 기능이 있습니다. 필드 이름 앞에 text:를 붙이면 Anki가 서식을 전혀 넣지 않습니다. 따라서 서식이 있는 텍스트에서도 작동하는 사전 링크는 다음과 같습니다.</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q={{text:표현}}&quot;&gt;사전에서 찾기&lt;/a&gt;</code></pre>
+<h2 id="right-to-left-text">오른쪽에서 왼쪽으로 쓰는 텍스트<a class="anchor" href="#right-to-left-text" aria-hidden="true">#</a></h2>
+<p>오른쪽에서 왼쪽으로 읽는 언어를 사용한다면 템플릿을 다음과 같이 조정해야 합니다.</p>
+<pre><code class="language-text">    &lt;div dir=rtl&gt;{{FieldThatHasRTLTextInIt}}&lt;/div&gt;</code></pre>
+<h2 id="ruby-characters">루비 문자<a class="anchor" href="#ruby-characters" aria-hidden="true">#</a></h2>
+<p>일부 언어에서는 글자의 발음을 나타내려고 텍스트 위에 주석을 다는 경우가 흔합니다. 이런 주석을 <a href="https://en.wikipedia.org/wiki/Ruby_character" rel="noopener">루비 문자</a> (영어)라고 합니다. 일본어에서는 <a href="https://en.wikipedia.org/wiki/Furigana" rel="noopener">후리가나</a> (영어)라고 합니다.</p>
+<p>Anki에서는 다음 구문으로 루비 문자를 표시할 수 있습니다.</p>
+<pre><code class="language-text">    Text[Ruby]</code></pre>
+<p>위 텍스트가 MyField에 적혀 있다고 해 봅시다. <code>{{Myfield}}</code>만 쓰면 기본적으로 필드가 적힌 그대로 표시됩니다. 루비 문자를 텍스트 위에 제대로 배치하려면 템플릿에서 다음과 같이 <code>furigana</code> 필터를 사용하세요.</p>
+<pre><code class="language-text">    {{furigana:MyField}}</code></pre>
+<p>몇 가지 예를 들면 다음과 같습니다.</p>
+<div class="table-wrap"><table><thead><tr><th>원본 텍스트</th><th>렌더링된 텍스트</th></tr></thead><tbody><tr><td><code>Text[Ruby]</code></td><td><ruby><rb>Text</rb><rt>Ruby</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>世[よ]の 中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby>の<ruby><rb>中</rb><rt>なか</rt></ruby></td></tr>
+<tr><td><code>世[よ]の中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby><ruby><rb>の中</rb><rt>なか</rt></ruby> <em>(잘못됨!)</em></td></tr></tbody></table></div>
+<p>세 번째 예에서 中 앞에 공백이 있다는 점에 주목하세요. 이 공백이 있어야 루비 텍스트가 그 글자에만 적용됩니다. 공백이 없으면 네 번째 예처럼 루비 텍스트가 の 위에 잘못 놓입니다.</p>
+<h3 id="additional-ruby-character-filters">그 밖의 루비 문자 필터<a class="anchor" href="#additional-ruby-character-filters" aria-hidden="true">#</a></h3>
+<p><code>furigana</code> 필터 외에 <code>kana</code> 필터와 <code>kanji</code> 필터를 사용하면 루비 텍스트의 특정 부분만 표시할 수도 있습니다. <code>kana</code> 필터는 루비 텍스트만 표시하고, <code>kanji</code> 필터는 루비 텍스트를 완전히 없앱니다.</p>
+<div class="table-wrap"><table><thead><tr><th>원본 텍스트</th><th>필드 필터</th><th>렌더링된 텍스트</th></tr></thead><tbody><tr><td><code>日本語[にほんご]</code></td><td><code>{{furigana:MyField}}</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kana:MyField}}</code></td><td>にほんご</td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kanji:MyField}}</code></td><td>日本語</td></tr></tbody></table></div>
+<p>이 이름들도 일본어에서 빌려 온 것입니다. kana는 단어의 발음을 나타내는 표음 문자 체계인 <a href="https://en.wikipedia.org/wiki/Kana" rel="noopener">가나</a> (영어)를, kanji는 일본어에서 쓰는 <a href="https://en.wikipedia.org/wiki/Kanji" rel="noopener">한자</a> (영어)를 가리킵니다.</p>
+<h2 id="media--latex">미디어와 LaTeX<a class="anchor" href="#media--latex" aria-hidden="true">#</a></h2>
+<p>Anki는 템플릿에서 미디어 참조를 검사하지 않습니다. 검사하는 데 시간이 오래 걸리기 때문입니다. 그래서 템플릿에 미디어를 넣을 때는 알아 둘 점이 있습니다.</p>
+<h3 id="static-soundsimages">고정된 소리/이미지<a class="anchor" href="#static-soundsimages" aria-hidden="true">#</a></h3>
+<p>모든 카드에 똑같이 들어가는 이미지나 소리(예: 각 카드 위쪽의 회사 로고)를 넣고 싶다면 다음과 같이 하세요.</p>
+<ol>
+<li>파일 이름이 밑줄로 시작하도록 바꾸세요(예: “_logo.jpg”). 이름이 밑줄로 시작하면 Anki는 그 파일을 템플릿에서 쓰는 파일로 보고, 덱을 공유할 때 함께 내보냅니다.</li>
+<li>앞면 템플릿이나 뒷면 템플릿에 다음과 같이 미디어 참조를 넣으세요.</li>
+</ol>
+<pre><code class="language-text">    &lt;img src=&quot;_logo.jpg&quot;&gt;</code></pre>
+<h3 id="field-references">필드 참조<a class="anchor" href="#field-references" aria-hidden="true">#</a></h3>
+<p>필드를 가리키는 미디어 참조는 지원하지 않습니다. 복습할 때 표시될 수도 있고 표시되지 않을 수도 있으며, 사용되지 않는 미디어 검사나 가져오기/내보내기 같은 작업에서는 작동하지 않습니다. 작동하지 않는 예는 다음과 같습니다.</p>
+<pre><code class="language-text">    &lt;img src=&quot;{{표현}}.jpg&quot;&gt;
+
+    [sound:{{단어}}]
+
+    [latex]{{Field 1}}[/latex]</code></pre>
+<p>대신 미디어 참조를 필드 안에 넣어야 합니다. 자세한 내용은 <a href="../importing/text-files.html#importing-media">미디어 가져오기</a> 섹션을 참고하세요.</p>
+<h2 id="checking-your-answer">답 확인하기<a class="anchor" href="#checking-your-answer" aria-hidden="true">#</a></h2>
+<p>YouTube에서 <a href="http://www.youtube.com/watch?v=5tYObQ3ocrw&amp;yt:cc=on" rel="noopener">이 기능에 관한 영상</a> (영어)을 볼 수 있습니다.</p>
+<p>답을 확인하는 가장 쉬운 방법은 추가 창의 왼쪽 위에 있는 “Basic” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 버튼을 클릭한 다음 “Basic (type in the answer)” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 노트 유형을 선택하는 것입니다.</p>
+<p>공유 덱을 다운로드했는데 그 덱에서 답을 입력하고 싶다면 카드 템플릿을 수정하면 됩니다. 템플릿이 다음과 같다고 해 봅시다.</p>
+<pre><code class="language-text">    {{한국어 단어}}
+
+    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{외국어 단어}}</code></pre>
+<p>외국어 단어를 입력해 맞았는지 확인하려면 앞면 템플릿을 다음과 같이 고쳐야 합니다.</p>
+<pre><code class="language-text">    {{한국어 단어}}
+    {{type:외국어 단어}}</code></pre>
+<p>여기서는 비교할 필드 앞에 <code>type:</code>을 붙였습니다. 카드 뒷면에 FrontSide가 있으므로 답 입력 상자는 뒷면에도 나타납니다.</p>
+<p>복습할 때 Anki는 답을 입력할 수 있는 텍스트 상자를 표시합니다. <kbd>Enter</kbd> 키를 누르거나 답을 표시하면 맞은 부분과 틀린 부분을 보여 줍니다. 텍스트 상자의 글꼴 크기는 그 필드에 설정한 크기(편집할 때 “필드” 버튼으로 설정)를 따릅니다.</p>
+<p>답 입력 상자는 미리 보기 창이나 AnkiWeb에서는 나타나지 않습니다.</p>
+<p>이 기능은 카드에 답하는 방식을 바꾸지 않으므로, 얼마나 잘 기억했는지는 여전히 직접 판단해야 합니다.</p>
+<p>카드 하나에는 입력 비교를 하나만 사용할 수 있습니다. type:을 붙인 필드를 여러 번 넣으면 작동하지 않습니다. 또 한 줄만 지원하므로 여러 줄로 된 필드와 비교하는 데는 쓸모가 없습니다.</p>
+<p>Anki는 답을 비교할 때 “입력한 답”과 “정답” 부분이 나란히 맞춰지도록 고정폭 글꼴을 사용합니다. 답 비교에 쓰이는 글꼴을 바꾸고 싶다면 스타일 영역 맨 아래에 다음을 넣으면 됩니다.</p>
+<pre><code class="language-text">    code#typeans { font-family: &quot;myfontname&quot;; }</code></pre>
+<p>이 스타일은 답 비교에 쓰이는 다음 HTML에 적용됩니다.</p>
+<pre><code class="language-text">    &lt;code id=typeans&gt;...&lt;/code&gt;</code></pre>
+<p>고급 사용자는 CSS 클래스 “typeGood”, “typeBad”, “typeMissed”를 사용해 답 비교에 쓰이는 기본 색을 바꿀 수 있습니다. AnkiMobile은 “typeGood”과 “typeBad”는 지원하지만 “typeMissed”는 지원하지 않습니다.</p>
+<p>필드 창에서 글꼴을 바꾸지 않고 입력 상자의 크기만 바꾸고 싶다면, 다음과 같이 <code>!important</code>를 사용해 기본 인라인 스타일을 덮어쓸 수 있습니다.</p>
+<pre><code class="language-python">    #typeans { font-size: 50px !important; }</code></pre>
+<p>빈칸 뚫기 카드에서도 답을 입력할 수 있습니다. 앞면 템플릿과 뒷면 템플릿 양쪽에 <code>{{type:cloze:Text}}</code>를 넣어, 뒷면이 대략 다음과 같이 되게 하세요.</p>
+<pre><code class="language-text">    {{cloze:Text}}
+    {{type:cloze:Text}}
+    {{Back Extra}}
+</code></pre>
+<p>가려진 부분이 여러 개라면 텍스트 상자에 답을 쉼표로 구분해 입력하면 됩니다.</p>
+<h3 id="ignoring-diacritics">발음 구별 기호 무시하기<a class="anchor" href="#ignoring-diacritics" aria-hidden="true">#</a></h3>
+<p>입력한 답의 글자에 붙은 악센트를 정답과 비교하지 않게 하려면 필드에 <code>type:nc</code>를 사용하면 됩니다.</p>
+<pre><code class="language-text">    {{type:nc:Front}}</code></pre>
+<p>이렇게 하면 악센트가 다르더라도 Anki가 틀렸다고 표시하지 않습니다. 예를 들어 <code>بطيخ</code>과 <code>بَطِّيخ</code>, <code>elite</code>와 <code>élite</code>는 각각 같은 것으로 처리됩니다.</p>
+<h3 id="ignoring-capitalization">대소문자 무시하기<a class="anchor" href="#ignoring-capitalization" aria-hidden="true">#</a></h3>
+<p>대소문자를 시험하려는 것이 아니라면 <code>type:ci</code>를 사용해 대소문자를 구분하지 않고 비교하게 할 수 있습니다.</p>
+<pre><code class="language-text">{{type:ci:Front}}</code></pre>
+<p>이렇게 하면 필드에 <code>Paris</code>가 들어 있을 때 <code>paris</code>라고 입력해도 틀렸다고 표시되지 않습니다. 정답은 여전히 원래의 대소문자대로 표시됩니다.</p>
+<p>이 두 옵션은 순서와 상관없이 함께 쓸 수 있으므로, 악센트와 대소문자를 모두 무시하게 할 수 있습니다.</p>
+<pre><code class="language-text">{{type:nc:ci:Front}}</code></pre>
+<p><code>cloze</code>와 함께 쓸 수도 있습니다(예: <code>{{type:cloze:ci:Text}}</code>).</p>
+
+</article>
+<div class="pager"><a class="prev" href="intro.html">← 카드 템플릿</a><a class="next" href="generation.html">카드 생성 →</a></div>
+</main>
+<nav class="toc" aria-label="이 페이지의 내용"><div class="toc-title">이 페이지의 내용</div><ul><li class="d2"><a href="#basic-replacements">기본 교체 필드</a></li><li class="d2"><a href="#newlines">줄 바꿈</a></li><li class="d2"><a href="#text-to-speech-for-individual-fields">개별 필드 읽어 주기(TTS)</a></li><li class="d2"><a href="#text-to-speech-for-multiple-fields-and-static-text">여러 필드와 고정 텍스트 읽어 주기(TTS)</a></li><li class="d2"><a href="#special-fields">특수 필드</a></li><li class="d2"><a href="#hint-fields">힌트 필드</a></li><li class="d2"><a href="#dictionary-links">사전 링크</a></li><li class="d2"><a href="#html-stripping">HTML 제거</a></li><li class="d2"><a href="#right-to-left-text">오른쪽에서 왼쪽으로 쓰는 텍스트</a></li><li class="d2"><a href="#ruby-characters">루비 문자</a></li><li class="d3"><a href="#additional-ruby-character-filters">그 밖의 루비 문자 필터</a></li><li class="d2"><a href="#media--latex">미디어와 LaTeX</a></li><li class="d3"><a href="#static-soundsimages">고정된 소리/이미지</a></li><li class="d3"><a href="#field-references">필드 참조</a></li><li class="d2"><a href="#checking-your-answer">답 확인하기</a></li><li class="d3"><a href="#ignoring-diacritics">발음 구별 기호 무시하기</a></li><li class="d3"><a href="#ignoring-capitalization">대소문자 무시하기</a></li></ul></nav>
+</div>
+</body>
+</html>

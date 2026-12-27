@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mezőhelyettesítések · Nem hivatalos, MI-vel fordított Anki-dokumentáció</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/templates/fields.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/templates/fields">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/templates/fields">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/templates/fields.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/templates/fields.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/templates/fields.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/templates/fields.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/templates/fields.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/templates/fields.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/templates/fields.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/templates/fields.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/templates/fields.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/templates/fields.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/templates/fields.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/templates/fields.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/templates/fields.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/templates/fields.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/templates/fields.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/templates/fields.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/templates/fields.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/templates/fields.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/templates/fields.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/templates/fields.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/templates/fields.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/templates/fields.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/templates/fields.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/templates/fields.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/templates/fields.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/templates/fields.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/templates/fields">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/templates/fields.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/templates/fields.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/templates/fields.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/templates/fields.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/templates/fields">
+<link rel="icon" href="../../../favicon.svg">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="hu" data-stem="1" data-root="../../../" data-noresults="Nincs találat" data-unmark="Keresett szavak. A kiemelés eltüntetéséhez kattints az egyikre, vagy nyomd meg az Esc billentyűt">
+<header class="top">
+<button class="menu" aria-label="Menü" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menü">☰</a></noscript>
+<a class="brand" href="../../index.html">Nem hivatalos, MI-vel fordított Anki-dokumentáció</a>
+<div class="search"><input type="search" placeholder="Keresés" aria-label="Keresés" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Nyelv" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../../manual/templates/fields.html" data-lang="en" data-same>English</option><option value="../../../ja/manual/templates/fields.html" data-lang="ja" data-same>日本語</option><option value="../../../pt-BR/manual/templates/fields.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../../ru/manual/templates/fields.html" data-lang="ru" data-same>Русский</option><option value="../../../zh-Hans/manual/templates/fields.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../../id/manual/templates/fields.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../../de/manual/templates/fields.html" data-lang="de" data-same>Deutsch</option><option value="../../../es/manual/templates/fields.html" data-lang="es" data-same>Español</option><option value="../../../fr/manual/templates/fields.html" data-lang="fr" data-same>Français</option><option value="../../../uk/manual/templates/fields.html" data-lang="uk" data-same>Українська</option><option value="../../../it/manual/templates/fields.html" data-lang="it" data-same>Italiano</option><option value="../../../pl/manual/templates/fields.html" data-lang="pl" data-same>Polski</option><option value="../../../zh-Hant/manual/templates/fields.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../../ko/manual/templates/fields.html" data-lang="ko" data-same>한국어</option><option value="../../../vi/manual/templates/fields.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../../tr/manual/templates/fields.html" data-lang="tr" data-same>Türkçe</option><option value="../../../cs/manual/templates/fields.html" data-lang="cs" data-same>Čeština</option><option value="../../../sv/manual/templates/fields.html" data-lang="sv" data-same>Svenska</option><option value="fields.html" data-lang="hu" data-same selected>Magyar</option><option value="../../../fi/manual/templates/fields.html" data-lang="fi" data-same>Suomi</option><option value="../../../ca/manual/templates/fields.html" data-lang="ca" data-same>Català</option><option value="../../../el/manual/templates/fields.html" data-lang="el" data-same>Ελληνικά</option><option value="../../../hr/manual/templates/fields.html" data-lang="hr" data-same>Hrvatski</option><option value="../../../uz/manual/templates/fields.html" data-lang="uz" data-same>Özbekça</option><option value="../../../kk/manual/templates/fields.html" data-lang="kk" data-same>Қазақша</option><option value="../../../eo/manual/templates/fields.html" data-lang="eo" data-same>Esperanto</option><option value="../../../gl/manual/templates/fields.html" data-lang="gl" data-same>Galego</option><option value="../../../be/manual/templates/fields.html" data-lang="be" data-same>Беларуская</option><option value="../../../ar/manual/templates/fields.html" data-lang="ar" data-same>العربية</option><option value="../../../fa/manual/templates/fields.html" data-lang="fa" data-same>فارسی</option><option value="../../../he/manual/templates/fields.html" data-lang="he" data-same>עברית</option><option value="../../../yi/manual/templates/fields.html" data-lang="yi" data-same>ייִדיש</option><option value="../../../ug/manual/templates/fields.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="Nyelv">Magyar</summary><ul><li><a href="../../../manual/templates/fields.html" hreflang="en" lang="en">English</a></li><li><a href="../../../ja/manual/templates/fields.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../../pt-BR/manual/templates/fields.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../../ru/manual/templates/fields.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../../zh-Hans/manual/templates/fields.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../id/manual/templates/fields.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../de/manual/templates/fields.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../es/manual/templates/fields.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/manual/templates/fields.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../uk/manual/templates/fields.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../../it/manual/templates/fields.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../../pl/manual/templates/fields.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../../zh-Hant/manual/templates/fields.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../../ko/manual/templates/fields.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../../vi/manual/templates/fields.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../../tr/manual/templates/fields.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../../cs/manual/templates/fields.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../../sv/manual/templates/fields.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="fields.html" hreflang="hu" lang="hu" aria-current="true">Magyar</a></li><li><a href="../../../fi/manual/templates/fields.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../../ca/manual/templates/fields.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../../el/manual/templates/fields.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../../hr/manual/templates/fields.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../../uz/manual/templates/fields.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../../kk/manual/templates/fields.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../../eo/manual/templates/fields.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../../gl/manual/templates/fields.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../../be/manual/templates/fields.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../../ar/manual/templates/fields.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../../fa/manual/templates/fields.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../../he/manual/templates/fields.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../../yi/manual/templates/fields.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../../ug/manual/templates/fields.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Az Anki hivatalos dokumentációja (angolul)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menü"><details class="tab" open><summary class="tab-title">A számítógépes Anki kézikönyve</summary><ul><li><a href="../intro.html">Bevezetés</a></li><li><a href="../getting-started.html">Első lépések</a></li><li><a href="../background.html">Háttérismeretek</a></li><li class="group"><details><summary>Tudnivalók platformonként</summary><ul><li><a href="../platform/intro.html">Tudnivalók platformonként</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html">Windows</a></li><li><a href="../platform/windows/installing.html">Telepítés és frissítés</a></li><li><a href="../platform/windows/installation-issues.html">Telepítési problémák</a></li><li><a href="../platform/windows/startup-issues.html">Indítási problémák</a></li><li><a href="../platform/windows/display-issues.html">Megjelenítési problémák</a></li><li><a href="../platform/windows/copy-and-paste.html">Másolási és beillesztési problémák</a></li><li><a href="../platform/windows/text-size.html">Szövegméret</a></li><li><a href="../platform/windows/permission-problems.html">Engedélyekkel kapcsolatos problémák</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="../platform/mac/intro.html">macOS</a></li><li><a href="../platform/mac/installing.html">Telepítés és frissítés</a></li><li><a href="../platform/mac/display-issues.html">Megjelenítési problémák</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html">Linux</a></li><li><a href="../platform/linux/installing.html">Telepítés és frissítés</a></li><li><a href="../platform/linux/missing-libraries.html">Hiányzó programkönyvtárak</a></li><li><a href="../platform/linux/display-issues.html">Megjelenítési problémák</a></li><li><a href="../platform/linux/blank-window.html">Üres főablak</a></li><li><a href="../platform/linux/distro-packages.html">Linux-disztribúciók csomagjai</a></li><li><a href="../platform/linux/gtk-theme.html">Hibás GTK-téma</a></li><li><a href="../platform/linux/wayland.html">Wayland</a></li><li><a href="../platform/linux/input-methods.html">Beviteli módszerek</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">Segítségkérés</a></li><li><a href="../studying.html">Tanulás</a></li><li><a href="../editing.html">Hozzáadás és szerkesztés</a></li><li class="group"><details open><summary>Kártyasablonok</summary><ul><li><a href="intro.html">Kártyasablonok</a></li><li><a href="fields.html" aria-current="page" class="current">Mezőhelyettesítések</a></li><li><a href="generation.html">Kártyák létrehozása</a></li><li><a href="styling.html">Stílus és HTML</a></li><li><a href="errors.html">Ellenőrzések és hibák</a></li></ul></details></li><li><a href="../preferences.html">Beállítások</a></li><li><a href="../deck-options.html">Paklibeállítások</a></li><li><a href="../syncing.html">Szinkronizálás az AnkiWebbel</a></li><li><a href="../profiles.html">Profilok</a></li><li><a href="../browsing.html">Böngészés</a></li><li><a href="../filtered-decks.html">Szűrt paklik</a></li><li><a href="../searching.html">Keresés</a></li><li class="group"><details><summary>Importálás</summary><ul><li><a href="../importing/intro.html">Importálás</a></li><li><a href="../importing/text-files.html">Szövegfájlok</a></li><li><a href="../importing/packaged-decks.html">Tömörített paklik</a></li></ul></details></li><li><a href="../exporting.html">Exportálás</a></li><li><a href="../backups.html">Biztonsági mentések</a></li><li><a href="../files.html">Fájlok kezelése</a></li><li><a href="../stats.html">Statisztika</a></li><li><a href="../media.html">Média</a></li><li><a href="../math.html">Matematika és szimbólumok</a></li><li><a href="../leeches.html">Mumusok</a></li><li><a href="../addons.html">Bővítmények</a></li><li><a href="../troubleshooting.html">Hibaelhárítás</a></li><li><a href="../sync-server.html">Szinkronizációs kiszolgáló</a></li><li><a href="../misc.html">Vegyes tudnivalók</a></li><li><a href="../contrib.html">Közreműködés</a></li><li><a href="../resources.html">Segédanyagok</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">Bevezetés</a></li><li><a href="../../ankimobile/support.html">Terméktámogatás</a></li><li><a href="../../ankimobile/interface-language.html">A felhasználói felület nyelve</a></li><li><a href="../../ankimobile/syncing.html">Felhőalapú szinkronizálás</a></li><li><a href="../../ankimobile/shared-decks.html">Megosztott paklik</a></li><li><a href="../../ankimobile/deck-list.html">A paklilista</a></li><li><a href="../../ankimobile/study-screen.html">A tanulási képernyő</a></li><li><a href="../../ankimobile/study-tools.html">Tanulási eszközök</a></li><li><a href="../../ankimobile/editing.html">Hozzáadás és szerkesztés</a></li><li><a href="../../ankimobile/preferences.html">Beállítások</a></li><li><a href="../../ankimobile/collection-transfer.html">A gyűjtemény átvitele</a></li><li><a href="../../ankimobile/tts.html">Szövegfelolvasás (TTS)</a></li><li><a href="../../ankimobile/mathjax.html">MathJax</a></li><li><a href="../../ankimobile/custom-fonts.html">Egyéni betűtípusok</a></li><li><a href="../../ankimobile/night-mode.html">A sötét mód stílusa</a></li><li><a href="../../ankimobile/url-schemes.html">URL-sémák</a></li><li><a href="../../ankimobile/reinstalling.html">Az AnkiMobile telepítése több eszközre</a></li><li><a href="../../ankimobile/beta-testing.html">Az AnkiMobile bétatesztelése</a></li><li><a href="../../ankimobile/more.html">További funkciók</a></li></ul></details><details class="tab"><summary class="tab-title">Gyakori kérdések</summary><ul><li><a href="../../faqs/intro.html">Bevezetés</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Automatikus biztonsági mentés visszaállítása (helyreállítás adatvesztés után)</a></li><li class="group"><details><summary>Kártyák és jegyzetek</summary><ul><li><a href="../../faqs/linking-cards-together.html">Összekapcsolhatok kártyákat egymással?</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Megjeleníthetem egy kártya részeit egyenként?</a></li><li><a href="../../faqs/card-template-has-a-problem.html">A kártyasablon hibás</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">A kártyák fordítva vagy kétszer jelennek meg</a></li><li><a href="../../faqs/characters-are-cut-off.html">Levágódnak a karakterek</a></li><li><a href="../../faqs/customizing-mathjax.html">A MathJax testreszabása</a></li><li><a href="../../faqs/errors-when-recording.html">Hibák hangfelvételkor</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">Felesleges karakterek jelennek meg a kártyákon</a></li><li><a href="../../faqs/multiple-choice-questions.html">Feleletválasztós kérdések</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">„Nincs lyukas törlés a kártyán” (nem található lyuk a kártyán)</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">A gyűjteményedben lévő kártyák nyomtatása</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">Megkettőződött jegyzettípusok eltávolítása</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">„Jegyzet nem lett frissítve, mivel az első importálás óta a típusa megváltozott és a »Jegyzettípusok egyesítése« beállítás nem volt engedélyezve”</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">Eltűntek a hang- vagy képfájlok!</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">Egy mező szétválasztása több mezőre</a></li><li><a href="../../faqs/text-to-speech-support.html">A szövegfelolvasás (TTS) támogatása</a></li><li><a href="../../faqs/sticky-fields.html">Új kártya hozzáadásakor egyes mezők nem ürülnek ki!</a></li></ul></details></li><li class="group"><details><summary>Paklik</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Eltűnt az AnkiWebről egy pakli, amelyre szükségem van</a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">Egy megosztott pakliban nem jelennek meg a képek, illetve nem szólnak a hangok</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">A kártyák az „Alapértelmezett” pakliba kerülnek</a></li><li><a href="../../faqs/hiding-decks.html">Paklik elrejtése</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Hogyan készíthetek paklit valaki mással közösen?</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">Hogyan helyezhetek át kártyákat egyik pakliból a másikba?</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">Két pakli egyesítése vagy összevonása</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">Hibás JavaScript a megosztott paklikban</a></li><li><a href="../../faqs/timestamps-in-the-future.html">Sikertelen importálás vagy exportálás jövőbeli időbélyegek miatt</a></li></ul></details></li><li class="group"><details><summary>Ütemezés</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html">Az Anki nem mutatja meg az összes kártyámat!</a></li><li><a href="../../faqs/study-in-a-particular-order.html">Tanulhatom a kártyáimat meghatározott sorrendben?</a></li><li><a href="../../faqs/due-times-after-a-break.html">Esedékesség kihagyás után</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">Egy kártya több példányban jelenik meg</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">A „Nehéz”/„Jó” időköz hosszabb, mint a „Jó”/„Könnyű”</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Nyaralni megyek. Szüneteltethetem az ütemezőt?</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">Kimaradnak vagy megismétlődnek a tanulási lépések</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">Az előrehaladás alaphelyzetbe állítása egy pakliban</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Anki-beállítások nagy vizsgára készülőknek</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">Az Anki 2.1 ütemezője</a></li><li><a href="../../faqs/the-2021-scheduler.html">A V3 ütemező az Ankiban</a></li><li><a href="../../faqs/timezone-handling-changes.html">Az időzóna-kezelés változásai</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">Milyen elosztott ismétlésen alapuló algoritmust használ az Anki?</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">Gyakori kérdések az FSRS-ről</a></li></ul></details></li><li class="group"><details><summary>Szinkronizálás és AnkiWeb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">AnkiWeb-fiókok törlése</a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Van-e korlátja a fájlok méretének az AnkiWeben?</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">Szinkronizálhatom a paklijaimnak csak egy részét?</a></li><li><a href="../../faqs/email-verification.html">Az e-mail-cím ellenőrzése</a></li><li><a href="../../faqs/emails-not-being-received.html">Nem érkeznek meg az e-mailek</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">„Hálózati hiba történt.” szinkronizáláskor</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">A médiafájlok szinkronizálása időbe telhet</a></li><li><a href="../../faqs/outlook-silently-discards-email.html">Az Outlook.com értesítés nélkül eldobja az e-maileket</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">Több profil szinkronizálása</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">„Időtúllépés.” hibák szinkronizáláskor</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">A hangok vagy a képek nem jelennek meg az AnkiWeben vagy a mobilalkalmazásokban</a></li></ul></details></li><li class="group"><details><summary>Számítógépes Anki</summary><ul><li><a href="../../faqs/shortcut-not-working.html">Nem működik egy gyorsbillentyű</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Az Ankinak tudnia kell csatlakozni egy helyi porthoz</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">Az Anki szerint rosszul jár az órám</a></li><li><a href="../../faqs/changing-the-font.html">A betűtípus módosítása</a></li><li><a href="../../faqs/changing-the-interface-language.html">A felület nyelvének módosítása</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">A vírusirtóm szerint az Anki fertőzött!</a></li><li><a href="../../faqs/running-from-python.html">Futtatás Pythonból</a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">Nagy és homályos képernyőképek Retina kijelzőn</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">Az AnkiMobile árának visszakérése</a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">Az AnkiMobile összeomlási naplóinak lekérése</a></li></ul></details></li><li class="group"><details><summary>Más alkalmazások</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">Az AnkiDroidnak külön terméktámogatási webhelye van</a></li><li><a href="../../faqs/anki-knockoffs.html">Anki-utánzatok</a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">Az AnkiUniversalhoz itt nem nyújtunk terméktámogatást</a></li><li><a href="../../faqs/we-do-not-make-robots.html">Nem gyártunk robotokat</a></li></ul></details></li><li class="group"><details><summary>Egyéb</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">Megszűnt az Anki 2.0 támogatása</a></li><li><a href="../../faqs/anki-2.0-add-ons.html">Az Anki 2.0 bővítményei</a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">Használhatom az Ankit cégnél vagy iskolában?</a></li><li><a href="../../faqs/how-can-i-donate.html">Hogyan adományozhatok?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">A fordításokról</a></div></nav>
+<main>
+<article>
+<h1>Mezőhelyettesítések</h1>
+
+<div class="callout callout-info" role="note"><p>Ez az oldal egy nem hivatalos MI-fordítás, amelyet a Claude készített az Anki-dokumentáció <a href="https://docs.ankiweb.net/manual/templates/fields" rel="noopener">eredeti angol oldala</a> alapján (angol verzió: 9bbf015de0). Az Ankitects céggel nem áll kapcsolatban. Licenc: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../../about.html">A fordításokról és a hibák bejelentéséről</a>.</p>
+</div>
+<h2 id="basic-replacements">Alapvető helyettesítések<a class="anchor" href="#basic-replacements" aria-hidden="true">#</a></h2>
+<p>A legegyszerűbb sablon nagyjából így néz ki:</p>
+<pre><code class="language-text">    {{Előlap}}</code></pre>
+<div class="callout callout-note" role="note"><p>A példákban szereplő mezőneveket (Előlap, Hátlap, Szöveg) az Anki adja a beépített jegyzettípusai mezőinek, amikor magyar nyelven hozza létre őket. Ha egy jegyzettípus akkor jött létre, amikor az Anki más nyelvre volt állítva, például egy régebbi gyűjteményben vagy egy megosztott pakliban, a mezőinek más neve is lehet, például az angol Front és Back. Azokat a mezőneveket használd, amelyek a te jegyzettípusodban láthatók.</p>
+</div>
+<p>Ha kapcsos zárójelek közé szöveget írsz, az Anki ilyen nevű mezőt keres, és a szöveget a mező tényleges tartalmára cseréli.</p>
+<p>A mezőnevekben számít a kis- és nagybetű. Ha a meződ neve <code>Front</code>, akkor a <code>{{front}}</code> nem fog megfelelően működni.</p>
+<p>A sablonjaidban a mezőkön kívül tetszőleges szöveg is lehet. Ha például fővárosokat tanulsz, és létrehoztál egy olyan jegyzettípust, amelynek van „Ország” mezője, ilyen előlapsablont készíthetsz:</p>
+<pre><code class="language-text">    Mi {{Ország}} fővárosa?</code></pre>
+<p>Az alapértelmezett hátlapsablon nagyjából így néz ki:</p>
+<pre><code class="language-text">    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{Hátlap}}</code></pre>
+<p>Ez azt jelenti: „jelenítsd meg az előlapon lévő szöveget, aztán egy elválasztó vonalat, végül a Hátlap mezőt”.</p>
+<p>Az „id=answer” rész jelzi az Ankinak, hol van az elválasztó a kérdés és a válasz között. Így ha egy hosszú kártyán megnyomod a <strong>Válasz megjelenítése</strong> gombot, az Anki automatikusan oda tud görgetni, ahol a válasz kezdődik (ez különösen a kis képernyős mobileszközökön hasznos). Ha nem szeretnél vízszintes vonalat a válasz elejére, használhatsz helyette másik HTML-elemet, például egy bekezdést vagy egy div elemet.</p>
+<h2 id="newlines">Sortörések<a class="anchor" href="#newlines" aria-hidden="true">#</a></h2>
+<p>A kártyasablonok olyanok, mint a weboldalak, ezért új sor kezdéséhez külön parancsra van szükség. Ha például ezt írnád a sablonba:</p>
+<pre><code class="language-text">    egy
+    kettő</code></pre>
+<p>az előnézetben valójában ezt látnád:</p>
+<pre><code class="language-text">    egy kettő</code></pre>
+<p>Új sor kezdéséhez &lt;br&gt; kódot kell tenned a sor végére, így:</p>
+<pre><code class="language-text">    egy&lt;br&gt;
+    kettő</code></pre>
+<p>A br kód az angol „(line) br(eak)” (sortörés) rövidítése.</p>
+<p>Ugyanez vonatkozik a mezőkre. Ha két mezőt szeretnél megjeleníteni, mindegyiket külön sorban, ezt kell írnod:</p>
+<pre><code class="language-text">    {{Field 1}}&lt;br&gt;
+    {{Field 2}}</code></pre>
+<h2 id="text-to-speech-for-individual-fields">Egy-egy mező felolvasása (TTS)<a class="anchor" href="#text-to-speech-for-individual-fields" aria-hidden="true">#</a></h2>
+<p>Ehhez a funkcióhoz legalább az Anki 2.1.20-as, az AnkiMobile 2.0.56-os vagy az AnkiDroid 2.17-es verziója szükséges.</p>
+<p>Ha azt szeretnéd, hogy az Anki amerikai angol hangon felolvassa az Előlap mezőt, ezt teheted a kártyasablonodba:</p>
+<pre><code class="language-text">    {{tts en_US:Előlap}}</code></pre>
+<p>Windowson, macOS-en és iOS-en az Anki az operációs rendszer beépített hangjait használja.</p>
+<p>Az Anki linuxos verziójához nem tartozik szövegfelolvasó (TTS) motor. Azokon a kártyákon, amelyeken <code>{{tts}}</code> címke van, a <code>no players found for TTSTag(...)</code> üzenet jelenik meg, amíg nem telepítesz egy TTS-bővítményt. A <a href="https://ankiweb.net/shared/info/391644525" rel="noopener">gTTS text to speech support</a> (angolul) mintabővítmény sokaknak elég:</p>
+<ol>
+<li><strong>Eszközök → Bővítmények → Bővítmények beszerzése</strong></li>
+<li>Illeszd be a <code>391644525</code> kódot, és kattints az OK gombra.</li>
+<li>Indítsd újra az Ankit.</li>
+</ol>
+<p>Ha telepítetted a bővítményt, és újraindítottad az Ankit, a TTS-címkékben azok a nyelvek használhatók, amelyeket a bővítmény támogat.</p>
+<p>Ha látni szeretnéd az összes elérhető nyelv és hang listáját, tedd ezt a kártyasablonodba:</p>
+<pre><code class="language-text">    {{tts-voices:}}</code></pre>
+<p>Ha a választott nyelvet több hang támogatja, listában megadhatod a kívánt hangokat, és az Anki az első elérhetőt választja közülük. Például:</p>
+<pre><code class="language-text">    {{tts ja_JP voices=Apple_Otoya,Microsoft_Haruka:Field}}</code></pre>
+<p>Ez Apple-eszközön az Otoya, windowsos számítógépen a Haruka hangot használja.</p>
+<p>Egyes TTS-megoldásoknál más sebességet is meg lehet adni:</p>
+<pre><code class="language-text">    {{tts fr_FR speed=0.8:SomeField}}</code></pre>
+<p>A sebesség és a hangok megadása nem kötelező, a nyelvet viszont meg kell adni.</p>
+<p>Macen testre szabhatod az elérhető hangokat:</p>
+<ul>
+<li>Nyisd meg a Rendszerbeállítások ablakot. </li>
+<li>Kattints a Kisegítő lehetőségek elemre.</li>
+<li>Kattints a Felolvasás és kimondás elemre (a macOS régebbi verzióiban: Felolvasott tartalom). </li>
+<li>Kattints a Rendszerbeszédhang melletti Infó gombra (a macOS régebbi verzióiban a Rendszerbeszédhang menüben válaszd a Beszédhangok kezelése vagy a Testreszabás (Customize) lehetőséget). </li>
+</ul>
+<p>Némelyik hang jobban szól a többinél, ezért próbálgasd őket, és válaszd azt, amelyik a legjobban tetszik. A Siri hangját csak az Apple saját alkalmazásai használhatják. Ha új hangokat telepítettél, újra kell indítanod az Ankit, hogy elérhetővé váljanak.</p>
+<p>Windowson egyes hangok, például a Cortana, nem választhatók, mert a Microsoft nem teszi őket elérhetővé más alkalmazások számára.</p>
+<p>Lyukas szöveg jegyzettípusnál a <code>cloze-only</code> szűrővel elérheted, hogy az Anki csak a kihagyott részeket olvassa fel, így:</p>
+<pre><code class="language-text">    {{tts en_US:cloze-only:Szöveg}}</code></pre>
+<p>A cloze-only szűrő az Anki 2.1.29-es, az AnkiMobile 2.0.65-ös és az AnkiDroid 2.17-es verziójától kezdve használható.</p>
+<h2 id="text-to-speech-for-multiple-fields-and-static-text">Több mező és állandó szöveg felolvasása (TTS)<a class="anchor" href="#text-to-speech-for-multiple-fields-and-static-text" aria-hidden="true">#</a></h2>
+<p>Ehhez a funkcióhoz legalább az Anki 2.1.50-es, az AnkiMobile 2.0.84-es vagy az AnkiDroid 2.17-es verziója szükséges.</p>
+<p>Ha több mezőt vagy a sablonban szereplő állandó szöveget szeretnél felolvastatni, ezt használhatod:</p>
+<pre><code>[anki:tts lang=hu_HU] Ezt a szöveget fel kell olvasni. Itt van {{Field1}} és {{Field2}}[/anki:tts]
+
+Ez egy másik szöveg a sablonban. A TTS-címkéken kívül van, ezért az Anki nem olvassa fel.</code></pre>
+<h2 id="special-fields">Speciális mezők<a class="anchor" href="#special-fields" aria-hidden="true">#</a></h2>
+<p>A sablonjaidban néhány speciális mezőt is használhatsz:</p>
+<pre><code class="language-text">    A jegyzet címkéi: {{Tags}}
+
+    A jegyzet típusa: {{Type}}
+
+    A kártya paklija: {{Deck}}
+
+    A kártya alpaklija: {{Subdeck}}
+
+    A kártya jelölője: {{CardFlag}}
+
+    A kártya típusa („1. kártya” stb.): {{Card}}
+
+    Az előlapsablon tartalma
+    (csak a hátlapsablonban használható): {{FrontSide}}</code></pre>
+<p>A FrontSide nem játssza le automatikusan azokat a hangokat, amelyek a kártya előlapján voltak. Ha azt szeretnéd, hogy ugyanaz a hang a kártya előlapján és hátoldalán is automatikusan megszólaljon, a hangot tartalmazó mezőket kézzel a hátoldalra is fel kell venned.</p>
+<p>A többi mezőhöz hasonlóan a speciális mezők nevében is számít a kis- és nagybetű: például a <code>{{Tags}}</code> alakot kell használnod, nem a <code>{{tags}}</code> alakot.</p>
+<h2 id="hint-fields">Segítségmezők<a class="anchor" href="#hint-fields" aria-hidden="true">#</a></h2>
+<p>A kártya előlapjára vagy hátoldalára olyan mezőt is tehetsz, amely rejtve marad, amíg te magad meg nem jeleníted. Ezt <em>segítségmezőnek</em> nevezzük. Mielőtt segítséget adnál a kártyához, gondolj arra, hogy minél könnyebbé teszed egy kérdés megválaszolását az Ankiban, annál kevésbé valószínű, hogy emlékezni fogsz rá, amikor a való életben találkozol vele. Mielőtt továbblépsz, olvass utána a „minimális információ elvének” itt: <a href="https://super-memory.com/articles/20rules.htm" rel="noopener">https://super-memory.com/articles/20rules.htm</a> (angolul).</p>
+<p>Először, ha még nem tetted meg, hozz létre egy mezőt, amely a segítséget tárolja. Ha nem tudod, hogyan kell, lásd a <a href="../editing.html#customizing-fields">Mezők testreszabása</a> részt.</p>
+<p>Tegyük fel, hogy létrehoztál egy MyField nevű mezőt. Ha az alábbit a sablonodhoz adod, az Anki felveszi ezt a mezőt a kártyára, de alapértelmezés szerint elrejti:</p>
+<pre><code class="language-text">    {{hint:MyField}}</code></pre>
+<p>Ekkor egy hivatkozás jelenik meg a mező nevével (itt: MyField). Ha rákattintasz, a mező tartalma megjelenik a kártyán. (Ha a MyField üres, semmi sem jelenik meg.) </p>
+<p>Ha a kérdésnél megjeleníted a segítséget, majd felfeded a választ, a segítség ismét rejtve lesz. Ha azt szeretnéd, hogy a válasz megjelenésekor a segítség mindig látható legyen, el kell távolítanod a hátlapsablonból a <code>{{FrontSide}}</code> mezőt, és kézzel hozzá kell adnod azokat a mezőket, amelyeket látni szeretnél.</p>
+<p>A segítségmező jelenleg nem használható hanghoz: a hang akkor is megszólal, ha nem kattintottál a segítség hivatkozására.</p>
+<p>Ha testre szeretnéd szabni a megjelenést vagy a működést, saját kódot kell írnod a segítségmezőhöz. Ebben nem tudunk segíteni, de az alábbival elindulhatsz:</p>
+<pre><code class="language-text">    {{#Hátlap}}
+    &lt;a class=hint href=&quot;#&quot;
+    onclick=&quot;this.style.display='none';document.getElementById('hint4753594160').style.display='inline-block';return false;&quot;&gt;
+    Hátlap megjelenítése&lt;/a&gt;&lt;div id=&quot;hint4753594160&quot; class=hint style=&quot;display: none&quot;&gt;{{Hátlap}}&lt;/div&gt;
+    {{/Hátlap}}</code></pre>
+<h2 id="dictionary-links">Szótárhivatkozások<a class="anchor" href="#dictionary-links" aria-hidden="true">#</a></h2>
+<p>Mezőhelyettesítéssel szótárhivatkozásokat is készíthetsz. Képzeld el, hogy nyelvet tanulsz, és a kedvenc online szótáradban ilyen webcímmel kereshetsz rá egy szövegre:</p>
+<pre><code class="language-text">    http://example.com/search?q=myword</code></pre>
+<p>Automatikus hivatkozást úgy készíthetsz, hogy ezt írod a sablonodba:</p>
+<pre><code class="language-text">    {{Kifejezés}}
+
+    &lt;a href=&quot;http://example.com/search?q={{Kifejezés}}&quot;&gt;keresés a szótárban&lt;/a&gt;</code></pre>
+<p>A fenti sablonnal ismétlés közben a hivatkozásra kattintva kereshetsz rá az egyes jegyzetek kifejezésére. Van azonban egy buktatója, ezért olvasd el a következő részt is.</p>
+<h2 id="html-stripping">A HTML-kód eltávolítása<a class="anchor" href="#html-stripping" aria-hidden="true">#</a></h2>
+<p>A sablonokhoz hasonlóan a mezők tartalmát is HTML-ben tárolja az Anki. Ha a fenti szótárhivatkozásos példában a kifejezés a formázás nélküli „myword” szó volna, a HTML-kód ugyanez lenne: „myword”. Ha viszont formázást használsz a mezőkben, további HTML-kód kerül beléjük. Ha például a „myword” szó félkövér volna, a tényleges HTML-kód ez lenne: „&lt;b&gt;myword&lt;/b&gt;”.</p>
+<p>Ez gondot okozhat például a szótárhivatkozásoknál. A fenti példában a szótárhivatkozás végül ilyen lenne:</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q=&lt;b&gt;myword&lt;/b&gt;&quot;&gt;keresés a szótárban&lt;/a&gt;</code></pre>
+<p>A hivatkozásban lévő felesleges karakterek valószínűleg összezavarnák a szótár webhelyét, és jó eséllyel egyetlen találatot sem kapnál.</p>
+<p>Ennek megoldására az Anki el tudja távolítani a formázást a mezőkből, amikor behelyettesíti őket. Ha a mezőnév elé a „text:” előtagot írod, az Anki semmilyen formázást nem vesz át. Így egy olyan szótárhivatkozás, amely formázott szöveggel is működik, ilyen lenne:</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q={{text:Kifejezés}}&quot;&gt;keresés a szótárban&lt;/a&gt;</code></pre>
+<h2 id="right-to-left-text">Jobbról balra írt szöveg<a class="anchor" href="#right-to-left-text" aria-hidden="true">#</a></h2>
+<p>Ha olyan nyelvet használsz, amelyet jobbról balra írnak, így kell módosítanod a sablont:</p>
+<pre><code class="language-text">    &lt;div dir=rtl&gt;{{FieldThatHasRTLTextInIt}}&lt;/div&gt;</code></pre>
+<h2 id="ruby-characters">Ruby-karakterek<a class="anchor" href="#ruby-characters" aria-hidden="true">#</a></h2>
+<p>Egyes nyelvekben gyakran a szöveg fölé írt jelölések mutatják a karakterek kiejtését. Ezeket <a href="https://en.wikipedia.org/wiki/Ruby_character" rel="noopener">ruby-karaktereknek</a> (angolul) nevezik. A japánban a nevük <a href="https://en.wikipedia.org/wiki/Furigana" rel="noopener">furigana</a> (angolul).</p>
+<p>Az Ankiban a következő szintaxissal jeleníthetsz meg ruby-karaktereket:</p>
+<pre><code class="language-text">    Text[Ruby]</code></pre>
+<p>Tegyük fel, hogy a fenti szöveg a MyField mezőben van. Ha egyszerűen ezt használod: <code>{{Myfield}}</code>, a mező alapértelmezés szerint változatlan formában jelenik meg. Hogy a ruby-karakterek a megfelelő helyre, a szöveg fölé kerüljenek, használd a sablonokban a <code>furigana</code> szűrőt, így:</p>
+<pre><code class="language-text">    {{furigana:MyField}}</code></pre>
+<p>Néhány példa:</p>
+<div class="table-wrap"><table><thead><tr><th>Nyers szöveg</th><th>Megjelenített szöveg</th></tr></thead><tbody><tr><td><code>Text[Ruby]</code></td><td><ruby><rb>Text</rb><rt>Ruby</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>世[よ]の 中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby>の<ruby><rb>中</rb><rt>なか</rt></ruby></td></tr>
+<tr><td><code>世[よ]の中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby><ruby><rb>の中</rb><rt>なか</rt></ruby> <em>(helytelen!)</em></td></tr></tbody></table></div>
+<p>Figyeld meg, hogy a harmadik példában szóköz áll a 中 karakter előtt. Ez azért szükséges, hogy jelezze: a ruby-szöveg csak erre a karakterre vonatkozik. Ha nem volna ott szóköz, a ruby-szöveg rossz helyre, a の karakter fölé kerülne, ahogy a negyedik példában látható.</p>
+<h3 id="additional-ruby-character-filters">További szűrők a ruby-karakterekhez<a class="anchor" href="#additional-ruby-character-filters" aria-hidden="true">#</a></h3>
+<p>A <code>furigana</code> szűrőn kívül ott van a <code>kana</code> és a <code>kanji</code> szűrő is: ezekkel a ruby-szövegnek csak bizonyos részeit jelenítheted meg. A <code>kana</code> szűrő csak a ruby-szöveget mutatja, a <code>kanji</code> szűrő viszont teljesen eltávolítja a ruby-szöveget.</p>
+<div class="table-wrap"><table><thead><tr><th>Nyers szöveg</th><th>Mezőszűrő</th><th>Megjelenített szöveg</th></tr></thead><tbody><tr><td><code>日本語[にほんご]</code></td><td><code>{{furigana:MyField}}</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kana:MyField}}</code></td><td>にほんご</td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kanji:MyField}}</code></td><td>日本語</td></tr></tbody></table></div>
+<p>Ezek a nevek szintén a japánból származnak. A <a href="https://en.wikipedia.org/wiki/Kana" rel="noopener">kana</a> (angolul) a szavak kiejtésének leírására használt hangjelölő rendszer, a <a href="https://en.wikipedia.org/wiki/Kanji" rel="noopener">kanji</a> (angolul) pedig a japán nyelv kínai írásjegyeit jelenti.</p>
+<h2 id="media--latex">Média és LaTeX<a class="anchor" href="#media--latex" aria-hidden="true">#</a></h2>
+<p>Az Anki nem keres médiahivatkozásokat a sablonokban, mert ez lassú volna. Ezért médiafájlokat csak az alábbiak szerint tehetsz a sablonba.</p>
+<h3 id="static-soundsimages">Állandó hangok és képek<a class="anchor" href="#static-soundsimages" aria-hidden="true">#</a></h3>
+<p>Ha olyan képeket vagy hangokat szeretnél a kártyáidra tenni, amelyek minden kártyán ugyanazok (pl. egy cég logóját minden kártya tetejére):</p>
+<ol>
+<li>Nevezd át a fájlt úgy, hogy a neve aláhúzásjellel kezdődjön, pl. „_logo.jpg”. Az aláhúzásjel jelzi az Ankinak, hogy a fájlt a sablon használja, és a pakli megosztásakor exportálni kell.</li>
+<li>Helyezz el egy hivatkozást a médiafájlra az előlap- vagy a hátlapsablonodban, például:</li>
+</ol>
+<pre><code class="language-text">    &lt;img src=&quot;_logo.jpg&quot;&gt;</code></pre>
+<h3 id="field-references">Hivatkozás mezőkre<a class="anchor" href="#field-references" aria-hidden="true">#</a></h3>
+<p>Az Anki nem támogatja a mezőkre mutató médiahivatkozásokat. Ismétléskor nem biztos, hogy megjelennek, a nem használt médiafájlok keresésekor, importáláskor, exportáláskor és hasonló műveleteknél pedig nem működnek. Néhány példa, amely nem fog működni:</p>
+<pre><code class="language-text">    &lt;img src=&quot;{{Kifejezés}}.jpg&quot;&gt;
+
+    [sound:{{Szó}}]
+
+    [latex]{{Field 1}}[/latex]</code></pre>
+<p>Ehelyett a médiahivatkozásokat magába a mezőbe kell tenned. Bővebben az importálásról szóló oldal <a href="../importing/text-files.html#importing-media">Médiafájlok importálása</a> részében olvashatsz erről.</p>
+<h2 id="checking-your-answer">A válasz ellenőrzése<a class="anchor" href="#checking-your-answer" aria-hidden="true">#</a></h2>
+<p>A YouTube-on megnézhetsz <a href="http://www.youtube.com/watch?v=5tYObQ3ocrw&amp;yt:cc=on" rel="noopener">egy videót erről a funkcióról</a> (angolul).</p>
+<p>A válaszodat úgy ellenőrizheted a legegyszerűbben, hogy a Hozzáadás ablak bal felső részén az „Alap” gombra kattintasz, és az „Alap (írd be a választ)” típust választod.</p>
+<p>Ha letöltöttél egy megosztott paklit, és annál is be szeretnéd írni a választ, módosíthatod a kártyasablonját. Tegyük fel, hogy ilyen a sablonja:</p>
+<pre><code class="language-text">    {{Magyar szó}}
+
+    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{Idegen nyelvű szó}}</code></pre>
+<p>Ha be szeretnéd írni az idegen nyelvű szót, és ellenőrizni, hogy helyes-e, így módosítsd az előlapsablont:</p>
+<pre><code class="language-text">    {{Magyar szó}}
+    {{type:Idegen nyelvű szó}}</code></pre>
+<p>Itt a <code>type:</code> előtagot tettük az összehasonlítani kívánt mező elé. Mivel a FrontSide a kártya hátoldalán van, a gépelési mező a hátoldalon is megjelenik.</p>
+<p>Ismétléskor az Anki megjelenít egy szövegmezőt, amelybe beírhatod a választ. Amikor megnyomod az <kbd>Enter</kbd> billentyűt, vagy megjeleníted a választ, az Anki megmutatja, mely részeket találtad el, és melyeket nem. A szövegmező betűmérete az lesz, amelyet az adott mezőhöz beállítottál (szerkesztéskor, a „Mezők” gombbal).</p>
+<p>A gépelési mező sem az előnézeti ablakban, sem az AnkiWeben nem jelenik meg.</p>
+<p>Ez a funkció nem változtat azon, hogyan értékeled a kártyákat, így továbbra is te döntöd el, mennyire emlékeztél a válaszra.</p>
+<p>Egy kártyán csak egy beírt válasz hasonlítható össze. Ha a fenti kódot többször is a sablonba teszed, nem fog működni. Emellett csak egyetlen sort ellenőrizhetsz vele, ezért több sorból álló mezőhöz nem alkalmas.</p>
+<p>A válasz összehasonlításához az Anki rögzített szélességű betűtípust használ, hogy a „megadott” és a „helyes” rész egymás alá kerüljön. Ha felül szeretnéd írni az összehasonlítás betűtípusát, a Stílus rész aljára írhatod ezt:</p>
+<pre><code class="language-text">    code#typeans { font-family: &quot;myfontname&quot;; }</code></pre>
+<p>Ez a CSS-szabály az összehasonlítás HTML-kódjának erre a részére vonatkozik:</p>
+<pre><code class="language-text">    &lt;code id=typeans&gt;...&lt;/code&gt;</code></pre>
+<p>Hozzáértő felhasználóként a „typeGood”, a „typeBad” és a „typeMissed” CSS-osztállyal felülírhatod a beírt válasz alapértelmezett színeit. Az AnkiMobile a „typeGood” és a „typeBad” osztályt támogatja, a „typeMissed” osztályt viszont nem.</p>
+<p>Ha más méretű gépelési mezőt szeretnél anélkül, hogy a Mezők ablakban módosítanád a betűtípust, az alapértelmezett inline stílust az <code>!important</code> használatával írhatod felül, így:</p>
+<pre><code class="language-python">    #typeans { font-size: 50px !important; }</code></pre>
+<p>Lyukas szövegű kártyáknál is beírhatod a választ. Ehhez add az előlap- és a hátlapsablonhoz is ezt: <code>{{type:cloze:Szöveg}}</code>. A hátlapsablon ekkor nagyjából így néz ki:</p>
+<pre><code class="language-text">    {{cloze:Szöveg}}
+    {{type:cloze:Szöveg}}
+    {{Hátlap Extra}}
+</code></pre>
+<p>Ha több rész van kihagyva, a szövegmezőben vesszővel választhatod el a válaszokat.</p>
+<h3 id="ignoring-diacritics">Az ékezetek figyelmen kívül hagyása<a class="anchor" href="#ignoring-diacritics" aria-hidden="true">#</a></h3>
+<p>Ha nem szeretnéd, hogy az Anki figyelembe vegye az ékezeteket, amikor a beírt szöveget összeveti a helyes válasszal, használd a mezőkben a <code>type:nc</code> előtagot.</p>
+<pre><code class="language-text">    {{type:nc:Előlap}}</code></pre>
+<p>Így az Anki nem jelöli hibásnak az eltérő ékezeteket. Például a <code>بطيخ</code> ugyanannak számít, mint a <code>بَطِّيخ</code>, az <code>elite</code> pedig ugyanannak, mint az <code>élite</code>.</p>
+<h3 id="ignoring-capitalization">A kis- és nagybetűk figyelmen kívül hagyása<a class="anchor" href="#ignoring-capitalization" aria-hidden="true">#</a></h3>
+<p>Ha nem a nagybetűk helyes használatát ellenőrzöd, a <code>type:ci</code> előtaggal elérheted, hogy az összehasonlítás ne különböztesse meg a kis- és nagybetűket.</p>
+<pre><code class="language-text">{{type:ci:Előlap}}</code></pre>
+<p>Ha ezt használod, és a mezőben <code>Paris</code> áll, az Anki nem jelöli hibásnak a beírt <code>paris</code> szót. A helyes válasz továbbra is az eredeti kis- és nagybetűkkel jelenik meg.</p>
+<p>Az előtagok tetszőleges sorrendben kombinálhatók, így az Anki az ékezeteket és a kis- és nagybetűket egyaránt figyelmen kívül hagyja:</p>
+<pre><code class="language-text">{{type:nc:ci:Előlap}}</code></pre>
+<p>A <code>cloze</code> szűrővel is kombinálhatók, pl. <code>{{type:cloze:ci:Szöveg}}</code>.</p>
+
+</article>
+<div class="pager"><a class="prev" href="intro.html">← Kártyasablonok</a><a class="next" href="generation.html">Kártyák létrehozása →</a></div>
+</main>
+<nav class="toc" aria-label="Ezen az oldalon"><div class="toc-title">Ezen az oldalon</div><ul><li class="d2"><a href="#basic-replacements">Alapvető helyettesítések</a></li><li class="d2"><a href="#newlines">Sortörések</a></li><li class="d2"><a href="#text-to-speech-for-individual-fields">Egy-egy mező felolvasása (TTS)</a></li><li class="d2"><a href="#text-to-speech-for-multiple-fields-and-static-text">Több mező és állandó szöveg felolvasása (TTS)</a></li><li class="d2"><a href="#special-fields">Speciális mezők</a></li><li class="d2"><a href="#hint-fields">Segítségmezők</a></li><li class="d2"><a href="#dictionary-links">Szótárhivatkozások</a></li><li class="d2"><a href="#html-stripping">A HTML-kód eltávolítása</a></li><li class="d2"><a href="#right-to-left-text">Jobbról balra írt szöveg</a></li><li class="d2"><a href="#ruby-characters">Ruby-karakterek</a></li><li class="d3"><a href="#additional-ruby-character-filters">További szűrők a ruby-karakterekhez</a></li><li class="d2"><a href="#media--latex">Média és LaTeX</a></li><li class="d3"><a href="#static-soundsimages">Állandó hangok és képek</a></li><li class="d3"><a href="#field-references">Hivatkozás mezőkre</a></li><li class="d2"><a href="#checking-your-answer">A válasz ellenőrzése</a></li><li class="d3"><a href="#ignoring-diacritics">Az ékezetek figyelmen kívül hagyása</a></li><li class="d3"><a href="#ignoring-capitalization">A kis- és nagybetűk figyelmen kívül hagyása</a></li></ul></nav>
+</div>
+</body>
+</html>

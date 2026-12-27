@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>수식과 기호 · AI가 번역한 비공식 Anki 문서</title>
+<meta name="description" content="수식과 기호">
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/math.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/math">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/math">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/math.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/math.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/math.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/math.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/math.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/math.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/math.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/math.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/math.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/math.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/math.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/math.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/math.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/math.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/math.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/math.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/math.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/math.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/math.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/math.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/math.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/math.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/math.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/math.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/math.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/math.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/math">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/math.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/math.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/math.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/math.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/math">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/katex/katex.css">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ko" data-root="../../" data-noresults="결과 없음" data-unmark="검색한 단어입니다. 강조 표시를 지우려면 단어를 클릭하거나 Esc 키를 누르세요">
+<header class="top">
+<button class="menu" aria-label="메뉴" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="메뉴">☰</a></noscript>
+<a class="brand" href="../index.html">AI가 번역한 비공식 Anki 문서</a>
+<div class="search"><input type="search" placeholder="검색" aria-label="검색" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="언어" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/math.html" data-lang="en" data-same>English</option><option value="../../ja/manual/math.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/math.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/math.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/math.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/math.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/math.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/math.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/math.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/math.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/math.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/math.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/math.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="math.html" data-lang="ko" data-same selected>한국어</option><option value="../../vi/manual/math.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../tr/manual/math.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/math.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/math.html" data-lang="sv" data-same>Svenska</option><option value="../../hu/manual/math.html" data-lang="hu" data-same>Magyar</option><option value="../../fi/manual/math.html" data-lang="fi" data-same>Suomi</option><option value="../../ca/manual/math.html" data-lang="ca" data-same>Català</option><option value="../../el/manual/math.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/math.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/math.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/math.html" data-lang="kk" data-same>Қазақша</option><option value="../../eo/manual/math.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/math.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/math.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/math.html" data-lang="ar" data-same>العربية</option><option value="../../fa/manual/math.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/math.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/math.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/math.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="언어">한국어</summary><ul><li><a href="../../manual/math.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/math.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/math.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/math.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/math.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/math.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/math.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/math.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/math.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/math.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/math.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/math.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/math.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="math.html" hreflang="ko" lang="ko" aria-current="true">한국어</a></li><li><a href="../../vi/manual/math.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../tr/manual/math.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/math.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/math.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../hu/manual/math.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../fi/manual/math.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../ca/manual/math.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../el/manual/math.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/math.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/math.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/math.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../eo/manual/math.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/math.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/math.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/math.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../fa/manual/math.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/math.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/math.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/math.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">공식 Anki 문서(영어)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="메뉴"><details class="tab" open><summary class="tab-title">데스크톱용 Anki 설명서</summary><ul><li><a href="intro.html">소개</a></li><li><a href="getting-started.html">시작하기</a></li><li><a href="background.html">배경 지식</a></li><li class="group"><details><summary>플랫폼별 참고 사항</summary><ul><li><a href="platform/intro.html">플랫폼별 참고 사항</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">설치와 업그레이드</a></li><li><a href="platform/windows/installation-issues.html">설치 문제</a></li><li><a href="platform/windows/startup-issues.html">시작 문제</a></li><li><a href="platform/windows/display-issues.html">화면 표시 문제</a></li><li><a href="platform/windows/copy-and-paste.html">복사와 붙여 넣기 문제</a></li><li><a href="platform/windows/text-size.html">글자 크기</a></li><li><a href="platform/windows/permission-problems.html">권한 문제</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">설치와 업그레이드</a></li><li><a href="platform/mac/display-issues.html">화면 표시 문제</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">설치와 업그레이드</a></li><li><a href="platform/linux/missing-libraries.html">누락된 라이브러리</a></li><li><a href="platform/linux/display-issues.html">화면 표시 문제</a></li><li><a href="platform/linux/blank-window.html">메인 창이 비어 있을 때</a></li><li><a href="platform/linux/distro-packages.html">Linux 배포판 패키지</a></li><li><a href="platform/linux/gtk-theme.html">잘못된 GTK 테마</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">입력 방식</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">도움 받기</a></li><li><a href="studying.html">공부하기</a></li><li><a href="editing.html">추가와 편집</a></li><li class="group"><details><summary>카드 템플릿</summary><ul><li><a href="templates/intro.html">카드 템플릿</a></li><li><a href="templates/fields.html">교체 필드</a></li><li><a href="templates/generation.html">카드 생성</a></li><li><a href="templates/styling.html">스타일과 HTML</a></li><li><a href="templates/errors.html">검사와 오류</a></li></ul></details></li><li><a href="preferences.html">환경 설정</a></li><li><a href="deck-options.html">덱 옵션</a></li><li><a href="syncing.html">AnkiWeb과 동기화하기</a></li><li><a href="profiles.html">프로필</a></li><li><a href="browsing.html">탐색</a></li><li><a href="filtered-decks.html">필터된 덱</a></li><li><a href="searching.html">검색</a></li><li class="group"><details><summary>가져오기</summary><ul><li><a href="importing/intro.html">가져오기</a></li><li><a href="importing/text-files.html">텍스트 파일</a></li><li><a href="importing/packaged-decks.html">압축된 덱</a></li></ul></details></li><li><a href="exporting.html">내보내기</a></li><li><a href="backups.html">백업</a></li><li><a href="files.html">파일 관리</a></li><li><a href="stats.html">통계</a></li><li><a href="media.html">미디어</a></li><li><a href="math.html" aria-current="page" class="current">수식과 기호</a></li><li><a href="leeches.html">Leech</a></li><li><a href="addons.html">확장 프로그램</a></li><li><a href="troubleshooting.html">문제 해결</a></li><li><a href="sync-server.html">동기화 서버</a></li><li><a href="misc.html">기타</a></li><li><a href="contrib.html">기여하기</a></li><li><a href="resources.html">자료</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">소개</a></li><li><a href="../ankimobile/support.html">지원</a></li><li><a href="../ankimobile/interface-language.html">사용자 인터페이스 언어</a></li><li><a href="../ankimobile/syncing.html">클라우드 동기화</a></li><li><a href="../ankimobile/shared-decks.html">공유 덱</a></li><li><a href="../ankimobile/deck-list.html">덱 목록</a></li><li><a href="../ankimobile/study-screen.html">학습 화면</a></li><li><a href="../ankimobile/study-tools.html">학습 도구</a></li><li><a href="../ankimobile/editing.html">추가와 편집</a></li><li><a href="../ankimobile/preferences.html">환경 설정</a></li><li><a href="../ankimobile/collection-transfer.html">컬렉션 전송</a></li><li><a href="../ankimobile/tts.html">텍스트 읽어 주기(TTS)</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">사용자 지정 글꼴</a></li><li><a href="../ankimobile/night-mode.html">야간 모드 스타일</a></li><li><a href="../ankimobile/url-schemes.html">URL 스킴</a></li><li><a href="../ankimobile/reinstalling.html">여러 기기에 AnkiMobile 설치하기</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile 베타 테스트</a></li><li><a href="../ankimobile/more.html">기타 기능</a></li></ul></details><details class="tab"><summary class="tab-title">자주 묻는 질문</summary><ul><li><a href="../faqs/intro.html">소개</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">자동 백업 복원하기(잃어버린 데이터 복구하기)</a></li><li class="group"><details><summary>카드와 노트</summary><ul><li><a href="../faqs/linking-cards-together.html">카드끼리 연결할 수 있나요?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">카드 내용을 한 부분씩 차례로 보여 줄 수 있나요?</a></li><li><a href="../faqs/card-template-has-a-problem.html">카드 템플릿에 오류가 있습니다</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">카드가 뒤집혀 나오거나 두 번 나타납니다</a></li><li><a href="../faqs/characters-are-cut-off.html">글자가 잘려 보입니다</a></li><li><a href="../faqs/customizing-mathjax.html">MathJax 맞춤 설정</a></li><li><a href="../faqs/errors-when-recording.html">녹음할 때 생기는 오류</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">카드에 불필요한 글자가 나타납니다</a></li><li><a href="../faqs/multiple-choice-questions.html">객관식 문제</a></li><li><a href="../faqs/no-cloze-found-on-card.html">카드에 빈칸이 없습니다</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">컬렉션의 카드 인쇄하기</a></li><li><a href="../faqs/removing-duplicate-note-types.html">중복된 노트 유형 삭제하기</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">“Note not updated, as note type has been modified since you first imported the note, and 'Merge note types' was not enabled”(노트를 처음 가져온 뒤 노트 유형이 수정되었고 ‘노트 타입 병합’을 켜지 않아 노트를 업데이트하지 않음)</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">소리/이미지 미디어 파일이 사라졌습니다!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">필드 하나를 여러 필드로 나누기</a></li><li><a href="../faqs/text-to-speech-support.html">텍스트 읽어 주기(TTS) 지원</a></li><li><a href="../faqs/sticky-fields.html">새 카드를 추가할 때 일부 필드가 비워지지 않습니다!</a></li></ul></details></li><li class="group"><details><summary>덱</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">원하는 덱이 AnkiWeb에서 사라졌습니다</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">공유 덱에서 이미지가 표시되지 않거나 오디오가 재생되지 않습니다</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">카드가 “기본” 덱에 들어갑니다</a></li><li><a href="../faqs/hiding-decks.html">덱 숨기기</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">다른 사람과 함께 덱을 만들려면 어떻게 해야 하나요?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">카드를 다른 덱으로 옮기려면 어떻게 해야 하나요?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">두 덱 병합하기/합치기</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">JavaScript가 제대로 작동하지 않는 공유 덱</a></li><li><a href="../faqs/timestamps-in-the-future.html">미래 시점의 타임스탬프 때문에 가져오기/내보내기가 실패합니다</a></li></ul></details></li><li class="group"><details><summary>일정</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki가 카드를 모두 보여 주지 않습니다!</a></li><li><a href="../faqs/study-in-a-particular-order.html">카드를 특정한 순서로 공부할 수 있나요?</a></li><li><a href="../faqs/due-times-after-a-break.html">공부를 쉰 뒤의 만기</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">같은 카드가 중복으로 나옵니다</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">“어려움”/“알맞음”의 복습간격이 “알맞음”/“쉬움”보다 깁니다</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">휴가를 떠납니다. 스케줄러를 잠시 멈출 수 있나요?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">학습 단계가 생략되거나 반복됩니다</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">덱의 학습 진도 초기화하기</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">큰 시험을 준비할 때 쓰는 Anki 설정</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 스케줄러</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki V3 스케줄러</a></li><li><a href="../faqs/timezone-handling-changes.html">시간대 처리 방식 변경</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki는 어떤 간격 반복 알고리즘을 사용하나요?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS 자주 묻는 질문</a></li></ul></details></li><li class="group"><details><summary>동기화와 AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb 계정 삭제</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb에 파일 크기 제한이 있나요?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">일부 덱만 동기화할 수 있나요?</a></li><li><a href="../faqs/email-verification.html">이메일 인증</a></li><li><a href="../faqs/emails-not-being-received.html">이메일이 오지 않습니다</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">동기화 중에 나타나는 “네트워크 오류가 발생함.” 메시지</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">미디어 파일은 동기화하는 데 시간이 걸릴 수 있습니다</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com이 이메일을 아무 알림 없이 버립니다</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">여러 프로필 동기화하기</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">동기화 중에 나타나는 “접속 시간이 초과되었습니다.” 오류</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">AnkiWeb이나 모바일 앱에서 소리/이미지가 나오지 않습니다</a></li></ul></details></li><li class="group"><details><summary>데스크톱용 Anki</summary><ul><li><a href="../faqs/shortcut-not-working.html">단축키가 작동하지 않습니다</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki가 로컬 포트에 연결할 수 있어야 합니다</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki가 시계가 맞지 않는다고 합니다</a></li><li><a href="../faqs/changing-the-font.html">글꼴 바꾸기</a></li><li><a href="../faqs/changing-the-interface-language.html">인터페이스 언어 바꾸기</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">백신 프로그램에서 Anki가 감염되었다고 나옵니다!</a></li><li><a href="../faqs/running-from-python.html">Python에서 Anki 실행하기</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina 디스플레이에서 스크린샷이 크고 흐릿하게 보입니다</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">AnkiMobile 환불 요청하기</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">AnkiMobile 충돌 로그 수집하기</a></li></ul></details></li><li class="group"><details><summary>다른 앱</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid에는 별도의 지원 사이트가 있습니다</a></li><li><a href="../faqs/anki-knockoffs.html">Anki 모방 앱</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal은 여기서 지원하지 않습니다</a></li><li><a href="../faqs/we-do-not-make-robots.html">저희는 로봇을 만들지 않습니다</a></li></ul></details></li><li class="group"><details><summary>기타</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 지원이 종료되었습니다</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 확장 프로그램</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">회사나 학교에서 Anki를 사용할 수 있나요?</a></li><li><a href="../faqs/how-can-i-donate.html">어떻게 기부할 수 있나요?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">이 번역에 대하여</a></div></nav>
+<main>
+<article>
+<h1>수식과 기호</h1>
+<p class="lead">수식과 기호</p>
+<div class="callout callout-info" role="note"><p>이 페이지는 Anki 문서의 <a href="https://docs.ankiweb.net/manual/math" rel="noopener">영어 원문 페이지</a>를 Claude가 옮긴 비공식 AI 번역입니다(영어판 9bbf015de0). Ankitects와는 관련이 없습니다. 라이선스: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">이 번역에 대한 안내와 오류 신고</a>.</p>
+</div>
+<div class="callout callout-note" role="note"><p><abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 표시가 있는 레이블은 영어판에 표시되는 그대로 영어로 적었습니다. 한국어 공식 번역을 확인할 수 없었거나(예: 공개되어 있지 않은 AnkiMobile 자체 인터페이스 문구) 앱에서도 영어로 표시되기 때문입니다. 도움이 되는 경우에는 괄호 안에 번역을 덧붙였습니다. 사용 중인 앱에서는 표현이 다를 수 있습니다.</p>
+</div>
+<h2 id="mathjax">MathJax<a class="anchor" href="#mathjax" aria-hidden="true">#</a></h2>
+<p><a href="https://www.mathjax.org" rel="noopener">MathJax</a> (영어)는 브라우저에서 작동하는 최신 조판 시스템으로, 수학 공식과 화학 반응식을 표시할 때 유용합니다. 별도 소프트웨어를 설치할 필요가 없어 쓰기 쉬우므로 대부분의 사용자에게 권장합니다.</p>
+<p>MathJax는 Anki 2.1 이상, AnkiMobile, AnkiDroid 2.9 이상에서 별도 설정 없이 바로 지원됩니다.</p>
+<p>사용해 보려면 다음과 같이 하세요.</p>
+<ol>
+<li>필드에 다음과 같이 입력하세요.</li>
+</ol>
+<pre><code class="language-text">       \sqrt{x}</code></pre>
+<ol start="2">
+<li>방금 입력한 텍스트를 선택하세요.</li>
+<li>편집기에서 맨 오른쪽 버튼을 클릭하고 메뉴에서 “MathJax 인라인”을 선택하세요. 그러면 Anki가 텍스트를 다음과 같이 바꿉니다.</li>
+</ol>
+<pre><code class="language-text">       \(\sqrt{x}\)</code></pre>
+<ol start="4">
+<li><p><strong>카드...</strong> 버튼을 클릭하세요. 카드를 복습할 때 수식이 어떻게 보일지 미리 볼 수 있습니다.</p>
+<p class="formula"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msqrt><mi>x</mi></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{x}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.04em;vertical-align:-0.1908em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8492em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord mathnormal">x</span></span></span><span style="top:-2.8092em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1908em;"><span></span></span></span></span></span></span></span></span></span></p>
+<p>Anki의 MathJax 기능에서는 내용을 TeX 형식으로 써야 합니다. TeX 형식이 익숙하지 않다면 <a href="https://math.meta.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference" rel="noopener">이 요약 정리 글</a> (영어)을 참고하세요. 다만 이 글의 1번 항목은 Anki에는 해당하지 않습니다. Anki는 인라인 수식에 <code>\(</code>와 <code>\)</code>를, 디스플레이 수식에 <code>\[</code>와 <code>\]</code>를 사용합니다.</p>
+</li>
+</ol>
+<p>MathJax 수식 안에서 줄을 바꾸고 싶다면</p>
+<p><kbd>Enter</kbd> 키만 누르지 말고 <kbd>Shift</kbd>+<kbd>Enter</kbd> 키를 사용하세요. 일반 줄바꿈을 쓰면 MathJax가 제대로 작동하지 않습니다.</p>
+<p>Anki는 화학 반응식을 렌더링하는 mhchem을 기본으로 지원합니다. 자세한 내용은 <a href="https://mhchem.github.io/MathJax-mhchem/" rel="noopener">https://mhchem.github.io/MathJax-mhchem/</a> (영어)의 “chemical equations” 섹션과 그 뒤에 이어지는 섹션을 참고하세요.</p>
+<h3 id="customize-mathjax">MathJax 맞춤 설정<a class="anchor" href="#customize-mathjax" aria-hidden="true">#</a></h3>
+<p>Anki는 내장 MathJax를 카드 내용보다 먼저 불러오므로, 맞춤 설정을 하려면 정해진 방식을 따라야 합니다. 다음은 그 예입니다.</p>
+<pre><code class="language-javascript">&lt;script&gt;
+MathJax.config.tex['macros'] = {
+    R: '{\\mathbb {R}}',
+};
+if (typeof is_already_run == 'undefined') {
+  is_already_run = true
+  MathJax.startup.getComponents();
+}
+&lt;/script&gt;</code></pre>
+<div class="callout callout-note" role="note"><p>Anki는 빈칸을 특별한 방식으로 처리하는데, MathJax 수식의 표준 구분 기호를 바꾸면 이 처리가 제대로 작동하지 않을 수 있습니다.</p>
+</div>
+<h2 id="latex">LaTeX<a class="anchor" href="#latex" aria-hidden="true">#</a></h2>
+<p>LaTeX은 강력한 조판 시스템으로, 수학 공식, 화학식, 악보 등을 입력할 때 유용합니다. Anki는 LaTeX을 어느 정도 지원하므로 노트에 LaTeX 코드를 입력할 수 있습니다. 카드를 복습할 때 Anki는 LaTeX을 실행해 이미지를 만들고, 코드 대신 그 이미지를 표시합니다.</p>
+<p>LaTeX은 설정하는 데 손이 더 많이 가고, 이미지는 데스크톱 버전의 Anki에서만 만들 수 있습니다. 다만 한 번 만들어진 이미지는 모바일 앱에서도 표시할 수 있습니다. LaTeX은 이렇게 더 복잡하므로 MathJax보다 많은 기능이 필요한 사용자에게만 권장합니다.</p>
+<h3 id="enable-latex">LaTeX 켜기<a class="anchor" href="#enable-latex" aria-hidden="true">#</a></h3>
+<div class="callout callout-danger" role="note"><p>LaTeX 코드에는 컴퓨터에 있는 Anki 외의 데이터를 읽거나 쓸 수 있는 악성 명령이 들어 있을 수 있습니다. 그래서 최근 버전의 Anki는 기본적으로 LaTeX 이미지를 만들지 않습니다.</p>
+<p><strong>공유 덱을 사용하거나 앞으로 가져올 생각이라면 “LaTex 이미지 생성 (보안 위험)” 옵션을 켜지 않기를 강력히 권장합니다. 공유 덱 작성자 누구에게나 컴퓨터에 접근할 길을 열어 줄 수 있기 때문입니다</strong>.</p>
+</div>
+<p>직접 만든 카드에 LaTeX을 사용하려면 환경 설정 창에서 <strong>LaTex 이미지 생성 (보안 위험)</strong> 옵션을 켜야 합니다.</p>
+<p>공유 덱을 쓰려고 이 옵션을 켤 필요는 없습니다. 공유 덱 작성자가 덱을 공유하기 전에 이미지를 모두 제대로 만들어 두었다면, 이미지가 이미 들어 있을 것입니다.</p>
+<h3 id="assumed-knowledge">필요한 사전 지식<a class="anchor" href="#assumed-knowledge" aria-hidden="true">#</a></h3>
+<p>Anki의 LaTeX 지원은 설치만 하면 바로 쓸 수 있는 기능이 아닙니다. LaTeX을 이미 쓸 줄 알고 설치도 해 둔 사용자를 기준으로 합니다. LaTeX을 써 본 적이 없다면 인터넷에 있는 여러 안내서 중 하나를 참고하세요. 마크업 작성에 어려움이 있다면 LaTeX 관련 포럼에 질문하세요.</p>
+<p>LaTeX을 설치하려면 Windows에서는 MiKTeX, macOS에서는 MacTeX, Linux에서는 배포판의 패키지 관리자를 사용하세요. dvipng도 설치해야 합니다.</p>
+<p>Windows에서는 MiKTeX 관리 창의 “Settings” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> (설정)에서 “Install missing packages on the fly” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> (누락된 패키지를 바로 설치) 옵션이 “Ask me first” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> (먼저 묻기)가 아니라 “Always” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> (항상)으로 설정되어 있는지 확인하세요. 그래도 계속 문제가 생긴다면, 패키지를 모두 받을 때까지 Anki를 관리자 권한으로 실행했더니 도움이 되었다는 사용자 보고가 있습니다.</p>
+<p>macOS에서는 MacTeX, BasicTeX 두 가지로만 LaTeX을 테스트했습니다. BasicTeX 사용자는 다음 명령으로 dvipng를 따로 설치해야 합니다.</p>
+<pre><code class="language-text">    sudo tlmgr update --self; sudo tlmgr install dvipng</code></pre>
+<p>이 명령이 실행 경로(PATH)에 없을 수도 있습니다. 그럴 때는 /usr/local/texlive/2014basic/bin/x86_64-darwin/tlmgr처럼 전체 경로를 입력해야 할 수 있습니다.</p>
+<p>위의 LaTeX 패키지를 사용하지 않는다면, <a href="https://ankiweb.net/shared/info/937148547" rel="noopener">edit LaTeX</a> (영어) 확장 프로그램으로 latex, dvipng의 전체 경로를 지정해야 합니다.</p>
+<h3 id="webmobile">웹/모바일<a class="anchor" href="#webmobile" aria-hidden="true">#</a></h3>
+<p>LaTeX이 들어 있는 카드를 복습하면, Anki는 그 LaTeX으로 이미지를 만들어 나중에 쓸 수 있도록 컬렉션의 미디어 폴더에 넣어 둡니다. AnkiWeb과 모바일 앱은 이미 만들어진 이미지는 표시할 수 있지만, 이미지를 직접 만들지는 못합니다.</p>
+<p>Anki에서 이미지를 한꺼번에 만들 수 있으므로, 다른 앱에서 공부하기 전에 모든 카드를 한 번씩 복습해 둘 필요는 없습니다. 모든 이미지를 만들려면 도구 &gt; 미디어 검사 메뉴를 선택하세요. 그다음 동기화하면 만들어진 미디어가 AnkiWeb과 다른 앱으로 업로드됩니다.</p>
+<h3 id="example">예<a class="anchor" href="#example" aria-hidden="true">#</a></h3>
+<p>LaTeX 내용을 입력하는 가장 일반적인 방법은 내용을 [latex][/latex] 태그로 감싸는 것입니다. 이 태그를 넣는 단축 버튼은 <a href="editing.html">편집기</a> 섹션에 설명되어 있습니다.</p>
+<p>[latex] 태그는 반드시 필드 안에서 써야 합니다. 카드 템플릿에 넣으면 <a href="templates/fields.html">문제가 생깁니다</a>.</p>
+<p>예를 들어 Anki 플래시카드의 앞면에 다음과 같이 입력하면</p>
+<pre><code class="language-text">    [latex]\begin{math}\sum_{k = 1}^{\infty}\frac{1}{k}\end{math}[/latex] 급수는 수렴하는가?</code></pre>
+<p>플래시카드를 볼 때 다음과 같이 표시됩니다.</p>
+<p><img src="../../media/convergence_question.webp" alt="수렴 문제" loading="lazy"></p>
+<p>위 예의 수식은 수학이 아닌 일반 텍스트 안에 바로 표시되므로 “텍스트 수식”이라고 합니다. 반면 다음 예는 “디스플레이 수식”을 보여 줍니다.</p>
+<pre><code class="language-text">    아래 급수는 수렴하는가?
+
+    [latex]\begin{displaymath}\sum_{k = 1}^{\infty}\frac{1}{k}\end{displaymath}[/latex]</code></pre>
+<p><img src="../../media/convergence_question_2.webp" alt="수렴 문제 2" loading="lazy"></p>
+<p>“텍스트 수식”과 “디스플레이 수식”은 가장 흔히 쓰이는 LaTeX 표현식이므로, Anki에서는 이 두 수식을 줄여 쓸 수 있습니다. 다음 형식의 표현식은</p>
+<pre><code class="language-text">    [latex]\begin{math}...\end{math}[/latex]</code></pre>
+<p>다음과 같이 줄여 쓸 수 있습니다.</p>
+<pre><code class="language-text">    [$]...[/$]</code></pre>
+<p>그리고 다음 형식의 표현식은</p>
+<pre><code class="language-text">    [latex]\begin{displaymath}...\end{displaymath}[/latex]</code></pre>
+<p>다음과 같이 줄여 쓸 수 있습니다.</p>
+<pre><code class="language-text">    [$$]...[/$$]</code></pre>
+<p>예를 들어 앞에서 본 두 LaTeX 코드는 다음과 같이 줄여 쓸 수 있습니다.</p>
+<pre><code class="language-text">    [$]\sum_{k = 1}^{\infty}\frac{1}{k}[/$] 급수는 수렴하는가?</code></pre>
+<p>그리고</p>
+<pre><code class="language-text">    아래 급수는 수렴하는가?
+
+    [$$]\sum_{k = 1}^{\infty}\frac{1}{k}[/$$]</code></pre>
+<p>위의 두 코드는 각각 앞의 첫 번째 예와 두 번째 예를 줄여 쓴 것입니다.</p>
+<h3 id="packages">패키지<a class="anchor" href="#packages" aria-hidden="true">#</a></h3>
+<p>Anki에서는 LaTeX 프리앰블을 바꿀 수 있으므로 화학, 음악 등을 위한 추가 패키지를 불러올 수 있습니다. 예를 들어 인터넷에서 chemtex 예제 파일을 찾았다고 해 봅시다.</p>
+<pre><code class="language-text">    \documentclass[a4paper,12pt]{report}
+    \usepackage{chemtex}
+    \begin{document}
+
+    \initial
+    \begin{figure}[h]\centering
+    \parbox{.3\textwidth}{\ethene{H}{H$_3$C}{CH$_3$}{Br}}
+    \hfil
+    \parbox{.3\textwidth}{\cbranch{H}{S}{H}{S}{C}{S}{}{S}{H}
+      \xi=-200 \cright{}{Q}{C}{D}{O}{S}{OH}}
+    \hfil
+    \parbox{.3\textwidth}{\hetisix{Q}{Q}{Q}{Q}{Q}{Q}{O}{Q}{O}
+      \xi=-171 \fuseup{Q}{Q}{Q}{Q}{D}{Q}{D}{Q}{D}}
+    \caption{Chemie mit {\tt CHEMTEX}\label{a1}}
+    \end{figure}
+
+    \end{document}</code></pre>
+<p>먼저 패키지와 MiKTeX/MacTeX 각각의 설명서에 따라 패키지를 설치하세요. 패키지가 작동하는지 확인하려면 위와 같은 코드를 .latex 파일에 넣고 명령줄에서 컴파일되는지 시험해 보세요. 패키지를 쓸 수 있고 제대로 작동하는 것을 확인했다면, 이제 Anki와 연동할 차례입니다.</p>
+<p>Anki에서 패키지를 사용하려면 메인 창에서 “추가” 버튼을 클릭한 다음 노트 유형 선택 버튼을 클릭하세요. “관리” 버튼을 클릭하고 사용할 노트 유형을 선택한 다음 “옵션” 버튼을 클릭하세요. 그러면 LaTeX “머릿글”과 “바닥글”이 표시됩니다. “머릿글”은 다음과 비슷합니다.</p>
+<pre><code class="language-text">    \documentclass[12pt]{article}
+    \special{papersize=3in,5in}
+    \usepackage{amssymb,amsmath}
+    \pagestyle{empty}
+    \setlength{\parindent}{0in}
+    \begin{document}</code></pre>
+<p>chemtex 패키지를 사용하려면 앞의 예에 있던 usepackage 줄을 추가해 다음과 같이 만들면 됩니다.</p>
+<pre><code class="language-text">    \documentclass[12pt]{article}
+    \special{papersize=3in,5in}
+    \usepackage{amssymb,amsmath}
+    \usepackage{chemtex}
+    \pagestyle{empty}
+    \setlength{\parindent}{0in}
+    \begin{document}</code></pre>
+<p>그러면 Anki 카드에 다음과 같은 줄을 넣을 수 있습니다.</p>
+<pre><code class="language-text">    [latex]\ethene{H}{H$_3$C}{CH$_3$}{Br}[/latex]</code></pre>
+<h3 id="template-conflicts">템플릿 충돌<a class="anchor" href="#template-conflicts" aria-hidden="true">#</a></h3>
+<p>Anki 2.1.20 / AnkiMobile 2.0.56 / AnkiDroid 2.13부터는 필드 안의 <code>{{field}}</code> 텍스트가 더 이상 문제를 일으키지 않으므로 아래에서 설명하는 우회 방법이 필요하지 않습니다. 이전 버전을 지원해야 해서 이 우회 방법을 계속 쓰고 싶다면, <code>{{=&lt;% %&gt;=}}</code> 문자열을 반드시 앞면 서식과 뒷면 서식의 맨 위에 넣으세요. 최근 버전의 Anki는 이 문자열이 맨 앞에 있을 때만 인식합니다.</p>
+<p>이전 버전의 경우:</p>
+<p>수학 공식을 쓰다 보면 LaTeX 코드에 {{, }} 같은 기호가 나오는 경우가 드물지 않습니다. LaTeX 공식이 Anki의 교체 필드와 충돌하지 않도록, 템플릿에서 필드를 감싸는 기호를 다른 것으로 바꿀 수 있습니다.</p>
+<p>예를 들어 다음과 같은 템플릿이 있다면</p>
+<pre><code class="language-text">    {{latex field}}</code></pre>
+<p>다음과 같이 바꾸면 LaTeX이 충돌할 가능성이 낮아집니다.</p>
+<pre><code class="language-text">    {{=&lt;% %&gt;=}}
+    &lt;%latex field%&gt;</code></pre>
+<h3 id="cloze-conflicts">빈칸 충돌<a class="anchor" href="#cloze-conflicts" aria-hidden="true">#</a></h3>
+<p>빈칸은 <code>}}</code>로 끝나므로 LaTeX 안에 나오는 <code>}}</code>와 충돌할 수 있습니다. LaTeX 안의 중괄호가 빈칸의 끝 표시로 해석되지 않게 하려면, 빈칸의 끝이 아닌 곳에 나오는 닫는 중괄호 두 개 사이에 공백을 넣으면 됩니다. 예를 들어 다음 코드는</p>
+<pre><code class="language-text">    {{c1::[$]\frac{foo}{\frac{bar}{baz}}[/$] 어쩌고저쩌고.}}</code></pre>
+<p>작동하지 않지만, 다음 코드는</p>
+<pre><code class="language-text">    {{c1::[$]\frac{foo}{\frac{bar}{baz} }[/$] 어쩌고저쩌고.}}</code></pre>
+<p>작동합니다. LaTeX은 수학 모드에서 공백을 무시하므로 수식은 똑같이 표시됩니다. 렌더링된 텍스트에 공백이 더 들어가지 않게 하고 싶다면(예를 들어 프로그래밍 언어를 배우기 위한 빈칸 뚫기 카드를 만들 때), HTML 모드에서 카드를 편집하면서 HTML 주석을 넣는 방법도 있습니다.</p>
+<pre><code class="language-text">    {{c1::[$]\frac{foo}{\frac{bar}{baz}&lt;!-- --&gt;}[/$] 어쩌고저쩌고.}}</code></pre>
+<p>빈칸으로 가린 텍스트 안에서 <code>::</code> 문자열을 써야 할 때도 두 우회 방법 중 하나를 쓸 수 있습니다. 다음 노트 텍스트로 만들어지는 첫 번째 카드에는 <code>C++의 타입 안전 공용체는 [type]입니다</code>라고 표시됩니다.</p>
+<pre><code class="language-text">    C++의 {{c2::타입 안전 공용체}}는 {{c1::std:&lt;!-- --&gt;:variant::~type~}}입니다</code></pre>
+<h3 id="unsafe-commands">안전하지 않은 명령<a class="anchor" href="#unsafe-commands" aria-hidden="true">#</a></h3>
+<p>Anki는 \input이나 \def 같은 일부 명령을 카드나 템플릿에서 쓰지 못하게 막습니다. 이런 명령을 허용하면 악의적인 공유 덱이 시스템을 망가뜨릴 수 있기 때문입니다. (안전을 위해 주석 안에 있어도 금지되므로, 보안상의 이유로 명령을 사용할 수 없다는 오류가 나타나는데 그런 명령을 쓴 기억이 없다면 LaTeX “머릿글”, 템플릿, 카드에 있는 주석을 다시 확인해 보세요.) 꼭 써야 하는 명령이라면, LaTeX 패키지에 넣고 위의 “패키지” 섹션에서 설명한 대로 그 패키지를 불러오세요.</p>
+
+</article>
+<div class="pager"><a class="prev" href="media.html">← 미디어</a><a class="next" href="leeches.html">Leech →</a></div>
+</main>
+<nav class="toc" aria-label="이 페이지의 내용"><div class="toc-title">이 페이지의 내용</div><ul><li class="d2"><a href="#mathjax">MathJax</a></li><li class="d3"><a href="#customize-mathjax">MathJax 맞춤 설정</a></li><li class="d2"><a href="#latex">LaTeX</a></li><li class="d3"><a href="#enable-latex">LaTeX 켜기</a></li><li class="d3"><a href="#assumed-knowledge">필요한 사전 지식</a></li><li class="d3"><a href="#webmobile">웹/모바일</a></li><li class="d3"><a href="#example">예</a></li><li class="d3"><a href="#packages">패키지</a></li><li class="d3"><a href="#template-conflicts">템플릿 충돌</a></li><li class="d3"><a href="#cloze-conflicts">빈칸 충돌</a></li><li class="d3"><a href="#unsafe-commands">안전하지 않은 명령</a></li></ul></nav>
+</div>
+</body>
+</html>

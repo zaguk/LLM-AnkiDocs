@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arama · Anki belgeleri: resmî olmayan yapay zekâ çevirisi</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/searching.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/searching">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/searching.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/searching.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/searching.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/searching.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/searching.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/searching.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/searching.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/searching.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/searching.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/searching.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/searching.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/searching.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/searching.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/searching.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/searching.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/searching.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/searching.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/searching.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/searching.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/searching">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/searching.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/searching.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/searching.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/searching.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="tr" data-stem="1" data-root="../../" data-noresults="Sonuç bulunamadı" data-unmark="Aranan sözcükler. Vurguyu kaldırmak için birine tıklayın veya Esc tuşuna basın">
+<header class="top">
+<button class="menu" aria-label="Menü" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menü">☰</a></noscript>
+<a class="brand" href="../index.html">Anki belgeleri: resmî olmayan yapay zekâ çevirisi</a>
+<div class="search"><input type="search" placeholder="Ara" aria-label="Ara" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Dil" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/searching.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../ko/manual/searching.html" data-lang="ko" data-same>한국어</option><option value="../../vi/manual/searching.html" data-lang="vi" data-same>Tiếng Việt</option><option value="searching.html" data-lang="tr" data-same selected>Türkçe</option><option value="../../cs/manual/searching.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/searching.html" data-lang="sv" data-same>Svenska</option><option value="../../hu/manual/searching.html" data-lang="hu" data-same>Magyar</option><option value="../../fi/manual/searching.html" data-lang="fi" data-same>Suomi</option><option value="../../ca/manual/searching.html" data-lang="ca" data-same>Català</option><option value="../../el/manual/searching.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/searching.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/searching.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/searching.html" data-lang="kk" data-same>Қазақша</option><option value="../../eo/manual/searching.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/searching.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/searching.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/searching.html" data-lang="ar" data-same>العربية</option><option value="../../fa/manual/searching.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/searching.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/searching.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/searching.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="Dil">Türkçe</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/searching.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../ko/manual/searching.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../vi/manual/searching.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="searching.html" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li><li><a href="../../cs/manual/searching.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/searching.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../hu/manual/searching.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../fi/manual/searching.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../ca/manual/searching.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../el/manual/searching.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/searching.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/searching.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/searching.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../eo/manual/searching.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/searching.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/searching.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/searching.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../fa/manual/searching.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/searching.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/searching.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/searching.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Resmî Anki belgeleri (İngilizce)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menü"><details class="tab" open><summary class="tab-title">Masaüstü sürümü kılavuzu</summary><ul><li><a href="intro.html">Giriş</a></li><li><a href="getting-started.html">Başlarken</a></li><li><a href="background.html">Arka plan bilgisi</a></li><li class="group"><details><summary>Platforma özgü açıklamalar</summary><ul><li><a href="platform/intro.html">Platforma özgü açıklamalar</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Kurulum ve yükseltme</a></li><li><a href="platform/windows/installation-issues.html">Kurulum sorunları</a></li><li><a href="platform/windows/startup-issues.html">Başlatma sorunları</a></li><li><a href="platform/windows/display-issues.html">Görüntü sorunları</a></li><li><a href="platform/windows/copy-and-paste.html">Kopyalama ve yapıştırma sorunları</a></li><li><a href="platform/windows/text-size.html">Metin boyutu</a></li><li><a href="platform/windows/permission-problems.html">İzin sorunları</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Kurulum ve yükseltme</a></li><li><a href="platform/mac/display-issues.html">Görüntü sorunları</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Kurulum ve yükseltme</a></li><li><a href="platform/linux/missing-libraries.html">Eksik kitaplıklar</a></li><li><a href="platform/linux/display-issues.html">Görüntü sorunları</a></li><li><a href="platform/linux/blank-window.html">Boş ana pencere</a></li><li><a href="platform/linux/distro-packages.html">Linux dağıtım paketleri</a></li><li><a href="platform/linux/gtk-theme.html">Yanlış GTK teması</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Giriş yöntemleri</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Yardım alma</a></li><li><a href="studying.html">Çalışma</a></li><li><a href="editing.html">Ekleme ve düzenleme</a></li><li class="group"><details><summary>Kart şablonları</summary><ul><li><a href="templates/intro.html">Kart şablonları</a></li><li><a href="templates/fields.html">Alan değiştirme</a></li><li><a href="templates/generation.html">Kart oluşturma</a></li><li><a href="templates/styling.html">Tasarım ve HTML</a></li><li><a href="templates/errors.html">Kontroller ve hatalar</a></li></ul></details></li><li><a href="preferences.html">Tercihler</a></li><li><a href="deck-options.html">Deste seçenekleri</a></li><li><a href="syncing.html">AnkiWeb ile senkronize etme</a></li><li><a href="profiles.html">Profiller</a></li><li><a href="browsing.html">Göz atma</a></li><li><a href="filtered-decks.html">Filtreli desteler</a></li><li><a href="searching.html" aria-current="page" class="current">Arama</a></li><li class="group"><details><summary>İçe aktarma</summary><ul><li><a href="importing/intro.html">İçe aktarma</a></li><li><a href="importing/text-files.html">Metin dosyaları</a></li><li><a href="importing/packaged-decks.html">Paketlenmiş desteler</a></li></ul></details></li><li><a href="exporting.html">Dışa aktarma</a></li><li><a href="backups.html">Yedekler</a></li><li><a href="files.html">Dosyaları yönetme</a></li><li><a href="stats.html">İstatistikler</a></li><li><a href="media.html">Medya</a></li><li><a href="math.html">Matematik ve semboller</a></li><li><a href="leeches.html">İllet kartlar</a></li><li><a href="addons.html">Eklentiler</a></li><li><a href="troubleshooting.html">Sorun giderme</a></li><li><a href="sync-server.html">Senkronizasyon sunucusu</a></li><li><a href="misc.html">Çeşitli konular</a></li><li><a href="contrib.html">Katkıda bulunma</a></li><li><a href="resources.html">Kaynaklar</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Giriş</a></li><li><a href="../ankimobile/support.html">Destek</a></li><li><a href="../ankimobile/interface-language.html">Kullanıcı arayüzü dili</a></li><li><a href="../ankimobile/syncing.html">Bulut senkronizasyonu</a></li><li><a href="../ankimobile/shared-decks.html">Paylaşılan desteler</a></li><li><a href="../ankimobile/deck-list.html">Deste listesi</a></li><li><a href="../ankimobile/study-screen.html">Çalışma ekranı</a></li><li><a href="../ankimobile/study-tools.html">Çalışma araçları</a></li><li><a href="../ankimobile/editing.html">Ekleme ve düzenleme</a></li><li><a href="../ankimobile/preferences.html">Tercihler</a></li><li><a href="../ankimobile/collection-transfer.html">Koleksiyon aktarımı</a></li><li><a href="../ankimobile/tts.html">Metin okuma</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Özel yazı tipleri</a></li><li><a href="../ankimobile/night-mode.html">Gece modu tasarımı</a></li><li><a href="../ankimobile/url-schemes.html">URL şemaları</a></li><li><a href="../ankimobile/reinstalling.html">AnkiMobile uygulamasını birden fazla cihaza kurma</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile beta testi</a></li><li><a href="../ankimobile/more.html">Diğer özellikler</a></li></ul></details><details class="tab"><summary class="tab-title">Sık sorulan sorular</summary><ul><li><a href="../faqs/intro.html">Giriş</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Otomatik yedekten geri yükleme (kaybolan verileri kurtarma)</a></li><li class="group"><details><summary>Kartlar ve notlar</summary><ul><li><a href="../faqs/linking-cards-together.html">Kartları birbirine bağlayabilir miyim?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Bir kartın bölümlerini birer birer gösterebilir miyim?</a></li><li><a href="../faqs/card-template-has-a-problem.html">Kart şablonunda bir hata var</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Kartlar ters çıkıyor / iki kez görünüyor</a></li><li><a href="../faqs/characters-are-cut-off.html">Karakterler kesik görünüyor</a></li><li><a href="../faqs/customizing-mathjax.html">MathJax'i özelleştirme</a></li><li><a href="../faqs/errors-when-recording.html">Ses kaydı sırasında oluşan hatalar</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Kartlarda fazladan karakterler görünüyor</a></li><li><a href="../faqs/multiple-choice-questions.html">Çoktan seçmeli sorular</a></li><li><a href="../faqs/no-cloze-found-on-card.html">Kartta boşluk bulunamadı</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Koleksiyonunuzdaki kartları yazdırma</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Kopya not türlerini kaldırma</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">“Note not updated, as note type has been modified since you first imported the note, and 'Merge note types' was not enabled” (not türü, notu ilk kez içe aktardığınızdan bu yana değiştirildiği ve “Not türlerini birleştir” seçeneği açık olmadığı için not güncellenmedi)</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Ses/resim medya dosyaları kayboldu!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Bir alanı birden fazla alana bölme</a></li><li><a href="../faqs/text-to-speech-support.html">Metin okuma (TTS) desteği</a></li><li><a href="../faqs/sticky-fields.html">Yeni kart eklerken bazı alanlar temizlenmiyor!</a></li></ul></details></li><li class="group"><details><summary>Desteler</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">İstediğim bir deste AnkiWeb'den kayboldu</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">Paylaşılan bir deste resimleri göstermiyor ya da sesleri çalmıyor</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Kartlar “Varsayılan” desteye ekleniyor</a></li><li><a href="../faqs/hiding-decks.html">Desteleri gizleme</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Bir desteyi başka biriyle birlikte nasıl oluşturabilirim?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">Kartları desteler arasında nasıl taşıyabilirim?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">İki desteyi birleştirme</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Paylaşılan destelerde bozuk Javascript</a></li><li><a href="../faqs/timestamps-in-the-future.html">Gelecek tarihli zaman damgaları yüzünden içe/dışa aktarma başarısız oluyor</a></li></ul></details></li><li class="group"><details><summary>Planlama</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki bana tüm kartlarımı göstermiyor!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Kartlarımı belirli bir sırayla çalışabilir miyim?</a></li><li><a href="../faqs/due-times-after-a-break.html">Ara verdikten sonra vade tarihleri</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Bir kartın fazladan kopyaları çıkıyor</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">“Zor”/“İyi” aralığı “İyi”/“Kolay” aralığından uzun</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Tatile gidiyorum. Planlayıcıyı duraklatabilir miyim?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Öğrenme adımları atlanıyor ya da yineleniyor</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Bir destedeki ilerlemeyi sıfırlama</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Büyük bir sınava hazırlanmak için Anki ayarları</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 planlayıcısı</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki v3 planlayıcısı</a></li><li><a href="../faqs/timezone-handling-changes.html">Saat dilimi işleyişindeki değişiklikler</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki hangi aralıklı tekrar algoritmasını kullanıyor?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS hakkında sık sorulan sorular</a></li></ul></details></li><li class="group"><details><summary>Senkronizasyon ve AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb hesabının silinmesi</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb'de dosya boyutu sınırları var mı?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Destelerimin yalnızca bazılarını senkronize edebilir miyim?</a></li><li><a href="../faqs/email-verification.html">E-posta doğrulaması</a></li><li><a href="../faqs/emails-not-being-received.html">E-postalar ulaşmıyor</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">Senkronizasyon sırasında “Ağ hatası oluşdu.” mesajı</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Medya dosyalarının senkronizasyonu zaman alabilir</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com e-postaları sessizce siliyor</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Birden fazla profili senkronize etme</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Senkronizasyon sırasında “Bağlantı zaman aşımına uğradı.” hataları</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Sesler/resimler AnkiWeb'de ya da mobil uygulamalarda görünmüyor</a></li></ul></details></li><li class="group"><details><summary>Anki masaüstü sürümü</summary><ul><li><a href="../faqs/shortcut-not-working.html">Bir kısayol tuşu çalışmıyor</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki'nin yerel bir bağlantı noktasına bağlanabilmesi gerekir</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki saatimin yanlış olduğunu söylüyor</a></li><li><a href="../faqs/changing-the-font.html">Yazı tipini değiştirme</a></li><li><a href="../faqs/changing-the-interface-language.html">Arayüz dilini değiştirme</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">Antivirüs programım Anki'de virüs olduğunu söylüyor!</a></li><li><a href="../faqs/running-from-python.html">Python üzerinden çalıştırma</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina ekranlarda ekran görüntüleri büyük ve bulanık görünüyor</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">AnkiMobile için para iadesi isteme</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">AnkiMobile çökme kayıtlarını alma</a></li></ul></details></li><li class="group"><details><summary>Diğer uygulamalar</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid uygulamasının ayrı bir destek sitesi var</a></li><li><a href="../faqs/anki-knockoffs.html">Anki taklitleri</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal burada desteklenmiyor</a></li><li><a href="../faqs/we-do-not-make-robots.html">Robot üretmiyoruz</a></li></ul></details></li><li class="group"><details><summary>Çeşitli</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 desteği sona erdi</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 eklentileri</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Anki'yi bir şirkette ya da okulda kullanabilir miyim?</a></li><li><a href="../faqs/how-can-i-donate.html">Nasıl bağış yapabilirim?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">Bu çeviriler hakkında</a></div></nav>
+<main>
+<article>
+<h1>Arama</h1>
+
+<div class="callout callout-info" role="note"><p>Bu sayfa, Anki belgelerinin <a href="https://docs.ankiweb.net/manual/searching" rel="noopener">İngilizce özgün sayfasından</a> Claude'un yaptığı resmî olmayan bir yapay zekâ çevirisidir (İngilizce sürüm: 9bbf015de0). Ankitects ile bir bağlantısı yoktur. Lisans: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Bu çeviriler ve hata bildirme hakkında</a>.</p>
+</div>
+<div class="callout callout-note" role="note"><p><abbr class="en-tag" title="İngilizce bırakılan arayüz adı">EN</abbr> ile işaretlenmiş arayüz adları, İngilizce sürümdeki hâlleriyle bırakılmıştır; çünkü ya resmî Türkçe çevirileri doğrulanamamıştır (örneğin AnkiMobile uygulamasının kendi arayüz metinleri herkese açık değildir) ya da uygulamanın kendisi bunları İngilizce gösterir. Yararlı olacağı yerlerde, ardından parantez içinde bir çeviri verilir. Uygulamanızda bu adların karşılığı farklı olabilir.</p>
+</div>
+<p>Anki'nin Göz At penceresi ve filtreli deste özelliği, belirli kartları/notları aramak için ortak bir yöntem kullanır. Bu yöntemle FSRS optimizasyonunun kapsamını da ayarlayabilirsiniz.</p>
+<h2 id="simple-searches">Basit aramalar<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
+<p>Arama kutusuna bir metin yazdığınızda Anki eşleşen notları bulur ve bunların kartlarını gösterir. Notların tüm alanları taranır, ancak etiketler taranmaz (etiketlerde arama için <a href="searching.html#tags-decks-cards-and-notes">bu bölümün ilerleyen kısmına</a> bakın). Bazı örnekler:</p>
+<p><code>dog</code><br>
+“dog” için arama yapar; “doggy” ve “underdog” gibi kelimelerle de eşleşir.</p>
+<p><code>dog cat</code><br>
+“raining cats and dogs” gibi, hem “dog” hem de “cat” içeren notları bulur.</p>
+<p><code>dog or cat</code><br>
+“dog” ya da “cat” içeren notları bulur.</p>
+<p><code>dog (cat or mouse)</code><br>
+Hem “dog” hem “cat” ya da hem “dog” hem “mouse” içeren notları bulur.</p>
+<p><code>-cat</code><br>
+“cat” içermeyen notları bulur.</p>
+<p><code>-cat -mouse</code><br>
+Ne “cat” ne de “mouse” içeren notları bulur.</p>
+<p><code>-(cat or mouse)</code><br>
+Bir öncekiyle aynı.</p>
+<p><code>&quot;a dog&quot;</code><br>
+“a dog” karakter dizisini tam olarak içeren notları (örneğin “atta dog”) bulur; “dog a” ya da “adog” ise eşleşmez.</p>
+<p><code>-&quot;a dog&quot;</code><br>
+“a dog” karakter dizisini tam olarak içermeyen notları bulur.</p>
+<p><code>d_g</code><br>
+d, &lt;tek bir karakter&gt; ve g içeren notları (örneğin dog, dig, dug vb.) bulur.</p>
+<p><code>d*g</code><br>
+d, &lt;sıfır veya daha fazla karakter&gt; ve g içeren notları (örneğin dg, dog, dung vb.) bulur.</p>
+<p><code>w:dog</code><br>
+Bir karakter dizisi yerine “dog” kelimesini arar; “dog” ile eşleşir, ama “doggy” ya da “underdog” ile eşleşmez. En az Anki 2.1.24, AnkiMobile 2.1.61 ya da AnkiDroid 2.17 gerekir. Biçimlendirmedeki değişiklikler kelime sınırı sayılabilir; örneğin <strong>exam</strong>ple kelimesinin “exam” kısmı kalın olduğundan <code>w:exam</code> araması bu kelimeyle eşleşir.</p>
+<p><code>w:dog*</code><br>
+“dog” ve “doggy” ile eşleşir, ama “underdog” ile eşleşmez.</p>
+<p><code>w:*dog</code><br>
+“dog” ve “underdog” ile eşleşir, ama “doggy” ile eşleşmez.</p>
+<p>Yukarıdaki örneklerde dikkat edilmesi gerekenler:</p>
+<ul>
+<li>Arama terimleri boşluk karakterleriyle ayrılır.</li>
+<li>Birden fazla arama terimi girdiğinizde Anki tüm terimlerle eşleşen notları bulur; terimlerin arasına örtük bir <code>and</code> eklenir. Anki 2.1.24, AnkiMobile 2.0.60, AnkiDroid 2.17 ve sonraki sürümlerde isterseniz bunu açıkça da yazabilirsiniz (<code>dog and cat</code>, <code>dog cat</code> ile aynıdır), ancak daha eskileri <code>and</code> ifadesini de aranacak bir kelime sayar.</li>
+<li>Terimlerden yalnızca birinin eşleşmesi yeterliyse <code>or</code> kullanabilirsiniz.</li>
+<li>Bir terimin başına eksi işareti (<code>-</code>) koyarsanız Anki onunla eşleşmeyen notları bulur.</li>
+<li><code>dog (cat or mouse)</code> örneğinde olduğu gibi, arama terimlerini parantez içine alarak gruplayabilirsiniz. Bu, OR ve AND aramalarını birleştirdiğinizde önem kazanır: örnekteki arama, parantezler sayesinde “dog cat” ya da “dog mouse” ile eşleşir; parantezler olmadan “dog and cat” ya da “mouse” ile eşleşirdi.</li>
+<li>Biçimi ortasında değişen kelimeleri Anki yalnızca ayarladığınız <a href="editing.html#customizing-fields">sıralama alanında</a> bulabilir. Örneğin alanlarınızdan birine “exa” kısmı kalın olacak şekilde “<strong>exa</strong>mple” yazarsanız, o alan sıralama alanı olmadığı sürece <code>example</code> araması bu kelimeyi bulmaz. Kelime hiç biçimlendirilmemişse ya da biçimi ortasında değişmiyorsa Anki onu her alanda bulabilir.</li>
+<li>Standart aramalar, İngiliz alfabesindeki karakterlerde büyük/küçük harfe duyarlı değildir: a-z, A-Z ile eşleşir, tersi de geçerlidir. Kiril alfabesindekiler ya da Türkçedeki ç, ğ, ö, ş, ü gibi diğer karakterler standart aramada büyük/küçük harfe duyarlıdır; ancak kelime sınırında ya da düzenli ifadeyle (<code>w:</code>, <code>re:</code>) arama yaparsanız bu karakterlerde de duyarlılık ortadan kalkar.</li>
+</ul>
+<h2 id="limiting-to-a-field">Aramayı bir alanla sınırlama<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
+<p>Anki'nin yalnızca belirli bir alanda bir metin geçtiğinde eşleşme bulmasını da sağlayabilirsiniz. Önceki örneklerden farklı olarak, alanlarda arama varsayılan olarak tam eşleşme gerektirir.</p>
+<div class="callout callout-note" role="note"><p>Bu sayfadaki aramalar, Anki'nin yerleşik not türünün, alanlarının ve deste seçenekleri ön ayarının İngilizce adlarını kullanır (Basic, Front ve Default gibi). Sizin aramanızda ise kendi koleksiyonunuzdaki adlar geçerlidir: Anki bunları oluştururken arayüz dili Türkçeyse adları da Türkçedir. Bu durumda örneğin front:dog yerine “Ön:dog”, note:basic yerine “note:Temel”, preset:&quot;Default&quot; yerine de “preset:Varsayılan” yazın.</p>
+</div>
+<p><code>front:dog</code><br>
+Front alanı tam olarak “dog” olan notları bulur. İçeriği “a dog” olan bir alan eşleşmez.</p>
+<p><code>&quot;animal front:a dog&quot;</code><br>
+“Animal Front” alanı tam olarak “a dog” olan notları bulur. Çift tırnaklar zorunludur; ayrıntılar için <a href="searching.html#matching-special-characters">bu bölümün ilerleyen kısmına</a> bakın.</p>
+<p><code>front:*dog*</code><br>
+Front alanının herhangi bir yerinde dog geçen notları bulur.</p>
+<p><code>front:</code><br>
+Front alanı boş olan notları bulur.</p>
+<p><code>front:_*</code><br>
+Front alanı boş olmayan notları bulur.</p>
+<p><code>front:*</code><br>
+Boş olsun olmasın, Front alanı olan notları bulur.</p>
+<p><code>fr*:text</code><br>
+Adı “fr” ile başlayan bir alanda eşleşen notları bulur. En az Anki 2.1.24, AnkiMobile 2.1.60 ya da AnkiDroid 2.17 gerekir.</p>
+<h3 id="numeric-field-comparisons">Alandaki sayıya göre arama<a class="anchor" href="#numeric-field-comparisons" aria-hidden="true">#</a></h3>
+<p><code>frequency&gt;500</code><br>
+Frequency alanındaki sayı 500'den büyük olan notları bulur.</p>
+<p><code>frequency&lt;=1.5</code><br>
+Frequency alanındaki sayı 1,5 veya daha küçük olan notları bulur.</p>
+<p><code>frequency=3</code><br>
+Frequency alanındaki sayı 3 olan notları bulur.</p>
+<p>Notun bulunabilmesi için alanda sayıdan başka bir şey olmamalıdır; sayının başındaki ya da sonundaki boşluk karakterleri sorun olmaz. Alan adında, diğer alan aramalarında olduğu gibi joker karakter kullanabilirsiniz. Hiçbir not türünde bu adda bir alan yoksa arama sonuç vermez.</p>
+<h2 id="tags-decks-cards-and-notes">Etiketler, desteler, kartlar ve notlar<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><code>tag:animal</code><br>
+“animal” etiketini ya da “animal::mammal” gibi alt etiketlerinden birini taşıyan notları bulur.</p>
+<p><code>tag:none</code><br>
+Hiç etiketi olmayan notları bulur.</p>
+<p><code>tag:ani*</code><br>
+“ani” ile başlayan etiketleri olan notları bulur.</p>
+<p><code>deck:french</code><br>
+“French” adlı bir üst düzey destedeki ya da “French::Words” gibi alt destelerindeki kartları bulur. “Languages::French” gibi aynı adı taşıyan alt destelerle eşleşmez.</p>
+<p><code>deck:french::words</code><br>
+“French::Words” alt destesindeki kartları bulur.</p>
+<p><code>deck:french -deck:french::*</code><br>
+Alt destelerini dışarıda bırakarak “French” destesindeki kartları bulur.</p>
+<p><code>deck:&quot;french words&quot;</code><br>
+Deste adında boşluk karakteri varsa böyle aranır.</p>
+<p><code>&quot;deck:french words&quot;</code><br>
+Bir öncekiyle aynı.</p>
+<p><code>deck:filtered</code><br>
+Yalnızca filtreli desteler.</p>
+<p><code>-deck:filtered</code><br>
+Yalnızca normal desteler.</p>
+<p><code>preset:&quot;Default&quot;</code><br>
+“Default” deste seçenekleri ön ayarını kullanan tüm destelerdeki kartlar. En az Anki 23.10, AnkiMobile 23.10 ya da AnkiDroid 2.17 gerekir.</p>
+<p><code>card:forward</code><br>
+“Forward” adlı bir kart türünden oluşturulmuş kartları bulur.</p>
+<p><code>card:1</code><br>
+Kart türü numarasına göre arama yapar; örneğin bir notun ikinci boşluğunu bulmak için <code>card:2</code> kullanırsınız.</p>
+<p><code>note:basic</code><br>
+“Basic” adlı bir not türüyle oluşturulmuş kartları arar.</p>
+<h2 id="ignoring-accentscombining-characters">Aksanları/birleştirici karakterleri yok sayma<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
+<p>En az Anki 2.1.24, AnkiMobile 2.0.60 ya da AnkiDroid 2.17 gerekir.</p>
+<p>Anki'nin birleştirici karakterleri yok saymasını sağlamak için <code>nc:</code> kullanabilirsiniz (nc, İngilizce “no combining” [birleştirme yok] ifadesinin kısaltmasıdır). Örneğin:</p>
+<p><code>nc:uber</code><br>
+“uber”, “über”, “Über” vb. içeren notlarla eşleşir.</p>
+<p><code>nc:は</code><br>
+“は”, “ば” ve “ぱ” ile eşleşir.</p>
+<p><code>nc:heisen</code> veya <code>nc:heißen</code><br>
+ß harfi s (ss değil), s harfi de ß sayıldığından “heißen” içeren notlarla da “heisen” içerenlerle de eşleşir.</p>
+<p>Birleştirici karakterleri yok sayan aramalar normalden daha yavaştır.</p>
+<h2 id="searching-in-cloze-deletions">Boşluk doldurma notlarında arama<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
+<p>Anki 25.07 veya sonraki bir sürüm gerekir.</p>
+<p>Boşluk doldurma notlarının tam metninde, işaretlemeyi yok sayarak arama yapmak için <code>sc:</code> kullanabilirsiniz (sc, İngilizce “strip clozes” [boşlukları kaldır] ifadesinin kısaltmasıdır). Örneğin:</p>
+<p><code>sc:mnemonic</code><br>
+<code>{{c1::mn}}{{c2::e}}monic</code> içeren bir notla eşleşir.</p>
+<p><code>sc:capital of France</code><br>
+<code>The {{c1::capital}} of {{c2::France}}</code> içeren bir notla eşleşir.</p>
+<p>Boşluk işaretlemesini yok sayan aramalar normalden daha yavaştır.</p>
+<h2 id="regular-expressions">Düzenli ifadeler<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
+<p>Anki 2.1.24, AnkiMobile 2.0.60, AnkiDroid 2.17 ve sonraki sürümlerde notlarda “düzenli ifadeler” ile arama yapabilirsiniz. Düzenli ifadeler, metin içinde arama yapmanın standart ve güçlü bir yoludur.</p>
+<p>Düzenli ifade kullanmak için aramanın başına <code>re:</code> yazın. Anki işleri kolaylaştırmak için ardından gelen metni <a href="searching.html#raw-input">ham girdi</a> olarak ele alır; bu yüzden orada sıralanan kurallara dikkat edin.</p>
+<p>Bazı örnekler:</p>
+<p><code>&quot;re:(some|another).*thing&quot;</code><br>
+“some” ya da “another”, ardından 0 veya daha fazla karakter ve sonra “thing” içeren notları bulur.</p>
+<p><code>re:\d{3}</code><br>
+Art arda 3 rakam içeren notları bulur.</p>
+<p>Düzenli ifadeler de belirli bir alanla sınırlanabilir. Ancak bir alanda yapılan normal aramaların aksine, düzenli ifadeler alanlarda tam eşleşme gerektirmez:</p>
+<p><code>front:re:[a-c]1</code><br>
+“Front” alanının herhangi bir yerinde geçen büyük ya da küçük harfli a1, B1 veya c1 ile eşleşir.</p>
+<p><code>front:re:^[a-c]1$</code><br>
+Bir önceki örnekle aynıdır, ancak a1/b1/c1'den önce ya da sonra başka bir metin varsa eşleşmez.</p>
+<p>Anki 2.1.50 ve sonraki sürümler etiketlerde düzenli ifadeleri destekler:</p>
+<p><code>tag:re:^parent$</code><br>
+“parent::child” gibi alt etiketleri dikkate almadan, tam olarak “parent” etiketini taşıyan notları bulur.</p>
+<p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
+“lesson-17”den “lesson-25”e kadar etiketlerden birini taşıyan notları bulur.</p>
+<p>Düzenli ifadeler hakkında daha fazla bilgi için <a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">bu web sitesine</a> (İngilizce) bakın.</p>
+<p>Dikkat edilmesi gereken bazı noktalar:</p>
+<ul>
+<li>Arama varsayılan olarak büyük/küçük harfe duyarsızdır; duyarlı hale getirmek için başa <code>(?-i)</code> ekleyin.</li>
+<li>Boşluk karakterleri ve satır sonları gibi bazı metinler HTML'de farklı biçimde kodlanabilir; arka plandaki HTML içeriğini görmek için düzenleme penceresindeki HTML düzenleyicisini kullanabilirsiniz.</li>
+<li>Anki'nin düzenli ifade desteğinin ayrıntıları için <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">regex paketinin belgelerine</a> (İngilizce) bakın.</li>
+</ul>
+<h2 id="card-state">Kart durumu<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
+<p><code>is:due</code><br>
+Çalışılmayı bekleyen gözden geçirme kartları ve öğrenme kartları.</p>
+<p><code>is:new</code><br>
+Yeni kartlar.</p>
+<p><code>is:learn</code><br>
+Öğrenme aşamasındaki kartlar.</p>
+<p><code>is:review</code><br>
+Gözden geçirme kartları (vadesi gelmiş olsun olmasın) ve hata yaptığınız kartlar.</p>
+<p><code>is:suspended</code><br>
+<a href="leeches.html">Otomatik olarak</a> ya da elle askıya alınmış kartlar.</p>
+<p><code>is:buried</code><br>
+<a href="studying.html#siblings-and-burying">Otomatik olarak</a> ya da elle gömülmüş kartlar.</p>
+<p><code>is:buried-sibling</code><br>
+Otomatik olarak gömülmüş kartlar.</p>
+<p><code>is:buried-manually</code><br>
+Elle gömülmüş kartlar.</p>
+<p><a href="deck-options.html#lapses">Hata yaptığınız</a> kartlar yukarıdaki kategorilerin birkaçına birden girer; bu yüzden daha kesin sonuçlar almak için farklı arama terimlerini birleştirmek işe yarayabilir:</p>
+<p><code>is:learn is:review</code><br>
+Hata yaptığınız ve yeniden öğrenilmeyi bekleyen kartlar.</p>
+<p><code>-is:learn is:review</code><br>
+Hata yaptığınız kartlar hariç gözden geçirme kartları.</p>
+<p><code>is:learn -is:review</code><br>
+İlk kez öğrenme aşamasında olan kartlar.</p>
+<h2 id="flags">Bayraklar<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
+<p><code>flag:0</code><br>
+Bayrağı olmayan kartlar.</p>
+<p><code>flag:1</code><br>
+Kırmızı bayraklı kartlar.</p>
+<p><code>flag:2</code><br>
+Turuncu bayraklı kartlar.</p>
+<p><code>flag:3</code><br>
+Yeşil bayraklı kartlar.</p>
+<p><code>flag:4</code><br>
+Mavi bayraklı kartlar.</p>
+<p><code>flag:5</code><br>
+Pembe bayraklı kartlar.</p>
+<p><code>flag:6</code><br>
+Turkuaz bayraklı kartlar.</p>
+<p><code>flag:7</code><br>
+Mor bayraklı kartlar.</p>
+<h2 id="card-properties">Kart özellikleri<a class="anchor" href="#card-properties" aria-hidden="true">#</a></h2>
+<p><code>prop:ivl&gt;=10</code><br>
+Aralığı 10 gün veya daha uzun olan kartlar.</p>
+<p><code>prop:due=1</code><br>
+Yarın vadesi gelen kartlar.</p>
+<p><code>prop:due=-1</code><br>
+Dün vadesi gelmiş ama henüz cevaplanmamış kartlar.</p>
+<p><code>prop:due&gt;=1</code><br>
+Yarın dâhil, vadesi gelecekte olan tüm kartlar.</p>
+<p><code>prop:due&lt;=-1</code><br>
+Tüm gecikmiş kartlar.</p>
+<p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
+Dün, bugün ve yarın vadesi gelen kartlar.</p>
+<p><code>prop:reps&lt;10</code><br>
+10'dan az kez cevaplanmış kartlar.</p>
+<p><code>prop:lapses&gt;3</code><br>
+3'ten fazla kez hata yaptığınız kartlar.</p>
+<p><code>prop:ease!=2.5</code><br>
+Kolaylığı varsayılandan yüksek ya da düşük olan kartlar.</p>
+<p><code>prop:pos&lt;=100</code><br>
+Kuyruktaki konumu 100 veya daha küçük olan yeni kartlar.</p>
+<p>Aşağıdaki aramalar Anki 23.10 veya sonraki bir sürümü ve FSRS'nin açık olmasını gerektirir:</p>
+<p><code>prop:s&gt;21</code><br>
+İstikrarı 21 günden fazla olan kartlar.</p>
+<p><code>prop:d&gt;0.3</code><br>
+Zorluğu 0,3'ten büyük olan kartlar.</p>
+<p><code>prop:r&lt;0.9</code><br>
+Hatırlanabilirliği 0,9'dan küçük olan kartlar.</p>
+<h2 id="recent-events">Son işlemler<a class="anchor" href="#recent-events" aria-hidden="true">#</a></h2>
+<h3 id="added">Eklenenler<a class="anchor" href="#added" aria-hidden="true">#</a></h3>
+<p><code>added:1</code><br>
+Bugün eklenen kartlar.</p>
+<p><code>added:7</code><br>
+Son 7 gün içinde eklenen kartlar.</p>
+<p>Bu kontrol notun değil, kartın oluşturulma zamanına göre yapılır; bu yüzden notları uzun zaman önce eklenmiş olsa bile bu süre içinde üretilmiş kartlar da sonuçlarda yer alır.</p>
+<h3 id="edited">Düzenlenenler<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
+<p><code>edited:n</code><br>
+Not metni son n gün içinde eklenmiş/düzenlenmiş kartlar.</p>
+<p>Bunun için en az Anki 2.1.28 ya da AnkiMobile 2.0.64 gerekir.</p>
+<h3 id="answered">Cevaplananlar<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
+<p><code>rated:1</code><br>
+Bugün cevaplanan kartlar.</p>
+<p><code>rated:1:2</code><br>
+Bugün “Zor” (2) cevabı verilen kartlar.</p>
+<p><code>rated:7:1</code><br>
+Son 7 gün içinde “Tekrar” (1) cevabı verilen kartlar.</p>
+<p><code>rated:31:4</code><br>
+Son 31 gün içinde “Kolay” (4) cevabı verilen kartlar.</p>
+<p>Anki 2.1.39 ve sonraki sürümlerde 31 günden eski cevaplar da aranabilir.</p>
+<p>Belirli bir günde cevaplanan kartları aramak için <code>rated:n -rated:(n-1)</code> her zaman işe yaramayabilir. Bunun yerine şunu kullanın:</p>
+<p><code>prop:rated=0</code><br>
+Bugün cevaplanan kartlar.</p>
+<p><code>prop:rated=-1</code><br>
+Bir gün önce cevaplanan kartlar.</p>
+<p><code>prop:rated=-7</code><br>
+7 gün önce cevaplanan kartlar.</p>
+<h3 id="first-answered">İlk kez cevaplananlar<a class="anchor" href="#first-answered" aria-hidden="true">#</a></h3>
+<p>Anki 2.1.45 veya sonraki bir sürüm gerekir.</p>
+<p><code>introduced:1</code><br>
+Bugün ilk kez cevaplanan kartlar.</p>
+<p><code>introduced:365</code><br>
+Son 365 gün içinde ilk kez cevaplanan kartlar.</p>
+<h2 id="matching-special-characters">Özel karakterleri arama<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
+<p>Anki 2.1.36'dan önceki bir sürümü kullanıyorsanız aşağıdaki aramalar çalışmayabilir.</p>
+<p>Yukarıda gösterildiği gibi <code>*</code>, <code>_</code> ve <code>&quot;</code> gibi bazı karakterlerin aramada özel bir anlamı vardır. Bu karakterlerin kendilerini aradığınızda Anki'nin bunları özel karakter olarak yorumlamasını önlemeniz gerekir. Buna “karaktere kaçış uygulama” denir; bunun için çoğunlukla çift tırnak ve ters eğik çizgi kullanılır.</p>
+<ul>
+<li><em>Boşluk karakteri</em><br>
+Boşluk içeren bir ifadeyi aramak için terimin tamamını (<code>&quot;entire term&quot;</code>) çift tırnak içine alın. İki nokta üst üste kullanan bir aramada yalnızca iki noktadan sonraki kısmı (<code>part:&quot;after the colon&quot;</code>) tırnak içine almanız da mümkündür.</li>
+<li><code>And</code>/<code>Or</code><br>
+Bu kelimeleri aramak için çift tırnak içine alın. Örneğin <code>dog &quot;and&quot; cat</code> ile “dog”, “cat” ve “and” kelimelerini birlikte ararsınız. Yukarıda boşluk karakteri için verilen örnekteki gibi arama teriminin tamamını tırnak içine alırsanız <code>and</code> ya da <code>or</code> sözcüklerine kaçış uygulamanız gerekmez.</li>
+<li><code>&quot;</code>, <code>*</code> ve <code>_</code><br>
+Bu karakterlerin olduğu gibi algılanması için önlerine ters eğik çizgi ekleyin. Örneğin <code>_</code> herhangi bir tek karakterle eşleşirken <code>\_</code> yalnızca gerçek bir alt çizgiyi bulur.</li>
+<li><code>\</code><br>
+Ters eğik çizgi diğer karakterlerin özel anlamını kaldırmak için kullanıldığından kendisi de özel olarak ele alınır. Gerçek bir ters eğik çizgi aramanız gerekiyorsa <code>\</code> yerine <code>\\</code> kullanın.</li>
+<li><code>(</code> ve <code>)</code><br>
+Parantezleri aramak için terimin tamamını tırnak içine alabilir, ters eğik çizgi kullanabilir ya da ikisini birden yapabilirsiniz. Örneğin <code>&quot;(text)&quot;</code>, <code>\(text\)</code> ve <code>&quot;\(text\)&quot;</code> birbirine eşdeğerdir; üçü de <code>(text)</code> ifadesini bulur.</li>
+<li><code>-</code><br>
+Bir arama teriminin başına <code>-</code> koyarsanız anlamı genellikle tersine döner: örneğin <code>-dog</code>, dog dışındaki her şeyle eşleşir. Bunun yerine gerçek bir kısa çizgi aramak istiyorsanız ters eğik çizgi kullanabilir ya da metni tırnak içine alabilirsiniz. Örneğin <code>\-free</code> veya <code>&quot;-free&quot;</code>, “guilt-free” ve “cruelty-free” ile eşleşir.</li>
+<li><code>:</code><br>
+İki nokta üst üste işaretinin önüne ters eğik çizgi koymanız gerekir; ondan önce aynı işaret kaçış uygulanmadan kullanılmışsa buna gerek yoktur. Örneğin <code>w:3:30</code>, kelime sınırında “3:30” ifadesini arar ve ters eğik çizgi gerektirmez. Ancak aradığınız metnin önünde “w:” gibi, iki nokta üst üste ile biten bir anahtar kelime yoksa metindeki iki nokta üst üste işaretlerine <code>3\:30</code> örneğindeki gibi kaçış uygulamanız gerekir.</li>
+<li><code>&lt;</code>, <code>&gt;</code> ve <code>=</code><br>
+Bir metnin ardından bu karşılaştırma işaretlerinden birini ve bir sayı yazarsanız Anki alandaki sayıya göre arama yapar. Yazdığınızın tamamını olduğu gibi aramak istiyorsanız karşılaştırma işaretinin önüne ters eğik çizgi koyun (örneğin <code>x\&lt;5</code>). Diğer bütün durumlarda bu işaretler sıradan karakterlerdir; bu yüzden <code>&lt;b&gt;</code> ararken kaçış uygulamanız gerekmez.</li>
+<li><code>&amp;</code>, <code>&lt;</code> ve <code>&gt;</code><br>
+Anki aramalarında <code>&amp;</code>, <code>&lt;</code> ve <code>&gt;</code> HTML olarak ele alındığından bunları içeren sorgular beklendiği gibi çalışmaz. Ancak bu karakterleri karşılık gelen HTML varlık adlarıyla arayabilirsiniz (<code>&amp;</code> için <code>&amp;amp;</code>, <code>&lt;</code> için <code>&amp;lt;</code>, <code>&gt;</code> için <code>&amp;gt;</code>). Örneğin <code>&amp;amp;text</code>, bir alanında <code>&amp;text</code> bulunan bir notu bulur.</li>
+</ul>
+<h3 id="raw-input">Ham girdi<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
+<p>Belirli anahtar kelimelerden (<code>re:</code> gibi) sonra gelen metin ham girdi olarak ele alınır. Yani yukarıda listelenen karakterler özel anlamlarını büyük ölçüde yitirir. Böyle bir bağlamda belirsizliği önlemek için yalnızca çok az kaçış gerekir:</p>
+<ul>
+<li>Çift tırnaklara (<code>&quot;</code>) kaçış uygulanmalıdır.</li>
+<li>Boşluk karakteri ya da kaçış uygulanmamış parantez içeren arama terimleri tırnak içine alınmalıdır.</li>
+<li>Arama terimi tek sayıda ters eğik çizgiyle bitmemelidir.</li>
+</ul>
+<h2 id="object-ids">Nesne kimlikleri<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
+<p><code>nid:123</code><br>
+Not kimliği 123 olan not.</p>
+<p><code>cid:123,456,789</code><br>
+Kart kimliği 123, 456 veya 789 olan tüm kartlar.</p>
+<p>Not ve kart kimlikleri, Göz At penceresinde bir kart için <a href="stats.html">Kart Bilgisi</a> açıldığında görünür. Eklenti geliştirirken ya da veritabanıyla doğrudan çalışırken bu aramalardan da yararlanabilirsiniz.</p>
+<h2 id="custom-data">Özel veri<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
+<p>Anki kartlarda az miktarda özel veri saklanmasına izin verir. Bu sayede özel planlayıcılar gibi ileri düzey kullanımlar mümkün olur. Bu özelliğin öne çıkan örneklerinden biri FSRS'nin önceki sürümleriydi. Anki 23.10 ve sonraki sürümlerde bu veride şu şekillerde arama yapabilirsiniz:</p>
+<p><code>has-cd:v</code><br>
+Özel verisinde <code>v</code> özelliği bulunan kartlar.</p>
+<p><code>prop:cdn:d&gt;5</code><br>
+Özel verisindeki <code>d</code> değeri (FSRS'de genellikle zorluğu ifade eder) 5'ten büyük olan kartlar.</p>
+<p><code>prop:cds:v=reschedule</code><br>
+Özel verisindeki <code>v</code> dizesi <code>reschedule</code> olan kartlar.</p>
+<h2 id="other-searches">Diğer aramalar<a class="anchor" href="#other-searches" aria-hidden="true">#</a></h2>
+<p><code>prop:due=1 is:learn</code><br>
+Yarın vadesi gelen günler arası öğrenme kartları.</p>
+<p><code>prop:due=0 is:learn -introduced:1</code><br>
+Bugün vadesi gelen günler arası öğrenme kartları.</p>
+<p><code>prop:resched=0</code><br>
+<strong>Son Tarihi Ayarla</strong> ya da <strong>Reschedule cards on change</strong> <abbr class="en-tag" title="İngilizce bırakılan arayüz adı">EN</abbr> (Değişiklikte kartları yeniden planla) ile bugün yeniden planlanan kartlar.</p>
+
+</article>
+<div class="pager"><a class="prev" href="filtered-decks.html">← Filtreli desteler</a><a class="next" href="importing/intro.html">İçe aktarma →</a></div>
+</main>
+<nav class="toc" aria-label="Bu sayfada"><div class="toc-title">Bu sayfada</div><ul><li class="d2"><a href="#simple-searches">Basit aramalar</a></li><li class="d2"><a href="#limiting-to-a-field">Aramayı bir alanla sınırlama</a></li><li class="d3"><a href="#numeric-field-comparisons">Alandaki sayıya göre arama</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">Etiketler, desteler, kartlar ve notlar</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">Aksanları/birleştirici karakterleri yok sayma</a></li><li class="d2"><a href="#searching-in-cloze-deletions">Boşluk doldurma notlarında arama</a></li><li class="d2"><a href="#regular-expressions">Düzenli ifadeler</a></li><li class="d2"><a href="#card-state">Kart durumu</a></li><li class="d2"><a href="#flags">Bayraklar</a></li><li class="d2"><a href="#card-properties">Kart özellikleri</a></li><li class="d2"><a href="#recent-events">Son işlemler</a></li><li class="d3"><a href="#added">Eklenenler</a></li><li class="d3"><a href="#edited">Düzenlenenler</a></li><li class="d3"><a href="#answered">Cevaplananlar</a></li><li class="d3"><a href="#first-answered">İlk kez cevaplananlar</a></li><li class="d2"><a href="#matching-special-characters">Özel karakterleri arama</a></li><li class="d3"><a href="#raw-input">Ham girdi</a></li><li class="d2"><a href="#object-ids">Nesne kimlikleri</a></li><li class="d2"><a href="#custom-data">Özel veri</a></li><li class="d2"><a href="#other-searches">Diğer aramalar</a></li></ul></nav>
+</div>
+</body>
+</html>

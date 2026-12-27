@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Іздеу · Anki құжаттамасының бейресми ЖИ аудармасы</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/searching.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/searching">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/searching.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/searching.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/searching.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/searching.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/searching.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/searching.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/searching.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/searching.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/searching.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/searching.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/searching.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/searching.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/searching.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/searching.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/searching.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/searching.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/searching.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/searching.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/searching.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/searching">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/searching.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/searching.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/searching.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/searching.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="kk" data-stem="1" data-root="../../" data-noresults="Ештеңе табылмады" data-unmark="Ізделген сөздер. Ерекшелеуді алып тастау үшін олардың бірін не Esc пернесін басыңыз">
+<header class="top">
+<button class="menu" aria-label="Мәзір" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Мәзір">☰</a></noscript>
+<a class="brand" href="../index.html">Anki құжаттамасының бейресми ЖИ аудармасы</a>
+<div class="search"><input type="search" placeholder="Іздеу" aria-label="Іздеу" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Тіл" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/searching.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../ko/manual/searching.html" data-lang="ko" data-same>한국어</option><option value="../../vi/manual/searching.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../tr/manual/searching.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/searching.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/searching.html" data-lang="sv" data-same>Svenska</option><option value="../../hu/manual/searching.html" data-lang="hu" data-same>Magyar</option><option value="../../fi/manual/searching.html" data-lang="fi" data-same>Suomi</option><option value="../../ca/manual/searching.html" data-lang="ca" data-same>Català</option><option value="../../el/manual/searching.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/searching.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/searching.html" data-lang="uz" data-same>Özbekça</option><option value="searching.html" data-lang="kk" data-same selected>Қазақша</option><option value="../../eo/manual/searching.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/searching.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/searching.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/searching.html" data-lang="ar" data-same>العربية</option><option value="../../fa/manual/searching.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/searching.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/searching.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/searching.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="Тіл">Қазақша</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/searching.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../ko/manual/searching.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../vi/manual/searching.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../tr/manual/searching.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/searching.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/searching.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../hu/manual/searching.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../fi/manual/searching.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../ca/manual/searching.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../el/manual/searching.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/searching.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/searching.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="searching.html" hreflang="kk" lang="kk" aria-current="true">Қазақша</a></li><li><a href="../../eo/manual/searching.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/searching.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/searching.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/searching.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../fa/manual/searching.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/searching.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/searching.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/searching.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Anki-дің ресми құжаттамасы (ағылшынша)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Мәзір"><details class="tab" open><summary class="tab-title">Компьютерге арналған Anki нұсқаулығы</summary><ul><li><a href="intro.html">Кіріспе</a></li><li><a href="getting-started.html">Жұмысты бастау</a></li><li><a href="background.html">Теориялық негіздер</a></li><li class="group"><details><summary>Платформаға қатысты ескертпелер</summary><ul><li><a href="platform/intro.html">Платформаға қатысты ескертпелер</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Орнату және жаңарту</a></li><li><a href="platform/windows/installation-issues.html">Орнату ақаулары</a></li><li><a href="platform/windows/startup-issues.html">Іске қосу ақаулары</a></li><li><a href="platform/windows/display-issues.html">Бейнелеу ақаулары</a></li><li><a href="platform/windows/copy-and-paste.html">Көшіру және қою ақаулары</a></li><li><a href="platform/windows/text-size.html">Мәтін өлшемі</a></li><li><a href="platform/windows/permission-problems.html">Рұқсат мәселелері</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Орнату және жаңарту</a></li><li><a href="platform/mac/display-issues.html">Бейнелеу ақаулары</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Орнату және жаңарту</a></li><li><a href="platform/linux/missing-libraries.html">Жетіспейтін кітапханалар</a></li><li><a href="platform/linux/display-issues.html">Бейнелеу ақаулары</a></li><li><a href="platform/linux/blank-window.html">Негізгі терезе бос көрінсе</a></li><li><a href="platform/linux/distro-packages.html">Linux дистрибутивтерінің дестелері</a></li><li><a href="platform/linux/gtk-theme.html">GTK тақырыбы дұрыс болмаса</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Енгізу тәсілдері</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Көмек алу</a></li><li><a href="studying.html">Оқу</a></li><li><a href="editing.html">Қосу және өңдеу</a></li><li class="group"><details><summary>Карта үлгілері</summary><ul><li><a href="templates/intro.html">Карта үлгілері</a></li><li><a href="templates/fields.html">Өріс алмастырулары</a></li><li><a href="templates/generation.html">Карталардың жасалуы</a></li><li><a href="templates/styling.html">Безендіру және HTML</a></li><li><a href="templates/errors.html">Тексерулер мен қателер</a></li></ul></details></li><li><a href="preferences.html">Баптаулар</a></li><li><a href="deck-options.html">Колода баптаулары</a></li><li><a href="syncing.html">AnkiWeb-пен үйлестіру</a></li><li><a href="profiles.html">Профильдер</a></li><li><a href="browsing.html">Шолып көру</a></li><li><a href="filtered-decks.html">Сүзілген колодалар</a></li><li><a href="searching.html" aria-current="page" class="current">Іздеу</a></li><li class="group"><details><summary>Импорттау</summary><ul><li><a href="importing/intro.html">Импорттау</a></li><li><a href="importing/text-files.html">Мәтіндік файлдар</a></li><li><a href="importing/packaged-decks.html">Дестеленген колодалар</a></li></ul></details></li><li><a href="exporting.html">Экспорттау</a></li><li><a href="backups.html">Сақтық көшірмелер</a></li><li><a href="files.html">Файлдарды басқару</a></li><li><a href="stats.html">Статистика</a></li><li><a href="media.html">Медиа</a></li><li><a href="math.html">Математика және таңбалар</a></li><li><a href="leeches.html">Жабысқақтар</a></li><li><a href="addons.html">Қондырмалар</a></li><li><a href="troubleshooting.html">Ақауларды жою</a></li><li><a href="sync-server.html">Үйлестіру сервері</a></li><li><a href="misc.html">Басқа мәліметтер</a></li><li><a href="contrib.html">Үлес қосу</a></li><li><a href="resources.html">Ресурстар</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Кіріспе</a></li><li><a href="../ankimobile/support.html">Қолдау көрсету</a></li><li><a href="../ankimobile/interface-language.html">Интерфейс тілі</a></li><li><a href="../ankimobile/syncing.html">Бұлт арқылы үйлестіру</a></li><li><a href="../ankimobile/shared-decks.html">Бөлісілген колодалар</a></li><li><a href="../ankimobile/deck-list.html">Колода тізімі</a></li><li><a href="../ankimobile/study-screen.html">Оқу экраны</a></li><li><a href="../ankimobile/study-tools.html">Оқу құралдары</a></li><li><a href="../ankimobile/editing.html">Қосу және өңдеу</a></li><li><a href="../ankimobile/preferences.html">Баптаулар</a></li><li><a href="../ankimobile/collection-transfer.html">Жинақты көшіру</a></li><li><a href="../ankimobile/tts.html">Мәтінді дауыстап оқу (TTS)</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Өз қаріптеріңізді пайдалану</a></li><li><a href="../ankimobile/night-mode.html">Түнгі режимдегі безендіру</a></li><li><a href="../ankimobile/url-schemes.html">URL сұлбалары</a></li><li><a href="../ankimobile/reinstalling.html">AnkiMobile-ды бірнеше құрылғыға орнату</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile бета-тестілеуі</a></li><li><a href="../ankimobile/more.html">Қосымша мүмкіндіктер</a></li></ul></details><details class="tab"><summary class="tab-title">Жиі қойылатын сұрақтар</summary><ul><li><a href="../faqs/intro.html">Кіріспе</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Автоматты сақтық көшірмеден қалпына келтіру (жоғалған деректерді қайтару)</a></li><li class="group"><details><summary>Карталар мен жазбалар</summary><ul><li><a href="../faqs/linking-cards-together.html">Карталарды бір-бірімен байланыстыруға бола ма?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Картаның бөліктерін бір-бірден ашып көрсетуге бола ма?</a></li><li><a href="../faqs/card-template-has-a-problem.html">Карта үлгісінде мәселе бар</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Карталар керісінше / екі рет шығады</a></li><li><a href="../faqs/characters-are-cut-off.html">Таңбалар кесіліп қалады</a></li><li><a href="../faqs/customizing-mathjax.html">MathJax-ты баптау</a></li><li><a href="../faqs/errors-when-recording.html">Дыбыс жазу кезіндегі қателер</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Карталарда артық таңбалардың шығуы</a></li><li><a href="../faqs/multiple-choice-questions.html">Жауап нұсқалары берілген сұрақтар</a></li><li><a href="../faqs/no-cloze-found-on-card.html">Картада «саңылау толтыру» табылмады</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Жинақтағы карталарды басып шығару</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Телнұсқа жазба түрлерін жою</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">«Жазба жаңартылмады, себебі жазба түрі алғаш импортталғаннан кейін өзгертілген, және “Жазба түрлерін біріктіру” қосылмаған еді»</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Дыбыс/кескін файлдары жоғалып кетті!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Бір өрісті бірнеше өріске бөлу</a></li><li><a href="../faqs/text-to-speech-support.html">Мәтінді дауыстап оқу (TTS) мүмкіндігі</a></li><li><a href="../faqs/sticky-fields.html">Жаңа карта қосқанда кейбір өрістер тазармайды!</a></li></ul></details></li><li class="group"><details><summary>Колодалар</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Маған керек колода AnkiWeb-тен жоғалып кеткен</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">Бөлісілген колодада кескіндер көрсетілмейді немесе аудио ойнатылмайды</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Карталар «Әдепкі» колодасына түсіп жатыр</a></li><li><a href="../faqs/hiding-decks.html">Колодаларды жасыру</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Колоданы басқа біреумен бірге қалай жасауға болады?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">Карталарды бір колодадан басқасына қалай ауыстыруға болады?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Екі колоданы біріктіру</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Javascript коды бұзылған бөлісілген колодалар</a></li><li><a href="../faqs/timestamps-in-the-future.html">Болашақтағы уақыт белгілеріне байланысты импорттау/экспорттау қатесі</a></li></ul></details></li><li class="group"><details><summary>Жоспарлау</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki маған карталарымның бәрін көрсетпейді!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Карталарымды белгілі бір ретпен оқи аламын ба?</a></li><li><a href="../faqs/due-times-after-a-break.html">Үзілістен кейінгі мерзімдер</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Картаның артық көшірмелері шығып жатыр</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">«Қиын»/«Жақсы» аралығы «Жақсы»/«Оңай» аралығынан ұзақ</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Демалысқа шығамын. Жоспарлаушыны уақытша тоқтатуға бола ма?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Үйрену қадамдары өткізіліп кетеді немесе қайталанады</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Колодадағы оқу барысын ысыру</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Үлкен емтиханға Anki арқылы дайындалуға арналған баптаулар</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 жоспарлаушысы</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki v3 жоспарлаушысы</a></li><li><a href="../faqs/timezone-handling-changes.html">Уақыт белдеуін есепке алудағы өзгерістер</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki қандай аралық қайталау алгоритмін пайдаланады?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS туралы жиі қойылатын сұрақтар</a></li></ul></details></li><li class="group"><details><summary>Үйлестіру және AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb тіркелгісінің жойылуы</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb-те файл өлшеміне шектеу бар ма?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Колодаларымның бір бөлігін ғана үйлестіруге бола ма?</a></li><li><a href="../faqs/email-verification.html">Электрондық пошта мекенжайын растау</a></li><li><a href="../faqs/emails-not-being-received.html">Электрондық хаттардың келмей қалуы</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">Үйлестіру кезіндегі «Желі қатесі кездесті.» хабары</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Медиа файлдарын үйлестіруге уақыт кетуі мүмкін</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com хаттарды ескертпей жойып жібереді</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Бірнеше профильді үйлестіру</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Үйлестіру кезіндегі «Байланыс күту уақыты үзілді.» хабары</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Дыбыстар/кескіндер AnkiWeb-те немесе мобильді қолданбаларда шықпайды</a></li></ul></details></li><li class="group"><details><summary>Компьютерге арналған Anki</summary><ul><li><a href="../faqs/shortcut-not-working.html">Пернелер тіркесімі жұмыс істемейді</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki жергілікті портқа қосыла алуы керек</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki сағатымды дұрыс емес дейді</a></li><li><a href="../faqs/changing-the-font.html">Қаріпті өзгерту</a></li><li><a href="../faqs/changing-the-interface-language.html">Интерфейс тілін өзгерту</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">Антивирустық бағдарламам Anki-ге вирус жұққан дейді!</a></li><li><a href="../faqs/running-from-python.html">Python арқылы іске қосу</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina дисплейлерінде скриншоттардың үлкен әрі бұлыңғыр көрінуі</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">AnkiMobile-ға төленген ақшаны қайтаруды сұрау</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">AnkiMobile-дың істен шығу журналдарын алу</a></li></ul></details></li><li class="group"><details><summary>Басқа қолданбалар</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid қолданбасының қолдау сайты бөлек</a></li><li><a href="../faqs/anki-knockoffs.html">Anki-ге еліктеген қолданбалар</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">Мұнда AnkiUniversal бойынша қолдау көрсетілмейді</a></li><li><a href="../faqs/we-do-not-make-robots.html">Біз робот жасамаймыз</a></li></ul></details></li><li class="group"><details><summary>Басқа тақырыптар</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 нұсқасын қолдау аяқталды</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 қондырмалары</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Anki-ді компанияда немесе мектепте пайдалануға бола ма?</a></li><li><a href="../faqs/how-can-i-donate.html">Қалай қайырмалдық жасай аламын?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">Осы аудармалар туралы</a></div></nav>
+<main>
+<article>
+<h1>Іздеу</h1>
+
+<div class="callout callout-info" role="note"><p>Бұл бет — Anki құжаттамасының <a href="https://docs.ankiweb.net/manual/searching" rel="noopener">ағылшынша түпнұсқа бетінен</a> Claude жасаған бейресми ЖИ аудармасы (ағылшынша нұсқа: 9bbf015de0). Оның Ankitects компаниясымен байланысы жоқ. Лицензия: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Осы аудармалар туралы мәлімет және қатені хабарлау</a>.</p>
+</div>
+<p>Anki-дің Шолып көру терезесі мен сүзілген колодаларда белгілі бір карталарды/жазбаларды іздеу тәсілі бірдей. Осы тәсілмен FSRS оңтайландыруының ауқымын да өзгертуге болады.</p>
+<h2 id="simple-searches">Қарапайым іздеулер<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
+<p>Іздеу өрісіне мәтін терсеңіз, Anki сәйкес жазбаларды тауып, олардың карталарын көрсетеді. Anki жазбалардың барлық өрісінен іздейді, бірақ тамғалардан іздемейді (тамғалар бойынша іздеуді <a href="searching.html#tags-decks-cards-and-notes">төмендегі бөлімнен</a> қараңыз). Бірнеше мысал:</p>
+<p><code>dog</code><br>
+«dog» дегенді іздейді: «doggy» және «underdog» сияқты сөздер де сәйкес келеді.</p>
+<p><code>dog cat</code><br>
+ішінде «dog» та, «cat» та бар жазбаларды табады, мысалы, «raining cats and dogs».</p>
+<p><code>dog or cat</code><br>
+ішінде «dog» немесе «cat» бар жазбаларды табады.</p>
+<p><code>dog (cat or mouse)</code><br>
+ішінде «dog» пен «cat» немесе «dog» пен «mouse» бар жазбаларды табады.</p>
+<p><code>-cat</code><br>
+ішінде «cat» жоқ жазбаларды табады.</p>
+<p><code>-cat -mouse</code><br>
+ішінде «cat» та, «mouse» та жоқ жазбаларды табады.</p>
+<p><code>-(cat or mouse)</code><br>
+жоғарыдағымен бірдей.</p>
+<p><code>&quot;a dog&quot;</code><br>
+ішінде дәл «a dog» таңбалар тізбегі бар жазбаларды табады: мысалы, «atta dog» сәйкес келеді, ал «dog a» немесе «adog» сәйкес келмейді.</p>
+<p><code>-&quot;a dog&quot;</code><br>
+ішінде дәл «a dog» таңбалар тізбегі жоқ жазбаларды табады.</p>
+<p><code>d_g</code><br>
+ішінде d, &lt;бір таңба&gt;, g тізбегі бар жазбаларды табады: dog, dig, dug және т. б.</p>
+<p><code>d*g</code><br>
+ішінде d, &lt;нөл немесе одан көп таңба&gt;, g тізбегі бар жазбаларды табады: dg, dog, dung және т. б.</p>
+<p><code>w:dog</code><br>
+таңбалар тізбегін емес, «dog» сөзінің өзін іздейді: «dog» сәйкес келеді, ал «doggy» немесе «underdog» сәйкес келмейді. Anki 2.1.24+, AnkiMobile 2.1.61+ немесе AnkiDroid 2.17+ қажет. Пішімдеу өзгеретін жер де сөз шекарасы деп қабылдануы мүмкін: мысалы, <code>w:exam</code> деп іздегенде <strong>exam</strong>ple сөзі де табылады, өйткені оның «exam» бөлігі жуан қаріппен жазылған.</p>
+<p><code>w:dog*</code><br>
+«dog» пен «doggy» сәйкес келеді, ал «underdog» сәйкес келмейді.</p>
+<p><code>w:*dog</code><br>
+«dog» пен «underdog» сәйкес келеді, ал «doggy» сәйкес келмейді.</p>
+<p>Жоғарыдағы мысалдарға қатысты мыналарды ескеріңіз:</p>
+<ul>
+<li>Іздеу сөздері бос орынмен бөлінеді.</li>
+<li>Бірнеше іздеу сөзі берілсе, Anki солардың бәріне сәйкес келетін жазбаларды іздейді, яғни сөздердің арасына көрінбейтін <code>and</code> қойылады. Anki 2.1.24+, AnkiMobile 2.0.60+ және AnkiDroid 2.17+ нұсқаларында, қаласаңыз, оны өзіңіз жазуға болады (<code>dog and cat</code> пен <code>dog cat</code> бірдей), ал Anki-дің ескірек нұсқалары <code>and</code> дегенді іздеуге берілген тағы бір сөз деп қабылдайды.</li>
+<li>Іздеу сөздерінің біреуі ғана сәйкес келуі жеткілікті болса, <code>or</code> пайдалануға болады.</li>
+<li>Іздеу сөзіне сәйкес келмейтін жазбаларды табу үшін сол сөздің алдына минус белгісін (<code>-</code>) қоюға болады.</li>
+<li>Іздеу сөздерін <code>dog (cat or mouse)</code> мысалындағыдай жақшаға алып, топтауға болады. OR мен AND іздеулерін біріктіргенде бұл маңызды: мысалдағыдай жақшамен «dog cat» немесе «dog mouse» сәйкес келеді, ал жақшасыз «dog and cat» немесе «mouse» сәйкес келер еді.</li>
+<li>Anki пішімделген мәтіннің ішінен тек өзіңіз баптаған <a href="editing.html#customizing-fields">сұрыптау өрісінде</a> ғана іздей алады. Мысалы, өрістеріңіздің біріне «<strong>exa</strong>mple» деп, «exa» бөлігін жуан қаріппен жазсаңыз, <code>example</code> деп іздегенде ол сол өріс сұрыптау өрісі болса ғана табылады. Сөз пішімделмеген болса немесе пішімдеу сөздің ортасында өзгермесе, Anki оны кез келген өрістен таба алады.</li>
+<li>Стандартты іздеуде латын жазуының бас және кіші әріптері ажыратылмайды: a-z әріптеріне A-Z әріптері сәйкес келеді, керісінше де солай. Ал кириллица сияқты басқа жазулардың бас және кіші әріптері стандартты іздеуде ажыратылады, бірақ сөз шекарасымен немесе тұрақты өрнекпен (<code>w:</code>, <code>re:</code>) іздесеңіз, ажыратылмайды.</li>
+</ul>
+<h2 id="limiting-to-a-field">Белгілі бір өрістен іздеу<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
+<p>Іздеген мәтініңіз белгілі бір өрісте тұрған жазбаларды ғана табуға да болады. Өрістен іздегенде әдепкіде мәтін дәл сәйкес келуі керек, ал алдыңғы мысалдарда мұндай талап жоқ еді.</p>
+<div class="callout callout-note" role="note"><p>Осы беттегі іздеулерде Anki-мен бірге келетін жазба түрінің, өрістердің және колода баптамасының ағылшынша атаулары пайдаланылады, мысалы, Basic, Front және Default. Ал іздеуде өз жинағыңыздағы атауларды жазу керек: Anki оларды интерфейсі қазақша болған кезде жасаса, атаулары да қазақша болады. Сондықтан сол атаулармен іздеңіз: мысалы, front:dog орнына «Алды:dog», note:basic орнына «note:Қарапайым», preset:&quot;Default&quot; орнына «preset:Әдепкі».</p>
+</div>
+<p><code>front:dog</code><br>
+Front өрісі дәл «dog» болатын жазбаларды табады. Өрісте «a dog» деп жазылған болса, сәйкес келмейді.</p>
+<p><code>&quot;animal front:a dog&quot;</code><br>
+«Animal Front» өрісі дәл «a dog» болатын жазбаларды табады. Қос тырнақша міндетті: <a href="searching.html#matching-special-characters">төмендегі бөлімді</a> қараңыз.</p>
+<p><code>front:*dog*</code><br>
+Front өрісінің бір жерінде dog бар жазбаларды табады.</p>
+<p><code>front:</code><br>
+Front өрісі бос жазбаларды табады.</p>
+<p><code>front:_*</code><br>
+Front өрісі бос емес жазбаларды табады.</p>
+<p><code>front:*</code><br>
+Front өрісі бар жазбаларды табады, ол бос болса да, болмаса да.</p>
+<p><code>fr*:text</code><br>
+атауы «fr» деп басталатын өрісінің мәтіні «text» болатын жазбаларды табады. Anki 2.1.24+, AnkiMobile 2.1.60+ немесе AnkiDroid 2.17+ қажет.</p>
+<h3 id="numeric-field-comparisons">Өрістегі сан бойынша іздеу<a class="anchor" href="#numeric-field-comparisons" aria-hidden="true">#</a></h3>
+<p><code>frequency&gt;500</code><br>
+Frequency өрісінде 500-ден үлкен сан тұрған жазбаларды табады.</p>
+<p><code>frequency&lt;=1.5</code><br>
+Frequency өрісінде 1.5 немесе одан кіші сан тұрған жазбаларды табады.</p>
+<p><code>frequency=3</code><br>
+Frequency өрісінде 3 саны тұрған жазбаларды табады.</p>
+<p>Жазба табылуы үшін өрісте саннан басқа ештеңе болмауы керек; санның алдындағы және соңындағы бос орындар ескерілмейді. Өріс атауында, өрістен іздеудің басқа түрлеріндегідей, кез келген мәтіннің орнына тұратын таңбаларды (wildcard) пайдалануға болады. Сіз атаған өріс бірде-бір жазба түрінде болмаса, ештеңе табылмайды.</p>
+<h2 id="tags-decks-cards-and-notes">Тамғалар, колодалар, карталар және жазбалар<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><code>tag:animal</code><br>
+«animal» тамғасы немесе «animal::mammal» сияқты ішкі тамғалары бар жазбаларды табады.</p>
+<p><code>tag:none</code><br>
+бірде-бір тамғасы жоқ жазбаларды табады.</p>
+<p><code>tag:ani*</code><br>
+«ani» деп басталатын тамғалары бар жазбаларды табады.</p>
+<p><code>deck:french</code><br>
+жоғарғы деңгейдегі «French» колодасындағы немесе оның «French::Words» сияқты ішкі колодаларындағы карталарды табады. Атауы дәл сондай ішкі колодалар, мысалы, «Languages::French», сәйкес келмейді.</p>
+<p><code>deck:french::words</code><br>
+«French::Words» ішкі колодасындағы карталарды табады.</p>
+<p><code>deck:french -deck:french::*</code><br>
+«French» колодасындағы карталарды табады, бірақ оның ішкі колодаларындағы карталарды таппайды.</p>
+<p><code>deck:&quot;french words&quot;</code><br>
+атауында бос орын бар колодадан іздеу.</p>
+<p><code>&quot;deck:french words&quot;</code><br>
+алдыңғымен бірдей.</p>
+<p><code>deck:filtered</code><br>
+тек сүзілген колодалар.</p>
+<p><code>-deck:filtered</code><br>
+тек кәдімгі колодалар.</p>
+<p><code>preset:&quot;Default&quot;</code><br>
+«Default» деген колода баптамасын пайдаланатын барлық колодадағы карталар. Anki 23.10+, AnkiMobile 23.10+ немесе AnkiDroid 2.17+ қажет.</p>
+<p><code>card:forward</code><br>
+«Forward» деп аталатын карта түрі бойынша жасалған карталарды табады.</p>
+<p><code>card:1</code><br>
+карталарды карта түрінің нөмірі бойынша іздейді; мысалы, жазбаның екінші саңылауын табу үшін <code>card:2</code> деп жазасыз</p>
+<p><code>note:basic</code><br>
+«Basic» деп аталатын жазба түрімен жасалған карталарды іздейді.</p>
+<h2 id="ignoring-accentscombining-characters">Диакритикалық белгілерді/біріктірілетін таңбаларды елемеу<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
+<p>Anki 2.1.24+, AnkiMobile 2.0.60+ немесе AnkiDroid 2.17+ қажет.</p>
+<p><code>nc:</code> (nc — «no combining», яғни «біріктірусіз») пайдалансаңыз, Anki біріктірілетін таңбаларды елемейді. Мысалы:</p>
+<p><code>nc:uber</code><br>
+«uber», «über», «Über» және т. б. бар жазбалар сәйкес келеді.</p>
+<p><code>nc:は</code><br>
+«は», «ば» және «ぱ» сәйкес келеді.</p>
+<p><code>nc:heisen</code> немесе <code>nc:heißen</code><br>
+«heißen» бар жазбалар да, «heisen» бар жазбалар да сәйкес келеді, өйткені ß әрпі s (ss емес) деп, ал s әрпі ß деп есептеледі.</p>
+<p>Біріктірілетін таңбаларды елемейтін іздеулер кәдімгі іздеулерден баяуырақ.</p>
+<h2 id="searching-in-cloze-deletions">Саңылаулардың ішінен іздеу<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
+<p>Anki 25.07+ қажет.</p>
+<p><code>sc:</code> (sc — «strip clozes», яғни «саңылауларды алып тастау») пайдаланып, саңылаулары бар жазбалардың толық мәтінінен саңылау белгілерін елемей іздеуге болады. Мысалы:</p>
+<p><code>sc:mnemonic</code><br>
+<code>{{c1::mn}}{{c2::e}}monic</code> мәтіні бар жазба сәйкес келеді.</p>
+<p><code>sc:capital of France</code><br>
+<code>The {{c1::capital}} of {{c2::France}}</code> мәтіні бар жазба сәйкес келеді.</p>
+<p>Саңылауларды алып тастайтын іздеулер кәдімгі іздеулерден баяуырақ.</p>
+<h2 id="regular-expressions">Тұрақты өрнектер<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
+<p>Anki 2.1.24+, AnkiMobile 2.0.60+ және AnkiDroid 2.17+ нұсқаларында жазбалардан «тұрақты өрнектермен» іздеуге болады: бұл — мәтіннен іздеудің стандартты әрі мүмкіндігі мол тәсілі.</p>
+<p>Тұрақты өрнекпен іздеу үшін іздеуді <code>re:</code> деп бастаңыз. Жұмысты жеңілдету үшін Anki одан кейінгі мәтінді <a href="searching.html#raw-input">өңделмеген мәтін</a> деп қабылдайды, сондықтан сол бөлімдегі ережелерді есте ұстаңыз.</p>
+<p>Бірнеше мысал:</p>
+<p><code>&quot;re:(some|another).*thing&quot;</code><br>
+ішінде «some» немесе «another», одан кейін 0 не одан көп таңба, содан соң «thing» келетін жазбаларды табады.</p>
+<p><code>re:\d{3}</code><br>
+ішінде қатар тұрған 3 цифр бар жазбаларды табады.</p>
+<p>Тұрақты өрнекпен де белгілі бір өрістен ғана іздеуге болады. Өрістен кәдімгі жолмен іздегенде дәл сәйкестік қажет, ал тұрақты өрнекпен іздегенде ол қажет емес екенін ескеріңіз:</p>
+<p><code>front:re:[a-c]1</code><br>
+«Front» өрісінің кез келген жерінде бас немесе кіші әріппен жазылған a1, B1 немесе c1 болса, сәйкес келеді.</p>
+<p><code>front:re:^[a-c]1$</code><br>
+алдыңғы мысалмен бірдей, бірақ a1/b1/c1 алдында немесе одан кейін басқа мәтін болса, сәйкес келмейді.</p>
+<p>Anki 2.1.50+ нұсқаларында тұрақты өрнектерді тамғалар үшін де пайдалануға болады:</p>
+<p><code>tag:re:^parent$</code><br>
+дәл «parent» тамғасы бар жазбаларды табады, ал «parent::child» сияқты ішкі тамғалар ескерілмейді.</p>
+<p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
+«lesson-17» мен «lesson-25» аралығындағы тамғалары бар жазбаларды табады.</p>
+<p>Тұрақты өрнектер туралы толығырақ ақпаратты <a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">мына сайттан</a> (ағылшынша) қараңыз.</p>
+<p>Мына жайттарды ескеріңіз:</p>
+<ul>
+<li>Әдепкіде іздеуде бас және кіші әріптер ажыратылмайды; ажыратылуы үшін басына <code>(?-i)</code> қойыңыз.</li>
+<li>Бос орын және жаңа жол сияқты кейбір таңбалар HTML кодында басқаша жазылуы мүмкін: мәтіннің HTML кодын көру үшін өңдеу терезесіндегі HTML редакторын пайдалана аласыз.</li>
+<li>Anki-дегі тұрақты өрнектерді қолдаудың ерекшеліктерін <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">regex кітапханасының құжаттамасынан</a> (ағылшынша) қараңыз.</li>
+</ul>
+<h2 id="card-state">Карта күйі<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
+<p><code>is:due</code><br>
+оқуды күтіп тұрған қайталау карталары мен үйрену карталары.</p>
+<p><code>is:new</code><br>
+жаңа карталар.</p>
+<p><code>is:learn</code><br>
+үйрену кезеңіндегі карталар.</p>
+<p><code>is:review</code><br>
+қайталау карталары (мерзімі келгендері де, келмегендері де) және босау болған карталар.</p>
+<p><code>is:suspended</code><br>
+<a href="leeches.html">автоматты түрде</a> немесе қолмен кідіртілген карталар.</p>
+<p><code>is:buried</code><br>
+<a href="studying.html#siblings-and-burying">автоматты түрде</a> немесе қолмен тығылған карталар.</p>
+<p><code>is:buried-sibling</code><br>
+автоматты түрде тығылған карталар.</p>
+<p><code>is:buried-manually</code><br>
+қолмен тығылған карталар.</p>
+<p><a href="deck-options.html#lapses">Босау болған</a> карталар жоғарыдағы санаттардың бірнешеуіне қатар жатады, сондықтан дәлірек нәтиже алу үшін әртүрлі іздеу сөздерін біріктіруге болады:</p>
+<p><code>is:learn is:review</code><br>
+босау болған, енді қайта үйренуді күтіп тұрған карталар.</p>
+<p><code>-is:learn is:review</code><br>
+қайталау карталары (босау болған карталар кірмейді).</p>
+<p><code>is:learn -is:review</code><br>
+алғаш рет үйрену кезеңінде тұрған карталар.</p>
+<h2 id="flags">Жалаулар<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
+<p><code>flag:0</code><br>
+жалауы жоқ карталар.</p>
+<p><code>flag:1</code><br>
+қызыл жалауы бар карталар.</p>
+<p><code>flag:2</code><br>
+жалқын жалауы бар карталар.</p>
+<p><code>flag:3</code><br>
+жасыл жалауы бар карталар.</p>
+<p><code>flag:4</code><br>
+көк жалауы бар карталар.</p>
+<p><code>flag:5</code><br>
+қызғылт жалауы бар карталар.</p>
+<p><code>flag:6</code><br>
+перуза түсті жалауы бар карталар.</p>
+<p><code>flag:7</code><br>
+күлгін жалауы бар карталар.</p>
+<h2 id="card-properties">Карта қасиеттері<a class="anchor" href="#card-properties" aria-hidden="true">#</a></h2>
+<p><code>prop:ivl&gt;=10</code><br>
+аралығы 10 күн немесе одан ұзақ карталар.</p>
+<p><code>prop:due=1</code><br>
+мерзімі ертең келетін карталар.</p>
+<p><code>prop:due=-1</code><br>
+мерзімі кеше келген, бірақ әлі жауап берілмеген карталар.</p>
+<p><code>prop:due&gt;=1</code><br>
+мерзімі келешекте келетін барлық карта, соның ішінде ертеңгілер де.</p>
+<p><code>prop:due&lt;=-1</code><br>
+мерзімі өткен барлық карта.</p>
+<p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
+мерзімі кешеге, бүгінге және ертеңге түсетін карталар.</p>
+<p><code>prop:reps&lt;10</code><br>
+10-нан аз рет жауап берілген карталар.</p>
+<p><code>prop:lapses&gt;3</code><br>
+3-тен көп рет босау болған карталар.</p>
+<p><code>prop:ease!=2.5</code><br>
+әдепкі жеңілдікке қарағанда оңайырақ немесе қиынырақ карталар.</p>
+<p><code>prop:pos&lt;=100</code><br>
+кезектегі орны 100 немесе одан кіші жаңа карталар.</p>
+<p>Мына іздеулер үшін Anki 23.10+ және қосулы FSRS қажет:</p>
+<p><code>prop:s&gt;21</code><br>
+тұрақтылығы 21 күннен асатын карталар.</p>
+<p><code>prop:d&gt;0.3</code><br>
+қиындығы 0.3-тен жоғары карталар.</p>
+<p><code>prop:r&lt;0.9</code><br>
+еске түсірілімі 0.9-дан төмен карталар.</p>
+<h2 id="recent-events">Соңғы оқиғалар<a class="anchor" href="#recent-events" aria-hidden="true">#</a></h2>
+<h3 id="added">Қосылған<a class="anchor" href="#added" aria-hidden="true">#</a></h3>
+<p><code>added:1</code><br>
+бүгін қосылған карталар.</p>
+<p><code>added:7</code><br>
+соңғы 7 күнде қосылған карталар.</p>
+<p>Мұнда жазбаның емес, картаның жасалған уақыты тексеріледі, сондықтан жазбасы әлдеқашан қосылған болса да, осы уақыт аралығында жасалған карталар табыла береді.</p>
+<h3 id="edited">Өңделген<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
+<p><code>edited:n</code><br>
+жазбасының мәтіні соңғы n күнде қосылған/өңделген карталар.</p>
+<p>Бұл үшін Anki 2.1.28+ немесе AnkiMobile 2.0.64+ қажет.</p>
+<h3 id="answered">Жауап берілген<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
+<p><code>rated:1</code><br>
+бүгін жауап берілген карталар.</p>
+<p><code>rated:1:2</code><br>
+бүгін «Қиын» (2) деп жауап берілген карталар.</p>
+<p><code>rated:7:1</code><br>
+соңғы 7 күнде «Қайтадан» (1) деп жауап берілген карталар.</p>
+<p><code>rated:31:4</code><br>
+соңғы 31 күнде «Оңай» (4) деп жауап берілген карталар.</p>
+<p>Anki 2.1.39+ нұсқаларында бағалар бойынша 31 күннен ұзақ кезең үшін де іздеуге болады.</p>
+<p>Белгілі бір күні жауап берілген карталарды іздегенде <code>rated:n -rated:(n-1)</code> кейде дұрыс жұмыс істемейді. Оның орнына мыналарды пайдаланыңыз:</p>
+<p><code>prop:rated=0</code><br>
+бүгін жауап берілген карталар.</p>
+<p><code>prop:rated=-1</code><br>
+бір күн бұрын жауап берілген карталар.</p>
+<p><code>prop:rated=-7</code><br>
+7 күн бұрын жауап берілген карталар.</p>
+<h3 id="first-answered">Алғаш рет жауап берілген<a class="anchor" href="#first-answered" aria-hidden="true">#</a></h3>
+<p>Anki 2.1.45+ қажет.</p>
+<p><code>introduced:1</code><br>
+бүгін алғаш рет жауап берілген карталар.</p>
+<p><code>introduced:365</code><br>
+соңғы 365 күнде алғаш рет жауап берілген карталар.</p>
+<h2 id="matching-special-characters">Арнайы таңбаларды іздеу<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
+<p>Anki 2.1.36-дан бұрынғы нұсқаны пайдалансаңыз, төмендегі іздеулер жұмыс істемеуі мүмкін.</p>
+<p>Жоғарыда көрсетілгендей, <code>*</code>, <code>_</code> және <code>&quot;</code> сияқты кейбір таңбалардың іздеуде ерекше мағынасы бар. Осы таңбалардың өзін іздегіңіз келсе, Anki оларды ерекше таңба деп қабылдамайтындай етіп жазу қажет. Мұны «таңбаны экрандау» дейді; ол негізінен қос тырнақша мен кері қиғаш сызық арқылы жасалады.</p>
+<ul>
+<li><em>Бос орын</em><br>
+Ішінде бос орны бар мәтінді іздеу үшін бүкіл іздеу сөзін қос тырнақшаға алыңыз: <code>&quot;entire term&quot;</code>. Қос нүктелі іздеу болса, тек қос нүктеден кейінгі бөлігін ғана тырнақшаға алуға да болады: <code>part:&quot;after the colon&quot;</code>.</li>
+<li><code>And</code>/<code>Or</code><br>
+Осы сөздердің өзін іздеу үшін оларды қос тырнақшаға алыңыз. Мысалы, <code>dog &quot;and&quot; cat</code> дегенде «dog», «cat» және «and» сөзі ізделеді. Бос орын туралы жоғарыдағы мысалдағыдай бүкіл іздеу сөзін тырнақшаға алсаңыз, <code>and</code> немесе <code>or</code> дегенді экрандаудың қажеті жоқ.</li>
+<li><code>&quot;</code>, <code>*</code> және <code>_</code><br>
+Осы таңбалар тура мағынасында алынуы үшін алдарына кері қиғаш сызық қойыңыз. Мысалы, <code>_</code> кез келген бір таңбаға сәйкес келеді, ал <code>\_</code> тек астыңғы сызықтың өзіне ғана сәйкес келеді.</li>
+<li><code>\</code><br>
+Кері қиғаш сызық басқа таңбалардың ерекше мағынасын алып тастайтындықтан, оның өзі де ерекше өңделеді. Кері қиғаш сызықтың өзін іздеу керек болса, <code>\</code> орнына <code>\\</code> жазыңыз.</li>
+<li><code>(</code> және <code>)</code><br>
+Жақшаларды іздеу үшін бүкіл іздеу сөзін тырнақшаға алуға, кері қиғаш сызық қоюға немесе екеуін қатар қолдануға болады. Мысалы, <code>&quot;(text)&quot;</code>, <code>\(text\)</code> және <code>&quot;\(text\)&quot;</code> — бірдей іздеулер, үшеуі де <code>(text)</code> дегенді іздейді.</li>
+<li><code>-</code><br>
+Іздеу сөзін <code>-</code> белгісімен бастасаңыз, ол әдетте терістеледі: мысалы, <code>-dog</code> іздеуіне dog сөзінен басқаның бәрі сәйкес келеді. Ал дефистің өзін іздеуге қосқыңыз келсе, кері қиғаш сызық қоюға немесе мәтінді тырнақшаға алуға болады. Мысалы, <code>\-free</code> немесе <code>&quot;-free&quot;</code> іздеуіне «guilt-free» және «cruelty-free» сәйкес келеді.</li>
+<li><code>:</code><br>
+Қос нүктенің алдында экрандалмаған басқа қос нүкте болмаса, оны кері қиғаш сызықпен экрандау керек. Мысалы, <code>w:3:30</code> «3:30» дегенді сөз шекарасын ескеріп іздейді, мұнда кері қиғаш сызықтың қажеті жоқ. Ал мәтіннің алдында «w:» сияқты қос нүктелі кілт сөз тұрмаса, қос нүктені былай экрандау керек: <code>3\:30</code>.</li>
+<li><code>&lt;</code>, <code>&gt;</code> және <code>=</code><br>
+Мәтіннен кейін осы салыстыру белгілерінің бірін, одан соң сан жазсаңыз, Anki өрістегі сан бойынша іздейді. Ал жазғаныңызды түгел сол қалпында іздегіңіз келсе, салыстыру белгісін кері қиғаш сызықпен экрандаңыз, мысалы, <code>x\&lt;5</code>. Қалған жағдайда бұлар — кәдімгі таңбалар, сондықтан <code>&lt;b&gt;</code> дегенді экрандаудың қажеті жоқ.</li>
+<li><code>&amp;</code>, <code>&lt;</code> және <code>&gt;</code><br>
+Anki-де іздегенде <code>&amp;</code>, <code>&lt;</code> және <code>&gt;</code> таңбалары HTML ретінде өңделеді, сондықтан олар бар іздеулер күткендей жұмыс істемейді. Бірақ оларды HTML-дегі тиісті атауларымен іздеуге болады (<code>&amp;</code> үшін <code>&amp;amp;</code>, <code>&lt;</code> үшін <code>&amp;lt;</code>, <code>&gt;</code> үшін <code>&amp;gt;</code>). Мысалы, <code>&amp;amp;text</code> деп іздегенде өрісінде <code>&amp;text</code> бар жазба ізделеді.</li>
+</ul>
+<h3 id="raw-input">Өңделмеген мәтін<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
+<p>Кейбір кілт сөздерден (мысалы, <code>re:</code>) кейін келетін мәтін өңделмеген мәтін деп қабылданады. Яғни жоғарыда аталған таңбалардың ерекше мағынасы негізінен жойылады. Мұндай мәтінде екіұштылық болмас үшін аз ғана нәрсені экрандау керек:</p>
+<ul>
+<li>Қос тырнақшаны (<code>&quot;</code>) экрандау қажет.</li>
+<li>Бос орын немесе экрандалмаған жақша болса, іздеу сөзін тырнақшаға алу керек.</li>
+<li>Іздеу сөзінің соңындағы кері қиғаш сызықтардың саны тақ болмауы керек.</li>
+</ul>
+<h2 id="object-ids">Нысандардың ID нөмірлері<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
+<p><code>nid:123</code><br>
+ID нөмірі 123 болатын жазба.</p>
+<p><code>cid:123,456,789</code><br>
+ID нөмірі 123, 456 немесе 789 болатын барлық карта.</p>
+<p>Жазбалар мен карталардың ID нөмірлерін Шолып көру терезесінен ашылатын <a href="stats.html">карта деректері</a> терезесінен табуға болады. Мұндай іздеулер қондырма жасағанда немесе дерекқормен тікелей жұмыс істегенде де пайдалы болуы мүмкін.</p>
+<h2 id="custom-data">Бапталған деректер<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
+<p>Anki-де карталарға аздаған бапталған деректер сақтауға болады. Соның арқасында пайдаланушы жазған жоспарлаушылар сияқты озық қолданыстарға жол ашылады. Бұл мүмкіндікті, атап айтқанда, FSRS-тің бұрынғы іске асырылымдары пайдаланған. Anki 23.10+ нұсқаларында мұндай деректерді іздеудің бірнеше жолы бар:</p>
+<p><code>has-cd:v</code><br>
+бапталған деректерінде <code>v</code> қасиеті бар карталар.</p>
+<p><code>prop:cdn:d&gt;5</code><br>
+бапталған деректеріндегі <code>d</code> мәні (әдетте FSRS-тегі қиындықты білдіреді) 5-тен жоғары карталар.</p>
+<p><code>prop:cds:v=reschedule</code><br>
+бапталған деректеріндегі <code>v</code> мәтіндік мәні <code>reschedule</code> болатын карталар.</p>
+<h2 id="other-searches">Басқа іздеулер<a class="anchor" href="#other-searches" aria-hidden="true">#</a></h2>
+<p><code>prop:due=1 is:learn</code><br>
+мерзімі ертең келетін күнаралық үйрену карталары.</p>
+<p><code>prop:due=0 is:learn -introduced:1</code><br>
+мерзімі бүгін келген күнаралық үйрену карталары.</p>
+<p><code>prop:resched=0</code><br>
+бүгін <strong>Мерізім орнату</strong> әрекетімен немесе <strong>Өзгерісте карталарды қайта жоспарлау</strong> опциясымен қайта жоспарланған карталар.</p>
+
+</article>
+<div class="pager"><a class="prev" href="filtered-decks.html">← Сүзілген колодалар</a><a class="next" href="importing/intro.html">Импорттау →</a></div>
+</main>
+<nav class="toc" aria-label="Осы бетте"><div class="toc-title">Осы бетте</div><ul><li class="d2"><a href="#simple-searches">Қарапайым іздеулер</a></li><li class="d2"><a href="#limiting-to-a-field">Белгілі бір өрістен іздеу</a></li><li class="d3"><a href="#numeric-field-comparisons">Өрістегі сан бойынша іздеу</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">Тамғалар, колодалар, карталар және жазбалар</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">Диакритикалық белгілерді/біріктірілетін таңбаларды елемеу</a></li><li class="d2"><a href="#searching-in-cloze-deletions">Саңылаулардың ішінен іздеу</a></li><li class="d2"><a href="#regular-expressions">Тұрақты өрнектер</a></li><li class="d2"><a href="#card-state">Карта күйі</a></li><li class="d2"><a href="#flags">Жалаулар</a></li><li class="d2"><a href="#card-properties">Карта қасиеттері</a></li><li class="d2"><a href="#recent-events">Соңғы оқиғалар</a></li><li class="d3"><a href="#added">Қосылған</a></li><li class="d3"><a href="#edited">Өңделген</a></li><li class="d3"><a href="#answered">Жауап берілген</a></li><li class="d3"><a href="#first-answered">Алғаш рет жауап берілген</a></li><li class="d2"><a href="#matching-special-characters">Арнайы таңбаларды іздеу</a></li><li class="d3"><a href="#raw-input">Өңделмеген мәтін</a></li><li class="d2"><a href="#object-ids">Нысандардың ID нөмірлері</a></li><li class="d2"><a href="#custom-data">Бапталған деректер</a></li><li class="d2"><a href="#other-searches">Басқа іздеулер</a></li></ul></nav>
+</div>
+</body>
+</html>

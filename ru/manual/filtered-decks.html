@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Фильтрованные колоды и зубрёжка · Неофициальная документация Anki в переводе ИИ</title>
+<title>Фильтрованные колоды и зубрёжка · Документация Anki в неофициальном переводе ИИ</title>
 <meta name="description" content="Фильтрованные колоды">
 <link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/filtered-decks.html">
 <link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/filtered-decks">
-<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/filtered-decks.html">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/filtered-decks">
 <link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/filtered-decks.html">
 <link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/filtered-decks.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/filtered-decks.html">
@@ -19,6 +19,26 @@
 <link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/filtered-decks.html">
 <link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/filtered-decks.html">
 <link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/filtered-decks.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/filtered-decks.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/filtered-decks.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/filtered-decks.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/filtered-decks.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/filtered-decks.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/filtered-decks.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/filtered-decks.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/filtered-decks.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/filtered-decks.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/filtered-decks.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/filtered-decks.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/filtered-decks.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/filtered-decks.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/filtered-decks.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/filtered-decks.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/filtered-decks">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/filtered-decks.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/filtered-decks.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/filtered-decks.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/filtered-decks.html">
 <link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/filtered-decks">
 <link rel="icon" href="../../favicon.svg">
 <link rel="stylesheet" href="../../assets/style.css">
@@ -29,9 +49,9 @@
 <header class="top">
 <button class="menu" aria-label="Меню" onclick="document.body.classList.toggle('nav-open')">☰</button>
 <noscript><a class="menu" href="#site-nav" aria-label="Меню">☰</a></noscript>
-<a class="brand" href="../index.html">Неофициальная документация Anki в переводе ИИ</a>
+<a class="brand" href="../index.html">Документация Anki в неофициальном переводе ИИ</a>
 <div class="search"><input type="search" placeholder="Поиск" aria-label="Поиск" autocomplete="off"><div class="results" hidden></div></div>
-<select class="lang" aria-label="Язык" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/filtered-decks.html" data-lang="en" data-same>English</option><option value="../../ja/manual/filtered-decks.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/filtered-decks.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="filtered-decks.html" data-lang="ru" data-same selected>Русский</option><option value="../../zh-Hans/manual/filtered-decks.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/filtered-decks.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/filtered-decks.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/filtered-decks.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/filtered-decks.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/filtered-decks.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/filtered-decks.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/filtered-decks.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/filtered-decks.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Язык">Русский</summary><ul><li><a href="../../manual/filtered-decks.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/filtered-decks.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/filtered-decks.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="filtered-decks.html" hreflang="ru" lang="ru" aria-current="true">Русский</a></li><li><a href="../../zh-Hans/manual/filtered-decks.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/filtered-decks.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/filtered-decks.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/filtered-decks.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/filtered-decks.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/filtered-decks.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/filtered-decks.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/filtered-decks.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/filtered-decks.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<select class="lang" aria-label="Язык" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/filtered-decks.html" data-lang="en" data-same>English</option><option value="../../ja/manual/filtered-decks.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/filtered-decks.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="filtered-decks.html" data-lang="ru" data-same selected>Русский</option><option value="../../zh-Hans/manual/filtered-decks.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/filtered-decks.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/filtered-decks.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/filtered-decks.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/filtered-decks.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/filtered-decks.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/filtered-decks.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/filtered-decks.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/filtered-decks.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../ko/manual/filtered-decks.html" data-lang="ko" data-same>한국어</option><option value="../../vi/manual/filtered-decks.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../tr/manual/filtered-decks.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/filtered-decks.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/filtered-decks.html" data-lang="sv" data-same>Svenska</option><option value="../../hu/manual/filtered-decks.html" data-lang="hu" data-same>Magyar</option><option value="../../fi/manual/filtered-decks.html" data-lang="fi" data-same>Suomi</option><option value="../../ca/manual/filtered-decks.html" data-lang="ca" data-same>Català</option><option value="../../el/manual/filtered-decks.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/filtered-decks.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/filtered-decks.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/filtered-decks.html" data-lang="kk" data-same>Қазақша</option><option value="../../eo/manual/filtered-decks.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/filtered-decks.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/filtered-decks.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/filtered-decks.html" data-lang="ar" data-same>العربية</option><option value="../../fa/manual/filtered-decks.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/filtered-decks.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/filtered-decks.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/filtered-decks.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="Язык">Русский</summary><ul><li><a href="../../manual/filtered-decks.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/filtered-decks.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/filtered-decks.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="filtered-decks.html" hreflang="ru" lang="ru" aria-current="true">Русский</a></li><li><a href="../../zh-Hans/manual/filtered-decks.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/filtered-decks.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/filtered-decks.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/filtered-decks.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/filtered-decks.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/filtered-decks.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/filtered-decks.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/filtered-decks.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/filtered-decks.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../ko/manual/filtered-decks.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../vi/manual/filtered-decks.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../tr/manual/filtered-decks.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/filtered-decks.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/filtered-decks.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../hu/manual/filtered-decks.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../fi/manual/filtered-decks.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../ca/manual/filtered-decks.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../el/manual/filtered-decks.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/filtered-decks.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/filtered-decks.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/filtered-decks.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../eo/manual/filtered-decks.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/filtered-decks.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/filtered-decks.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/filtered-decks.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../fa/manual/filtered-decks.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/filtered-decks.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/filtered-decks.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/filtered-decks.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
 <a class="official" href="https://docs.ankiweb.net" rel="noopener">Официальная документация Anki (англ.)</a>
 </header>
 <div class="layout">
@@ -40,46 +60,46 @@
 <article>
 <h1>Фильтрованные колоды и зубрёжка</h1>
 <p class="lead">Фильтрованные колоды</p>
-<div class="callout callout-info" role="note"><p>Эта страница — неофициальный перевод <a href="https://docs.ankiweb.net/manual/filtered-decks" rel="noopener">английской страницы</a> документации Anki (версия db1458ced9), выполненный ИИ Claude. Перевод не связан с Ankitects. Лицензия: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Об этих переводах и о том, как сообщить об ошибке</a>.</p>
+<div class="callout callout-info" role="note"><p>Вы читаете неофициальный перевод <a href="https://docs.ankiweb.net/manual/filtered-decks" rel="noopener">английской страницы</a> документации Anki (версия 9bbf015de0). Его сделал ИИ Claude; компания Ankitects, разработчик Anki, к переводу отношения не имеет. Лицензия: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Что это за переводы и как сообщить об ошибке</a>.</p>
 </div>
-<p>Когда вы изучаете обычную колоду в Anki, показывается лишь ограниченное число карточек: те, которые вы, по мнению Anki, вот-вот забудете, и новые карточки в пределах ежедневного лимита. Обычно это полезно, так как вы не тратите на учёбу больше времени, чем нужно. Но иногда стоит выйти за эти привычные рамки, например когда нужно повторить материал перед экзаменом, сосредоточиться на определённой теме и т. п. Для этого в Anki есть особый тип колод — «фильтрованная колода».</p>
-<p>Фильтрованные колоды открывают много возможностей. С их помощью можно предварительно просматривать карточки, зубрить перед экзаменом, заниматься по определённым меткам, разбирать отставание в определённом порядке сортировки, повторять раньше срока, ещё раз проходить то, на что вы сегодня ответили неправильно, и многое другое.</p>
+<p>Когда вы изучаете обычную колоду, Anki показывает лишь ограниченное число карточек: те, которые вы, по её мнению, вот-вот забудете, и новые в пределах ежедневного лимита. Обычно это полезно: вы не тратите на учёбу больше времени, чем нужно. Но иногда стоит выйти за эти привычные рамки, например чтобы повторить материал перед экзаменом, сосредоточиться на определённой теме и т. п. Для этого в Anki есть особый тип колод — «фильтрованная колода».</p>
+<p>Фильтрованные колоды открывают много возможностей. С ними можно предварительно просматривать карточки, зубрить перед экзаменом, заниматься по определённым меткам, разбирать отставание, выбрав подходящий порядок сортировки, повторять раньше срока, ещё раз проходить то, на что вы сегодня ответили неправильно, и многое другое.</p>
 <h2 id="custom-study">Учить ещё<a class="anchor" href="#custom-study" aria-hidden="true">#</a></h2>
-<p>Проще всего создать фильтрованную колоду с помощью кнопки «Учить ещё», которая появляется внизу экрана, когда вы нажимаете на колоду. Эта кнопка предлагает несколько удобных готовых фильтров для частых задач, например для повторения карточек, на которые вы сегодня ответили неправильно. Anki создаст фильтрованную колоду «Допзанятие» и сразу её откроет.</p>
-<p>Если колода «Допзанятие» уже существует, перед созданием новой она будет очищена. Если вы хотите сохранить колоду допзанятия, переименуйте её в списке колод.</p>
-<p>Краткое описание каждого варианта:</p>
+<p>Проще всего создать фильтрованную колоду кнопкой «Учить ещё», которая появляется внизу экрана, когда вы нажимаете на колоду. Эта кнопка предлагает несколько удобных готовых фильтров для частых задач: например, можно повторить карточки, на которые вы сегодня ответили неправильно. Anki создаст фильтрованную колоду «Допзанятие» и сразу её откроет.</p>
+<p>Если колода «Допзанятие» уже есть, Anki очистит её, прежде чем создать новую. Чтобы сохранить старую колоду допзанятия, переименуйте её в списке колод.</p>
+<p>Вот что делает каждый вариант:</p>
 <p><strong>Добавить новых карточек на сегодня</strong><br>
-Добавить ещё новых карточек в колоду, которую вы сейчас изучаете. Обратите внимание: в отличие от остальных вариантов, этот не создаёт новую фильтрованную колоду, а изменяет существующую колоду.</p>
+Добавить ещё новых карточек в колоду, которую вы сейчас изучаете. Обратите внимание: в отличие от других вариантов, этот не создаёт новую фильтрованную колоду, а меняет саму изучаемую колоду.</p>
 <p><strong>Добавить повторяемых на сегодня</strong><br>
-Если из-за дневного лимита повторений были показаны не все карточки, которые нужно повторить сегодня, с помощью этого варианта можно показать больше. Как и вариант для новых карточек, этот изменяет существующую колоду.</p>
+Показать больше карточек, которые нужно повторить сегодня, если из-за дневного лимита повторений вы увидели не все. Как и вариант для новых карточек, этот меняет саму изучаемую колоду.</p>
 <p><strong>Повторить забытые карточки</strong><br>
 Показать все карточки, на которые вы ответили «Снова» (1) за указанное вами число дней.</p>
 <p><strong>Повторить с опережением</strong><br>
-Показать карточки, срок которых наступит в ближайшем будущем (в пределах указанного вами числа дней). Так можно перед отпуском пройти часть давно выученных карточек, но с карточками, выученными недавно, это не поможет. Подробнее см. раздел <a href="filtered-decks.html#reviewing-ahead">Повторение с опережением</a> ниже.</p>
+Показать карточки, срок которых наступит в ближайшем будущем (число дней указываете вы). Так можно перед отпуском пройти часть давно выученных карточек, но с карточками, выученными недавно, это не поможет. Подробнее см. ниже раздел <a href="filtered-decks.html#reviewing-ahead">Повторение с опережением</a>.</p>
 <p><strong>Предпросмотр новых карточек</strong><br>
-Показать недавно добавленные карточки, не превращая их в повторяемые после ответа.</p>
+Показать недавно добавленные карточки: после ответа они не станут повторяемыми.</p>
 <p><strong>Учить по состоянию карточки или по метке</strong><br>
-Выбрать для изучения определённое количество карточек из текущей колоды. Можно выбрать только новые карточки, только карточки к просмотру или все карточки; нажав кнопку «Выбрать метки», можно дополнительно отобрать карточки по меткам. Если вы хотите увидеть все карточки колоды (например, чтобы подготовиться к важному экзамену), укажите число карточек больше, чем есть в колоде.</p>
+Выбрать для изучения определённое количество карточек из текущей колоды. Можно взять только новые карточки, только те, которые пора повторить, или все, а кнопкой «Выбрать метки» дополнительно отобрать их по меткам. Если вы хотите увидеть все карточки колоды (например, чтобы подготовиться к важному экзамену), укажите число больше, чем карточек в колоде.</p>
 <h2 id="home-decks">Исходные колоды<a class="anchor" href="#home-decks" aria-hidden="true">#</a></h2>
 <p>Когда карточка перемещается в фильтрованную колоду, она сохраняет связь с колодой, из которой пришла. Эту прежнюю колоду называют «исходной колодой» карточки.</p>
 <p>Карточки автоматически возвращаются в исходную колоду после того, как вы изучите их в фильтрованной колоде. В зависимости от настроек это происходит после одного повторения или после нескольких.</p>
-<p>Можно также вернуть все карточки в исходные колоды сразу:</p>
+<p>Вернуть все карточки в исходные колоды сразу можно двумя способами:</p>
 <ul>
-<li>Кнопка «Очистить» на экране обзора фильтрованной колоды возвращает все её карточки в исходные колоды, но саму опустевшую колоду не удаляет. Это удобно, если вы хотите позже снова её заполнить (кнопкой «Перестроить»).</li>
-<li>Если удалить фильтрованную колоду, произойдёт то же, что при нажатии кнопки «Очистить», но вдобавок опустевшая колода исчезнет из списка колод. Сами карточки при этом не удаляются.</li>
+<li>Нажать кнопку «Очистить» на экране обзора фильтрованной колоды. Все её карточки вернутся в исходные колоды, но сама опустевшая колода останется. Это удобно, если вы хотите позже снова её заполнить (кнопкой «Перестроить»).</li>
+<li>Удалить фильтрованную колоду. Произойдёт то же, что при нажатии кнопки «Очистить», но вдобавок опустевшая колода исчезнет из списка колод. Сами карточки при этом не удаляются.</li>
 </ul>
 <h2 id="creating-manually">Создание вручную<a class="anchor" href="#creating-manually" aria-hidden="true">#</a></h2>
-<p>Опытные пользователи могут создавать фильтрованные колоды с произвольными строками поиска («фильтрами»), а не полагаться на готовые фильтры. Чтобы создать фильтрованную колоду вручную, выберите «Создать фильтрованную колоду» в меню «Инструменты».</p>
-<p>Когда вы нажимаете кнопку «Создать», Anki находит карточки, соответствующие указанным настройкам, и временно перемещает их из текущих колод в новую фильтрованную колоду для изучения.</p>
+<p>Опытные пользователи могут не ограничиваться готовыми фильтрами, а создавать фильтрованные колоды по любым поисковым запросам («фильтрам»). Чтобы создать фильтрованную колоду вручную, в меню «Инструменты» выберите «Создать фильтрованную колоду».</p>
+<p>Когда вы нажмёте кнопку «Создать», Anki найдёт карточки, которые подходят под указанные настройки, и временно переместит их из текущих колод в новую фильтрованную колоду, чтобы вы могли их изучать.</p>
 <p>Если вы хотите снова набрать карточки с теми же параметрами фильтра (например, чтобы каждый день изучать все карточки с определённой меткой), нажмите кнопку «Перестроить» внизу экрана обзора колоды.</p>
-<p>Поле <strong>Поиск</strong> определяет, какие карточки соберёт Anki. Для фильтрованных колод доступны все виды поиска, возможные в окне «Список»: например, ограничение по меткам, поиск карточек, забытых определённое число раз, и т. д. Подробнее о разных возможностях см. раздел руководства <a href="searching.html">Поиск</a>.</p>
-<p>В фильтрованную колоду не попадают карточки, которые исключены, отложены или уже находятся в другой фильтрованной колоде. Поэтому поиск в окне «Список» может показать карточки, которые в фильтрованную колоду не попадут.</p>
-<p>Параметр <strong>Ограничить до</strong> определяет, сколько карточек будет собрано в колоду. От выбранного порядка зависит и то, какие карточки будут собраны первыми, и то, в какой последовательности они будут повторяться. Например, если выбрать «Самые забываемые» и лимит 20, Anki покажет только 20 карточек, которые вы забывали чаще всего.</p>
-<p>Параметр <strong>Активировать второй фильтр</strong> позволяет создать фильтрованную колоду по двум разным поисковым запросам, чтобы, например, включить карточки к повторению в одном порядке, а меньшее число новых карточек — в другом.</p>
+<p>Поле <strong>Поиск</strong> определяет, какие карточки соберёт Anki. В фильтрованных колодах доступны все те же виды поиска, что и в окне «Список»: например, можно взять только карточки с определёнными метками или только те, которые вы забывали определённое число раз. Подробнее о разных возможностях см. раздел руководства <a href="searching.html">Поиск</a>.</p>
+<p>В фильтрованную колоду не попадают карточки, которые исключены, отложены или уже находятся в другой фильтрованной колоде. Поэтому тот же поиск в окне «Список» может показать и такие карточки, которых в фильтрованной колоде не будет.</p>
+<p>Параметр <strong>Ограничить до</strong> определяет, сколько карточек Anki соберёт в колоду. От выбранного порядка зависит, какие карточки попадут в неё первыми и в какой последовательности они будут повторяться. Например, если выбрать «Самые забываемые» и лимит 20, Anki покажет только 20 карточек, которые вы забывали чаще всего.</p>
+<p>С параметром <strong>Активировать второй фильтр</strong> фильтрованную колоду можно собрать по двум разным поисковым запросам. Например, можно взять карточки, которые пора повторить, в одном порядке и ещё немного новых — в другом.</p>
 <h2 id="order">Порядок<a class="anchor" href="#order" aria-hidden="true">#</a></h2>
-<p>Параметр «карт, выбранных» определяет порядок, в котором будут показываться карточки. Если указанное максимальное число карточек меньше числа подходящих под условия фильтра, в колоду в первую очередь не попадут карточки с конца отсортированного списка.</p>
+<p>Параметр «карт, выбранных» определяет порядок, в котором будут показываться карточки. Если под условия фильтра подходит больше карточек, чем указано в лимите, лишние отбрасываются с конца отсортированного списка.</p>
 <p><strong>Сначала просмотренные давно</strong><br>
-Сначала показывать карточки, которые вы дольше всего не видели на повторениях.</p>
+Сначала показывать карточки, которые вы дольше всего не повторяли.</p>
 <p><strong>В случайном порядке</strong><br>
 Перемешать все карточки, подходящие под условия фильтра (без определённого порядка).</p>
 <p><strong>Увеличивающиеся интервалы</strong><br>
@@ -93,34 +113,34 @@
 <p><strong>По расписанию повторения</strong><br>
 Сначала показывать карточки с самым ранним сроком.</p>
 <p><strong>Сначала последние добавленные</strong><br>
-Сначала показывать карточки, которые вы добавили в колоду позже всего. (Это противоположность варианту «В порядке добавления».)</p>
+Сначала показывать карточки, которые вы добавили в колоду позже всего. (Это порядок, обратный варианту «В порядке добавления».)</p>
 <p><strong>Относительная просроченность</strong><br>
-Сначала показывать карточки, которые вы с наибольшей вероятностью забыли. Это полезно, если у вас накопилось большое отставание, которое быстро не разобрать, и вы не хотите за это время забыть ещё больше карточек.</p>
-<p>С алгоритмом SM-2 Anki определяет просроченность, сопоставляя, насколько карточка просрочена и какой длины у неё интервал. Например, карточка с текущим интервалом 5 дней, просроченная на 2 дня, будет показана раньше карточки с текущим интервалом 10 дней, просроченной на 3 дня.</p>
-<p>При использовании FSRS просроченность вычисляется на основе вспоминаемости каждой карточки и желаемого усвоения в конфигурации колоды.</p>
+Сначала показывать карточки, которые вы с наибольшей вероятностью забыли. Это полезно, если у вас накопилось много просроченных карточек, которые, возможно, не удастся быстро повторить, и вы хотите снизить риск забыть ещё больше.</p>
+<p>Если вы используете алгоритм SM-2, Anki определяет относительную просроченность так: сравнивает число дней, на которое карточка просрочена, с длиной её интервала. Например, карточка с текущим интервалом 5 дней, просроченная на 2 дня, будет показана раньше карточки с текущим интервалом 10 дней, просроченной на 3 дня.</p>
+<p>Если вы используете FSRS, Anki определяет относительную просроченность по вспоминаемости каждой карточки и по желаемому усвоению, заданному в конфигурации колоды.</p>
 <h2 id="steps--returning">Шаги и возврат<a class="anchor" href="#steps--returning" aria-hidden="true">#</a></h2>
-<p>По умолчанию Anki использует шаги исходной колоды карточки. Если новую карточку при изучении обычно нужно повторить дважды, то же самое произойдёт и при её изучении в фильтрованной колоде. О том, как работают шаги изучаемых и переучиваемых, см. раздел <a href="deck-options.html#learning-steps">Параметры колоды</a>.</p>
-<p>Карточки возвращаются в исходную колоду, когда изучение (или переучивание) завершено. Поэтому если у вас 3 шага изучаемых, новая карточка вернётся в исходную колоду после трёх нажатий «Хорошо» или одного нажатия «Легко».</p>
-<p>В фильтрованных колодах с отключённым перепланированием показываются 4 кнопки. Задержки для кнопок <strong>Снова</strong>, <strong>Трудно</strong> и <strong>Хорошо</strong> настраиваются. Кнопка <strong>Легко</strong> убирает карточки из фильтрованной колоды.</p>
+<p>По умолчанию Anki берёт шаги из исходной колоды карточки. Если новую карточку там обычно нужно повторить дважды, столько же раз её придётся повторить и в фильтрованной колоде. Как работают шаги изучаемых и переучиваемых, рассказано в разделе <a href="deck-options.html#learning-steps">Параметры колоды</a>.</p>
+<p>Когда изучение (или переучивание) завершено, карточка возвращается в исходную колоду. Поэтому, если у вас 3 шага изучаемых, новая карточка вернётся туда после трёх нажатий «Хорошо» или одного нажатия «Легко».</p>
+<p>Если перепланирование отключено, в фильтрованной колоде показываются 4 кнопки. Для кнопок <strong>Снова</strong>, <strong>Трудно</strong> и <strong>Хорошо</strong> можно настроить задержки, а кнопка <strong>Легко</strong> убирает карточку из фильтрованной колоды.</p>
 <h2 id="due-reviews">Карточки к повторению<a class="anchor" href="#due-reviews" aria-hidden="true">#</a></h2>
-<p>Если в фильтрованную колоду попали карточки, срок повторения которых наступил, они будут показаны так же, как в исходной колоде: учитываются в счётчике повторяемых карточек внизу экрана, а оценить, насколько хорошо вы их помните, можно одним из четырёх вариантов. После верного ответа карточка вернётся в исходную колоду, а её следующая задержка будет рассчитана по настройкам исходной колоды. Если вы забудете карточку, она будет показываться по шагам переучиваемых, заданным в исходной колоде.</p>
+<p>Если в фильтрованную колоду попали карточки, которые пора повторить, всё происходит так же, как в исходной колоде: они учитываются в счётчике повторяемых карточек внизу экрана, а оценить, насколько хорошо вы их помните, можно одним из четырёх вариантов. После верного ответа карточка вернётся в исходную колоду, а следующую задержку Anki рассчитает по настройкам этой колоды. Если вы забудете карточку, она пройдёт шаги переучиваемых, заданные в исходной колоде.</p>
 <h2 id="reviewing-ahead">Повторение с опережением<a class="anchor" href="#reviewing-ahead" aria-hidden="true">#</a></h2>
-<p>Если в результаты поиска попали карточки, срок которых ещё не наступил, Anki покажет их для повторения раньше срока.</p>
-<p>Для таких повторений Anki использует особый алгоритм, учитывающий, насколько рано вы повторяете. Если срок показа карточек почти наступил, они получат новую задержку, близкую к той, которую получили бы при повторении вовремя. Если же карточки повторяются вскоре после того, как были запланированы, их новая задержка будет близка к предыдущей. Между этими двумя случаями задержка меняется плавно.</p>
-<p>Если повторить карточку вскоре после того, как она запланирована, расписание почти не изменится (например, карточка с интервалом в один день, срок которой наступает завтра, при досрочном повторении всё равно останется запланированной на завтра), поэтому <strong>вариант допзанятия «Повторить с опережением» не стоит применять много раз подряд</strong>. Если с его помощью пройти карточки на неделю вперёд перед поездкой, закреплённые карточки будут перепланированы на будущее, а новые останутся с небольшими интервалами, потому что вы знаете их недостаточно хорошо, чтобы Anki отодвинула их дальше. Если на следующий день снова повторить с опережением, вы лишь ещё раз пройдёте те же новые карточки почти без пользы.</p>
+<p>Если поиск нашёл карточки, срок которых ещё не наступил, Anki покажет их для повторения раньше срока.</p>
+<p>Для таких повторений Anki использует особый алгоритм, который учитывает, насколько рано вы повторяете карточку. Если её срок почти наступил, новая задержка будет близка к той, которую карточка получила бы при повторении вовремя. Если же вы повторяете карточку вскоре после прошлого ответа, задолго до срока, новая задержка будет близка к предыдущей. Между этими двумя случаями задержка меняется плавно.</p>
+<p>Если повторить карточку вскоре после прошлого ответа, её расписание почти не изменится. Например, если у карточки интервал в один день и её срок наступает завтра, то и после досрочного повторения срок останется завтрашним. Поэтому <strong>вариант допзанятия «Повторить с опережением» не стоит применять много раз подряд</strong>. Допустим, перед поездкой вы прошли с его помощью карточки на неделю вперёд. Закреплённые карточки сдвинутся на более поздний срок, а недавно выученные останутся с небольшими интервалами, потому что вы знаете их недостаточно хорошо, чтобы Anki отодвинула их дальше. Если на следующий день снова повторить с опережением, вы лишь ещё раз пройдёте те же недавно выученные карточки почти без пользы.</p>
 <h2 id="rescheduling">Перепланирование<a class="anchor" href="#rescheduling" aria-hidden="true">#</a></h2>
-<p>По умолчанию Anki возвращает карточки в исходные колоды с изменённым расписанием, учитывая ваши ответы в фильтрованной колоде.</p>
-<p>Чтобы изменить это поведение, отключите параметр <strong>Перепланировать карточки на основе моих ответов в этой колоде</strong>. Когда он отключён, карточки показываются в простом «режиме предпросмотра», а при возврате в исходную колоду остаются ровно такими, какими были.</p>
+<p>По умолчанию карточки возвращаются в исходные колоды с изменённым расписанием: Anki учитывает ваши ответы в фильтрованной колоде.</p>
+<p>Чтобы изменить это поведение, отключите параметр <strong>Перепланировать карточки на основе моих ответов в этой колоде</strong>. Тогда карточки будут показываться в простом «режиме предпросмотра» и вернутся в исходную колоду ровно такими, какими были.</p>
 <h2 id="catching-up">Как наверстать отставание<a class="anchor" href="#catching-up" aria-hidden="true">#</a></h2>
-<p>Фильтрованные колоды помогают наверстать упущенное, если вы отстали с повторениями. Вот как один из пользователей Anki описывает свой способ:</p>
+<p>Если вы отстали с повторениями, наверстать упущенное помогут фильтрованные колоды. Вот как один из пользователей Anki описывает свой способ:</p>
 <pre><code class="language-text">    Я так разобрал отставание в 800 карточек с помощью фильтрованных
     подколод. У меня это сработало очень хорошо.
 
-    Фильтр колоды «Свежие»: &quot;is:due prop:due&gt;-7&quot;
+    Фильтр колоды «Текущие»: &quot;is:due prop:due&gt;-7&quot;
 
     Фильтр колоды «Просроченные»: &quot;is:due prop:due&lt;=-7&quot;
 
-    Тогда в колоде «Свежие» будут карточки, срок которых наступил за
+    Тогда в колоде «Текущие» будут карточки, срок которых наступил за
     последнюю неделю. Именно эту колоду и нужно проходить каждый день, потому что в
     неё попадают карточки, срок которых наступает в обычном порядке. Так
     можно заниматься, как будто никакого отставания нет.
@@ -128,7 +148,7 @@
     В колоде «Просроченные» будет ваше отставание — карточки, которые вы не
     повторили вовремя. Их можно проходить так же, как новые карточки. Они
     возвращаются в число обычных карточек, поэтому просроченных никогда не
-    станет больше, пока вы держите колоду «Свежие» под контролем.
+    станет больше, пока вы держите колоду «Текущие» под контролем.
 
     Сколько времени это займёт, зависит от того, сколько просроченных
     карточек вы проходите каждый день сверх тех, срок которых наступает в

@@ -76,7 +76,7 @@ nav.side summary { cursor: pointer; padding: 3px 8px; border-radius: 6px; }
 nav.side summary:hover { background: var(--soft); }
 
 main { min-width: 0; padding: 28px 0 60px; }
-article { max-width: 800px; }
+article { max-width: 800px; overflow-wrap: break-word; } /* a long address breaks instead of sticking out on a phone */
 article h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 .4em; }
 .lead { color: var(--muted); font-size: 1.1rem; margin-top: 0; }
 article h2 { font-size: 1.45rem; margin: 2em 0 .6em; padding-top: .2em; border-top: 1px solid var(--line); }
@@ -92,13 +92,20 @@ pre code { background: none; padding: 0; font-size: .86em; }
 pre { direction: ltr; text-align: left; }
 code, kbd, abbr.en-tag { unicode-bidi: isolate; }
 code, kbd { direction: ltr; }
+/* a block that is plain text, not code (an outline of decks, "Q: … / A: …"), reads from the right (bidi.mjs, proseBlock) */
+pre.prose, pre.prose code { direction: rtl; text-align: right; }
 abbr.en-tag { display: inline-block; font-size: .68em; font-weight: 600; letter-spacing: .03em; line-height: 1.3; padding: 0 .35em;
   margin: 0 .1em; border: 1px solid var(--line); border-radius: 4px; color: var(--muted); text-decoration: none; vertical-align: .15em; cursor: help; }
 kbd { display: inline-block; padding: 0 .4em; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; background: var(--soft); font-size: .85em; font-family: inherit; }
 blockquote { margin: 1em 0; padding: .2em 1em; border-inline-start: 3px solid var(--line); color: var(--muted); }
+/* formulas (D92): a wide one scrolls on a narrow screen */
+.formula { overflow-x: auto; overflow-y: hidden; }
+.katex { font-size: 1.12em; }
 .table-wrap { overflow-x: auto; }
 table { border-collapse: collapse; margin: 1em 0; font-size: .95em; }
 th, td { border: 1px solid var(--line); padding: 6px 10px; vertical-align: top; }
+/* a table that pictures the screen (D92) keeps its columns on a right-to-left page, and still stands where the text begins */
+[dir="rtl"] div[dir="ltr"] > .table-wrap > table { margin-left: auto; }
 th { background: var(--soft); }
 hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
 

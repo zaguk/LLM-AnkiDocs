@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>카드 생성 · AI가 번역한 비공식 Anki 문서</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/templates/generation.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/templates/generation">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/templates/generation">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/templates/generation.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/templates/generation.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/templates/generation.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/templates/generation.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/templates/generation.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/templates/generation.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/templates/generation.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/templates/generation.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/templates/generation.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/templates/generation.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/templates/generation.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/templates/generation.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/templates/generation.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/templates/generation.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/templates/generation.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/templates/generation.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/templates/generation.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/templates/generation.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/templates/generation.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/templates/generation.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/templates/generation.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/templates/generation.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/templates/generation.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/templates/generation.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/templates/generation.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/templates/generation.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/templates/generation">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/templates/generation.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/templates/generation.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/templates/generation.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/templates/generation.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/templates/generation">
+<link rel="icon" href="../../../favicon.svg">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ko" data-root="../../../" data-noresults="결과 없음" data-unmark="검색한 단어입니다. 강조 표시를 지우려면 단어를 클릭하거나 Esc 키를 누르세요">
+<header class="top">
+<button class="menu" aria-label="메뉴" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="메뉴">☰</a></noscript>
+<a class="brand" href="../../index.html">AI가 번역한 비공식 Anki 문서</a>
+<div class="search"><input type="search" placeholder="검색" aria-label="검색" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="언어" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../../manual/templates/generation.html" data-lang="en" data-same>English</option><option value="../../../ja/manual/templates/generation.html" data-lang="ja" data-same>日本語</option><option value="../../../pt-BR/manual/templates/generation.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../../ru/manual/templates/generation.html" data-lang="ru" data-same>Русский</option><option value="../../../zh-Hans/manual/templates/generation.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../../id/manual/templates/generation.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../../de/manual/templates/generation.html" data-lang="de" data-same>Deutsch</option><option value="../../../es/manual/templates/generation.html" data-lang="es" data-same>Español</option><option value="../../../fr/manual/templates/generation.html" data-lang="fr" data-same>Français</option><option value="../../../uk/manual/templates/generation.html" data-lang="uk" data-same>Українська</option><option value="../../../it/manual/templates/generation.html" data-lang="it" data-same>Italiano</option><option value="../../../pl/manual/templates/generation.html" data-lang="pl" data-same>Polski</option><option value="../../../zh-Hant/manual/templates/generation.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="generation.html" data-lang="ko" data-same selected>한국어</option><option value="../../../vi/manual/templates/generation.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../../tr/manual/templates/generation.html" data-lang="tr" data-same>Türkçe</option><option value="../../../cs/manual/templates/generation.html" data-lang="cs" data-same>Čeština</option><option value="../../../sv/manual/templates/generation.html" data-lang="sv" data-same>Svenska</option><option value="../../../hu/manual/templates/generation.html" data-lang="hu" data-same>Magyar</option><option value="../../../fi/manual/templates/generation.html" data-lang="fi" data-same>Suomi</option><option value="../../../ca/manual/templates/generation.html" data-lang="ca" data-same>Català</option><option value="../../../el/manual/templates/generation.html" data-lang="el" data-same>Ελληνικά</option><option value="../../../hr/manual/templates/generation.html" data-lang="hr" data-same>Hrvatski</option><option value="../../../uz/manual/templates/generation.html" data-lang="uz" data-same>Özbekça</option><option value="../../../kk/manual/templates/generation.html" data-lang="kk" data-same>Қазақша</option><option value="../../../eo/manual/templates/generation.html" data-lang="eo" data-same>Esperanto</option><option value="../../../gl/manual/templates/generation.html" data-lang="gl" data-same>Galego</option><option value="../../../be/manual/templates/generation.html" data-lang="be" data-same>Беларуская</option><option value="../../../ar/manual/templates/generation.html" data-lang="ar" data-same>العربية</option><option value="../../../fa/manual/templates/generation.html" data-lang="fa" data-same>فارسی</option><option value="../../../he/manual/templates/generation.html" data-lang="he" data-same>עברית</option><option value="../../../yi/manual/templates/generation.html" data-lang="yi" data-same>ייִדיש</option><option value="../../../ug/manual/templates/generation.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="언어">한국어</summary><ul><li><a href="../../../manual/templates/generation.html" hreflang="en" lang="en">English</a></li><li><a href="../../../ja/manual/templates/generation.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../../pt-BR/manual/templates/generation.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../../ru/manual/templates/generation.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../../zh-Hans/manual/templates/generation.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../id/manual/templates/generation.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../de/manual/templates/generation.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../es/manual/templates/generation.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/manual/templates/generation.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../uk/manual/templates/generation.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../../it/manual/templates/generation.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../../pl/manual/templates/generation.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../../zh-Hant/manual/templates/generation.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="generation.html" hreflang="ko" lang="ko" aria-current="true">한국어</a></li><li><a href="../../../vi/manual/templates/generation.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../../tr/manual/templates/generation.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../../cs/manual/templates/generation.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../../sv/manual/templates/generation.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../../hu/manual/templates/generation.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../../fi/manual/templates/generation.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../../ca/manual/templates/generation.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../../el/manual/templates/generation.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../../hr/manual/templates/generation.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../../uz/manual/templates/generation.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../../kk/manual/templates/generation.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../../eo/manual/templates/generation.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../../gl/manual/templates/generation.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../../be/manual/templates/generation.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../../ar/manual/templates/generation.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../../fa/manual/templates/generation.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../../he/manual/templates/generation.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../../yi/manual/templates/generation.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../../ug/manual/templates/generation.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">공식 Anki 문서(영어)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="메뉴"><details class="tab" open><summary class="tab-title">데스크톱용 Anki 설명서</summary><ul><li><a href="../intro.html">소개</a></li><li><a href="../getting-started.html">시작하기</a></li><li><a href="../background.html">배경 지식</a></li><li class="group"><details><summary>플랫폼별 참고 사항</summary><ul><li><a href="../platform/intro.html">플랫폼별 참고 사항</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html">Windows</a></li><li><a href="../platform/windows/installing.html">설치와 업그레이드</a></li><li><a href="../platform/windows/installation-issues.html">설치 문제</a></li><li><a href="../platform/windows/startup-issues.html">시작 문제</a></li><li><a href="../platform/windows/display-issues.html">화면 표시 문제</a></li><li><a href="../platform/windows/copy-and-paste.html">복사와 붙여 넣기 문제</a></li><li><a href="../platform/windows/text-size.html">글자 크기</a></li><li><a href="../platform/windows/permission-problems.html">권한 문제</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="../platform/mac/intro.html">macOS</a></li><li><a href="../platform/mac/installing.html">설치와 업그레이드</a></li><li><a href="../platform/mac/display-issues.html">화면 표시 문제</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html">Linux</a></li><li><a href="../platform/linux/installing.html">설치와 업그레이드</a></li><li><a href="../platform/linux/missing-libraries.html">누락된 라이브러리</a></li><li><a href="../platform/linux/display-issues.html">화면 표시 문제</a></li><li><a href="../platform/linux/blank-window.html">메인 창이 비어 있을 때</a></li><li><a href="../platform/linux/distro-packages.html">Linux 배포판 패키지</a></li><li><a href="../platform/linux/gtk-theme.html">잘못된 GTK 테마</a></li><li><a href="../platform/linux/wayland.html">Wayland</a></li><li><a href="../platform/linux/input-methods.html">입력 방식</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">도움 받기</a></li><li><a href="../studying.html">공부하기</a></li><li><a href="../editing.html">추가와 편집</a></li><li class="group"><details open><summary>카드 템플릿</summary><ul><li><a href="intro.html">카드 템플릿</a></li><li><a href="fields.html">교체 필드</a></li><li><a href="generation.html" aria-current="page" class="current">카드 생성</a></li><li><a href="styling.html">스타일과 HTML</a></li><li><a href="errors.html">검사와 오류</a></li></ul></details></li><li><a href="../preferences.html">환경 설정</a></li><li><a href="../deck-options.html">덱 옵션</a></li><li><a href="../syncing.html">AnkiWeb과 동기화하기</a></li><li><a href="../profiles.html">프로필</a></li><li><a href="../browsing.html">탐색</a></li><li><a href="../filtered-decks.html">필터된 덱</a></li><li><a href="../searching.html">검색</a></li><li class="group"><details><summary>가져오기</summary><ul><li><a href="../importing/intro.html">가져오기</a></li><li><a href="../importing/text-files.html">텍스트 파일</a></li><li><a href="../importing/packaged-decks.html">압축된 덱</a></li></ul></details></li><li><a href="../exporting.html">내보내기</a></li><li><a href="../backups.html">백업</a></li><li><a href="../files.html">파일 관리</a></li><li><a href="../stats.html">통계</a></li><li><a href="../media.html">미디어</a></li><li><a href="../math.html">수식과 기호</a></li><li><a href="../leeches.html">Leech</a></li><li><a href="../addons.html">확장 프로그램</a></li><li><a href="../troubleshooting.html">문제 해결</a></li><li><a href="../sync-server.html">동기화 서버</a></li><li><a href="../misc.html">기타</a></li><li><a href="../contrib.html">기여하기</a></li><li><a href="../resources.html">자료</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">소개</a></li><li><a href="../../ankimobile/support.html">지원</a></li><li><a href="../../ankimobile/interface-language.html">사용자 인터페이스 언어</a></li><li><a href="../../ankimobile/syncing.html">클라우드 동기화</a></li><li><a href="../../ankimobile/shared-decks.html">공유 덱</a></li><li><a href="../../ankimobile/deck-list.html">덱 목록</a></li><li><a href="../../ankimobile/study-screen.html">학습 화면</a></li><li><a href="../../ankimobile/study-tools.html">학습 도구</a></li><li><a href="../../ankimobile/editing.html">추가와 편집</a></li><li><a href="../../ankimobile/preferences.html">환경 설정</a></li><li><a href="../../ankimobile/collection-transfer.html">컬렉션 전송</a></li><li><a href="../../ankimobile/tts.html">텍스트 읽어 주기(TTS)</a></li><li><a href="../../ankimobile/mathjax.html">MathJax</a></li><li><a href="../../ankimobile/custom-fonts.html">사용자 지정 글꼴</a></li><li><a href="../../ankimobile/night-mode.html">야간 모드 스타일</a></li><li><a href="../../ankimobile/url-schemes.html">URL 스킴</a></li><li><a href="../../ankimobile/reinstalling.html">여러 기기에 AnkiMobile 설치하기</a></li><li><a href="../../ankimobile/beta-testing.html">AnkiMobile 베타 테스트</a></li><li><a href="../../ankimobile/more.html">기타 기능</a></li></ul></details><details class="tab"><summary class="tab-title">자주 묻는 질문</summary><ul><li><a href="../../faqs/intro.html">소개</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">자동 백업 복원하기(잃어버린 데이터 복구하기)</a></li><li class="group"><details><summary>카드와 노트</summary><ul><li><a href="../../faqs/linking-cards-together.html">카드끼리 연결할 수 있나요?</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">카드 내용을 한 부분씩 차례로 보여 줄 수 있나요?</a></li><li><a href="../../faqs/card-template-has-a-problem.html">카드 템플릿에 오류가 있습니다</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">카드가 뒤집혀 나오거나 두 번 나타납니다</a></li><li><a href="../../faqs/characters-are-cut-off.html">글자가 잘려 보입니다</a></li><li><a href="../../faqs/customizing-mathjax.html">MathJax 맞춤 설정</a></li><li><a href="../../faqs/errors-when-recording.html">녹음할 때 생기는 오류</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">카드에 불필요한 글자가 나타납니다</a></li><li><a href="../../faqs/multiple-choice-questions.html">객관식 문제</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">카드에 빈칸이 없습니다</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">컬렉션의 카드 인쇄하기</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">중복된 노트 유형 삭제하기</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">“Note not updated, as note type has been modified since you first imported the note, and 'Merge note types' was not enabled”(노트를 처음 가져온 뒤 노트 유형이 수정되었고 ‘노트 타입 병합’을 켜지 않아 노트를 업데이트하지 않음)</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">소리/이미지 미디어 파일이 사라졌습니다!</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">필드 하나를 여러 필드로 나누기</a></li><li><a href="../../faqs/text-to-speech-support.html">텍스트 읽어 주기(TTS) 지원</a></li><li><a href="../../faqs/sticky-fields.html">새 카드를 추가할 때 일부 필드가 비워지지 않습니다!</a></li></ul></details></li><li class="group"><details><summary>덱</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">원하는 덱이 AnkiWeb에서 사라졌습니다</a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">공유 덱에서 이미지가 표시되지 않거나 오디오가 재생되지 않습니다</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">카드가 “기본” 덱에 들어갑니다</a></li><li><a href="../../faqs/hiding-decks.html">덱 숨기기</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">다른 사람과 함께 덱을 만들려면 어떻게 해야 하나요?</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">카드를 다른 덱으로 옮기려면 어떻게 해야 하나요?</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">두 덱 병합하기/합치기</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">JavaScript가 제대로 작동하지 않는 공유 덱</a></li><li><a href="../../faqs/timestamps-in-the-future.html">미래 시점의 타임스탬프 때문에 가져오기/내보내기가 실패합니다</a></li></ul></details></li><li class="group"><details><summary>일정</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html">Anki가 카드를 모두 보여 주지 않습니다!</a></li><li><a href="../../faqs/study-in-a-particular-order.html">카드를 특정한 순서로 공부할 수 있나요?</a></li><li><a href="../../faqs/due-times-after-a-break.html">공부를 쉰 뒤의 만기</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">같은 카드가 중복으로 나옵니다</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">“어려움”/“알맞음”의 복습간격이 “알맞음”/“쉬움”보다 깁니다</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">휴가를 떠납니다. 스케줄러를 잠시 멈출 수 있나요?</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">학습 단계가 생략되거나 반복됩니다</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">덱의 학습 진도 초기화하기</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">큰 시험을 준비할 때 쓰는 Anki 설정</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">Anki 2.1 스케줄러</a></li><li><a href="../../faqs/the-2021-scheduler.html">Anki V3 스케줄러</a></li><li><a href="../../faqs/timezone-handling-changes.html">시간대 처리 방식 변경</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">Anki는 어떤 간격 반복 알고리즘을 사용하나요?</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">FSRS 자주 묻는 질문</a></li></ul></details></li><li class="group"><details><summary>동기화와 AnkiWeb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">AnkiWeb 계정 삭제</a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb에 파일 크기 제한이 있나요?</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">일부 덱만 동기화할 수 있나요?</a></li><li><a href="../../faqs/email-verification.html">이메일 인증</a></li><li><a href="../../faqs/emails-not-being-received.html">이메일이 오지 않습니다</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">동기화 중에 나타나는 “네트워크 오류가 발생함.” 메시지</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">미디어 파일은 동기화하는 데 시간이 걸릴 수 있습니다</a></li><li><a href="../../faqs/outlook-silently-discards-email.html">Outlook.com이 이메일을 아무 알림 없이 버립니다</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">여러 프로필 동기화하기</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">동기화 중에 나타나는 “접속 시간이 초과되었습니다.” 오류</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">AnkiWeb이나 모바일 앱에서 소리/이미지가 나오지 않습니다</a></li></ul></details></li><li class="group"><details><summary>데스크톱용 Anki</summary><ul><li><a href="../../faqs/shortcut-not-working.html">단축키가 작동하지 않습니다</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki가 로컬 포트에 연결할 수 있어야 합니다</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">Anki가 시계가 맞지 않는다고 합니다</a></li><li><a href="../../faqs/changing-the-font.html">글꼴 바꾸기</a></li><li><a href="../../faqs/changing-the-interface-language.html">인터페이스 언어 바꾸기</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">백신 프로그램에서 Anki가 감염되었다고 나옵니다!</a></li><li><a href="../../faqs/running-from-python.html">Python에서 Anki 실행하기</a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina 디스플레이에서 스크린샷이 크고 흐릿하게 보입니다</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">AnkiMobile 환불 요청하기</a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">AnkiMobile 충돌 로그 수집하기</a></li></ul></details></li><li class="group"><details><summary>다른 앱</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid에는 별도의 지원 사이트가 있습니다</a></li><li><a href="../../faqs/anki-knockoffs.html">Anki 모방 앱</a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal은 여기서 지원하지 않습니다</a></li><li><a href="../../faqs/we-do-not-make-robots.html">저희는 로봇을 만들지 않습니다</a></li></ul></details></li><li class="group"><details><summary>기타</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">Anki 2.0 지원이 종료되었습니다</a></li><li><a href="../../faqs/anki-2.0-add-ons.html">Anki 2.0 확장 프로그램</a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">회사나 학교에서 Anki를 사용할 수 있나요?</a></li><li><a href="../../faqs/how-can-i-donate.html">어떻게 기부할 수 있나요?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">이 번역에 대하여</a></div></nav>
+<main>
+<article>
+<h1>카드 생성</h1>
+
+<div class="callout callout-info" role="note"><p>이 페이지는 Anki 문서의 <a href="https://docs.ankiweb.net/manual/templates/generation" rel="noopener">영어 원문 페이지</a>를 Claude가 옮긴 비공식 AI 번역입니다(영어판 9bbf015de0). Ankitects와는 관련이 없습니다. 라이선스: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../../about.html">이 번역에 대한 안내와 오류 신고</a>.</p>
+</div>
+<div class="callout callout-note" role="note"><p><abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 표시가 있는 레이블은 영어판에 표시되는 그대로 영어로 적었습니다. 한국어 공식 번역을 확인할 수 없었거나(예: 공개되어 있지 않은 AnkiMobile 자체 인터페이스 문구) 앱에서도 영어로 표시되기 때문입니다. 도움이 되는 경우에는 괄호 안에 번역을 덧붙였습니다. 사용 중인 앱에서는 표현이 다를 수 있습니다.</p>
+</div>
+<h2 id="reverse-cards">역방향 카드<a class="anchor" href="#reverse-cards" aria-hidden="true">#</a></h2>
+<p>YouTube에서 <a href="http://www.youtube.com/watch?v=DnbKwHEQ1mA&amp;yt:cc=on" rel="noopener">역방향 카드에 관한 영상</a> (영어)을 볼 수 있습니다.</p>
+<p>양방향으로 공부하는 카드(예: “ookii”→“크다”와 “크다”→“ookii” 둘 다)를 만들고 싶다면 몇 가지 방법이 있습니다. 가장 간단한 방법은 기본 제공되는 “Basic (and reversed card)” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 노트 유형을 선택하는 것입니다. 그러면 방향마다 하나씩, 카드가 두 개 만들어집니다.</p>
+<p>일부 내용에만 역방향 카드를 만들고 싶다면(가장 중요한 내용만 시간을 들여 역방향으로도 공부하고 싶거나, 일부 카드는 거꾸로 하면 말이 되지 않는 경우 등), “Basic (optional reversed card)” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 노트 유형을 선택하면 됩니다. 이 노트 유형에서는 처음 두 필드만 채우면 정방향 카드만 만들어집니다. “Add Reverse” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> (역방향 추가) 필드에도 무언가(예: “y”)를 입력하면 Anki가 역방향 카드도 함께 만듭니다. 이 필드의 내용은 카드에 절대 표시되지 않습니다.</p>
+<h2 id="card-generation--deletion">카드 생성과 삭제<a class="anchor" href="#card-generation--deletion" aria-hidden="true">#</a></h2>
+<p>Anki는 앞면이 비어 있는 카드를 만들지 않습니다. 따라서 “My Field”가 비어 있고 어떤 카드의 앞면 템플릿에 그 필드만 들어 있다면, 그 카드는 만들어지지 않습니다.</p>
+<p>이미 추가한 노트를 편집해서 전에는 비어 있던 카드에 내용이 생기면, Anki가 그 카드를 자동으로 새로 만듭니다. 반대로 편집 때문에 전에는 비어 있지 않던 카드가 비게 되더라도 Anki는 그 카드를 바로 삭제하지 않습니다. 그렇게 하면 실수로 데이터 손실이 생길 수 있기 때문입니다. 빈 카드를 지우려면 메인 창에서 도구 → 빈 카드 메뉴를 선택하세요. 빈 카드 목록이 표시되고, 그 카드들을 삭제할 수 있습니다.</p>
+<p>카드가 만들어지는 방식 때문에 개별 카드를 직접 삭제할 수는 없습니다. 삭제하더라도 다음에 노트를 편집할 때 다시 만들어지기 때문입니다. 대신 관련된 조건부 교체 필드를 비운 다음 “빈 카드” 기능을 사용하세요.</p>
+<p>Anki는 카드를 만들지 판단할 때 특수 필드나 필드가 아닌 텍스트는 고려하지 않습니다. 따라서 앞면 템플릿이 다음과 같다면 국가 필드가 비어 있을 때 카드가 만들어지지 않습니다.</p>
+<pre><code class="language-text">    지도에서 {{국가}}의 위치는 어디입니까?</code></pre>
+<h2 id="selective-card-generation">선택적 카드 생성<a class="anchor" href="#selective-card-generation" aria-hidden="true">#</a></h2>
+<p>일부 내용에만 카드를 추가로 만들고 싶을 때가 있습니다. 예를 들어 단어 묶음에서 가장 중요한 단어만 기억해 낼 수 있는지 시험하고 싶을 때입니다. 이렇게 하려면 노트에 필드를 하나 더 추가하고, 카드를 추가로 만들고 싶은 노트에서만 그 필드에 텍스트(예: “1”)를 넣으면 됩니다. 그런 다음 카드 템플릿에서 그 필드가 비어 있지 않을 때만 카드가 만들어지도록 할 수 있습니다. 자세한 내용은 아래의 “조건부 교체 필드” 섹션을 참고하세요.</p>
+<h2 id="conditional-replacement">조건부 교체 필드<a class="anchor" href="#conditional-replacement" aria-hidden="true">#</a></h2>
+<p>어떤 필드가 비어 있을 때만, 또는 비어 있지 않을 때만 카드에 특정 텍스트나 필드, HTML을 넣을 수 있습니다. 예를 들면 다음과 같습니다.</p>
+<pre><code class="language-text">    이 텍스트는 항상 표시됩니다.
+
+    {{#FieldName}}
+        이 텍스트는 FieldName에 텍스트가 있을 때만 표시됩니다
+    {{/FieldName}}
+
+    {{^FieldName}}
+        이 텍스트는 FieldName이 비어 있을 때만 표시됩니다
+    {{/FieldName}}</code></pre>
+<p>실제로 쓸 만한 예로, 필드가 비어 있지 않을 때만 레이블을 표시하는 방법이 있습니다.</p>
+<pre><code class="language-text">    {{#Tags}}
+        태그: {{Tags}}
+    {{/Tags}}</code></pre>
+<p>또는 뒷면에 추가 메모가 있을 때 카드 앞면의 특정 필드를 파란색으로 표시하고 싶다고 해 봅시다(메모가 있다는 사실 자체가 답을 더 오래 생각해 보라는 신호가 될 수 있습니다). 다음과 같이 필드에 스타일을 지정하면 됩니다.</p>
+<pre><code class="language-text">    {{#메모}}
+        &lt;span style=&quot;color:blue;&quot;&gt;
+    {{/메모}}
+
+    {{FieldToFormat}}
+
+    {{#메모}}
+        &lt;/span&gt;
+    {{/메모}}</code></pre>
+<p>조건부 교체 필드를 사용해 어떤 카드가 만들어질지 제어할 수도 있습니다. Anki는 앞면이 비게 될 카드는 만들지 않으므로 이 방법이 통합니다. 예를 들어 앞면에 필드가 두 개 있는 카드를 생각해 봅시다.</p>
+<pre><code class="language-text">    {{표현}}
+    {{메모}}</code></pre>
+<p>보통은 표현 필드나 메모 필드 중 어느 하나에 텍스트가 있으면 카드가 만들어집니다. 표현 필드가 비어 있지 않을 때만 카드가 만들어지게 하려면 템플릿을 다음과 같이 바꾸면 됩니다.</p>
+<pre><code class="language-text">    {{#표현}}
+        {{표현}}
+        {{메모}}
+    {{/표현}}</code></pre>
+<p>두 필드가 모두 채워져 있을 때만 카드가 만들어지게 하려면 조건부 교체 필드를 두 개 사용하면 됩니다.</p>
+<pre><code class="language-text">    {{#표현}}
+        {{#메모}}
+            {{표현}}
+            {{메모}}
+        {{/메모}}
+    {{/표현}}</code></pre>
+<p>이 방법은 조건부 교체 필드 코드를 카드 <em>앞면</em>에 넣을 때만 작동한다는 점을 기억하세요. 뒷면에 넣으면 뒷면이 빈 카드가 만들어질 뿐입니다. 마찬가지로, 이 방법은 앞면이 비게 될지 확인하는 방식으로 작동하므로 앞면 전체를 조건부 교체 필드로 감싸야 합니다. 예를 들어 다음과 같이 쓰면 기대한 대로 작동하지 않습니다.</p>
+<pre><code class="language-text">    {{#표현}}
+        {{표현}}
+    {{/표현}}
+    {{메모}}</code></pre>
+<h2 id="blank-back-sides">빈 뒷면<a class="anchor" href="#blank-back-sides" aria-hidden="true">#</a></h2>
+<p>카드 생성 여부는 카드 앞면만 보고 판단합니다. 예를 들어 앞면 템플릿이 다음과 같다고 해 봅시다.</p>
+<pre><code class="language-text">    {{Field 1}}</code></pre>
+<p>그리고 뒷면 템플릿은 다음과 같습니다.</p>
+<pre><code class="language-text">    {{Field 2}}</code></pre>
+<p>그러면 Field 1이 비어 있지 않을 때 카드가 만들어집니다. Field 2가 비어 있더라도 카드는 만들어지며, 뒷면이 빈 채로 표시됩니다.</p>
+<p>뒷면이 비는 것을 피하고 싶다면, 다음과 같이 반드시 채워져 있어야 하는 필드를 앞면 템플릿에 조건으로 넣어야 합니다.</p>
+<pre><code class="language-text">    {{#Field 2}}
+        {{Field 1}}
+    {{/Field 2}}</code></pre>
+<p>이렇게 하면 Field 2와 Field 1이 모두 비어 있지 않을 때만 카드가 만들어집니다.</p>
+<h2 id="adding-empty-notes">빈 노트 추가하기<a class="anchor" href="#adding-empty-notes" aria-hidden="true">#</a></h2>
+<p>Anki에서 새 노트를 추가할 때 카드 템플릿과 노트의 필드를 조합한 결과 만들어지는 카드가 하나도 없다면, 첫 번째 템플릿을 사용해 빈 카드가 하나 만들어집니다. 덕분에 아직 완성되지 않은 내용도 일단 추가해 두었다가, 나중에 그 내용이나 템플릿을 고쳐 제대로 된 카드가 되게 할 수 있습니다. 빈 노트를 남겨 두고 싶지 않다면 “빈 카드” 기능으로 지울 수 있습니다.</p>
+<h2 id="cloze-templates">빈칸 뚫기 템플릿<a class="anchor" href="#cloze-templates" aria-hidden="true">#</a></h2>
+<p>배경 지식은 <a href="../editing.html#cloze-deletion">빈칸 뚫기</a> 섹션을 참고하세요.</p>
+<p>빈칸 뚫기 노트 유형은 일반 노트 유형과 다르게 작동합니다. 카드 유형을 원하는 만큼 둘 수 없고, 한 노트에 있는 모든 빈칸이 함께 쓰는 카드 유형 하나만 있습니다.</p>
+<p>위의 “카드 생성과 삭제” 섹션에서 설명했듯이, 일반 카드는 질문에 있는 필드 중 하나 이상이 비어 있지 않아야 만들어집니다. 빈칸 뚫기 노트 유형에서는 카드가 다음과 같이 다른 방식으로 만들어집니다.</p>
+<ul>
+<li>Anki는 앞면 템플릿에서 {{cloze:FieldName}} 같은 빈칸 교체 필드를 하나 이상 찾습니다.</li>
+<li>그런 다음 FieldName 필드에서 {{c1::text}} 같은 빈칸 참조를 모두 찾습니다.</li>
+<li>서로 다른 번호마다 카드가 하나씩 만들어집니다.</li>
+</ul>
+<p>빈칸 뚫기 카드는 만들어지는 방식이 다르므로, {{cloze:…​}} 태그는 일반 노트 유형에서는 사용할 수 없습니다. 이 태그는 빈칸 뚫기 노트 유형에서 사용할 때만 제대로 작동합니다.</p>
+<p>조건부 생성에는 특수 필드가 있어서 지금 어느 카드가 표시되고 있는지 확인할 수 있습니다. 예를 들어 첫 번째 빈칸에서는 “힌트1” 필드를, 두 번째 빈칸에서는 “힌트2” 필드를 표시하려면 다음과 같은 템플릿을 사용할 수 있습니다.</p>
+<pre><code class="language-text">    {{cloze:Text}}
+
+    {{#c1}}
+        {{힌트1}}
+    {{/c1}}
+
+    {{#c2}}
+        {{힌트2}}
+    {{/c2}}</code></pre>
+<div class="callout callout-note" role="note"><p>Front <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr>, Back <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr>, Text <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 같은 필드 이름은 Anki가 기본 노트 유형을 만들 때 붙입니다. 이 필드들은 한국어 Anki에서도 이름이 영어 그대로이므로, 예시를 적힌 그대로 쓰면 됩니다. 다만 Anki가 다른 언어로 설정되어 있을 때 만든 노트 유형(예: 오래된 컬렉션이나 공유 덱의 노트 유형)은 필드 이름이 다를 수 있습니다. 사용하는 노트 유형에 표시되는 필드 이름을 쓰세요.</p>
+</div>
+
+</article>
+<div class="pager"><a class="prev" href="fields.html">← 교체 필드</a><a class="next" href="styling.html">스타일과 HTML →</a></div>
+</main>
+<nav class="toc" aria-label="이 페이지의 내용"><div class="toc-title">이 페이지의 내용</div><ul><li class="d2"><a href="#reverse-cards">역방향 카드</a></li><li class="d2"><a href="#card-generation--deletion">카드 생성과 삭제</a></li><li class="d2"><a href="#selective-card-generation">선택적 카드 생성</a></li><li class="d2"><a href="#conditional-replacement">조건부 교체 필드</a></li><li class="d2"><a href="#blank-back-sides">빈 뒷면</a></li><li class="d2"><a href="#adding-empty-notes">빈 노트 추가하기</a></li><li class="d2"><a href="#cloze-templates">빈칸 뚫기 템플릿</a></li></ul></nav>
+</div>
+</body>
+</html>

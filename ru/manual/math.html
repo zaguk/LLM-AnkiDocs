@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Математика и символы · Неофициальная документация Anki в переводе ИИ</title>
+<title>Математика и символы · Документация Anki в неофициальном переводе ИИ</title>
 <meta name="description" content="Математика и символы">
 <link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/math.html">
 <link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/math">
-<link rel="alternate" hreflang="ja" href="https://zaguk.github.io/LLM-AnkiDocs/ja/manual/math.html">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/math">
 <link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/math.html">
 <link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/math.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/math.html">
@@ -19,8 +19,29 @@
 <link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/math.html">
 <link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/math.html">
 <link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/math.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/math.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/math.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/math.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/math.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/math.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/math.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/math.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/math.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/math.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/math.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/math.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/math.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/math.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/math.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/math.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/math">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/math.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/math.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/math.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/math.html">
 <link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/math">
 <link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/katex/katex.css">
 <link rel="stylesheet" href="../../assets/style.css">
 <script defer src="../../assets/search.js"></script>
 <noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
@@ -29,9 +50,9 @@
 <header class="top">
 <button class="menu" aria-label="Меню" onclick="document.body.classList.toggle('nav-open')">☰</button>
 <noscript><a class="menu" href="#site-nav" aria-label="Меню">☰</a></noscript>
-<a class="brand" href="../index.html">Неофициальная документация Anki в переводе ИИ</a>
+<a class="brand" href="../index.html">Документация Anki в неофициальном переводе ИИ</a>
 <div class="search"><input type="search" placeholder="Поиск" aria-label="Поиск" autocomplete="off"><div class="results" hidden></div></div>
-<select class="lang" aria-label="Язык" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/math.html" data-lang="en" data-same>English</option><option value="../../ja/manual/math.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/math.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="math.html" data-lang="ru" data-same selected>Русский</option><option value="../../zh-Hans/manual/math.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/math.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/math.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/math.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/math.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/math.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/math.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/math.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/math.html" data-lang="zh-Hant" data-same>繁體中文</option></select><noscript><details class="lang-list"><summary aria-label="Язык">Русский</summary><ul><li><a href="../../manual/math.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/math.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/math.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="math.html" hreflang="ru" lang="ru" aria-current="true">Русский</a></li><li><a href="../../zh-Hans/manual/math.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/math.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/math.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/math.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/math.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/math.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/math.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/math.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/math.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details></noscript>
+<select class="lang" aria-label="Язык" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/math.html" data-lang="en" data-same>English</option><option value="../../ja/manual/math.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/math.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="math.html" data-lang="ru" data-same selected>Русский</option><option value="../../zh-Hans/manual/math.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/math.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/math.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/math.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/math.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/math.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/math.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/math.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/math.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../ko/manual/math.html" data-lang="ko" data-same>한국어</option><option value="../../vi/manual/math.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../tr/manual/math.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/math.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/math.html" data-lang="sv" data-same>Svenska</option><option value="../../hu/manual/math.html" data-lang="hu" data-same>Magyar</option><option value="../../fi/manual/math.html" data-lang="fi" data-same>Suomi</option><option value="../../ca/manual/math.html" data-lang="ca" data-same>Català</option><option value="../../el/manual/math.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/math.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/math.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/math.html" data-lang="kk" data-same>Қазақша</option><option value="../../eo/manual/math.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/math.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/math.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/math.html" data-lang="ar" data-same>العربية</option><option value="../../fa/manual/math.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/math.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/math.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/math.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="Язык">Русский</summary><ul><li><a href="../../manual/math.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/math.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/math.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="math.html" hreflang="ru" lang="ru" aria-current="true">Русский</a></li><li><a href="../../zh-Hans/manual/math.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/math.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/math.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/math.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/math.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/math.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/math.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/math.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/math.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../ko/manual/math.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../vi/manual/math.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../tr/manual/math.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/math.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/math.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../hu/manual/math.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../fi/manual/math.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../ca/manual/math.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../el/manual/math.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/math.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/math.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/math.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../eo/manual/math.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/math.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/math.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/math.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../fa/manual/math.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/math.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/math.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/math.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
 <a class="official" href="https://docs.ankiweb.net" rel="noopener">Официальная документация Anki (англ.)</a>
 </header>
 <div class="layout">
@@ -40,13 +61,13 @@
 <article>
 <h1>Математика и символы</h1>
 <p class="lead">Математика и символы</p>
-<div class="callout callout-info" role="note"><p>Эта страница — неофициальный перевод <a href="https://docs.ankiweb.net/manual/math" rel="noopener">английской страницы</a> документации Anki (версия db1458ced9), выполненный ИИ Claude. Перевод не связан с Ankitects. Лицензия: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Об этих переводах и о том, как сообщить об ошибке</a>.</p>
+<div class="callout callout-info" role="note"><p>Вы читаете неофициальный перевод <a href="https://docs.ankiweb.net/manual/math" rel="noopener">английской страницы</a> документации Anki (версия 9bbf015de0). Его сделал ИИ Claude; компания Ankitects, разработчик Anki, к переводу отношения не имеет. Лицензия: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Что это за переводы и как сообщить об ошибке</a>.</p>
 </div>
-<div class="callout callout-note" role="note"><p>Названия с пометкой <abbr class="en-tag" title="Название на английском">EN</abbr> даны так, как их показывает английская версия приложения. Причина в том, что либо их официальный русский перевод подтвердить не удалось (например, тексты интерфейса самого AnkiMobile не опубликованы), либо само приложение показывает их по-английски. Иногда для удобства после названия в скобках дан перевод. В вашем приложении они могут называться иначе.</p>
+<div class="callout callout-note" role="note"><p>Названия с пометкой <abbr class="en-tag" title="Название на английском">EN</abbr> приведены так, как они выглядят в английской версии приложения. Причина одна из двух: либо официальный русский перевод названия подтвердить не удалось (например, тексты интерфейса самого AnkiMobile не опубликованы), либо само приложение показывает это название по-английски. Иногда после названия для удобства дан перевод в скобках. У вас в приложении такие названия могут выглядеть иначе.</p>
 </div>
 <h2 id="mathjax">MathJax<a class="anchor" href="#mathjax" aria-hidden="true">#</a></h2>
-<p><a href="https://www.mathjax.org" rel="noopener">MathJax</a> — современная система вёрстки формул, работающая в браузере; она подходит для математических и химических уравнений. Ничего дополнительно устанавливать не нужно, поэтому MathJax прост в использовании и рекомендуется большинству пользователей.</p>
-<p>MathJax поддерживается без дополнительной настройки в Anki 2.1+, AnkiMobile и AnkiDroid 2.9+.</p>
+<p><a href="https://www.mathjax.org" rel="noopener">MathJax</a> (на английском) — современная система вёрстки формул, которая работает в браузере и подходит для математических и химических уравнений. Ничего дополнительно устанавливать не нужно, пользоваться MathJax просто, поэтому большинству пользователей рекомендуется именно эта система.</p>
+<p>Anki 2.1+, AnkiMobile и AnkiDroid 2.9+ поддерживают MathJax без дополнительной настройки.</p>
 <p>Чтобы попробовать:</p>
 <ol>
 <li>Введите в поле следующее:</li>
@@ -59,15 +80,26 @@
 <pre><code class="language-text">       \(\sqrt{x}\)</code></pre>
 <ol start="4">
 <li><p>Нажмите кнопку <strong>Карточки...</strong>. Вы увидите, как будет выглядеть уравнение при повторении карточки.</p>
-<p>$$ \sqrt{x} $$</p>
-<p>Для MathJax в Anki содержимое нужно писать в формате TeX. Если вы не знакомы с разметкой TeX, см. <a href="https://math.meta.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference" rel="noopener">эту шпаргалку</a> (на английском). Обратите внимание, что пункт 1 к Anki не относится: Anki использует <code>\(</code> и <code>\)</code> для формул в строке, а <code>\[</code> и <code>\]</code> — для выключных формул.</p>
+<p class="formula"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msqrt><mi>x</mi></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{x}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.04em;vertical-align:-0.1908em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8492em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord mathnormal">x</span></span></span><span style="top:-2.8092em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1908em;"><span></span></span></span></span></span></span></span></span></span></p>
+<p>Формулы для MathJax в Anki нужно писать в формате TeX. Если вы не знакомы с разметкой TeX, загляните в <a href="https://math.meta.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference" rel="noopener">эту шпаргалку</a> (на английском). Только учтите, что пункт 1 в ней к Anki не относится: в Anki формулы внутри строки заключают в <code>\(</code> и <code>\)</code>, а формулы на отдельной строке (выключные) — в <code>\[</code> и <code>\]</code>.</p>
 </li>
 </ol>
-<p>Если вы хотите использовать переводы строк в выражении MathJax, нажимайте</p>
-<p><kbd>Shift</kbd>+<kbd>Enter</kbd>, а не просто <kbd>Enter</kbd>, так как обычный перевод строки мешает MathJax правильно работать.</p>
-<p>В Anki встроена поддержка mhchem для отображения химических уравнений. Подробнее см. раздел «chemical equations» (химические уравнения) и следующие за ним разделы: <a href="https://mhchem.github.io/MathJax-mhchem/" rel="noopener">https://mhchem.github.io/MathJax-mhchem/</a> (на английском)</p>
+<p>Чтобы перейти на новую строку внутри выражения MathJax, нажимайте</p>
+<p><kbd>Shift</kbd>+<kbd>Enter</kbd>, а не просто <kbd>Enter</kbd>: обычный перевод строки мешает MathJax правильно работать.</p>
+<p>Для химических уравнений в Anki встроена поддержка mhchem. Подробнее см. раздел «chemical equations» (химические уравнения) и следующие за ним на странице <a href="https://mhchem.github.io/MathJax-mhchem/" rel="noopener">https://mhchem.github.io/MathJax-mhchem/</a> (на английском)</p>
 <h3 id="customize-mathjax">Настройка MathJax<a class="anchor" href="#customize-mathjax" aria-hidden="true">#</a></h3>
-<p>Встроенная в Anki поддержка MathJax загружается до содержимого карточки, поэтому, если вы хотите настроить MathJax, это нужно делать особым образом. Пример приведён ниже.</p>
+<p>Встроенный в Anki MathJax загружается раньше содержимого карточки, поэтому настраивать его нужно особым образом. Вот пример:</p>
 <pre><code class="language-javascript">&lt;script&gt;
 MathJax.config.tex['macros'] = {
     R: '{\\mathbb {R}}',
@@ -77,47 +109,47 @@ if (typeof is_already_run == 'undefined') {
   MathJax.startup.getComponents();
 }
 &lt;/script&gt;</code></pre>
-<div class="callout callout-note" role="note"><p>Пропуски Anki обрабатывает по особым правилам, и они могут не сработать, если изменить стандартные разделители формул MathJax.</p>
+<div class="callout callout-note" role="note"><p>Anki обрабатывает пропуски по особым правилам, и если изменить стандартные разделители формул MathJax, пропуски могут не сработать.</p>
 </div>
 <h2 id="latex">LaTeX<a class="anchor" href="#latex" aria-hidden="true">#</a></h2>
-<p>LaTeX — мощная система вёрстки, позволяющая набирать математические и химические формулы, нотную запись и т. д. Anki частично поддерживает LaTeX: в записи можно вводить код LaTeX. Когда вы повторяете карточку, Anki вызывает LaTeX и показывает вместо кода созданное изображение.</p>
-<p>LaTeX сложнее настроить, и изображения можно создавать только в версии Anki для компьютера, хотя после создания их могут показывать и мобильные приложения. С LaTeX больше хлопот, поэтому он рекомендуется только тем, кому не хватает возможностей MathJax.</p>
+<p>LaTeX — мощная система вёрстки, в которой можно набирать математические и химические формулы, ноты и т. д. Anki частично поддерживает LaTeX: в записи можно вводить код LaTeX. Когда вы повторяете карточку, Anki вызывает LaTeX и показывает вместо кода готовое изображение.</p>
+<p>Настроить LaTeX сложнее, а изображения можно создавать только в версии Anki для компьютера, хотя готовые могут показывать и мобильные приложения. Хлопот с LaTeX больше, поэтому он рекомендуется только тем, кому не хватает возможностей MathJax.</p>
 <h3 id="enable-latex">Включение LaTeX<a class="anchor" href="#enable-latex" aria-hidden="true">#</a></h3>
-<div class="callout callout-danger" role="note"><p>Код LaTeX может содержать вредоносные команды, способные читать и записывать на вашем компьютере данные, не относящиеся к Anki. Поэтому последние версии Anki по умолчанию отказываются создавать изображения LaTeX.</p>
-<p><strong>Настоятельно рекомендуем не включать этот параметр, если вы пользуетесь общими колодами или думаете, что будете импортировать их в будущем: иначе вы рискуете дать доступ к своему компьютеру любому автору общей колоды</strong>.</p>
+<div class="callout callout-danger" role="note"><p>В коде LaTeX могут быть вредоносные команды, которые способны читать и записывать на вашем компьютере данные, не имеющие отношения к Anki. Поэтому последние версии Anki по умолчанию отказываются создавать изображения LaTeX.</p>
+<p><strong>Настоятельно рекомендуем не включать параметр, который это разрешает, если вы пользуетесь общими колодами или думаете, что будете импортировать их в будущем: иначе вы рискуете открыть доступ к своему компьютеру автору любой общей колоды</strong>.</p>
 </div>
-<p>Если вы хотите использовать LaTeX в собственных карточках, включите параметр <strong>Создание изображений LaTeX</strong> в окне «Настройки».</p>
-<p>Для общих колод включать этот параметр не нужно. Если автор общей колоды правильно создал все изображения, прежде чем поделиться колодой, изображения уже должны быть в ней.</p>
+<p>Если вы хотите использовать LaTeX в собственных карточках, в окне «Настройки» включите параметр <strong>Создание изображений LaTeX</strong>.</p>
+<p>Для общих колод включать этот параметр не нужно: если автор правильно создал все изображения, прежде чем поделиться колодой, они уже должны в ней быть.</p>
 <h3 id="assumed-knowledge">Необходимые знания<a class="anchor" href="#assumed-knowledge" aria-hidden="true">#</a></h3>
-<p>Поддержка LaTeX в Anki не работает «из коробки»: предполагается, что вы уже умеете пользоваться LaTeX и он у вас установлен. Если у вас нет опыта работы с LaTeX, обратитесь к одному из многочисленных руководств в интернете. Если у вас трудности с разметкой, спросите на форуме по LaTeX.</p>
+<p>Сама по себе поддержка LaTeX в Anki не заработает: предполагается, что вы уже умеете пользоваться LaTeX и он у вас установлен. Если опыта работы с LaTeX у вас нет, обратитесь к одному из многочисленных руководств в интернете, а при трудностях с разметкой спросите на форуме по LaTeX.</p>
 <p>Чтобы установить LaTeX, в Windows используйте MiKTeX, в macOS — MacTeX, а в Linux — менеджер пакетов вашего дистрибутива. Также необходимо установить dvipng.</p>
-<p>В Windows откройте Settings <abbr class="en-tag" title="Название на английском">EN</abbr> в окне обслуживания MiKTeX и убедитесь, что параметр «Install missing packages on the fly» <abbr class="en-tag" title="Название на английском">EN</abbr> (устанавливать недостающие пакеты на лету) имеет значение «Always» <abbr class="en-tag" title="Название на английском">EN</abbr> (всегда), а не «Ask me first» <abbr class="en-tag" title="Название на английском">EN</abbr> (сначала спрашивать). Если трудности не проходят, вот что помогло одному пользователю: он запускал Anki от имени администратора, пока не скачались все пакеты.</p>
-<p>В macOS работа с LaTeX проверялась только с MacTeX и BasicTeX. Если вы используете BasicTeX, dvipng нужно установить отдельно следующей командой:</p>
+<p>В Windows в окне обслуживания MiKTeX откройте Settings <abbr class="en-tag" title="Название на английском">EN</abbr> и убедитесь, что для параметра «Install missing packages on the fly» <abbr class="en-tag" title="Название на английском">EN</abbr> (устанавливать недостающие пакеты на лету) выбрано значение «Always» <abbr class="en-tag" title="Название на английском">EN</abbr> (всегда), а не «Ask me first» <abbr class="en-tag" title="Название на английском">EN</abbr> (сначала спрашивать). Если трудности не проходят, вот что помогло одному пользователю: он запускал Anki от имени администратора, пока не скачались все пакеты.</p>
+<p>В macOS работа с LaTeX проверялась только с MacTeX и BasicTeX. Если у вас BasicTeX, dvipng нужно установить отдельно такой командой:</p>
 <pre><code class="language-text">    sudo tlmgr update --self; sudo tlmgr install dvipng</code></pre>
-<p>Команды может не оказаться в путях поиска (PATH), поэтому, возможно, придётся указать полный путь, например /usr/local/texlive/2014basic/bin/x86_64-darwin/tlmgr.</p>
-<p>Если вы не используете перечисленные выше пакеты LaTeX, укажите полный путь к latex и dvipng с помощью дополнения <a href="https://ankiweb.net/shared/info/937148547" rel="noopener">edit LaTeX</a> (на английском).</p>
+<p>Возможно, этой команды не окажется в путях поиска (PATH) и придётся указать полный путь к ней, например /usr/local/texlive/2014basic/bin/x86_64-darwin/tlmgr.</p>
+<p>Если вы пользуетесь другим пакетом LaTeX, не из перечисленных выше, укажите полный путь к latex и dvipng с помощью дополнения <a href="https://ankiweb.net/shared/info/937148547" rel="noopener">edit LaTeX</a> (на английском).</p>
 <h3 id="webmobile">Веб-версия и мобильные приложения<a class="anchor" href="#webmobile" aria-hidden="true">#</a></h3>
 <p>Когда вы повторяете карточку с LaTeX, Anki превращает её код LaTeX в изображение и сохраняет его в медиапапке коллекции на будущее. Веб-версия и мобильные приложения показывают такие изображения, если они уже есть, но сами создавать их не могут.</p>
 <p>Anki может сразу создать все изображения, чтобы вам не пришлось повторить каждую карточку хотя бы раз, прежде чем заниматься в других приложениях. Для этого выберите «Инструменты &gt; Проверить медиафайлы». Затем при синхронизации созданные медиафайлы должны выгрузиться на AnkiWeb и попасть в другие приложения.</p>
 <h3 id="example">Пример<a class="anchor" href="#example" aria-hidden="true">#</a></h3>
-<p>Самый универсальный способ — заключить содержимое LaTeX в теги [latex][/latex]. Для этого есть кнопка быстрого доступа, описанная в разделе о <a href="editing.html">редакторе</a>.</p>
-<p>Теги [latex] нужно использовать внутри поля: если поместить их в шаблон карточки, это <a href="templates/fields.html">вызовет проблемы</a>.</p>
+<p>Самый универсальный способ ввести код LaTeX — заключить его в теги [latex][/latex]. Для этого есть кнопка быстрого доступа, она описана в разделе <a href="editing.html">Возможности редактирования</a>.</p>
+<p>Теги [latex] должны стоять внутри поля: если поместить их в шаблон карточки, <a href="templates/fields.html">возникнут проблемы</a>.</p>
 <p>Например, если ввести на лицевой стороне карточки Anki следующее:</p>
 <pre><code class="language-text">    Сходится ли [latex]\begin{math}\sum_{k = 1}^{\infty}\frac{1}{k}\end{math}[/latex]?</code></pre>
-<p>то при просмотре карточки получится вот что:</p>
+<p>то при просмотре карточки вы увидите вот что:</p>
 <p><img src="../../media/convergence_question.webp" alt="вопрос о сходимости" loading="lazy"></p>
-<p>Формула в примере выше называется «формулой в тексте», потому что она отображается прямо внутри обычного текста. А в следующем примере показана «выключная формула»:</p>
+<p>Формула в примере выше называется «формулой в тексте», потому что стоит прямо внутри обычного текста. А вот пример «выключной формулы»:</p>
 <pre><code class="language-text">    Сходится ли приведённый ниже ряд?
 
     [latex]\begin{displaymath}\sum_{k = 1}^{\infty}\frac{1}{k}\end{displaymath}[/latex]</code></pre>
 <p><img src="../../media/convergence_question_2.webp" alt="вопрос о сходимости 2" loading="lazy"></p>
 <p>Формулы в тексте и выключные формулы — самые распространённые виды выражений LaTeX, поэтому в Anki для них есть сокращённые формы. Выражения вида:</p>
 <pre><code class="language-text">    [latex]\begin{math}...\end{math}[/latex]</code></pre>
-<p>можно сократить до</p>
+<p>можно сократить до:</p>
 <pre><code class="language-text">    [$]...[/$]</code></pre>
-<p>а выражения вида</p>
+<p>а выражения вида:</p>
 <pre><code class="language-text">    [latex]\begin{displaymath}...\end{displaymath}[/latex]</code></pre>
-<p>можно сократить до</p>
+<p>можно сократить до:</p>
 <pre><code class="language-text">    [$$]...[/$$]</code></pre>
 <p>Например, два фрагмента LaTeX, показанные выше, можно записать так:</p>
 <pre><code class="language-text">    Сходится ли [$]\sum_{k = 1}^{\infty}\frac{1}{k}[/$]?</code></pre>
@@ -125,7 +157,7 @@ if (typeof is_already_run == 'undefined') {
 <pre><code class="language-text">    Сходится ли приведённый ниже ряд?
 
     [$$]\sum_{k = 1}^{\infty}\frac{1}{k}[/$$]</code></pre>
-<p>соответственно.</p>
+<p>(в том же порядке, что и выше).</p>
 <h3 id="packages">Пакеты<a class="anchor" href="#packages" aria-hidden="true">#</a></h3>
 <p>В Anki можно настроить преамбулу LaTeX, чтобы подключать дополнительные пакеты для химии, музыки и т. д. Допустим, вы нашли в интернете пример файла для chemtex:</p>
 <pre><code class="language-text">    \documentclass[a4paper,12pt]{report}
@@ -145,8 +177,8 @@ if (typeof is_already_run == 'undefined') {
     \end{figure}
 
     \end{document}</code></pre>
-<p>Сначала установите пакет, следуя документации пакета и MiKTeX/MacTeX. Чтобы проверить, работает ли пакет, поместите код вроде приведённого выше в файл .latex и попробуйте скомпилировать его из командной строки. Когда вы убедились, что пакет доступен и работает, его можно подключить к Anki.</p>
-<p>Чтобы использовать пакет в Anki, нажмите «Добавить» в главном окне, а затем нажмите кнопку выбора типа записи. Нажмите кнопку «Управление», выберите тип записи, который собираетесь использовать, и нажмите «Настройки». Откроются поля LaTeX «Заголовок» и «Подвал». Заголовок будет выглядеть примерно так:</p>
+<p>Сначала установите пакет, как описано в его документации и в документации MiKTeX/MacTeX. Чтобы проверить, работает ли пакет, сохраните код вроде приведённого выше в файле .latex и попробуйте скомпилировать этот файл из командной строки. Когда вы убедитесь, что пакет доступен и работает, его можно подключить к Anki.</p>
+<p>Чтобы использовать пакет в Anki, в главном окне нажмите «Добавить», а затем — кнопку выбора типа записи. Нажмите кнопку «Управление», выберите тип записи, который собираетесь использовать, и нажмите «Настройки». Вы увидите поля LaTeX «Заголовок» и «Подвал». В поле «Заголовок» будет примерно такой код:</p>
 <pre><code class="language-text">    \documentclass[12pt]{article}
     \special{papersize=3in,5in}
     \usepackage{amssymb,amsmath}
@@ -161,28 +193,28 @@ if (typeof is_already_run == 'undefined') {
     \pagestyle{empty}
     \setlength{\parindent}{0in}
     \begin{document}</code></pre>
-<p>После этого в карточки Anki можно будет включать строки вроде следующей:</p>
+<p>После этого в карточки Anki можно будет вставлять строки вроде этой:</p>
 <pre><code class="language-text">    [latex]\ethene{H}{H$_3$C}{CH$_3$}{Br}[/latex]</code></pre>
 <h3 id="template-conflicts">Конфликты с шаблонами<a class="anchor" href="#template-conflicts" aria-hidden="true">#</a></h3>
-<p>Начиная с Anki 2.1.20, AnkiMobile 2.0.56 и AnkiDroid 2.13 описанный ниже обходной путь больше не нужен: текст <code>{{field}}</code> внутри полей теперь не вызывает проблем. Если вам нужно поддерживать более старые версии и вы хотите и дальше использовать этот синтаксис, обязательно поместите строку <code>{{=&lt;% %&gt;=}}</code> в самое начало шаблонов лица и оборота: последние версии Anki не распознают её нигде, кроме начала.</p>
+<p>Начиная с Anki 2.1.20, AnkiMobile 2.0.56 и AnkiDroid 2.13 описанный ниже обходной путь больше не нужен: текст <code>{{field}}</code> внутри полей теперь не вызывает проблем. Если вам нужно поддерживать более старые версии и вы хотите и дальше пользоваться обходным путём, обязательно поместите строку <code>{{=&lt;% %&gt;=}}</code> в самое начало шаблонов лица и оборота: в других местах последние версии Anki её не распознают.</p>
 <p>Для более старых версий:</p>
-<p>При записи математических формул в коде LaTeX нередко встречаются {{ и }}. Чтобы формулы LaTeX не конфликтовали с заменами полей Anki, можно сменить разделитель на какой-нибудь другой.</p>
-<p>Например, если у вас есть шаблон:</p>
+<p>В математических формулах LaTeX нередко встречаются {{ и }}. Чтобы они не конфликтовали с заменами полей Anki, поля в шаблоне можно обозначать какими-нибудь другими символами.</p>
+<p>Например, пусть у вас такой шаблон:</p>
 <pre><code class="language-text">    {{latex field}}</code></pre>
-<p>то после такого изменения конфликт с LaTeX станет маловероятным:</p>
+<p>Если изменить его следующим образом, конфликт с LaTeX станет маловероятным:</p>
 <pre><code class="language-text">    {{=&lt;% %&gt;=}}
     &lt;%latex field%&gt;</code></pre>
 <h3 id="cloze-conflicts">Конфликты с пропусками<a class="anchor" href="#cloze-conflicts" aria-hidden="true">#</a></h3>
-<p>Пропуски завершаются символами <code>}}</code>, что может конфликтовать с <code>}}</code> в вашем коде LaTeX. Чтобы LaTeX не воспринимался как закрывающий маркер пропуска, можно поставить пробел между двойными закрывающими скобками, которые не обозначают конец пропуска. Так, вариант</p>
+<p>Пропуски заканчиваются символами <code>}}</code>, и это может привести к конфликту с <code>}}</code> в вашем коде LaTeX. Чтобы скобки LaTeX не были приняты за конец пропуска, между ними можно поставить пробел. Так, вариант</p>
 <pre><code class="language-text">    {{c1::[$]\frac{foo}{\frac{bar}{baz}}[/$] бла-бла-бла.}}</code></pre>
 <p>не сработает, а вариант</p>
 <pre><code class="language-text">    {{c1::[$]\frac{foo}{\frac{bar}{baz} }[/$] бла-бла-бла.}}</code></pre>
-<p>сработает (LaTeX игнорирует пробелы в математическом режиме, поэтому формула будет выглядеть так же). Если вы не хотите добавлять лишний пробел в отображаемый текст (например, когда делаете карточки с пропусками для изучения языков программирования), можно также вставить комментарий HTML вместо пробела, редактируя карточку в режиме HTML:</p>
+<p>сработает (в математическом режиме LaTeX игнорирует пробелы, поэтому формула будет выглядеть так же). Если вы не хотите добавлять лишний пробел в отображаемый текст (например, когда делаете карточки с пропусками для изучения языков программирования), вместо пробела можно вставить комментарий HTML, редактируя карточку в режиме HTML:</p>
 <pre><code class="language-text">    {{c1::[$]\frac{foo}{\frac{bar}{baz}&lt;!-- --&gt;}[/$] бла-бла-бла.}}</code></pre>
-<p>Любой из этих обходных путей подойдёт, если внутри пропуска нужно использовать последовательность символов <code>::</code>. Первая карточка, созданная из следующего текста записи, будет выглядеть как <code>[type] в C++ — это типобезопасное объединение</code>:</p>
+<p>Любой из этих обходных путей подойдёт и тогда, когда внутри пропуска нужна последовательность символов <code>::</code>. Первая карточка, созданная из записи со следующим текстом, будет выглядеть как <code>[~type~] в C++ — это типобезопасное объединение</code>:</p>
 <pre><code class="language-text">    {{c1::std:&lt;!-- --&gt;:variant::~type~}} в C++ — это {{c2::типобезопасное объединение}}</code></pre>
 <h3 id="unsafe-commands">Небезопасные команды<a class="anchor" href="#unsafe-commands" aria-hidden="true">#</a></h3>
-<p>Anki запрещает использовать в карточках и шаблонах некоторые команды, например \input или \def, потому что они позволили бы вредоносным общим колодам повредить вашу систему. (На всякий случай эти команды запрещены даже в комментариях, поэтому если появляется эта ошибка, хотя вы вроде бы не использовали такую команду, перепроверьте все комментарии в заголовках, шаблонах и карточках.) Если вам нужны эти команды, добавьте их в системный пакет и импортируйте этот пакет, как описано в предыдущем разделе.</p>
+<p>Anki запрещает использовать в карточках и шаблонах некоторые команды, например \input или \def, потому что они позволили бы вредоносным общим колодам повредить вашу систему. (На всякий случай эти команды запрещены даже в комментариях, поэтому если Anki сообщает, что ради безопасности команду нельзя использовать в карточках, а вы её вроде бы не использовали, перепроверьте все комментарии в заголовках, шаблонах и карточках.) Если вам нужны эти команды, добавьте их в пакет LaTeX и импортируйте этот пакет, как описано выше в разделе «Пакеты».</p>
 
 </article>
 <div class="pager"><a class="prev" href="media.html">← Медиафайлы</a><a class="next" href="leeches.html">Приставучие карточки →</a></div>

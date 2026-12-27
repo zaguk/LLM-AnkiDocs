@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cercar · Documentació no oficial d’Anki traduïda per IA</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/searching.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/searching">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/searching.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/searching.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/searching.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/searching.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/searching.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/searching.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/searching.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/searching.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/searching.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/searching.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/searching.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/searching.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/searching.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/searching.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/searching.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/searching.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/searching.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/searching.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/searching.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/searching">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/searching.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/searching.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/searching.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/searching.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ca" data-stem="1" data-root="../../" data-noresults="No hi ha resultats" data-unmark="Paraules cercades. Feu clic a qualsevol d’elles o premeu Esc per treure el ressaltat">
+<header class="top">
+<button class="menu" aria-label="Menú" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menú">☰</a></noscript>
+<a class="brand" href="../index.html">Documentació no oficial d’Anki traduïda per IA</a>
+<div class="search"><input type="search" placeholder="Cerca" aria-label="Cerca" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Llengua" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/searching.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../ko/manual/searching.html" data-lang="ko" data-same>한국어</option><option value="../../vi/manual/searching.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../tr/manual/searching.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/searching.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/searching.html" data-lang="sv" data-same>Svenska</option><option value="../../hu/manual/searching.html" data-lang="hu" data-same>Magyar</option><option value="../../fi/manual/searching.html" data-lang="fi" data-same>Suomi</option><option value="searching.html" data-lang="ca" data-same selected>Català</option><option value="../../el/manual/searching.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/searching.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/searching.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/searching.html" data-lang="kk" data-same>Қазақша</option><option value="../../eo/manual/searching.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/searching.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/searching.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/searching.html" data-lang="ar" data-same>العربية</option><option value="../../fa/manual/searching.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/searching.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/searching.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/searching.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="Llengua">Català</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/searching.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../ko/manual/searching.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../vi/manual/searching.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../tr/manual/searching.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/searching.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/searching.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../hu/manual/searching.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../fi/manual/searching.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="searching.html" hreflang="ca" lang="ca" aria-current="true">Català</a></li><li><a href="../../el/manual/searching.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/searching.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/searching.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/searching.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../eo/manual/searching.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/searching.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/searching.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/searching.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../fa/manual/searching.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/searching.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/searching.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/searching.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Documentació oficial d’Anki (en anglès)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menú"><details class="tab" open><summary class="tab-title">Manual d’Anki per a ordinador</summary><ul><li><a href="intro.html">Introducció</a></li><li><a href="getting-started.html">Primers passos</a></li><li><a href="background.html">Fonaments</a></li><li class="group"><details><summary>Observacions per plataforma</summary><ul><li><a href="platform/intro.html">Observacions per plataforma</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Instal·lar i actualitzar</a></li><li><a href="platform/windows/installation-issues.html">Problemes d’instal·lació</a></li><li><a href="platform/windows/startup-issues.html">Problemes d’inici</a></li><li><a href="platform/windows/display-issues.html">Problemes de visualització</a></li><li><a href="platform/windows/copy-and-paste.html">Problemes en copiar i enganxar</a></li><li><a href="platform/windows/text-size.html">Mida del text</a></li><li><a href="platform/windows/permission-problems.html">Problemes de permisos</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Instal·lar i actualitzar</a></li><li><a href="platform/mac/display-issues.html">Problemes de visualització</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Instal·lar i actualitzar</a></li><li><a href="platform/linux/missing-libraries.html">Biblioteques que falten</a></li><li><a href="platform/linux/display-issues.html">Problemes de visualització</a></li><li><a href="platform/linux/blank-window.html">Finestra principal en blanc</a></li><li><a href="platform/linux/distro-packages.html">Paquets de les distribucions de Linux</a></li><li><a href="platform/linux/gtk-theme.html">Tema GTK incorrecte</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Mètodes d’entrada</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Com obtenir ajuda</a></li><li><a href="studying.html">Estudiar</a></li><li><a href="editing.html">Afegir i editar</a></li><li class="group"><details><summary>Plantilles de targeta</summary><ul><li><a href="templates/intro.html">Plantilles de targeta</a></li><li><a href="templates/fields.html">Reemplaçaments de camps</a></li><li><a href="templates/generation.html">Generació de targetes</a></li><li><a href="templates/styling.html">Estil i HTML</a></li><li><a href="templates/errors.html">Comprovacions i errors</a></li></ul></details></li><li><a href="preferences.html">Preferències</a></li><li><a href="deck-options.html">Opcions de la baralla</a></li><li><a href="syncing.html">Sincronitzar amb AnkiWeb</a></li><li><a href="profiles.html">Perfils</a></li><li><a href="browsing.html">Navegar</a></li><li><a href="filtered-decks.html">Baralles filtrades</a></li><li><a href="searching.html" aria-current="page" class="current">Cercar</a></li><li class="group"><details><summary>Importar</summary><ul><li><a href="importing/intro.html">Importar</a></li><li><a href="importing/text-files.html">Fitxers de text</a></li><li><a href="importing/packaged-decks.html">Baralles empaquetades</a></li></ul></details></li><li><a href="exporting.html">Exportar</a></li><li><a href="backups.html">Còpies de seguretat</a></li><li><a href="files.html">Gestionar els fitxers</a></li><li><a href="stats.html">Estadístiques</a></li><li><a href="media.html">Fitxers multimèdia</a></li><li><a href="math.html">Matemàtiques i símbols</a></li><li><a href="leeches.html">Sangoneres</a></li><li><a href="addons.html">Complements</a></li><li><a href="troubleshooting.html">Solució de problemes</a></li><li><a href="sync-server.html">Servidor de sincronització</a></li><li><a href="misc.html">Miscel·lània</a></li><li><a href="contrib.html">Col·laborar</a></li><li><a href="resources.html">Recursos</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Introducció</a></li><li><a href="../ankimobile/support.html">Assistència</a></li><li><a href="../ankimobile/interface-language.html">Llengua de la interfície d’usuari</a></li><li><a href="../ankimobile/syncing.html">Sincronització al núvol</a></li><li><a href="../ankimobile/shared-decks.html">Baralles compartides</a></li><li><a href="../ankimobile/deck-list.html">La llista de baralles</a></li><li><a href="../ankimobile/study-screen.html">La pantalla d’estudi</a></li><li><a href="../ankimobile/study-tools.html">Eines d’estudi</a></li><li><a href="../ankimobile/editing.html">Afegir i editar</a></li><li><a href="../ankimobile/preferences.html">Preferències</a></li><li><a href="../ankimobile/collection-transfer.html">Transferència de la col·lecció</a></li><li><a href="../ankimobile/tts.html">Síntesi de veu</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Tipus de lletra personalitzats</a></li><li><a href="../ankimobile/night-mode.html">Estil del mode fosc</a></li><li><a href="../ankimobile/url-schemes.html">Esquemes d’URL</a></li><li><a href="../ankimobile/reinstalling.html">Instal·lar AnkiMobile en diversos dispositius</a></li><li><a href="../ankimobile/beta-testing.html">Proves beta d’AnkiMobile</a></li><li><a href="../ankimobile/more.html">Més funcions</a></li></ul></details><details class="tab"><summary class="tab-title">Preguntes freqüents</summary><ul><li><a href="../faqs/intro.html">Introducció</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Restaurar una còpia de seguretat automàtica (recuperar dades perdudes)</a></li><li class="group"><details><summary>Targetes i notes</summary><ul><li><a href="../faqs/linking-cards-together.html">Puc enllaçar targetes entre si?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Puc mostrar les parts d’una targeta d’una en una?</a></li><li><a href="../faqs/card-template-has-a-problem.html">La plantilla de targeta té un problema</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Les targetes surten invertides o dues vegades</a></li><li><a href="../faqs/characters-are-cut-off.html">Els caràcters surten tallats</a></li><li><a href="../faqs/customizing-mathjax.html">Personalitzar MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Errors durant l’enregistrament</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">A les targetes apareixen caràcters de més</a></li><li><a href="../faqs/multiple-choice-questions.html">Preguntes d’opció múltiple</a></li><li><a href="../faqs/no-cloze-found-on-card.html">No s’ha trobat cap buit a la targeta</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Imprimir les targetes de la col·lecció</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Eliminar tipus de nota duplicats</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">«No s’ha actualitzat la nota perquè el tipus de nota s’ha modificat des que la vau importar i no heu activat “Fusiona els tipus de nota”.»</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Han desaparegut fitxers de so o d’imatge!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Dividir un camp en diversos camps</a></li><li><a href="../faqs/text-to-speech-support.html">Compatibilitat amb la síntesi de veu</a></li><li><a href="../faqs/sticky-fields.html">Quan afegeixo una targeta nova, alguns camps no es buiden!</a></li></ul></details></li><li class="group"><details><summary>Baralles</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Una baralla que m’interessa ha desaparegut d’AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">Una baralla compartida no mostra les imatges o no reprodueix l’àudio</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Les targetes van a parar a la baralla «Per defecte»</a></li><li><a href="../faqs/hiding-decks.html">Amagar baralles</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Com puc crear una baralla conjuntament amb una altra persona?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">Com puc moure targetes d’una baralla a una altra?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Fusionar o combinar dues baralles</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Baralles compartides amb JavaScript defectuós</a></li><li><a href="../faqs/timestamps-in-the-future.html">La importació o l’exportació falla perquè hi ha elements datats en el futur</a></li></ul></details></li><li class="group"><details><summary>Planificació</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki no em mostra totes les targetes!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Puc estudiar les targetes en un ordre concret?</a></li><li><a href="../faqs/due-times-after-a-break.html">Dates de repàs després d’una pausa</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Surten còpies addicionals d’una targeta</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">L’interval de «Difícil»/«Correcte» és més llarg que el de «Correcte»/«Fàcil»</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Me’n vaig de vacances. Puc posar en pausa el planificador?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Les etapes d’aprenentatge se salten o es repeteixen</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Restablir el progrés d’una baralla</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Configuració d’Anki per preparar un examen important</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">El planificador d’Anki 2.1</a></li><li><a href="../faqs/the-2021-scheduler.html">La versió 3 del planificador d’Anki</a></li><li><a href="../faqs/timezone-handling-changes.html">Canvis en la gestió dels fusos horaris</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Quin algorisme de repetició espaiada fa servir Anki?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Preguntes freqüents sobre l’FSRS</a></li></ul></details></li><li class="group"><details><summary>Sincronització i AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">Supressió del compte d’AnkiWeb</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Hi ha límits de mida dels fitxers a AnkiWeb?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Puc sincronitzar només algunes baralles?</a></li><li><a href="../faqs/email-verification.html">Verificació de l’adreça electrònica</a></li><li><a href="../faqs/emails-not-being-received.html">Els correus electrònics no arriben</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">«S’ha produït un error de connexió.» en sincronitzar</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Els fitxers multimèdia poden trigar a sincronitzar-se</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com descarta correus electrònics sense avisar</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Sincronitzar diversos perfils</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Errors «S’ha esgotat el temps de connexió.» en sincronitzar</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Els sons o les imatges no apareixen a AnkiWeb ni a les aplicacions mòbils</a></li></ul></details></li><li class="group"><details><summary>Anki per a ordinador</summary><ul><li><a href="../faqs/shortcut-not-working.html">Una drecera de teclat no funciona</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki s’ha de poder connectar a un port local</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki diu que el meu rellotge va malament</a></li><li><a href="../faqs/changing-the-font.html">Canviar el tipus de lletra</a></li><li><a href="../faqs/changing-the-interface-language.html">Canviar la llengua de la interfície</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">El meu antivirus diu que Anki està infectat!</a></li><li><a href="../faqs/running-from-python.html">Executar Anki des de Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Les captures de pantalla es veuen grans i borroses a les pantalles Retina</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Demanar un reemborsament d’AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Obtenir els registres de fallades d’AnkiMobile</a></li></ul></details></li><li class="group"><details><summary>Altres aplicacions</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid té un lloc d’assistència propi</a></li><li><a href="../faqs/anki-knockoffs.html">Imitacions d’Anki</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">Aquí no oferim assistència per a AnkiUniversal</a></li><li><a href="../faqs/we-do-not-make-robots.html">No fem robots</a></li></ul></details></li><li class="group"><details><summary>Miscel·lània</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">S’ha acabat el suport per a Anki 2.0</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Complements d’Anki 2.0</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Puc fer servir Anki en una empresa o una escola?</a></li><li><a href="../faqs/how-can-i-donate.html">Com puc fer una donació?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">Sobre aquestes traduccions</a></div></nav>
+<main>
+<article>
+<h1>Cercar</h1>
+
+<div class="callout callout-info" role="note"><p>Aquesta pàgina és una traducció no oficial, feta per la IA Claude a partir de la <a href="https://docs.ankiweb.net/manual/searching" rel="noopener">pàgina original en anglès</a> de la documentació d’Anki (versió anglesa 9bbf015de0). No té cap vinculació amb Ankitects. Llicència: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Sobre aquestes traduccions i com informar d’errors</a>.</p>
+</div>
+<p>La finestra Navega i la funció de baralles filtrades d’Anki fan servir un mètode comú per cercar targetes i notes concretes. Aquest mètode també serveix per ajustar l’abast de l’optimització de l’FSRS.</p>
+<h2 id="simple-searches">Cerques simples<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
+<p>Quan escriviu text al quadre de cerca, Anki troba les notes que hi coincideixen i en mostra les targetes. Anki cerca en tots els camps de les notes, però no en les etiquetes (per cercar etiquetes, consulteu <a href="searching.html#tags-decks-cards-and-notes">més avall en aquesta secció</a>). Alguns exemples:</p>
+<p><code>dog</code><br>
+cerca «dog»; també coincideix amb paraules com «doggy» i «underdog».</p>
+<p><code>dog cat</code><br>
+troba les notes que contenen tant «dog» com «cat», com ara «raining cats and dogs».</p>
+<p><code>dog or cat</code><br>
+troba les notes que contenen «dog» o «cat».</p>
+<p><code>dog (cat or mouse)</code><br>
+troba les notes que contenen «dog» i «cat», o bé «dog» i «mouse».</p>
+<p><code>-cat</code><br>
+troba les notes que no contenen «cat».</p>
+<p><code>-cat -mouse</code><br>
+troba les notes que no contenen ni «cat» ni «mouse».</p>
+<p><code>-(cat or mouse)</code><br>
+igual que l’anterior.</p>
+<p><code>&quot;a dog&quot;</code><br>
+troba les notes que contenen la seqüència exacta de caràcters «a dog», com ara «atta dog», però no «dog a» ni «adog».</p>
+<p><code>-&quot;a dog&quot;</code><br>
+troba les notes que no contenen la seqüència exacta de caràcters «a dog».</p>
+<p><code>d_g</code><br>
+troba les notes que contenen una d, &lt;un caràcter&gt; i una g, com ara dog, dig o dug.</p>
+<p><code>d*g</code><br>
+troba les notes que contenen una d, &lt;zero caràcters o més&gt; i una g, com ara dg, dog o dung.</p>
+<p><code>w:dog</code><br>
+cerca la paraula «dog» i no una seqüència de caràcters: coincideix amb «dog», però no amb «doggy» ni amb «underdog». Requereix Anki 2.1.24, AnkiMobile 2.1.61 o AnkiDroid 2.17, o una versió posterior. Tingueu en compte que els canvis de format es poden interpretar com a límits de paraula: p. ex., la cerca <code>w:exam</code> coincideix amb <strong>exam</strong>ple, perquè la part «exam» d’«example» està en negreta.</p>
+<p><code>w:dog*</code><br>
+coincideix amb «dog» i «doggy», però no amb «underdog».</p>
+<p><code>w:*dog</code><br>
+coincideix amb «dog» i «underdog», però no amb «doggy».</p>
+<p>Observacions sobre els exemples anteriors:</p>
+<ul>
+<li>Els termes de cerca se separen amb espais.</li>
+<li>Quan indiqueu diversos termes de cerca, Anki busca les notes que coincideixen amb tots els termes: s’insereix un <code>and</code> implícit entre un terme i el següent. A partir d’Anki 2.1.24, AnkiMobile 2.0.60 i AnkiDroid 2.17, el podeu escriure explícitament si voleu (<code>dog and cat</code> és el mateix que <code>dog cat</code>), però les versions anteriors d’Anki tracten <code>and</code> com una paraula més que cal cercar.</li>
+<li>Podeu fer servir <code>or</code> si només cal que coincideixi un dels termes.</li>
+<li>Podeu posar un signe menys (<code>-</code>) davant d’un terme per trobar les notes que no hi coincideixen.</li>
+<li>Podeu agrupar termes de cerca posant-los entre parèntesis, com a l’exemple <code>dog (cat or mouse)</code>. Això és important quan combineu cerques amb OR i amb AND: a l’exemple, amb els parèntesis, la cerca coincideix amb «dog cat» o amb «dog mouse», mentre que sense els parèntesis coincidiria amb «dog and cat» o amb «mouse».</li>
+<li>Quan el format canvia al mig d’una paraula, Anki només la pot trobar al <a href="editing.html#customizing-fields">camp d’ordenació</a> que hàgiu configurat. Per exemple, si afegiu «<strong>exa</strong>mple» en un dels camps, amb la part «exa» en negreta, la cerca <code>example</code> no hi coincidirà, tret que aquest camp sigui el d’ordenació. Si una paraula no té format, o si el format no canvia al mig de la paraula, Anki la pot trobar en qualsevol camp.</li>
+<li>Les cerques estàndard no distingeixen entre majúscules i minúscules en les lletres llatines de la a a la z: a-z coincideix amb A-Z, i viceversa. Amb altres caràcters, com ara els ciríl·lics, una cerca estàndard sí que fa aquesta distinció, però podeu evitar-ho cercant per límits de paraula o amb una expressió regular (<code>w:</code>, <code>re:</code>).</li>
+</ul>
+<h2 id="limiting-to-a-field">Limitar la cerca a un camp<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
+<p>També podeu limitar la cerca a un camp concret, de manera que Anki només trobi les notes que hi tenen un text determinat. A diferència dels exemples anteriors, la cerca en camps requereix per defecte una coincidència exacta.</p>
+<div class="callout callout-note" role="note"><p>Les cerques d’aquesta pàgina fan servir els noms en anglès del tipus de nota, els camps i la configuració predefinida que Anki porta integrats, com ara Basic, Front i Default. A les cerques heu de posar els noms que hi ha a la vostra col·lecció: si Anki els va crear quan estava configurat en català, són noms en català, i els heu de cercar així: per exemple, «Anvers:dog» en lloc de front:dog, «note:Bàsica» en lloc de note:basic, i «preset:&quot;Per defecte&quot;» en lloc de preset:&quot;Default&quot;.</p>
+</div>
+<p><code>front:dog</code><br>
+troba les notes amb un camp Front que és exactament «dog». Un camp que diu «a dog» no hi coincideix.</p>
+<p><code>&quot;animal front:a dog&quot;</code><br>
+troba les notes en què el camp «Animal Front» és exactament «a dog». Les cometes dobles són obligatòries: consulteu <a href="searching.html#matching-special-characters">més avall en aquesta secció</a>.</p>
+<p><code>front:*dog*</code><br>
+troba les notes en què el camp Front conté «dog» en algun lloc.</p>
+<p><code>front:</code><br>
+troba les notes que tenen un camp Front buit.</p>
+<p><code>front:_*</code><br>
+troba les notes que tenen un camp Front no buit.</p>
+<p><code>front:*</code><br>
+troba les notes que tenen un camp Front, buit o no.</p>
+<p><code>fr*:text</code><br>
+cerca «text» en els camps el nom dels quals comença per «fr». Requereix Anki 2.1.24, AnkiMobile 2.1.60 o AnkiDroid 2.17, o una versió posterior.</p>
+<h3 id="numeric-field-comparisons">Comparacions numèriques en camps<a class="anchor" href="#numeric-field-comparisons" aria-hidden="true">#</a></h3>
+<p><code>frequency&gt;500</code><br>
+troba les notes que tenen un nombre superior a 500 al camp Frequency.</p>
+<p><code>frequency&lt;=1.5</code><br>
+troba les notes que tenen un nombre inferior o igual a 1,5 al camp Frequency.</p>
+<p><code>frequency=3</code><br>
+troba les notes que tenen el nombre 3 al camp Frequency.</p>
+<p>El camp ha de contenir un nombre i res més (els espais del voltant no compten); si no, la nota no coincideix amb la cerca. Al nom del camp podeu posar comodins, com a les altres cerques en camps. Si no hi ha cap tipus de nota que tingui un camp amb aquest nom, la cerca no troba res.</p>
+<h2 id="tags-decks-cards-and-notes">Etiquetes, baralles, targetes i notes<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><code>tag:animal</code><br>
+troba les notes amb l’etiqueta «animal» o amb subetiquetes com «animal::mammal».</p>
+<p><code>tag:none</code><br>
+troba les notes sense etiquetes.</p>
+<p><code>tag:ani*</code><br>
+troba les notes amb etiquetes que comencen per «ani».</p>
+<p><code>deck:french</code><br>
+troba les targetes d’una baralla de primer nivell anomenada «French» o de les seves baralles secundàries, com ara «French::Words». No coincideix amb les baralles secundàries que tenen aquest nom, com ara «Languages::French».</p>
+<p><code>deck:french::words</code><br>
+troba les targetes de la baralla secundària «French::Words».</p>
+<p><code>deck:french -deck:french::*</code><br>
+troba les targetes de «French», però no les de les seves baralles secundàries.</p>
+<p><code>deck:&quot;french words&quot;</code><br>
+així se cerca una baralla que té un espai al nom.</p>
+<p><code>&quot;deck:french words&quot;</code><br>
+igual que l’anterior.</p>
+<p><code>deck:filtered</code><br>
+només les baralles filtrades.</p>
+<p><code>-deck:filtered</code><br>
+només les baralles normals.</p>
+<p><code>preset:&quot;Default&quot;</code><br>
+targetes de totes les baralles que fan servir la configuració predefinida «Default». Requereix Anki 23.10, AnkiMobile 23.10 o AnkiDroid 2.17, o una versió posterior.</p>
+<p><code>card:forward</code><br>
+troba les targetes creades per un tipus de targeta anomenat «Forward».</p>
+<p><code>card:1</code><br>
+cerca targetes pel número del tipus de targeta; p. ex., per trobar el segon buit d’una nota, feu servir <code>card:2</code>.</p>
+<p><code>note:basic</code><br>
+cerca les targetes creades amb un tipus de nota anomenat «Basic».</p>
+<h2 id="ignoring-accentscombining-characters">Ignorar els accents i els caràcters de combinació<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
+<p>Cal Anki 2.1.24, AnkiMobile 2.0.60 o AnkiDroid 2.17, o una versió posterior.</p>
+<p>Podeu fer servir <code>nc:</code> (nc vol dir «no combining», «sense combinació») perquè Anki ignori els caràcters de combinació. Per exemple:</p>
+<p><code>nc:uber</code><br>
+coincideix amb les notes que contenen «uber», «über», «Über», etc.</p>
+<p><code>nc:は</code><br>
+coincideix amb «は», «ば» i «ぱ».</p>
+<p><code>nc:heisen</code> o <code>nc:heißen</code><br>
+coincideix amb les notes que contenen «heißen» i amb les que contenen «heisen», perquè la ß es tracta com una s (no com ss) i la s es tracta com una ß.</p>
+<p>Les cerques que ignoren els caràcters de combinació són més lentes que les normals.</p>
+<h2 id="searching-in-cloze-deletions">Cercar dins dels textos amb buits<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
+<p>Cal Anki 25.07 o una versió posterior.</p>
+<p>Podeu fer servir <code>sc:</code> (sc vol dir «strip clozes», «treure els buits») per cercar en el text complet de les notes amb buits, sense tenir en compte el codi que els marca. Per exemple:</p>
+<p><code>sc:mnemonic</code><br>
+coincideix amb una nota que conté <code>{{c1::mn}}{{c2::e}}monic</code>.</p>
+<p><code>sc:capital of France</code><br>
+coincideix amb una nota que conté <code>The {{c1::capital}} of {{c2::France}}</code>.</p>
+<p>Les cerques que treuen els buits són més lentes que les normals.</p>
+<h2 id="regular-expressions">Expressions regulars<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
+<p>A partir d’Anki 2.1.24, AnkiMobile 2.0.60 i AnkiDroid 2.17, podeu cercar en les notes amb «expressions regulars», un sistema estàndard i potent de cerca en textos.</p>
+<p>Comenceu la cerca amb <code>re:</code> per cercar amb expressions regulars. Per facilitar les coses, Anki tracta el que ve després com una <a href="searching.html#raw-input">entrada sense processar</a>; per tant, tingueu en compte les regles que s’hi indiquen.</p>
+<p>Alguns exemples:</p>
+<p><code>&quot;re:(some|another).*thing&quot;</code><br>
+troba les notes que contenen «some» o «another», seguit de 0 caràcters o més i, després, de «thing».</p>
+<p><code>re:\d{3}</code><br>
+troba les notes que contenen 3 xifres seguides.</p>
+<p>Les expressions regulars també es poden limitar a un camp concret. Tingueu en compte que, a diferència de les cerques normals en un camp concret, les expressions regulars en camps no requereixen una coincidència exacta:</p>
+<p><code>front:re:[a-c]1</code><br>
+coincideix amb a1, B1 o c1, en majúscules o en minúscules, en qualsevol lloc del camp «Front».</p>
+<p><code>front:re:^[a-c]1$</code><br>
+igual que l’exemple anterior, però no coincideix si hi ha cap altre text abans o després d’a1/b1/c1.</p>
+<p>Anki 2.1.50 i les versions posteriors admeten expressions regulars per a les etiquetes:</p>
+<p><code>tag:re:^parent$</code><br>
+troba les notes amb l’etiqueta exacta «parent», sense tenir en compte les subetiquetes com «parent::child».</p>
+<p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
+troba les notes amb etiquetes des de «lesson-17» fins a «lesson-25».</p>
+<p>Per a més informació sobre les expressions regulars, consulteu <a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">aquest lloc web</a> (en anglès).</p>
+<p>Algunes coses que cal tenir en compte:</p>
+<ul>
+<li>Per defecte, la cerca no distingeix entre majúscules i minúscules; poseu <code>(?-i)</code> al principi perquè les distingeixi.</li>
+<li>Alguns elements del text, com ara els espais i els salts de línia, es poden representar de manera diferent en HTML; amb l’editor HTML de la finestra d’edició podeu veure el contingut HTML subjacent.</li>
+<li>Per saber exactament quines expressions regulars admet Anki, consulteu la <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">documentació del crate regex</a> (en anglès).</li>
+</ul>
+<h2 id="card-state">Estat de la targeta<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
+<p><code>is:due</code><br>
+targetes de repàs i targetes d’aprenentatge pendents d’estudiar.</p>
+<p><code>is:new</code><br>
+targetes noves.</p>
+<p><code>is:learn</code><br>
+targetes en aprenentatge.</p>
+<p><code>is:review</code><br>
+targetes de repàs (tant si estan pendents com si no) i targetes oblidades.</p>
+<p><code>is:suspended</code><br>
+targetes suspeses <a href="leeches.html">automàticament</a> o manualment.</p>
+<p><code>is:buried</code><br>
+targetes enterrades <a href="studying.html#siblings-and-burying">automàticament</a> o manualment.</p>
+<p><code>is:buried-sibling</code><br>
+targetes enterrades automàticament.</p>
+<p><code>is:buried-manually</code><br>
+targetes enterrades manualment.</p>
+<p>Les targetes <a href="deck-options.html#lapses">oblidades</a> entren en diverses de les categories anteriors; per això, pot ser útil combinar diferents termes de cerca per obtenir resultats més precisos:</p>
+<p><code>is:learn is:review</code><br>
+targetes oblidades que estan pendents de reaprenentatge.</p>
+<p><code>-is:learn is:review</code><br>
+targetes de repàs, sense incloure les targetes oblidades.</p>
+<p><code>is:learn -is:review</code><br>
+targetes que estan en aprenentatge per primera vegada.</p>
+<h2 id="flags">Senyals<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
+<p><code>flag:0</code><br>
+targetes sense senyal.</p>
+<p><code>flag:1</code><br>
+targetes amb un senyal roig.</p>
+<p><code>flag:2</code><br>
+targetes amb un senyal taronja.</p>
+<p><code>flag:3</code><br>
+targetes amb un senyal verd.</p>
+<p><code>flag:4</code><br>
+targetes amb un senyal blau.</p>
+<p><code>flag:5</code><br>
+targetes amb un senyal rosa.</p>
+<p><code>flag:6</code><br>
+targetes amb un senyal turquesa.</p>
+<p><code>flag:7</code><br>
+targetes amb un senyal morat.</p>
+<h2 id="card-properties">Propietats de la targeta<a class="anchor" href="#card-properties" aria-hidden="true">#</a></h2>
+<p><code>prop:ivl&gt;=10</code><br>
+targetes amb un interval de 10 dies o més.</p>
+<p><code>prop:due=1</code><br>
+targetes planificades per a demà.</p>
+<p><code>prop:due=-1</code><br>
+targetes planificades per a ahir que encara no s’han respost.</p>
+<p><code>prop:due&gt;=1</code><br>
+totes les targetes planificades per a dies futurs, incloent-hi demà.</p>
+<p><code>prop:due&lt;=-1</code><br>
+totes les targetes endarrerides.</p>
+<p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
+targetes planificades per a ahir, avui i demà.</p>
+<p><code>prop:reps&lt;10</code><br>
+targetes que s’han respost menys de 10 vegades.</p>
+<p><code>prop:lapses&gt;3</code><br>
+targetes que s’han oblidat més de 3 vegades.</p>
+<p><code>prop:ease!=2.5</code><br>
+targetes més fàcils o més difícils del que indica la facilitat per defecte.</p>
+<p><code>prop:pos&lt;=100</code><br>
+targetes noves amb una posició a la cua igual o inferior a 100.</p>
+<p>Les cerques següents requereixen Anki 23.10 o posterior i l’FSRS activat:</p>
+<p><code>prop:s&gt;21</code><br>
+targetes amb una estabilitat superior a 21 dies.</p>
+<p><code>prop:d&gt;0.3</code><br>
+targetes amb una dificultat superior a 0,3.</p>
+<p><code>prop:r&lt;0.9</code><br>
+targetes amb una recuperabilitat inferior a 0,9.</p>
+<h2 id="recent-events">Esdeveniments recents<a class="anchor" href="#recent-events" aria-hidden="true">#</a></h2>
+<h3 id="added">Afegides<a class="anchor" href="#added" aria-hidden="true">#</a></h3>
+<p><code>added:1</code><br>
+targetes afegides avui.</p>
+<p><code>added:7</code><br>
+targetes afegides en els últims 7 dies.</p>
+<p>La comprovació es fa amb la data de creació de la targeta, no amb la de la nota; per això, s’hi inclouen les targetes generades dins d’aquest període encara que les notes corresponents s’hagin afegit fa molt de temps.</p>
+<h3 id="edited">Modificades<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
+<p><code>edited:n</code><br>
+targetes de notes amb text afegit o modificat en els últims n dies.</p>
+<p>Cal Anki 2.1.28 o AnkiMobile 2.0.64, o una versió posterior.</p>
+<h3 id="answered">Respostes<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
+<p><code>rated:1</code><br>
+targetes respostes avui.</p>
+<p><code>rated:1:2</code><br>
+targetes respostes avui amb «Difícil» (2).</p>
+<p><code>rated:7:1</code><br>
+targetes respostes amb «De nou» (1) en els últims 7 dies.</p>
+<p><code>rated:31:4</code><br>
+targetes respostes amb «Fàcil» (4) en els últims 31 dies.</p>
+<p>A partir d’Anki 2.1.39, podeu cercar valoracions de fa més de 31 dies.</p>
+<p>Tingueu en compte que, per cercar les targetes respostes un dia concret, <code>rated:n -rated:(n-1)</code> pot fallar a vegades. Feu servir aquestes altres cerques:</p>
+<p><code>prop:rated=0</code><br>
+targetes respostes avui.</p>
+<p><code>prop:rated=-1</code><br>
+targetes respostes fa un dia.</p>
+<p><code>prop:rated=-7</code><br>
+targetes respostes fa 7 dies.</p>
+<h3 id="first-answered">Respostes per primera vegada<a class="anchor" href="#first-answered" aria-hidden="true">#</a></h3>
+<p>Cal Anki 2.1.45 o una versió posterior.</p>
+<p><code>introduced:1</code><br>
+targetes respostes per primera vegada avui.</p>
+<p><code>introduced:365</code><br>
+targetes respostes per primera vegada en els últims 365 dies.</p>
+<h2 id="matching-special-characters">Cercar caràcters especials<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
+<p>Si feu servir una versió d’Anki anterior a la 2.1.36, és possible que les cerques següents no funcionin.</p>
+<p>Com s’ha vist més amunt, alguns caràcters, com ara <code>*</code>, <code>_</code> i <code>&quot;</code>, tenen un significat especial en les cerques. Si voleu cercar aquests caràcters, heu d’indicar a Anki que no els tracti de manera especial. D’això se’n diu «escapar un caràcter», i es fa sobretot amb cometes dobles i barres invertides.</p>
+<ul>
+<li><em>Espai</em><br>
+Per trobar un text que conté espais, poseu tot el terme entre cometes dobles (<code>&quot;entire term&quot;</code>). Si és una cerca amb dos punts, també teniu l’opció de posar entre cometes només la part de després dels dos punts (<code>part:&quot;after the colon&quot;</code>).</li>
+<li><code>And</code>/<code>Or</code><br>
+Per cercar aquestes paraules, poseu-les entre cometes dobles. Per exemple, <code>dog &quot;and&quot; cat</code> cerca «dog», «cat» i la paraula «and». Si poseu tot el terme de cerca entre cometes, com a l’exemple de l’apartat «Espai», no cal que escapeu <code>and</code> ni <code>or</code>.</li>
+<li><code>&quot;</code>, <code>*</code> i <code>_</code><br>
+Afegiu una barra invertida davant d’aquests caràcters perquè es tractin literalment. Per exemple, <code>_</code> coincideix amb un caràcter qualsevol, però <code>\_</code> només coincideix amb el guió baix mateix.</li>
+<li><code>\</code><br>
+Com que la barra invertida serveix per treure el significat especial a altres caràcters, també es tracta de manera especial. Si heu de cercar la barra invertida mateixa, feu servir <code>\\</code> en lloc de <code>\</code>.</li>
+<li><code>(</code> i <code>)</code><br>
+Podeu cercar parèntesis posant tot el terme entre cometes, escapant-los amb una barra invertida o fent totes dues coses alhora. Per exemple, <code>&quot;(text)&quot;</code>, <code>\(text\)</code> i <code>&quot;\(text\)&quot;</code> són cerques equivalents: totes busquen <code>(text)</code>.</li>
+<li><code>-</code><br>
+Un signe <code>-</code> al començament d’un terme de cerca normalment serveix per excloure’l: per exemple, <code>-dog</code> coincideix amb tot excepte «dog». Si, en canvi, voleu cercar el guionet mateix, podeu fer servir una barra invertida o posar el text entre cometes. Per exemple, <code>\-free</code> o <code>&quot;-free&quot;</code> coincideixen amb «guilt-free» i «cruelty-free».</li>
+<li><code>:</code><br>
+Els dos punts s’han d’escapar amb barres invertides, tret que al davant hi hagi uns altres dos punts sense escapar. Per exemple, <code>w:3:30</code> cerca «3:30» com a paraula sencera i no us cal posar-hi cap barra invertida. En canvi, si davant del text no hi ha cap paraula clau amb dos punts, com el «w:» de l’exemple, heu d’escapar els dos punts del text així: <code>3\:30</code>.</li>
+<li><code>&lt;</code>, <code>&gt;</code> i <code>=</code><br>
+Si escriviu un text seguit d’un d’aquests signes i d’un nombre, Anki ho interpreta com una comparació numèrica en un camp. Per cercar el text tal com està escrit, escapeu el signe, per exemple <code>x\&lt;5</code>. En els altres casos, aquests signes no tenen cap significat especial; per això, a <code>&lt;b&gt;</code> no cal escapar res.</li>
+<li><code>&amp;</code>, <code>&lt;</code> i <code>&gt;</code><br>
+<code>&amp;</code>, <code>&lt;</code> i <code>&gt;</code> es tracten com a HTML en les cerques d’Anki; per això, les cerques que contenen aquests caràcters no funcionen com caldria esperar. Tanmateix, els podeu cercar amb els noms d’entitat HTML corresponents (<code>&amp;amp;</code> per a <code>&amp;</code>, <code>&amp;lt;</code> per a <code>&lt;</code> i <code>&amp;gt;</code> per a <code>&gt;</code>). Per exemple, la cerca <code>&amp;amp;text</code> busca una nota amb <code>&amp;text</code> en un camp.</li>
+</ul>
+<h3 id="raw-input">Entrada sense processar<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
+<p>El text precedit de certes paraules clau (com ara <code>re:</code>) es tracta com una entrada sense processar. És a dir, els caràcters indicats més amunt perden en gran part el seu significat especial. En aquest context, només cal escapar el mínim imprescindible per evitar ambigüitats:</p>
+<ul>
+<li>Les cometes dobles (<code>&quot;</code>) s’han d’escapar.</li>
+<li>El terme de cerca ha d’anar entre cometes si conté espais o si hi ha parèntesis sense escapar.</li>
+<li>El terme de cerca no pot acabar amb un nombre imparell de barres invertides.</li>
+</ul>
+<h2 id="object-ids">Identificadors d’objectes<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
+<p><code>nid:123</code><br>
+la nota amb l’identificador de nota 123.</p>
+<p><code>cid:123,456,789</code><br>
+totes les targetes amb l’identificador de targeta 123, 456 o 789.</p>
+<p>Trobareu els identificadors de les notes i de les targetes a la finestra <a href="stats.html">Informació de la targeta</a>, que s’obre des de la finestra Navega. Aquestes cerques també poden ser útils si desenvolupeu complements o si, per algun altre motiu, treballeu directament amb la base de dades.</p>
+<h2 id="custom-data">Dades personalitzades<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
+<p>Anki permet emmagatzemar petites quantitats de dades personalitzades a les targetes, cosa que fa possibles usos avançats com ara els planificadors personalitzats. Un exemple destacat són les implementacions anteriors de l’FSRS, que feien servir aquesta funció. A partir d’Anki 23.10, hi ha algunes maneres de cercar aquestes dades:</p>
+<p><code>has-cd:v</code><br>
+targetes que tenen la propietat <code>v</code> a les dades personalitzades.</p>
+<p><code>prop:cdn:d&gt;5</code><br>
+targetes en què el valor de <code>d</code> a les dades personalitzades (normalment, la dificultat de l’FSRS) és superior a 5.</p>
+<p><code>prop:cds:v=reschedule</code><br>
+targetes en què la cadena <code>v</code> de les dades personalitzades és igual a <code>reschedule</code>.</p>
+<h2 id="other-searches">Altres cerques<a class="anchor" href="#other-searches" aria-hidden="true">#</a></h2>
+<p><code>prop:due=1 is:learn</code><br>
+targetes d’aprenentatge entre dies planificades per a demà.</p>
+<p><code>prop:due=0 is:learn -introduced:1</code><br>
+targetes d’aprenentatge entre dies planificades per a avui.</p>
+<p><code>prop:resched=0</code><br>
+targetes replanificades avui, amb <strong>Defineix una data de venciment</strong> o amb <strong>Replanifica les targetes en cas de canvi</strong>.</p>
+
+</article>
+<div class="pager"><a class="prev" href="filtered-decks.html">← Baralles filtrades</a><a class="next" href="importing/intro.html">Importar →</a></div>
+</main>
+<nav class="toc" aria-label="En aquesta pàgina"><div class="toc-title">En aquesta pàgina</div><ul><li class="d2"><a href="#simple-searches">Cerques simples</a></li><li class="d2"><a href="#limiting-to-a-field">Limitar la cerca a un camp</a></li><li class="d3"><a href="#numeric-field-comparisons">Comparacions numèriques en camps</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">Etiquetes, baralles, targetes i notes</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">Ignorar els accents i els caràcters de combinació</a></li><li class="d2"><a href="#searching-in-cloze-deletions">Cercar dins dels textos amb buits</a></li><li class="d2"><a href="#regular-expressions">Expressions regulars</a></li><li class="d2"><a href="#card-state">Estat de la targeta</a></li><li class="d2"><a href="#flags">Senyals</a></li><li class="d2"><a href="#card-properties">Propietats de la targeta</a></li><li class="d2"><a href="#recent-events">Esdeveniments recents</a></li><li class="d3"><a href="#added">Afegides</a></li><li class="d3"><a href="#edited">Modificades</a></li><li class="d3"><a href="#answered">Respostes</a></li><li class="d3"><a href="#first-answered">Respostes per primera vegada</a></li><li class="d2"><a href="#matching-special-characters">Cercar caràcters especials</a></li><li class="d3"><a href="#raw-input">Entrada sense processar</a></li><li class="d2"><a href="#object-ids">Identificadors d’objectes</a></li><li class="d2"><a href="#custom-data">Dades personalitzades</a></li><li class="d2"><a href="#other-searches">Altres cerques</a></li></ul></nav>
+</div>
+</body>
+</html>

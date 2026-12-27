@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>استبدال الحقول · وثائق Anki: ترجمة غير رسمية بالذكاء الاصطناعي</title>
+
+<link rel="canonical" href="https://docs.ankiweb.net/ar/manual/templates/fields">
+<link rel="icon" href="../../../favicon.svg">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ar" data-stem="1" data-root="../../../" data-noresults="لا توجد نتائج" data-unmark="كلمات البحث. انقر إحداها أو اضغط Esc لإزالة التمييز">
+<header class="top">
+<button class="menu" aria-label="القائمة" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="القائمة">☰</a></noscript>
+<a class="brand" href="../../index.html">وثائق <bdi dir="ltr">Anki</bdi>: ترجمة غير رسمية بالذكاء الاصطناعي</a>
+<div class="search"><input type="search" placeholder="بحث" aria-label="بحث" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="اللغة" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../../manual/templates/fields.html" data-lang="en" data-same>English</option><option value="../../../ja/manual/templates/fields.html" data-lang="ja" data-same>日本語</option><option value="../../../pt-BR/manual/templates/fields.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../../ru/manual/templates/fields.html" data-lang="ru" data-same>Русский</option><option value="../../../zh-Hans/manual/templates/fields.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../../id/manual/templates/fields.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../../de/manual/templates/fields.html" data-lang="de" data-same>Deutsch</option><option value="../../../es/manual/templates/fields.html" data-lang="es" data-same>Español</option><option value="../../../fr/manual/templates/fields.html" data-lang="fr" data-same>Français</option><option value="../../../uk/manual/templates/fields.html" data-lang="uk" data-same>Українська</option><option value="../../../it/manual/templates/fields.html" data-lang="it" data-same>Italiano</option><option value="../../../pl/manual/templates/fields.html" data-lang="pl" data-same>Polski</option><option value="../../../zh-Hant/manual/templates/fields.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../../ko/manual/templates/fields.html" data-lang="ko" data-same>한국어</option><option value="../../../vi/manual/templates/fields.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../../tr/manual/templates/fields.html" data-lang="tr" data-same>Türkçe</option><option value="../../../cs/manual/templates/fields.html" data-lang="cs" data-same>Čeština</option><option value="../../../sv/manual/templates/fields.html" data-lang="sv" data-same>Svenska</option><option value="../../../hu/manual/templates/fields.html" data-lang="hu" data-same>Magyar</option><option value="../../../fi/manual/templates/fields.html" data-lang="fi" data-same>Suomi</option><option value="../../../ca/manual/templates/fields.html" data-lang="ca" data-same>Català</option><option value="../../../el/manual/templates/fields.html" data-lang="el" data-same>Ελληνικά</option><option value="../../../hr/manual/templates/fields.html" data-lang="hr" data-same>Hrvatski</option><option value="../../../uz/manual/templates/fields.html" data-lang="uz" data-same>Özbekça</option><option value="../../../kk/manual/templates/fields.html" data-lang="kk" data-same>Қазақша</option><option value="../../../eo/manual/templates/fields.html" data-lang="eo" data-same>Esperanto</option><option value="../../../gl/manual/templates/fields.html" data-lang="gl" data-same>Galego</option><option value="../../../be/manual/templates/fields.html" data-lang="be" data-same>Беларуская</option><option value="fields.html" data-lang="ar" data-same selected>العربية</option><option value="../../../fa/manual/templates/fields.html" data-lang="fa" data-same>فارسی</option><option value="../../../he/manual/templates/fields.html" data-lang="he" data-same>עברית</option><option value="../../../yi/manual/templates/fields.html" data-lang="yi" data-same>ייִדיש</option><option value="../../../ug/manual/templates/fields.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="اللغة">العربية</summary><ul><li><a href="../../../manual/templates/fields.html" hreflang="en" lang="en">English</a></li><li><a href="../../../ja/manual/templates/fields.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../../pt-BR/manual/templates/fields.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../../ru/manual/templates/fields.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../../zh-Hans/manual/templates/fields.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../id/manual/templates/fields.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../de/manual/templates/fields.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../es/manual/templates/fields.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/manual/templates/fields.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../uk/manual/templates/fields.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../../it/manual/templates/fields.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../../pl/manual/templates/fields.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../../zh-Hant/manual/templates/fields.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../../ko/manual/templates/fields.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../../vi/manual/templates/fields.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../../tr/manual/templates/fields.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../../cs/manual/templates/fields.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../../sv/manual/templates/fields.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../../hu/manual/templates/fields.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../../fi/manual/templates/fields.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../../ca/manual/templates/fields.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../../el/manual/templates/fields.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../../hr/manual/templates/fields.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../../uz/manual/templates/fields.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../../kk/manual/templates/fields.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../../eo/manual/templates/fields.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../../gl/manual/templates/fields.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../../be/manual/templates/fields.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="fields.html" hreflang="ar" lang="ar" aria-current="true">العربية</a></li><li><a href="../../../fa/manual/templates/fields.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../../he/manual/templates/fields.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../../yi/manual/templates/fields.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../../ug/manual/templates/fields.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">وثائق Anki الرسمية (بالإنجليزية)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="القائمة"><details class="tab" open><summary class="tab-title">دليل Anki للحاسوب</summary><ul><li><a href="../intro.html">مقدمة</a></li><li><a href="../getting-started.html">الخطوات الأولى</a></li><li><a href="../background.html">خلفية عامة</a></li><li class="group"><details><summary>معلومات خاصة بكل نظام تشغيل</summary><ul><li><a href="../platform/intro.html">معلومات خاصة بكل نظام تشغيل</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="../platform/windows/intro.html"><bdi dir="ltr">Windows</bdi></a></li><li><a href="../platform/windows/installing.html">التثبيت والترقية</a></li><li><a href="../platform/windows/installation-issues.html">مشكلات التثبيت</a></li><li><a href="../platform/windows/startup-issues.html">مشكلات بدء التشغيل</a></li><li><a href="../platform/windows/display-issues.html">مشكلات العرض</a></li><li><a href="../platform/windows/copy-and-paste.html">مشكلات النسخ واللصق</a></li><li><a href="../platform/windows/text-size.html">حجم النص</a></li><li><a href="../platform/windows/permission-problems.html">مشكلات الأذونات</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="../platform/mac/intro.html"><bdi dir="ltr">macOS</bdi></a></li><li><a href="../platform/mac/installing.html">التثبيت والترقية</a></li><li><a href="../platform/mac/display-issues.html">مشكلات العرض</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="../platform/linux/intro.html"><bdi dir="ltr">Linux</bdi></a></li><li><a href="../platform/linux/installing.html">التثبيت والترقية</a></li><li><a href="../platform/linux/missing-libraries.html">مكتبات مفقودة</a></li><li><a href="../platform/linux/display-issues.html">مشكلات العرض</a></li><li><a href="../platform/linux/blank-window.html">نافذة رئيسية فارغة</a></li><li><a href="../platform/linux/distro-packages.html">حزم توزيعات <bdi dir="ltr">Linux</bdi></a></li><li><a href="../platform/linux/gtk-theme.html">سمة <bdi dir="ltr">GTK</bdi> غير صحيحة</a></li><li><a href="../platform/linux/wayland.html"><bdi dir="ltr">Wayland</bdi></a></li><li><a href="../platform/linux/input-methods.html">طرق الإدخال</a></li></ul></details></li></ul></details></li><li><a href="../getting-help.html">الحصول على المساعدة</a></li><li><a href="../studying.html">الدراسة</a></li><li><a href="../editing.html">الإضافة والتحرير</a></li><li class="group"><details open><summary>قوالب البطاقات</summary><ul><li><a href="intro.html">قوالب البطاقات</a></li><li><a href="fields.html" aria-current="page" class="current">استبدال الحقول</a></li><li><a href="generation.html">إنشاء البطاقات</a></li><li><a href="styling.html">التنسيق و<bdi dir="ltr">HTML</bdi></a></li><li><a href="errors.html">الفحوص والأخطاء</a></li></ul></details></li><li><a href="../preferences.html">التفضيلات</a></li><li><a href="../deck-options.html">خيارات الرزمة</a></li><li><a href="../syncing.html">المزامنة مع <bdi dir="ltr">AnkiWeb</bdi></a></li><li><a href="../profiles.html">الملفات الشخصية</a></li><li><a href="../browsing.html">التصفّح</a></li><li><a href="../filtered-decks.html">الرزم المفلترة</a></li><li><a href="../searching.html">البحث</a></li><li class="group"><details><summary>الاستيراد</summary><ul><li><a href="../importing/intro.html">الاستيراد</a></li><li><a href="../importing/text-files.html">الملفات النصية</a></li><li><a href="../importing/packaged-decks.html">الرزم المحزومة</a></li></ul></details></li><li><a href="../exporting.html">التصدير</a></li><li><a href="../backups.html">النسخ الاحتياطية</a></li><li><a href="../files.html">إدارة الملفات</a></li><li><a href="../stats.html">الإحصائيات</a></li><li><a href="../media.html">الوسائط</a></li><li><a href="../math.html">الرياضيات والرموز</a></li><li><a href="../leeches.html">البطاقات المستعصية</a></li><li><a href="../addons.html">الإضافات</a></li><li><a href="../troubleshooting.html">استكشاف الأخطاء</a></li><li><a href="../sync-server.html">خادم المزامنة</a></li><li><a href="../misc.html">متفرقات</a></li><li><a href="../contrib.html">المساهمة</a></li><li><a href="../resources.html">الموارد</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../../ankimobile/intro.html">مقدمة</a></li><li><a href="../../ankimobile/support.html">الدعم</a></li><li><a href="../../ankimobile/interface-language.html">لغة واجهة المستخدم</a></li><li><a href="../../ankimobile/syncing.html">المزامنة السحابية</a></li><li><a href="../../ankimobile/shared-decks.html">الرزم المشتركة</a></li><li><a href="../../ankimobile/deck-list.html">قائمة الرزم</a></li><li><a href="../../ankimobile/study-screen.html">شاشة المراجعة</a></li><li><a href="../../ankimobile/study-tools.html">أدوات الدراسة</a></li><li><a href="../../ankimobile/editing.html">الإضافة والتحرير</a></li><li><a href="../../ankimobile/preferences.html">التفضيلات</a></li><li><a href="../../ankimobile/collection-transfer.html">نقل المجموعة</a></li><li><a href="../../ankimobile/tts.html">تحويل النص إلى كلام</a></li><li><a href="../../ankimobile/mathjax.html"><bdi dir="ltr">MathJax</bdi></a></li><li><a href="../../ankimobile/custom-fonts.html">خطوط من اختيارك</a></li><li><a href="../../ankimobile/night-mode.html">تنسيق الوضع الليلي</a></li><li><a href="../../ankimobile/url-schemes.html">مخططات عناوين الويب</a></li><li><a href="../../ankimobile/reinstalling.html">تثبيت <bdi dir="ltr">AnkiMobile</bdi> على عدة أجهزة</a></li><li><a href="../../ankimobile/beta-testing.html">اختبار الإصدارات التجريبية من <bdi dir="ltr">AnkiMobile</bdi></a></li><li><a href="../../ankimobile/more.html">ميزات أخرى</a></li></ul></details><details class="tab"><summary class="tab-title">الأسئلة الشائعة</summary><ul><li><a href="../../faqs/intro.html">مقدمة</a></li><li><a href="../../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">استعادة نسخة احتياطية تلقائية (التعافي من فقدان البيانات)</a></li><li class="group"><details><summary>البطاقات والملحوظات</summary><ul><li><a href="../../faqs/linking-cards-together.html">هل يمكنني ربط البطاقات بعضها ببعض؟</a></li><li><a href="../../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">هل يمكنني إظهار أجزاء البطاقة واحدًا تلو الآخر؟</a></li><li><a href="../../faqs/card-template-has-a-problem.html">هناك مشكلة في قالب البطاقة</a></li><li><a href="../../faqs/cards-are-reversed-appearing-twice.html">البطاقات معكوسة أو تظهر مرتين</a></li><li><a href="../../faqs/characters-are-cut-off.html">الأحرف تظهر مقطوعة</a></li><li><a href="../../faqs/customizing-mathjax.html">تخصيص <bdi dir="ltr">MathJax</bdi></a></li><li><a href="../../faqs/errors-when-recording.html">أخطاء عند التسجيل</a></li><li><a href="../../faqs/extra-characters-appearing-on-cards.html">ظهور أحرف زائدة على البطاقات</a></li><li><a href="../../faqs/multiple-choice-questions.html">أسئلة الاختيار من متعدد</a></li><li><a href="../../faqs/no-cloze-found-on-card.html">عبارة ملء الفراغات غير موجودة في البطاقة</a></li><li><a href="../../faqs/printing-cards-in-your-collection.html">طباعة البطاقات الموجودة في مجموعتك</a></li><li><a href="../../faqs/removing-duplicate-note-types.html">إزالة أنواع الملحوظات المكررة</a></li><li><a href="../../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">«لم يتم تحديث الملحوظة، لأن نوع الملحوظة تغير منذ أن استردت الملحوظة للمرة الأولى، وخيار 'دمج أنواع الملحوظات' لم يكن مفعلًا»</a></li><li><a href="../../faqs/sounds-or-images-have-gone-missing.html">اختفت ملفات الأصوات أو الصور!</a></li><li><a href="../../faqs/splitting-a-field-into-multiple-fields.html">تقسيم حقل إلى عدة حقول</a></li><li><a href="../../faqs/text-to-speech-support.html">دعم تحويل النص إلى كلام</a></li><li><a href="../../faqs/sticky-fields.html">بعض الحقول لا تُفرَّغ عند إضافة بطاقة جديدة!</a></li></ul></details></li><li class="group"><details><summary>الرزم</summary><ul><li><a href="../../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">رزمة أريدها اختفت من <bdi dir="ltr">AnkiWeb</bdi></a></li><li><a href="../../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">رزمة مشتركة لا تظهر صورها أو لا تُشغَّل أصواتها</a></li><li><a href="../../faqs/cards-are-being-placed-in-the-default-deck.html">البطاقات توضع في الرزمة «افتراضية»</a></li><li><a href="../../faqs/hiding-decks.html">إخفاء الرزم</a></li><li><a href="../../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">كيف يمكنني العمل مع شخص آخر على إنشاء رزمة؟</a></li><li><a href="../../faqs/how-do-i-move-cards-between-decks.html">كيف أنقل البطاقات بين الرزم؟</a></li><li><a href="../../faqs/merging-or-combining-two-decks.html">دمج رزمتين في رزمة واحدة</a></li><li><a href="../../faqs/shared-decks-with-broken-javascript.html">الرزم المشتركة التي فيها أخطاء <bdi dir="ltr">JavaScript</bdi></a></li><li><a href="../../faqs/timestamps-in-the-future.html">فشل الاستيراد أو التصدير بسبب تواريخ مستقبلية</a></li></ul></details></li><li class="group"><details><summary>الجدولة</summary><ul><li><a href="../../faqs/anki-is-not-showing-me-all-my-cards.html"><bdi dir="ltr">Anki</bdi> لا يعرض لي كل بطاقاتي!</a></li><li><a href="../../faqs/study-in-a-particular-order.html">هل يمكنني دراسة بطاقاتي بترتيب معيّن؟</a></li><li><a href="../../faqs/due-times-after-a-break.html">مواعيد الاستحقاق بعد فترة انقطاع</a></li><li><a href="../../faqs/extra-copies-of-a-card-are-coming-up.html">ظهور نسخ زائدة من البطاقة</a></li><li><a href="../../faqs/hard-good-interval-longer-than-good-easy.html">فاصل «صعب» أو «جيد» أطول من فاصل «جيد» أو «سهل»</a></li><li><a href="../../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">سأذهب في إجازة. هل يمكنني إيقاف المجدول مؤقتًا؟</a></li><li><a href="../../faqs/learning-steps-skipped-or-repeated.html">تخطي خطوات التعلم أو تكرارها</a></li><li><a href="../../faqs/resetting-progress-in-a-deck.html">تصفير تقدمك في رزمة</a></li><li><a href="../../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">إعدادات <bdi dir="ltr">Anki</bdi> للتحضير لامتحان كبير</a></li><li><a href="../../faqs/the-anki-2.1-scheduler.html">مجدول <bdi dir="ltr">Anki 2.1</bdi></a></li><li><a href="../../faqs/the-2021-scheduler.html">مجدول <bdi dir="ltr">V3</bdi> في <bdi dir="ltr">Anki</bdi></a></li><li><a href="../../faqs/timezone-handling-changes.html">تغييرات في التعامل مع المناطق الزمنية</a></li><li><a href="../../faqs/what-spaced-repetition-algorithm.html">ما خوارزمية التكرار المتباعد التي يستخدمها <bdi dir="ltr">Anki</bdi>؟</a></li><li><a href="../../faqs/frequently-asked-questions-about-fsrs.html">الأسئلة الشائعة عن <bdi dir="ltr">FSRS</bdi></a></li></ul></details></li><li class="group"><details><summary>المزامنة وAnkiWeb</summary><ul><li><a href="../../faqs/ankiweb-account-removal.html">حذف حساب <bdi dir="ltr">AnkiWeb</bdi></a></li><li><a href="../../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">هل توجد حدود لأحجام الملفات على <bdi dir="ltr">AnkiWeb</bdi>؟</a></li><li><a href="../../faqs/can-i-sync-only-some-of-my-decks.html">هل يمكنني مزامنة بعض رزمي فقط؟</a></li><li><a href="../../faqs/email-verification.html">التحقق من البريد الإلكتروني</a></li><li><a href="../../faqs/emails-not-being-received.html">عدم وصول رسائل البريد الإلكتروني</a></li><li><a href="../../faqs/error-establishing-a-secure-connection-when-syncing.html">رسالة «حدث خطأ في الشبكة.» عند المزامنة</a></li><li><a href="../../faqs/media-files-may-take-time-to-sync.html">قد تستغرق مزامنة ملفات الوسائط بعض الوقت</a></li><li><a href="../../faqs/outlook-silently-discards-email.html"><bdi dir="ltr">Outlook.com</bdi> يحذف رسائل البريد الإلكتروني دون إشعار</a></li><li><a href="../../faqs/synchronizing-multiple-profiles.html">مزامنة عدة ملفات شخصية</a></li><li><a href="../../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">رسالة «انتهت مدة الاتصال.» عند المزامنة</a></li><li><a href="../../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">الأصوات لا تُشغَّل أو الصور لا تظهر على <bdi dir="ltr">AnkiWeb</bdi> أو على تطبيقات الأجهزة المحمولة</a></li></ul></details></li><li class="group"><details><summary>Anki للحاسوب</summary><ul><li><a href="../../faqs/shortcut-not-working.html">أحد مفاتيح الاختصار لا يعمل</a></li><li><a href="../../faqs/anki-must-be-able-to-connect-to-a-local-port.html">يحتاج <bdi dir="ltr">Anki</bdi> إلى الاتصال بمنفذ محلي</a></li><li><a href="../../faqs/anki-says-my-clock-is-wrong.html">يقول <bdi dir="ltr">Anki</bdi> إن ساعتي غير مضبوطة</a></li><li><a href="../../faqs/changing-the-font.html">تغيير الخط</a></li><li><a href="../../faqs/changing-the-interface-language.html">تغيير لغة الواجهة</a></li><li><a href="../../faqs/my-antivirus-program-says-anki-is-infected.html">برنامج مكافحة الفيروسات يقول إن <bdi dir="ltr">Anki</bdi> مصاب بفيروس!</a></li><li><a href="../../faqs/running-from-python.html">تشغيل <bdi dir="ltr">Anki</bdi> من <bdi dir="ltr">Python</bdi></a></li><li><a href="../../faqs/screenshots-large-and-blurry-on-retina-displays.html">لقطات الشاشة كبيرة ومشوشة على شاشات <bdi dir="ltr">Retina</bdi></a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../../faqs/requesting-a-refund-for-ankimobile.html">طلب استرداد ثمن <bdi dir="ltr">AnkiMobile</bdi></a></li><li><a href="../../faqs/retrieving-ankimobile-crash-logs.html">الحصول على سجلات أعطال <bdi dir="ltr">AnkiMobile</bdi></a></li></ul></details></li><li class="group"><details><summary>تطبيقات أخرى</summary><ul><li><a href="../../faqs/ankidroid-has-a-separate-support-site.html">لـ <bdi dir="ltr">AnkiDroid</bdi> موقع دعم مستقل</a></li><li><a href="../../faqs/anki-knockoffs.html">التطبيقات المقلِّدة لـ <bdi dir="ltr">Anki</bdi></a></li><li><a href="../../faqs/ankiuniversal-is-not-supported-here.html">لا نقدّم هنا دعمًا لـ <bdi dir="ltr">AnkiUniversal</bdi></a></li><li><a href="../../faqs/we-do-not-make-robots.html">نحن لا نصنع الروبوتات</a></li></ul></details></li><li class="group"><details><summary>متفرقات</summary><ul><li><a href="../../faqs/anki-2.0-support-has-ended.html">انتهى دعم <bdi dir="ltr">Anki 2.0</bdi></a></li><li><a href="../../faqs/anki-2.0-add-ons.html">إضافات <bdi dir="ltr">Anki 2.0</bdi></a></li><li><a href="../../faqs/can-i-use-anki-in-a-company-or-school.html">هل يمكنني استخدام <bdi dir="ltr">Anki</bdi> في شركة أو مدرسة؟</a></li><li><a href="../../faqs/how-can-i-donate.html">كيف يمكنني التبرع؟</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../../about.html">حول هذه الترجمات</a></div></nav>
+<main>
+<article>
+<h1>استبدال الحقول</h1>
+
+<div class="callout callout-info" role="note"><p>هذه الصفحة ترجمة غير رسمية بالذكاء الاصطناعي، أعدّها <bdi dir="ltr">Claude</bdi> عن <a href="https://docs.ankiweb.net/manual/templates/fields" rel="noopener">الصفحة الإنجليزية الأصلية</a> من وثائق <bdi dir="ltr">Anki</bdi> (النسخة الإنجليزية <bdi dir="ltr">9bbf015de0</bdi>). وهذه الترجمة غير تابعة لـ <bdi dir="ltr">Ankitects</bdi>. الرخصة: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener"><bdi dir="ltr">CC BY-SA 4.0</bdi></a>. <a href="../../about.html">حول هذه الترجمات والإبلاغ عن الأخطاء</a>.</p>
+<p>تتوفر <a href="https://docs.ankiweb.net/ar/manual/templates/fields" rel="noopener">ترجمة رسمية لهذه الصفحة</a> على موقع وثائق <bdi dir="ltr">Anki</bdi>.</p>
+</div>
+<h2 id="basic-replacements">الاستبدال الأساسي<a class="anchor" href="#basic-replacements" aria-hidden="true">#</a></h2>
+<p>أبسط صورة للقالب هي:</p>
+<pre><code class="language-text">    {{أمام}}</code></pre>
+<div class="callout callout-note" role="note"><p>أسماء الحقول في هذه الأمثلة، مثل «أمام» و«خلف» و«نص»، هي الأسماء التي يعطيها <bdi dir="ltr">Anki</bdi> لحقول أنواع الملحوظات المدمجة عندما ينشئها باللغة العربية. أما أنواع الملحوظات التي أُنشئت عندما كان <bdi dir="ltr">Anki</bdi> مضبوطًا على لغة أخرى، كما في مجموعة قديمة أو رزمة مشتركة، فقد تكون لحقولها أسماء أخرى، مثل الاسمين الإنجليزيين <bdi dir="ltr">Front</bdi> و<bdi dir="ltr">Back</bdi>. فاستخدم أسماء الحقول التي تظهر في نوع الملحوظة لديك.</p>
+</div>
+<p>عندما تضع نصًا بين أقواس معقوفة، يبحث <bdi dir="ltr">Anki</bdi> عن حقل بهذا الاسم، ويضع المحتوى الفعلي للحقل مكان النص.</p>
+<p>يميّز <bdi dir="ltr">Anki</bdi> في أسماء الحقول بين الأحرف الكبيرة والصغيرة. فإذا كان لديك حقل اسمه <code>Front</code>، فلن تعمل كتابة <code>{{front}}</code> على الوجه الصحيح.</p>
+<p>لا تقتصر القوالب على قائمة من الحقول، بل يمكنك أيضًا أن تُدرج فيها أي نص تريده. فمثلًا، إذا كنت تدرس عواصم الدول، وأنشأت نوع ملحوظة فيه حقل «الدولة»، فقد تنشئ قالبًا أماميًا كهذا:</p>
+<pre><code class="language-text">    ما عاصمة {{الدولة}}؟</code></pre>
+<p>أما القالب الخلفي الافتراضي فهو على هذا النحو:</p>
+<pre><code class="language-text">    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{خلف}}</code></pre>
+<p>ومعنى ذلك: «أظهر لي النص الموجود على وجه البطاقة، ثم خطًا فاصلًا، ثم الحقل “خلف”».</p>
+<p>بالجزء «<bdi dir="ltr">id=answer</bdi>» يعرف <bdi dir="ltr">Anki</bdi> موضع الخط الفاصل بين السؤال والجواب. وبذلك يستطيع التمرير تلقائيًا إلى الموضع الذي يبدأ فيه الجواب عندما تضغط زر <strong>إظهار الجواب</strong> في بطاقة طويلة (وهذا مفيد خصوصًا على الأجهزة المحمولة ذات الشاشات الصغيرة). وإذا كنت لا تريد خطًا أفقيًا في بداية الجواب، فيمكنك أن تستخدم بدلًا منه عنصر <bdi dir="ltr">HTML</bdi> آخر، مثل فقرة أو <bdi dir="ltr">div</bdi>.</p>
+<h2 id="newlines">السطور الجديدة<a class="anchor" href="#newlines" aria-hidden="true">#</a></h2>
+<p>قوالب البطاقات مثل صفحات الويب، أي إن إنشاء سطر جديد فيها يحتاج إلى أمر خاص. فمثلًا، إذا كتبت في القالب ما يلي:</p>
+<pre class="prose"><code>    واحد
+    اثنان</code></pre>
+<p>فما ستراه في المعاينة هو:</p>
+<pre class="prose"><code>    واحد اثنان</code></pre>
+<p>لإضافة سطر جديد، عليك أن تضيف الرمز &lt;<bdi dir="ltr">br</bdi>&gt; في نهاية السطر، هكذا:</p>
+<pre><code class="language-text">    واحد&lt;br&gt;
+    اثنان</code></pre>
+<p>الرمز <bdi dir="ltr">br</bdi> اختصار «<bdi dir="ltr">(line) br(eak)</bdi>»، أي «فاصل أسطر».</p>
+<p>وينطبق ذلك على الحقول أيضًا. فإذا أردت عرض حقلين، كل منهما في سطر، فاكتب:</p>
+<pre><code class="language-text">    {{Field 1}}&lt;br&gt;
+    {{Field 2}}</code></pre>
+<h2 id="text-to-speech-for-individual-fields">تحويل النص إلى كلام لحقول منفردة<a class="anchor" href="#text-to-speech-for-individual-fields" aria-hidden="true">#</a></h2>
+<p>يلزم لهذه الميزة الإصدار 2.1.20 من <bdi dir="ltr">Anki</bdi>، أو 2.0.56 من <bdi dir="ltr">AnkiMobile</bdi>، أو 2.17 من <bdi dir="ltr">AnkiDroid</bdi>.</p>
+<p>لكي يقرأ <bdi dir="ltr">Anki</bdi> الحقل «أمام» بصوت إنجليزي أمريكي، يمكنك وضع ما يلي في قالب البطاقة:</p>
+<pre><code class="language-text">    {{tts en_US:أمام}}</code></pre>
+<p>على <bdi dir="ltr">Windows</bdi> و<bdi dir="ltr">macOS</bdi> و<bdi dir="ltr">iOS</bdi>، يستخدم <bdi dir="ltr">Anki</bdi> الأصوات المدمجة في نظام التشغيل.</p>
+<p>على <bdi dir="ltr">Linux</bdi>، لا يتضمن <bdi dir="ltr">Anki</bdi> محركًا لتحويل النص إلى كلام (<bdi dir="ltr">TTS</bdi>). ولذلك تظهر على البطاقات التي فيها وسوم <code>{{tts}}</code> الرسالة <code>no players found for TTSTag(...)</code> إلى أن تنصّب إضافة لهذا الغرض. ومن أمثلة هذه الإضافات <a href="https://ankiweb.net/shared/info/391644525" rel="noopener"><bdi dir="ltr">gTTS text to speech support</bdi></a> (بالإنجليزية)، وهي كافية لكثير من المستخدمين. ولتنصيبها:</p>
+<ol>
+<li><strong>أدوات ← إضافات ← تنزيل إضافات…</strong></li>
+<li>الصق <code>391644525</code> وانقر زر «حسنًا».</li>
+<li>أعد تشغيل <bdi dir="ltr">Anki</bdi>.</li>
+</ol>
+<p>بعد تنصيب الإضافة، أعد تشغيل <bdi dir="ltr">Anki</bdi>. وعندئذٍ يمكنك أن تستخدم في وسوم <bdi dir="ltr">TTS</bdi> اللغات التي تدعمها الإضافة.</p>
+<p>لرؤية قائمة بكل اللغات والأصوات المتاحة، ضع ما يلي في قالب البطاقة:</p>
+<pre><code class="language-text">    {{tts-voices:}}</code></pre>
+<p>إذا كانت عدة أصوات تدعم اللغة التي اخترتها، فيمكنك تحديد الأصوات التي تريدها في قائمة، فيختار <bdi dir="ltr">Anki</bdi> أول صوت متاح منها. فمثلًا:</p>
+<pre><code class="language-text">    {{tts ja_JP voices=Apple_Otoya,Microsoft_Haruka:Field}}</code></pre>
+<p>بهذا السطر يُستخدم الصوت <bdi dir="ltr">Otoya</bdi> على جهاز <bdi dir="ltr">Apple</bdi>، والصوت <bdi dir="ltr">Haruka</bdi> على حاسوب يعمل بنظام <bdi dir="ltr">Windows</bdi>.</p>
+<p>يمكن تحديد سرعة مختلفة في بعض محركات تحويل النص إلى كلام:</p>
+<pre><code class="language-text">    {{tts fr_FR speed=0.8:SomeField}}</code></pre>
+<p>تحديد السرعة والأصوات اختياري، أما اللغة فلا بد من ذكرها.</p>
+<p>على جهاز <bdi dir="ltr">Mac</bdi>، يمكنك تخصيص الأصوات المتاحة:</p>
+<ul>
+<li>افتح «إعدادات النظام» («تفضيلات النظام» في <bdi dir="ltr">macOS 12</bdi> والإصدارات الأقدم). </li>
+<li>انقر «تسهيلات الاستخدام».</li>
+<li>انقر «القراءة والنطق» («المحتوى المنطوق» في الإصدارات من <bdi dir="ltr">macOS 11</bdi> إلى <bdi dir="ltr">macOS 15</bdi>). </li>
+<li>انقر زر «معلومات» بجانب «صوت النظام» (في إصدارات <bdi dir="ltr">macOS</bdi> الأقدم، اختر «إدارة الأصوات» أو «تخصيص» من قائمة «صوت النظام»). </li>
+</ul>
+<p>تتفاوت جودة الأصوات، فجرّبها لتختار الصوت الذي تفضله. ولاحظ أن صوت <bdi dir="ltr">Siri</bdi> لا يمكن أن تستخدمه إلا تطبيقات <bdi dir="ltr">Apple</bdi>. وبعد أن تثبّت أصواتًا جديدة، عليك إعادة تشغيل <bdi dir="ltr">Anki</bdi> لتُتاح لك هذه الأصوات.</p>
+<p>على <bdi dir="ltr">Windows</bdi>، لا يمكن اختيار بعض الأصوات، مثل <bdi dir="ltr">Cortana</bdi>، لأن <bdi dir="ltr">Microsoft</bdi> لا تتيح تلك الأصوات للتطبيقات الأخرى.</p>
+<p>في نوع ملحوظة ملء الفراغات، يمكنك أن تجعل <bdi dir="ltr">Anki</bdi> يقرأ الأجزاء المخفية فقط باستخدام الفلتر <code>cloze-only</code>، هكذا:</p>
+<pre><code class="language-text">    {{tts en_US:cloze-only:نص}}</code></pre>
+<p>الفلتر <bdi dir="ltr">cloze-only</bdi> مدعوم في الإصدار 2.1.29 من <bdi dir="ltr">Anki</bdi>، و2.0.65 من <bdi dir="ltr">AnkiMobile</bdi>، و2.17 من <bdi dir="ltr">AnkiDroid</bdi>، وما بعدها.</p>
+<h2 id="text-to-speech-for-multiple-fields-and-static-text">تحويل النص إلى كلام لعدة حقول ونص ثابت<a class="anchor" href="#text-to-speech-for-multiple-fields-and-static-text" aria-hidden="true">#</a></h2>
+<p>يلزم لهذه الميزة الإصدار 2.1.50 من <bdi dir="ltr">Anki</bdi>، أو 2.0.84 من <bdi dir="ltr">AnkiMobile</bdi>، أو 2.17 من <bdi dir="ltr">AnkiDroid</bdi>، أو إصدار أحدث.</p>
+<p>إذا أردت أن يقرأ محرك تحويل النص إلى كلام عدة حقول، أو نصًا ثابتًا مكتوبًا في القالب، فيمكنك استخدام ما يلي:</p>
+<pre><code>[anki:tts lang=ar_EG] ينبغي أن يُقرأ هذا النص. إليك {{Field1}} و{{Field2}}[/anki:tts]
+
+هذا نص آخر في القالب. وهو خارج الوسوم، ولذلك ينبغي ألا يُقرأ.</code></pre>
+<h2 id="special-fields">الحقول الخاصة<a class="anchor" href="#special-fields" aria-hidden="true">#</a></h2>
+<p>توجد حقول خاصة يمكنك إدراجها في قوالبك:</p>
+<pre><code class="language-text">    وسوم الملحوظة: {{Tags}}
+
+    نوع الملحوظة: {{Type}}
+
+    رزمة البطاقة: {{Deck}}
+
+    الرزمة الفرعية للبطاقة: {{Subdeck}}
+
+    مؤشر البطاقة: {{CardFlag}}
+
+    نوع البطاقة (مثل «البطاقة 1»): {{Card}}
+
+    محتوى القالب الأمامي
+    (صالح في القالب الخلفي فقط): {{FrontSide}}</code></pre>
+<p>لا يشغّل <bdi dir="ltr">FrontSide</bdi> تلقائيًا أي صوت كان على وجه البطاقة. وإذا أردت أن يُشغَّل الصوت نفسه تلقائيًا على وجه البطاقة وعلى ظهرها، فعليك أن تُدرج حقول الصوت يدويًا على الظهر أيضًا.</p>
+<p>كما في الحقول الأخرى، يميّز <bdi dir="ltr">Anki</bdi> في أسماء الحقول الخاصة بين الأحرف الكبيرة والصغيرة، فعليك مثلًا أن تكتب <code>{{Tags}}</code> لا <code>{{tags}}</code>.</p>
+<h2 id="hint-fields">حقول التلميح<a class="anchor" href="#hint-fields" aria-hidden="true">#</a></h2>
+<p>يمكنك إضافة حقل إلى وجه البطاقة أو ظهرها، مع إبقائه مخفيًا إلى أن تُظهره بنفسك. ونسمي ذلك <em>حقل تلميح</em>. وقبل أن تضيف تلميحًا، ضع في اعتبارك أنك كلما سهّلت على نفسك الإجابة عن سؤال في <bdi dir="ltr">Anki</bdi>، قلّ احتمال أن تتذكر ذلك السؤال عندما تصادفه في الحياة الواقعية. اقرأ عن «مبدأ الحد الأدنى من المعلومات» في <a href="https://super-memory.com/articles/20rules.htm" rel="noopener"><bdi dir="ltr">https://super-memory.com/articles/20rules.htm</bdi></a> (بالإنجليزية) قبل المتابعة.</p>
+<p>أولًا، عليك إضافة حقل تحفظ فيه التلميح، إن لم تكن قد أضفته من قبل. وإذا لم تكن متأكدًا من كيفية ذلك، فانظر قسم <a href="../editing.html#customizing-fields">تخصيص الحقول</a>.</p>
+<p>لنفترض أنك أنشأت حقلًا اسمه <bdi dir="ltr">MyField</bdi>. يمكنك أن تُدرجه في البطاقة وتخفيه افتراضيًا بإضافة ما يلي إلى القالب:</p>
+<pre><code class="language-text">    {{hint:MyField}}</code></pre>
+<p>بذلك يظهر رابط يحمل اسم الحقل (وهو هنا «<bdi dir="ltr">MyField</bdi>»)؛ وعندما تنقر هذا الرابط، يظهر محتوى الحقل على البطاقة. (وإذا كان الحقل <bdi dir="ltr">MyField</bdi> فارغًا، فلن يظهر أي شيء.) </p>
+<p>إذا أظهرت التلميح في جانب السؤال ثم كشفت الجواب، فسيُخفى التلميح من جديد. وإذا أردت أن يكون التلميح ظاهرًا دائمًا عند إظهار الجواب، فعليك أن تزيل <code>{{FrontSide}}</code> من القالب الخلفي، وأن تضيف يدويًا الحقول التي تريد أن تظهر.</p>
+<p>لا يمكن حاليًا استخدام حقل تلميح للصوت، فالصوت سيُشغَّل سواء أنقرت رابط التلميح أم لم تنقره.</p>
+<p>إذا أردت تخصيص مظهر حقل التلميح أو سلوكه، فعليك أن تبرمج هذا الحقل بنفسك. ولا يمكننا تقديم أي دعم في ذلك، لكن الشفرة التالية تصلح نقطة انطلاق:</p>
+<pre><code class="language-text">    {{#خلف}}
+    &lt;a class=hint href=&quot;#&quot;
+    onclick=&quot;this.style.display='none';document.getElementById('hint4753594160').style.display='inline-block';return false;&quot;&gt;
+    إظهار الحقل «خلف»&lt;/a&gt;&lt;div id=&quot;hint4753594160&quot; class=hint style=&quot;display: none&quot;&gt;{{خلف}}&lt;/div&gt;
+    {{/خلف}}</code></pre>
+<h2 id="dictionary-links">روابط القواميس<a class="anchor" href="#dictionary-links" aria-hidden="true">#</a></h2>
+<p>يمكنك أيضًا أن تنشئ روابط قواميس بميزة استبدال الحقول. تخيل أنك تدرس لغة، وأن قاموسك المفضل على الإنترنت يتيح لك البحث عن نص باستخدام عنوان <bdi dir="ltr">URL</bdi> مثل:</p>
+<pre><code class="language-text">    http://example.com/search?q=myword</code></pre>
+<p>يمكنك إضافة رابط تلقائي بكتابة ما يلي في القالب:</p>
+<pre><code class="language-text">    {{العبارة}}
+
+    &lt;a href=&quot;http://example.com/search?q={{العبارة}}&quot;&gt;ابحث في القاموس&lt;/a&gt;</code></pre>
+<p>بالقالب أعلاه، يمكنك أثناء المراجعة أن تبحث عن محتوى الحقل «العبارة» في كل ملحوظة بالنقر على الرابط. لكن ثمة أمر ينبغي الانتباه إليه، فاقرأ القسم التالي.</p>
+<h2 id="html-stripping">إزالة تنسيق <bdi dir="ltr">HTML</bdi><a class="anchor" href="#html-stripping" aria-hidden="true">#</a></h2>
+<p>تُحفظ الحقول بلغة <bdi dir="ltr">HTML</bdi>، مثل القوالب. ففي مثال رابط القاموس أعلاه، إذا احتوى الحقل «العبارة» على الكلمة «<bdi dir="ltr">myword</bdi>» دون أي تنسيق، فستكون شفرة <bdi dir="ltr">HTML</bdi> هي نفسها: «<bdi dir="ltr">myword</bdi>». لكن عندما تستخدم تنسيقًا في حقولك، تُضاف إليها شفرة <bdi dir="ltr">HTML</bdi> أخرى. فمثلًا، إذا كانت «<bdi dir="ltr">myword</bdi>» بخط غامق، فستكون شفرة <bdi dir="ltr">HTML</bdi> الفعلية «<bdi dir="ltr">&lt;b&gt;myword&lt;/b&gt;</bdi>».</p>
+<p>وقد يسبب ذلك مشكلة في روابط القواميس وما شابهها. ففي المثال السابق، سيصبح رابط القاموس هكذا:</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q=&lt;b&gt;myword&lt;/b&gt;&quot;&gt;ابحث في القاموس&lt;/a&gt;</code></pre>
+<p>ومن المرجح أن تُربك الرموز الزائدة في الرابط موقع القاموس، فلا تحصل على أي نتيجة مطابقة.</p>
+<p>لحل هذه المشكلة، يستطيع <bdi dir="ltr">Anki</bdi> إزالة التنسيق من الحقول عند استبدالها. فإذا وضعت <bdi dir="ltr">text:</bdi> قبل اسم الحقل، فلن يُدرج <bdi dir="ltr">Anki</bdi> أي تنسيق. وعندئذٍ يصبح رابط القاموس كما يلي، ويعمل حتى مع النص المنسَّق:</p>
+<pre><code class="language-text">    &lt;a href=&quot;http://example.com/search?q={{text:العبارة}}&quot;&gt;ابحث في القاموس&lt;/a&gt;</code></pre>
+<h2 id="right-to-left-text">النص المكتوب من اليمين إلى اليسار<a class="anchor" href="#right-to-left-text" aria-hidden="true">#</a></h2>
+<p>إذا كنت تستخدم لغة تُكتب من اليمين إلى اليسار، فعليك تعديل القالب هكذا:</p>
+<pre><code class="language-text">    &lt;div dir=rtl&gt;{{FieldThatHasRTLTextInIt}}&lt;/div&gt;</code></pre>
+<h2 id="ruby-characters">أحرف <bdi dir="ltr">Ruby</bdi><a class="anchor" href="#ruby-characters" aria-hidden="true">#</a></h2>
+<p>يشيع في بعض اللغات وضع شروح فوق النص لبيان نطق الأحرف. وتُعرف هذه الشروح باسم <a href="https://en.wikipedia.org/wiki/Ruby_character" rel="noopener">أحرف <bdi dir="ltr">Ruby</bdi></a> (بالإنجليزية)، وتُسمى في اليابانية <a href="https://en.wikipedia.org/wiki/Furigana" rel="noopener">فوريغانا (<bdi dir="ltr">furigana</bdi>)</a> (بالإنجليزية).</p>
+<p>في <bdi dir="ltr">Anki</bdi>، يمكنك عرض أحرف <bdi dir="ltr">Ruby</bdi> باستخدام الصيغة التالية:</p>
+<pre><code class="language-text">    Text[Ruby]</code></pre>
+<p>لنفترض أن النص أعلاه مكتوب في الحقل <bdi dir="ltr">MyField</bdi>. إذا استخدمت <code>{{Myfield}}</code> وحده، فسيظهر الحقل افتراضيًا كما هو. ولكي تظهر أحرف <bdi dir="ltr">Ruby</bdi> في موضعها الصحيح فوق النص، استخدم الفلتر <code>furigana</code> في القوالب، هكذا:</p>
+<pre><code class="language-text">    {{furigana:MyField}}</code></pre>
+<p>إليك بعض الأمثلة:</p>
+<div class="table-wrap"><table><thead><tr><th>النص الأصلي</th><th>النص المعروض</th></tr></thead><tbody><tr><td><code>Text[Ruby]</code></td><td><ruby><rb><bdi dir="ltr">Text</bdi></rb><rt><bdi dir="ltr">Ruby</bdi></rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>世[よ]の 中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby>の<ruby><rb>中</rb><rt>なか</rt></ruby></td></tr>
+<tr><td><code>世[よ]の中[なか]</code></td><td><ruby><rb>世</rb><rt>よ</rt></ruby><ruby><rb>の中</rb><rt>なか</rt></ruby> <em>(غير صحيح!)</em></td></tr></tbody></table></div>
+<p>لاحظ أن في المثال الثالث مسافة قبل الرمز 中. وهذه المسافة ضرورية لتحديد أن نص <bdi dir="ltr">Ruby</bdi> لا يخص إلا ذلك الرمز. ولولا المسافة، لظهر نص <bdi dir="ltr">Ruby</bdi> في غير موضعه فوق الرمز の، كما يبيّن المثال الرابع.</p>
+<h3 id="additional-ruby-character-filters">فلاتر أخرى لأحرف <bdi dir="ltr">Ruby</bdi><a class="anchor" href="#additional-ruby-character-filters" aria-hidden="true">#</a></h3>
+<p>إلى جانب الفلتر <code>furigana</code>، يمكنك أيضًا إظهار أجزاء معينة فقط من نص <bdi dir="ltr">Ruby</bdi> باستخدام الفلترين <code>kana</code> و<code>kanji</code>. فالفلتر <code>kana</code> لا يُظهر إلا نص <bdi dir="ltr">Ruby</bdi>، أما الفلتر <code>kanji</code> فيزيل نص <bdi dir="ltr">Ruby</bdi> كله.</p>
+<div class="table-wrap"><table><thead><tr><th>النص الأصلي</th><th>فلتر الحقل</th><th>النص المعروض</th></tr></thead><tbody><tr><td><code>日本語[にほんご]</code></td><td><code>{{furigana:MyField}}</code></td><td><ruby><rb>日本語</rb><rt>にほんご</rt></ruby></td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kana:MyField}}</code></td><td>にほんご</td></tr>
+<tr><td><code>日本語[にほんご]</code></td><td><code>{{kanji:MyField}}</code></td><td>日本語</td></tr></tbody></table></div>
+<p>وهذه الأسماء مأخوذة أيضًا من اليابانية. فالمصطلح <a href="https://en.wikipedia.org/wiki/Kana" rel="noopener"><bdi dir="ltr">kana</bdi></a> (بالإنجليزية) يدل على نظام الكتابة الصوتي المستخدم لوصف نطق الكلمات، أما المصطلح <a href="https://en.wikipedia.org/wiki/Kanji" rel="noopener"><bdi dir="ltr">kanji</bdi></a> (بالإنجليزية) فيدل على الأحرف الصينية المستخدمة في اليابانية.</p>
+<h2 id="media--latex">الوسائط و<bdi dir="ltr">LaTeX</bdi><a class="anchor" href="#media--latex" aria-hidden="true">#</a></h2>
+<p>لا يفحص <bdi dir="ltr">Anki</bdi> القوالب بحثًا عن مراجع الوسائط، لأن هذا الفحص بطيء. ولذلك ينبغي الانتباه إلى بعض الأمور عند إدراج وسائط في القالب.</p>
+<h3 id="static-soundsimages">أصوات وصور لا تتغير من بطاقة إلى أخرى<a class="anchor" href="#static-soundsimages" aria-hidden="true">#</a></h3>
+<p>إذا أردت أن تُدرج في بطاقاتك صورًا أو أصواتًا لا تتغير من بطاقة إلى أخرى (مثل شعار شركة في أعلى كل بطاقة)، فافعل ما يلي:</p>
+<ol>
+<li>غيّر اسم الملف بحيث يبدأ بشرطة سفلية، مثل «<bdi dir="ltr">_logo.jpg</bdi>». فبالشرطة السفلية يعرف <bdi dir="ltr">Anki</bdi> أن القالب يستخدم هذا الملف، وأنه ينبغي تصدير الملف عند مشاركة الرزمة.</li>
+<li>أضف إلى القالب الأمامي أو الخلفي مرجعًا إلى ملف الوسائط، مثل:</li>
+</ol>
+<pre><code class="language-text">    &lt;img src=&quot;_logo.jpg&quot;&gt;</code></pre>
+<h3 id="field-references">مراجع الحقول<a class="anchor" href="#field-references" aria-hidden="true">#</a></h3>
+<p>لا يدعم <bdi dir="ltr">Anki</bdi> مراجع الوسائط التي تشير إلى حقول. فقد تظهر هذه المراجع أثناء المراجعة وقد لا تظهر، ولن تعمل عند البحث عن الوسائط غير المستخدمة، ولا عند الاستيراد أو التصدير، وما إلى ذلك. ومن الأمثلة التي لن تعمل:</p>
+<pre><code class="language-text">    &lt;img src=&quot;{{العبارة}}.jpg&quot;&gt;
+
+    [sound:{{الكلمة}}]
+
+    [latex]{{Field 1}}[/latex]</code></pre>
+<p>وبدلًا من ذلك، ينبغي أن تضع مراجع الوسائط في الحقل. ولمزيد من المعلومات، انظر <a href="../importing/text-files.html#importing-media">قسم استيراد الوسائط</a>.</p>
+<h2 id="checking-your-answer">التحقق من إجابتك<a class="anchor" href="#checking-your-answer" aria-hidden="true">#</a></h2>
+<p>يمكنك مشاهدة <a href="http://www.youtube.com/watch?v=5tYObQ3ocrw&amp;yt:cc=on" rel="noopener">فيديو عن هذه الميزة</a> (بالإنجليزية) على <bdi dir="ltr">YouTube</bdi>.</p>
+<p>أسهل طريقة للتحقق من إجابتك هي النقر على «أساسي» في أعلى نافذة إضافة البطاقات، واختيار «أساسي (مع كتابة الجواب)».</p>
+<p>إذا نزّلت رزمة مشتركة وأردت كتابة الجواب عند دراستها، فيمكنك تعديل قالب بطاقاتها. لنفترض أن القالب يبدو هكذا:</p>
+<pre><code class="language-text">    {{الكلمة بالعربية}}
+
+    {{FrontSide}}
+
+    &lt;hr id=answer&gt;
+
+    {{الكلمة الأجنبية}}</code></pre>
+<p>لكي تكتب الكلمة الأجنبية وتتحقق من صحة ما كتبته، عليك تحرير القالب الأمامي ليصبح هكذا:</p>
+<pre><code class="language-text">    {{الكلمة بالعربية}}
+    {{type:الكلمة الأجنبية}}</code></pre>
+<p>أضفنا هنا <code>type:</code> قبل اسم الحقل الذي نريد المقارنة به. ولأن <bdi dir="ltr">FrontSide</bdi> موجود على ظهر البطاقة، سيظهر مربع كتابة الجواب على الظهر أيضًا.</p>
+<p>عند المراجعة، يعرض <bdi dir="ltr">Anki</bdi> مربع نص يمكنك كتابة الجواب فيه. وعندما تضغط <kbd><bdi dir="ltr">Enter</bdi></kbd> أو تُظهر الجواب، يبيّن لك الأجزاء التي أصبت فيها والأجزاء التي أخطأت فيها. ويكون حجم الخط في مربع النص هو الحجم الذي ضبطته لذلك الحقل (بزر «الحقول» عند التحرير).</p>
+<p>لاحظ أن مربعات كتابة الجواب لا تظهر في نافذة المعاينة ولا في <bdi dir="ltr">AnkiWeb</bdi>.</p>
+<p>لا تغيّر هذه الميزة طريقة الإجابة عن البطاقات، فيبقى عليك أنت أن تقرر هل تذكرت الجواب، وإلى أي مدى.</p>
+<p>لا يمكن استخدام مقارنة الجواب المكتوب إلا مرة واحدة في البطاقة. فإذا أضفت عبارة الاستبدال <bdi dir="ltr">type:</bdi> عدة مرات، فلن تعمل المقارنة. كما أنها لا تدعم إلا سطرًا واحدًا، ولذلك لا تفيد في المقارنة بحقل يتكون من عدة أسطر.</p>
+<p>يستخدم <bdi dir="ltr">Anki</bdi> في مقارنة الجواب خطًا ثابت العرض، حتى يتحاذى ما كتبته مع الجواب الصحيح. وإذا أردت استخدام خط آخر في مقارنة الجواب، فيمكنك وضع ما يلي في نهاية قسم التنسيق:</p>
+<pre><code class="language-text">    code#typeans { font-family: &quot;myfontname&quot;; }</code></pre>
+<p>ويؤثر ذلك في شفرة <bdi dir="ltr">HTML</bdi> التالية الخاصة بمقارنة الجواب:</p>
+<pre><code class="language-text">    &lt;code id=typeans&gt;...&lt;/code&gt;</code></pre>
+<p>يمكن للمستخدمين المتقدمين تغيير الألوان الافتراضية لمقارنة الجواب باستخدام أصناف <bdi dir="ltr">CSS</bdi> «<bdi dir="ltr">typeGood</bdi>» و«<bdi dir="ltr">typeBad</bdi>» و«<bdi dir="ltr">typeMissed</bdi>». ويدعم <bdi dir="ltr">AnkiMobile</bdi> الصنفين «<bdi dir="ltr">typeGood</bdi>» و«<bdi dir="ltr">typeBad</bdi>»، لكنه لا يدعم «<bdi dir="ltr">typeMissed</bdi>».</p>
+<p>إذا أردت تغيير حجم مربع الكتابة دون تغيير الخط في نافذة «الحقول»، فيمكنك تجاوز النمط الافتراضي المضمَّن (<bdi dir="ltr">inline</bdi>) باستخدام <code>!important</code>، هكذا:</p>
+<pre><code class="language-python">    #typeans { font-size: 50px !important; }</code></pre>
+<p>يمكن أيضًا كتابة الجواب في بطاقات ملء الفراغات. لهذا الغرض، أضف <code>{{type:cloze:نص}}</code> إلى كل من القالب الأمامي والقالب الخلفي، فيصبح القالب الخلفي على هذا النحو:</p>
+<pre><code class="language-text">    {{cloze:نص}}
+    {{type:cloze:نص}}
+    {{إضافي خلفي}}
+</code></pre>
+<p>إذا كانت في البطاقة عدة أجزاء مخفية، فيمكنك الفصل بين الإجابات في مربع النص بالفاصلة اللاتينية (,).</p>
+<h3 id="ignoring-diacritics">تجاهل حركات الأحرف<a class="anchor" href="#ignoring-diacritics" aria-hidden="true">#</a></h3>
+<p>إذا كنت لا تريد أن يراعي <bdi dir="ltr">Anki</bdi> حركات الأحرف عند مقارنة ما كتبته بالجواب الصحيح، فيمكنك استخدام <code>type:nc</code> في حقولك.</p>
+<pre><code class="language-text">    {{type:nc:أمام}}</code></pre>
+<p>وبذلك لا يعدّ <bdi dir="ltr">Anki</bdi> الاختلاف في حركات الأحرف خطأً. فمثلًا، تُعامل <code>بطيخ</code> مثل <code>بَطِّيخ</code>، وتُعامل <code>elite</code> مثل <code>élite</code>.</p>
+<h3 id="ignoring-capitalization">تجاهل الفرق بين الأحرف الكبيرة والصغيرة<a class="anchor" href="#ignoring-capitalization" aria-hidden="true">#</a></h3>
+<p>إذا كنت لا تختبر نفسك في الفرق بين الأحرف الكبيرة والصغيرة، فيمكنك استخدام <code>type:ci</code> لكيلا تميّز المقارنة بينها.</p>
+<pre><code class="language-text">{{type:ci:أمام}}</code></pre>
+<p>وبذلك لا تُعد كتابة <code>paris</code> خطأً عندما يحتوي الحقل على <code>Paris</code>. ويظل الجواب الصحيح معروضًا بأحرفه الكبيرة والصغيرة الأصلية.</p>
+<p>يمكن الجمع بين هذين المعدِّلين بأي ترتيب، لتجاهل حركات الأحرف والفرق بين الأحرف الكبيرة والصغيرة معًا:</p>
+<pre><code class="language-text">{{type:nc:ci:أمام}}</code></pre>
+<p>ويمكن الجمع بينهما وبين <code>cloze</code> أيضًا، مثل <code>{{type:cloze:ci:نص}}</code>.</p>
+
+</article>
+<div class="pager"><a class="prev" href="intro.html">→ قوالب البطاقات</a><a class="next" href="generation.html">إنشاء البطاقات ←</a></div>
+</main>
+<nav class="toc" aria-label="في هذه الصفحة"><div class="toc-title">في هذه الصفحة</div><ul><li class="d2"><a href="#basic-replacements">الاستبدال الأساسي</a></li><li class="d2"><a href="#newlines">السطور الجديدة</a></li><li class="d2"><a href="#text-to-speech-for-individual-fields">تحويل النص إلى كلام لحقول منفردة</a></li><li class="d2"><a href="#text-to-speech-for-multiple-fields-and-static-text">تحويل النص إلى كلام لعدة حقول ونص ثابت</a></li><li class="d2"><a href="#special-fields">الحقول الخاصة</a></li><li class="d2"><a href="#hint-fields">حقول التلميح</a></li><li class="d2"><a href="#dictionary-links">روابط القواميس</a></li><li class="d2"><a href="#html-stripping">إزالة تنسيق <bdi dir="ltr">HTML</bdi></a></li><li class="d2"><a href="#right-to-left-text">النص المكتوب من اليمين إلى اليسار</a></li><li class="d2"><a href="#ruby-characters">أحرف <bdi dir="ltr">Ruby</bdi></a></li><li class="d3"><a href="#additional-ruby-character-filters">فلاتر أخرى لأحرف <bdi dir="ltr">Ruby</bdi></a></li><li class="d2"><a href="#media--latex">الوسائط و<bdi dir="ltr">LaTeX</bdi></a></li><li class="d3"><a href="#static-soundsimages">أصوات وصور لا تتغير من بطاقة إلى أخرى</a></li><li class="d3"><a href="#field-references">مراجع الحقول</a></li><li class="d2"><a href="#checking-your-answer">التحقق من إجابتك</a></li><li class="d3"><a href="#ignoring-diacritics">تجاهل حركات الأحرف</a></li><li class="d3"><a href="#ignoring-capitalization">تجاهل الفرق بين الأحرف الكبيرة والصغيرة</a></li></ul></nav>
+</div>
+</body>
+</html>

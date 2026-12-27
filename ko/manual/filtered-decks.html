@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>필터된 덱과 벼락치기 · AI가 번역한 비공식 Anki 문서</title>
+<meta name="description" content="필터된 덱">
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/filtered-decks.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/filtered-decks">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/filtered-decks">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/filtered-decks.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/filtered-decks.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/filtered-decks.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/filtered-decks.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/filtered-decks.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/filtered-decks.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/filtered-decks.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/filtered-decks.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/filtered-decks.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/filtered-decks.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/filtered-decks.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/filtered-decks.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/filtered-decks.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/filtered-decks.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/filtered-decks.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/filtered-decks.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/filtered-decks.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/filtered-decks.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/filtered-decks.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/filtered-decks.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/filtered-decks.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/filtered-decks.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/filtered-decks.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/filtered-decks.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/filtered-decks.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/filtered-decks.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/filtered-decks">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/filtered-decks.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/filtered-decks.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/filtered-decks.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/filtered-decks.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/filtered-decks">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ko" data-root="../../" data-noresults="결과 없음" data-unmark="검색한 단어입니다. 강조 표시를 지우려면 단어를 클릭하거나 Esc 키를 누르세요">
+<header class="top">
+<button class="menu" aria-label="메뉴" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="메뉴">☰</a></noscript>
+<a class="brand" href="../index.html">AI가 번역한 비공식 Anki 문서</a>
+<div class="search"><input type="search" placeholder="검색" aria-label="검색" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="언어" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/filtered-decks.html" data-lang="en" data-same>English</option><option value="../../ja/manual/filtered-decks.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/filtered-decks.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/filtered-decks.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/filtered-decks.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/filtered-decks.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/filtered-decks.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/filtered-decks.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/filtered-decks.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/filtered-decks.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/filtered-decks.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/filtered-decks.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/filtered-decks.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="filtered-decks.html" data-lang="ko" data-same selected>한국어</option><option value="../../vi/manual/filtered-decks.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../tr/manual/filtered-decks.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/filtered-decks.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/filtered-decks.html" data-lang="sv" data-same>Svenska</option><option value="../../hu/manual/filtered-decks.html" data-lang="hu" data-same>Magyar</option><option value="../../fi/manual/filtered-decks.html" data-lang="fi" data-same>Suomi</option><option value="../../ca/manual/filtered-decks.html" data-lang="ca" data-same>Català</option><option value="../../el/manual/filtered-decks.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/filtered-decks.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/filtered-decks.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/filtered-decks.html" data-lang="kk" data-same>Қазақша</option><option value="../../eo/manual/filtered-decks.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/filtered-decks.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/filtered-decks.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/filtered-decks.html" data-lang="ar" data-same>العربية</option><option value="../../fa/manual/filtered-decks.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/filtered-decks.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/filtered-decks.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/filtered-decks.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="언어">한국어</summary><ul><li><a href="../../manual/filtered-decks.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/filtered-decks.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/filtered-decks.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/filtered-decks.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/filtered-decks.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/filtered-decks.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/filtered-decks.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/filtered-decks.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/filtered-decks.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/filtered-decks.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/filtered-decks.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/filtered-decks.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/filtered-decks.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="filtered-decks.html" hreflang="ko" lang="ko" aria-current="true">한국어</a></li><li><a href="../../vi/manual/filtered-decks.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../tr/manual/filtered-decks.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/filtered-decks.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/filtered-decks.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../hu/manual/filtered-decks.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../fi/manual/filtered-decks.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../ca/manual/filtered-decks.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../el/manual/filtered-decks.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/filtered-decks.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/filtered-decks.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/filtered-decks.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../eo/manual/filtered-decks.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/filtered-decks.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/filtered-decks.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/filtered-decks.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../fa/manual/filtered-decks.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/filtered-decks.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/filtered-decks.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/filtered-decks.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">공식 Anki 문서(영어)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="메뉴"><details class="tab" open><summary class="tab-title">데스크톱용 Anki 설명서</summary><ul><li><a href="intro.html">소개</a></li><li><a href="getting-started.html">시작하기</a></li><li><a href="background.html">배경 지식</a></li><li class="group"><details><summary>플랫폼별 참고 사항</summary><ul><li><a href="platform/intro.html">플랫폼별 참고 사항</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">설치와 업그레이드</a></li><li><a href="platform/windows/installation-issues.html">설치 문제</a></li><li><a href="platform/windows/startup-issues.html">시작 문제</a></li><li><a href="platform/windows/display-issues.html">화면 표시 문제</a></li><li><a href="platform/windows/copy-and-paste.html">복사와 붙여 넣기 문제</a></li><li><a href="platform/windows/text-size.html">글자 크기</a></li><li><a href="platform/windows/permission-problems.html">권한 문제</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">설치와 업그레이드</a></li><li><a href="platform/mac/display-issues.html">화면 표시 문제</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">설치와 업그레이드</a></li><li><a href="platform/linux/missing-libraries.html">누락된 라이브러리</a></li><li><a href="platform/linux/display-issues.html">화면 표시 문제</a></li><li><a href="platform/linux/blank-window.html">메인 창이 비어 있을 때</a></li><li><a href="platform/linux/distro-packages.html">Linux 배포판 패키지</a></li><li><a href="platform/linux/gtk-theme.html">잘못된 GTK 테마</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">입력 방식</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">도움 받기</a></li><li><a href="studying.html">공부하기</a></li><li><a href="editing.html">추가와 편집</a></li><li class="group"><details><summary>카드 템플릿</summary><ul><li><a href="templates/intro.html">카드 템플릿</a></li><li><a href="templates/fields.html">교체 필드</a></li><li><a href="templates/generation.html">카드 생성</a></li><li><a href="templates/styling.html">스타일과 HTML</a></li><li><a href="templates/errors.html">검사와 오류</a></li></ul></details></li><li><a href="preferences.html">환경 설정</a></li><li><a href="deck-options.html">덱 옵션</a></li><li><a href="syncing.html">AnkiWeb과 동기화하기</a></li><li><a href="profiles.html">프로필</a></li><li><a href="browsing.html">탐색</a></li><li><a href="filtered-decks.html" aria-current="page" class="current">필터된 덱</a></li><li><a href="searching.html">검색</a></li><li class="group"><details><summary>가져오기</summary><ul><li><a href="importing/intro.html">가져오기</a></li><li><a href="importing/text-files.html">텍스트 파일</a></li><li><a href="importing/packaged-decks.html">압축된 덱</a></li></ul></details></li><li><a href="exporting.html">내보내기</a></li><li><a href="backups.html">백업</a></li><li><a href="files.html">파일 관리</a></li><li><a href="stats.html">통계</a></li><li><a href="media.html">미디어</a></li><li><a href="math.html">수식과 기호</a></li><li><a href="leeches.html">Leech</a></li><li><a href="addons.html">확장 프로그램</a></li><li><a href="troubleshooting.html">문제 해결</a></li><li><a href="sync-server.html">동기화 서버</a></li><li><a href="misc.html">기타</a></li><li><a href="contrib.html">기여하기</a></li><li><a href="resources.html">자료</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">소개</a></li><li><a href="../ankimobile/support.html">지원</a></li><li><a href="../ankimobile/interface-language.html">사용자 인터페이스 언어</a></li><li><a href="../ankimobile/syncing.html">클라우드 동기화</a></li><li><a href="../ankimobile/shared-decks.html">공유 덱</a></li><li><a href="../ankimobile/deck-list.html">덱 목록</a></li><li><a href="../ankimobile/study-screen.html">학습 화면</a></li><li><a href="../ankimobile/study-tools.html">학습 도구</a></li><li><a href="../ankimobile/editing.html">추가와 편집</a></li><li><a href="../ankimobile/preferences.html">환경 설정</a></li><li><a href="../ankimobile/collection-transfer.html">컬렉션 전송</a></li><li><a href="../ankimobile/tts.html">텍스트 읽어 주기(TTS)</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">사용자 지정 글꼴</a></li><li><a href="../ankimobile/night-mode.html">야간 모드 스타일</a></li><li><a href="../ankimobile/url-schemes.html">URL 스킴</a></li><li><a href="../ankimobile/reinstalling.html">여러 기기에 AnkiMobile 설치하기</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile 베타 테스트</a></li><li><a href="../ankimobile/more.html">기타 기능</a></li></ul></details><details class="tab"><summary class="tab-title">자주 묻는 질문</summary><ul><li><a href="../faqs/intro.html">소개</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">자동 백업 복원하기(잃어버린 데이터 복구하기)</a></li><li class="group"><details><summary>카드와 노트</summary><ul><li><a href="../faqs/linking-cards-together.html">카드끼리 연결할 수 있나요?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">카드 내용을 한 부분씩 차례로 보여 줄 수 있나요?</a></li><li><a href="../faqs/card-template-has-a-problem.html">카드 템플릿에 오류가 있습니다</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">카드가 뒤집혀 나오거나 두 번 나타납니다</a></li><li><a href="../faqs/characters-are-cut-off.html">글자가 잘려 보입니다</a></li><li><a href="../faqs/customizing-mathjax.html">MathJax 맞춤 설정</a></li><li><a href="../faqs/errors-when-recording.html">녹음할 때 생기는 오류</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">카드에 불필요한 글자가 나타납니다</a></li><li><a href="../faqs/multiple-choice-questions.html">객관식 문제</a></li><li><a href="../faqs/no-cloze-found-on-card.html">카드에 빈칸이 없습니다</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">컬렉션의 카드 인쇄하기</a></li><li><a href="../faqs/removing-duplicate-note-types.html">중복된 노트 유형 삭제하기</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">“Note not updated, as note type has been modified since you first imported the note, and 'Merge note types' was not enabled”(노트를 처음 가져온 뒤 노트 유형이 수정되었고 ‘노트 타입 병합’을 켜지 않아 노트를 업데이트하지 않음)</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">소리/이미지 미디어 파일이 사라졌습니다!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">필드 하나를 여러 필드로 나누기</a></li><li><a href="../faqs/text-to-speech-support.html">텍스트 읽어 주기(TTS) 지원</a></li><li><a href="../faqs/sticky-fields.html">새 카드를 추가할 때 일부 필드가 비워지지 않습니다!</a></li></ul></details></li><li class="group"><details><summary>덱</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">원하는 덱이 AnkiWeb에서 사라졌습니다</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">공유 덱에서 이미지가 표시되지 않거나 오디오가 재생되지 않습니다</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">카드가 “기본” 덱에 들어갑니다</a></li><li><a href="../faqs/hiding-decks.html">덱 숨기기</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">다른 사람과 함께 덱을 만들려면 어떻게 해야 하나요?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">카드를 다른 덱으로 옮기려면 어떻게 해야 하나요?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">두 덱 병합하기/합치기</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">JavaScript가 제대로 작동하지 않는 공유 덱</a></li><li><a href="../faqs/timestamps-in-the-future.html">미래 시점의 타임스탬프 때문에 가져오기/내보내기가 실패합니다</a></li></ul></details></li><li class="group"><details><summary>일정</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki가 카드를 모두 보여 주지 않습니다!</a></li><li><a href="../faqs/study-in-a-particular-order.html">카드를 특정한 순서로 공부할 수 있나요?</a></li><li><a href="../faqs/due-times-after-a-break.html">공부를 쉰 뒤의 만기</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">같은 카드가 중복으로 나옵니다</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">“어려움”/“알맞음”의 복습간격이 “알맞음”/“쉬움”보다 깁니다</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">휴가를 떠납니다. 스케줄러를 잠시 멈출 수 있나요?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">학습 단계가 생략되거나 반복됩니다</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">덱의 학습 진도 초기화하기</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">큰 시험을 준비할 때 쓰는 Anki 설정</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 스케줄러</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki V3 스케줄러</a></li><li><a href="../faqs/timezone-handling-changes.html">시간대 처리 방식 변경</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki는 어떤 간격 반복 알고리즘을 사용하나요?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS 자주 묻는 질문</a></li></ul></details></li><li class="group"><details><summary>동기화와 AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb 계정 삭제</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb에 파일 크기 제한이 있나요?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">일부 덱만 동기화할 수 있나요?</a></li><li><a href="../faqs/email-verification.html">이메일 인증</a></li><li><a href="../faqs/emails-not-being-received.html">이메일이 오지 않습니다</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">동기화 중에 나타나는 “네트워크 오류가 발생함.” 메시지</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">미디어 파일은 동기화하는 데 시간이 걸릴 수 있습니다</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com이 이메일을 아무 알림 없이 버립니다</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">여러 프로필 동기화하기</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">동기화 중에 나타나는 “접속 시간이 초과되었습니다.” 오류</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">AnkiWeb이나 모바일 앱에서 소리/이미지가 나오지 않습니다</a></li></ul></details></li><li class="group"><details><summary>데스크톱용 Anki</summary><ul><li><a href="../faqs/shortcut-not-working.html">단축키가 작동하지 않습니다</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki가 로컬 포트에 연결할 수 있어야 합니다</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki가 시계가 맞지 않는다고 합니다</a></li><li><a href="../faqs/changing-the-font.html">글꼴 바꾸기</a></li><li><a href="../faqs/changing-the-interface-language.html">인터페이스 언어 바꾸기</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">백신 프로그램에서 Anki가 감염되었다고 나옵니다!</a></li><li><a href="../faqs/running-from-python.html">Python에서 Anki 실행하기</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina 디스플레이에서 스크린샷이 크고 흐릿하게 보입니다</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">AnkiMobile 환불 요청하기</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">AnkiMobile 충돌 로그 수집하기</a></li></ul></details></li><li class="group"><details><summary>다른 앱</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid에는 별도의 지원 사이트가 있습니다</a></li><li><a href="../faqs/anki-knockoffs.html">Anki 모방 앱</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal은 여기서 지원하지 않습니다</a></li><li><a href="../faqs/we-do-not-make-robots.html">저희는 로봇을 만들지 않습니다</a></li></ul></details></li><li class="group"><details><summary>기타</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 지원이 종료되었습니다</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 확장 프로그램</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">회사나 학교에서 Anki를 사용할 수 있나요?</a></li><li><a href="../faqs/how-can-i-donate.html">어떻게 기부할 수 있나요?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">이 번역에 대하여</a></div></nav>
+<main>
+<article>
+<h1>필터된 덱과 벼락치기</h1>
+<p class="lead">필터된 덱</p>
+<div class="callout callout-info" role="note"><p>이 페이지는 Anki 문서의 <a href="https://docs.ankiweb.net/manual/filtered-decks" rel="noopener">영어 원문 페이지</a>를 Claude가 옮긴 비공식 AI 번역입니다(영어판 9bbf015de0). Ankitects와는 관련이 없습니다. 라이선스: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">이 번역에 대한 안내와 오류 신고</a>.</p>
+</div>
+<p>Anki에서 일반 덱을 공부할 때는 정해진 수의 카드만 표시됩니다. 즉, Anki가 보기에 곧 잊어버릴 것 같은 카드와 하루 한도만큼의 새 카드만 나옵니다. 이 방식은 필요 이상으로 공부에 시간을 쓰지 않게 해 주므로 대체로 유용합니다. 하지만 시험에 대비해 복습하거나 특정 내용에 집중해야 할 때처럼, 평소의 한도를 벗어나 공부하는 편이 나을 때도 있습니다. 이를 위해 Anki에는 “필터된 덱”이라는 다른 종류의 덱이 있습니다.</p>
+<p>필터된 덱으로는 여러 가지를 할 수 있습니다. 카드 미리 보기, 시험 전 벼락치기, 특정 태그 공부하기, 밀린 복습을 특정 정렬 순서로 처리하기, 일정보다 앞당겨 복습하기, 그날 틀리게 답한 카드 다시 보기 등에 쓸 수 있습니다.</p>
+<h2 id="custom-study">맞춤 스터디<a class="anchor" href="#custom-study" aria-hidden="true">#</a></h2>
+<p>필터된 덱을 만드는 가장 쉬운 방법은 맞춤 스터디 버튼을 사용하는 것입니다. 이 버튼은 덱을 클릭하면 화면 아래쪽에 나타납니다. 맞춤 스터디에는 그날 틀리게 답한 카드 복습처럼 자주 하는 작업을 위한 편리한 필터가 미리 준비되어 있습니다. 맞춤 스터디는 “맞춤 공부 세션”이라는 필터된 덱을 만들고 자동으로 열어 줍니다.</p>
+<p>“맞춤 공부 세션” 덱이 이미 있으면, 새 덱이 만들어지기 전에 기존 덱이 비워집니다. 맞춤 스터디 덱을 남겨 두고 싶다면 덱 목록에서 이름을 바꾸면 됩니다.</p>
+<p>각 옵션을 간단히 정리하면 다음과 같습니다.</p>
+<p><strong>오늘의 새 카드 제한 늘리기</strong><br>
+지금 공부하고 있는 덱에 새 카드를 더 추가합니다. 다른 옵션과 달리 이 옵션은 새 필터된 덱을 만들지 않고 기존 덱을 수정합니다.</p>
+<p><strong>오늘의 복습 카드 제한 늘리기</strong><br>
+오늘 만기인 복습 중 일부가 일일 복습 한도 때문에 표시되지 않았다면, 이 옵션으로 더 표시할 수 있습니다. 새 카드 옵션과 마찬가지로 이 옵션도 기존 덱을 수정합니다.</p>
+<p><strong>잊어버린 카드 복습하기</strong><br>
+지정한 일수 안에 “다시”(1)로 답한 카드를 모두 표시합니다.</p>
+<p><strong>앞당겨 복습하기</strong><br>
+가까운 시일 안에(지정한 일수 이내) 만기가 될 카드를 표시합니다. 휴가 전에 오래된 카드 일부를 미리 복습해 둘 때 유용하지만, 최근에 익힌 카드에는 도움이 되지 않습니다. 자세한 내용은 아래 <a href="filtered-decks.html#reviewing-ahead">앞당겨 복습하기</a> 섹션을 참고하세요.</p>
+<p><strong>새 카드 미리 보기</strong><br>
+최근에 추가한 카드를 표시합니다. 카드에 답해도 복습 카드로 바뀌지 않습니다.</p>
+<p><strong>카드 상태 또는 태그별로 공부하기</strong><br>
+현재 덱에서 공부할 카드를 원하는 수만큼 고릅니다. 새 카드만, 만기인 카드만, 또는 모든 카드를 고를 수 있으며, “태그 선택”을 클릭하면 고른 카드를 태그로 좁힐 수도 있습니다. 덱의 카드를 모두 보고 싶다면(예를 들어 큰 시험을 앞두고 공부할 때) 카드 수를 덱에 있는 카드 수보다 크게 설정하면 됩니다.</p>
+<h2 id="home-decks">원래 덱<a class="anchor" href="#home-decks" aria-hidden="true">#</a></h2>
+<p>필터된 덱으로 옮겨진 카드는 원래 있던 덱과의 연결을 유지합니다. 이 덱을 카드의 “원래 덱”이라고 합니다.</p>
+<p>필터된 덱에서 공부한 카드는 자동으로 원래 덱으로 돌아갑니다. 설정에 따라 한 번 복습한 뒤에 돌아갈 수도 있고, 여러 번 복습한 뒤에 돌아갈 수도 있습니다.</p>
+<p>모든 카드를 한꺼번에 원래 덱으로 되돌릴 수도 있습니다.</p>
+<ul>
+<li>덱 개요 화면의 “비우기” 버튼을 누르면 필터된 덱의 모든 카드가 원래 덱으로 돌아가지만, 비워진 필터된 덱은 삭제되지 않습니다. 나중에 다시 모으기 버튼으로 덱을 다시 채우고 싶을 때 유용할 수 있습니다.</li>
+<li>필터된 덱을 삭제하면 “비우기”와 같은 일이 일어나고, 비워진 덱이 덱 목록에서도 사라집니다. 필터된 덱을 삭제해도 카드는 하나도 삭제되지 않습니다.</li>
+</ul>
+<h2 id="creating-manually">직접 만들기<a class="anchor" href="#creating-manually" aria-hidden="true">#</a></h2>
+<p>고급 사용자는 미리 준비된 필터를 쓰는 대신, 원하는 검색 문자열, 즉 “필터”로 필터된 덱을 만들 수 있습니다. 필터된 덱을 직접 만들려면 도구 메뉴에서 “필터된 덱 만들기”를 선택하세요.</p>
+<p>모으기 버튼을 클릭하면 지정한 설정에 맞는 카드를 Anki가 찾아 원래 있던 덱에서 새 필터된 덱으로 잠시 옮기므로, 그 카드를 공부할 수 있습니다.</p>
+<p>같은 필터 옵션으로 카드를 다시 가져오고 싶다면(예를 들어 특정 태그가 붙은 카드를 매일 모두 공부하고 싶다면) 덱 개요 화면 아래쪽의 다시 모으기 버튼을 사용하면 됩니다.</p>
+<p><strong>찾기</strong> 영역은 Anki가 수집할 카드를 정합니다. 태그로 범위를 좁히거나 특정 횟수만큼 잊어버린 카드를 찾는 등, 탐색 창에서 할 수 있는 검색은 필터된 덱에서도 모두 할 수 있습니다. 여러 가지 검색 방법에 대한 자세한 내용은 설명서의 <a href="searching.html">검색</a> 섹션을 참고하세요.</p>
+<p>필터된 덱에는 일시중단되었거나 미뤄진 카드, 이미 다른 필터된 덱에 들어 있는 카드를 가져올 수 없습니다. 그래서 탐색 창에서 검색했을 때 나오는 카드 중에도 필터된 덱에 들어가지 않는 카드가 있을 수 있습니다.</p>
+<p><strong>개수 제한</strong> 옵션은 덱에 수집할 카드 수를 정합니다. 선택한 순서는 카드를 수집하는 순서와 복습하는 순서를 모두 결정합니다. 예를 들어 “많이 틀린 순서대로”와 개수 제한 20을 선택하면, 가장 많이 실패한 카드 20개만 표시됩니다.</p>
+<p><strong>두번째 필터 활성화</strong> 옵션을 켜면 서로 다른 두 검색으로 이루어진 필터된 덱을 만들 수 있습니다. 예를 들어 만기인 카드는 한 가지 순서로, 그보다 적은 수의 새 카드는 다른 순서로 넣을 수 있습니다.</p>
+<h2 id="order">순서<a class="anchor" href="#order" aria-hidden="true">#</a></h2>
+<p>“카드, 선택 기준” 옵션은 카드가 표시되는 순서를 정합니다. 선택한 최대 카드 수가 필터 조건에 맞는 카드 수보다 적으면, Anki는 이렇게 정렬된 목록의 끝에 있는 카드부터 제외합니다.</p>
+<p><strong>공부한 지 오래된 것부터</strong><br>
+복습에서 가장 오랫동안 보지 않은 카드를 먼저 표시합니다.</p>
+<p><strong>랜덤</strong><br>
+필터 조건에 맞는 모든 카드를 정해진 순서 없이 무작위로 섞습니다.</p>
+<p><strong>복습간격이 짧은 것부터</strong><br>
+복습간격이 가장 짧은 카드를 먼저 표시합니다.</p>
+<p><strong>복습간격이 긴 것부터</strong><br>
+복습간격이 가장 긴 카드를 먼저 표시합니다.</p>
+<p><strong>많이 틀린 순서대로</strong><br>
+가장 많이 실패한 카드를 먼저 표시합니다.</p>
+<p><strong>추가한 순서대로</strong><br>
+가장 먼저 추가한 카드, 즉 만든 날짜가 가장 이른 카드부터 표시합니다.</p>
+<p><strong>만기 순서대로</strong><br>
+만기가 가장 이른 카드를 먼저 표시합니다.</p>
+<p><strong>추가일자 내림차순</strong><br>
+덱에 가장 최근에 추가한 카드를 먼저 표시합니다. (“추가한 순서대로”의 반대입니다.)</p>
+<p><strong>늦은 정도의 상대값</strong><br>
+잊어버렸을 가능성이 가장 높은 카드를 먼저 표시합니다. 밀린 복습이 많아 다 끝내기까지 시간이 걸릴 수 있을 때, 그사이 잊어버리는 카드를 줄이고 싶다면 유용합니다.</p>
+<p>SM-2 알고리즘을 사용할 때 늦은 정도는 카드가 만기를 얼마나 넘겼는지와 카드의 복습간격이 얼마나 긴지를 비교해 정해집니다. 예를 들어 현재 복습간격이 5일이고 만기를 2일 넘긴 카드는, 현재 복습간격이 10일이고 만기를 3일 넘긴 카드보다 먼저 표시됩니다.</p>
+<p>FSRS를 사용할 때는 각 카드의 기억 확률과 덱 사전 설정의 목표 기억률을 바탕으로 늦은 정도를 계산합니다.</p>
+<h2 id="steps--returning">학습 단계와 원래 덱 복귀<a class="anchor" href="#steps--returning" aria-hidden="true">#</a></h2>
+<p>기본적으로 Anki는 카드의 원래 덱에 설정된 학습 단계를 사용합니다. 새 카드를 학습할 때 보통 두 번 복습해야 한다면, 필터된 덱에서 공부할 때도 마찬가지입니다. (재)학습 단계가 어떻게 작동하는지는 <a href="deck-options.html#learning-steps">덱 옵션</a> 섹션을 참고하세요.</p>
+<p>(재)학습이 끝나면 카드는 원래 덱으로 돌아갑니다. 따라서 학습 단계가 3개라면, 새 카드는 “알맞음” 버튼을 세 번 누르거나 “쉬움” 버튼을 한 번 누르면 원래 덱으로 돌아갑니다.</p>
+<p>일정 재조정을 끈 필터된 덱에서는 버튼이 4개 표시됩니다. <strong>다시</strong>, <strong>어려움</strong>, <strong>알맞음</strong> 버튼의 대기 시간은 직접 설정할 수 있습니다. <strong>쉬움</strong> 버튼을 누르면 카드가 필터된 덱에서 빠집니다.</p>
+<h2 id="due-reviews">만기인 복습 카드<a class="anchor" href="#due-reviews" aria-hidden="true">#</a></h2>
+<p>필터된 덱에 복습할 때가 된 카드가 들어 있으면, 그 카드는 원래 덱에서와 똑같이 표시됩니다. 화면 아래쪽의 복습 카드 수에 포함되고, 얼마나 잘 기억했는지를 네 가지 중에서 고를 수 있습니다. 맞게 답하면 카드는 원래 덱으로 돌아가고, 다음 복습간격은 원래 덱의 설정에 따라 조정됩니다. 카드를 잊어버렸다면 원래 덱에 정해진 재학습 단계에 따라 표시됩니다.</p>
+<h2 id="reviewing-ahead">앞당겨 복습하기<a class="anchor" href="#reviewing-ahead" aria-hidden="true">#</a></h2>
+<p>검색에 아직 만기가 되지 않은 카드가 포함되어 있으면, Anki는 그 복습을 예정보다 앞당겨 표시합니다.</p>
+<p>이때 Anki는 예정보다 얼마나 일찍 복습하는지를 따지는 특별한 알고리즘을 사용합니다. 곧 만기가 될 카드였다면, 제때 복습했을 때 받았을 복습간격과 비슷한 새 복습간격이 주어집니다. 하지만 마지막으로 복습한 지 얼마 되지 않아 만기가 한참 남은 카드를 복습하면, 새 복습간격은 이전 복습간격과 비슷합니다. 그 사이에서는 얼마나 일찍 복습했느냐에 따라 점진적으로 달라집니다.</p>
+<p><strong>맞춤 스터디의 “앞당겨 복습하기” 설정은 반복해서 쓰기에 적합하지 않습니다</strong>. 마지막으로 복습한 지 얼마 되지 않은 카드를 다시 복습해도 일정에는 거의 영향이 없기 때문입니다. 예를 들어 복습간격이 1일이고 내일 만기인 카드는 일찍 복습해도 여전히 내일 만기입니다. 여행 전에 일주일 치 카드를 미리 공부하는 데 이 설정을 쓰면, 성숙 카드는 먼 미래로 일정이 다시 잡히지만 새 카드는 짧은 복습간격에 머뭅니다. 아직 새 카드를 충분히 익히지 못해서 일정이 더 멀리 잡히지 않기 때문입니다. 다음 날 또 앞당겨 복습해도 같은 새 카드를 다시 보게 될 뿐, 얻는 것은 거의 없습니다.</p>
+<h2 id="rescheduling">일정 재조정<a class="anchor" href="#rescheduling" aria-hidden="true">#</a></h2>
+<p>기본적으로 Anki는 필터된 덱에서 답한 결과에 따라 일정을 바꾼 뒤 카드를 원래 덱으로 돌려보냅니다.</p>
+<p>이렇게 하지 않으려면 <strong>덱에서의 답변을 기준으로 카드 일정 조정하기</strong> 옵션을 끄세요. 이 옵션을 끄면 카드가 단순한 “미리 보기 모드”로 표시되고, 원래 덱으로 돌아갈 때도 처음 상태 그대로입니다.</p>
+<h2 id="catching-up">밀린 복습 처리하기<a class="anchor" href="#catching-up" aria-hidden="true">#</a></h2>
+<p>복습이 밀렸을 때는 필터된 덱이 밀린 분량을 처리하는 데 유용할 수 있습니다. 한 Anki 사용자는 필터된 덱으로 밀린 복습을 처리하는 방법을 다음과 같이 설명합니다.</p>
+<pre><code class="language-text">    필터된 하위 덱을 만들어 밀린 카드 800개를 처리했는데, 저에게는 아주
+    효과가 좋았습니다.
+
+    최근 만기 필터: &quot;is:due prop:due&gt;-7&quot;
+
+    만기 지남 필터: &quot;is:due prop:due&lt;=-7&quot;
+
+    그러면 최근 만기 덱에는 지난 일주일 동안 만기가 된 카드가 들어갑니다.
+    정기적으로 만기가 되는 카드가 들어오는 덱이므로 매일 공부해야 합니다.
+    이렇게 하면 밀린 복습이 없는 것처럼 공부할 수 있습니다.
+
+    만기 지남 덱에는 밀린 카드, 즉 제때 공부하지 못한 카드가 들어갑니다.
+    이 카드들은 새 카드처럼 공부하면 됩니다. 공부한 카드는 다시
+    일반 카드로 돌아가므로, 최근 만기 덱만 잘 관리하면 만기가 지난 카드
+    수는 절대 늘어나지 않습니다.
+
+    얼마나 걸리는지는 정기적으로 만기가 되는 카드 외에 만기가 지난 카드를
+    매일 몇 개씩 더 공부하느냐에 달려 있습니다. 내킬 때 한꺼번에 몰아서
+    해치워도 되고, 새 카드처럼 하루에 정해진 개수만큼 해도 됩니다. 선택은
+    자유입니다.</code></pre>
+
+</article>
+<div class="pager"><a class="prev" href="browsing.html">← 탐색</a><a class="next" href="searching.html">검색 →</a></div>
+</main>
+<nav class="toc" aria-label="이 페이지의 내용"><div class="toc-title">이 페이지의 내용</div><ul><li class="d2"><a href="#custom-study">맞춤 스터디</a></li><li class="d2"><a href="#home-decks">원래 덱</a></li><li class="d2"><a href="#creating-manually">직접 만들기</a></li><li class="d2"><a href="#order">순서</a></li><li class="d2"><a href="#steps--returning">학습 단계와 원래 덱 복귀</a></li><li class="d2"><a href="#due-reviews">만기인 복습 카드</a></li><li class="d2"><a href="#reviewing-ahead">앞당겨 복습하기</a></li><li class="d2"><a href="#rescheduling">일정 재조정</a></li><li class="d2"><a href="#catching-up">밀린 복습 처리하기</a></li></ul></nav>
+</div>
+</body>
+</html>

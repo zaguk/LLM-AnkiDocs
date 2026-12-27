@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="eo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Serĉado · Neoficiala AI-traduko de la Anki-dokumentaro</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/searching.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/searching">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/searching.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/searching.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/searching.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/searching.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/searching.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/searching.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/searching.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/searching.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/searching.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/searching.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/searching.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/searching.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/searching.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/searching.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/searching.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/searching.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/searching.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/searching.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/searching.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/searching">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/searching.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/searching.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/searching.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/searching.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="eo" data-stem="1" data-root="../../" data-noresults="Neniu rezulto" data-unmark="Serĉitaj vortoj. Alklaku unu el ili aŭ premu Esc por forigi la emfazon">
+<header class="top">
+<button class="menu" aria-label="Menuo" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menuo">☰</a></noscript>
+<a class="brand" href="../index.html">Neoficiala AI-traduko de la Anki-dokumentaro</a>
+<div class="search"><input type="search" placeholder="Serĉi" aria-label="Serĉi" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Lingvo" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/searching.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../ko/manual/searching.html" data-lang="ko" data-same>한국어</option><option value="../../vi/manual/searching.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../tr/manual/searching.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/searching.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/searching.html" data-lang="sv" data-same>Svenska</option><option value="../../hu/manual/searching.html" data-lang="hu" data-same>Magyar</option><option value="../../fi/manual/searching.html" data-lang="fi" data-same>Suomi</option><option value="../../ca/manual/searching.html" data-lang="ca" data-same>Català</option><option value="../../el/manual/searching.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/searching.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/searching.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/searching.html" data-lang="kk" data-same>Қазақша</option><option value="searching.html" data-lang="eo" data-same selected>Esperanto</option><option value="../../gl/manual/searching.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/searching.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/searching.html" data-lang="ar" data-same>العربية</option><option value="../../fa/manual/searching.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/searching.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/searching.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/searching.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="Lingvo">Esperanto</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/searching.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../ko/manual/searching.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../vi/manual/searching.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../tr/manual/searching.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/searching.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/searching.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../hu/manual/searching.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../fi/manual/searching.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../ca/manual/searching.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../el/manual/searching.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/searching.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/searching.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/searching.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="searching.html" hreflang="eo" lang="eo" aria-current="true">Esperanto</a></li><li><a href="../../gl/manual/searching.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/searching.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/searching.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../fa/manual/searching.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/searching.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/searching.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/searching.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Oficiala dokumentaro de Anki (en la angla)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menuo"><details class="tab" open><summary class="tab-title">Gvidlibro de Anki por komputilo</summary><ul><li><a href="intro.html">Enkonduko</a></li><li><a href="getting-started.html">Unuaj paŝoj</a></li><li><a href="background.html">Fonaj informoj</a></li><li class="group"><details><summary>Rimarkoj pri platformoj</summary><ul><li><a href="platform/intro.html">Rimarkoj pri platformoj</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Instalado kaj ĝisdatigado</a></li><li><a href="platform/windows/installation-issues.html">Problemoj pri instalado</a></li><li><a href="platform/windows/startup-issues.html">Problemoj pri lanĉo</a></li><li><a href="platform/windows/display-issues.html">Problemoj pri vidigo</a></li><li><a href="platform/windows/copy-and-paste.html">Problemoj pri kopiado kaj algluado</a></li><li><a href="platform/windows/text-size.html">Grandeco de teksto</a></li><li><a href="platform/windows/permission-problems.html">Problemoj pri atingopermesoj</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Instalado kaj ĝisdatigado</a></li><li><a href="platform/mac/display-issues.html">Problemoj pri vidigo</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Instalado kaj ĝisdatigado</a></li><li><a href="platform/linux/missing-libraries.html">Mankantaj bibliotekoj</a></li><li><a href="platform/linux/display-issues.html">Problemoj pri vidigo</a></li><li><a href="platform/linux/blank-window.html">Malplena ĉefa fenestro</a></li><li><a href="platform/linux/distro-packages.html">Pakaĵoj de Linux-distribuoj</a></li><li><a href="platform/linux/gtk-theme.html">Malĝusta GTK-etoso</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Enigmetodoj</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Kiel ricevi helpon</a></li><li><a href="studying.html">Lernado</a></li><li><a href="editing.html">Aldonado kaj redaktado</a></li><li class="group"><details><summary>Kartoŝablonoj</summary><ul><li><a href="templates/intro.html">Kartoŝablonoj</a></li><li><a href="templates/fields.html">Kampaj anstataŭigoj</a></li><li><a href="templates/generation.html">Kreado de kartoj</a></li><li><a href="templates/styling.html">Stilo kaj HTML</a></li><li><a href="templates/errors.html">Kontroloj kaj eraroj</a></li></ul></details></li><li><a href="preferences.html">Preferoj</a></li><li><a href="deck-options.html">Agordoj de kartaro</a></li><li><a href="syncing.html">Samtempigo kun AnkiWeb</a></li><li><a href="profiles.html">Profiloj</a></li><li><a href="browsing.html">Foliumado</a></li><li><a href="filtered-decks.html">Filtritaj kartaroj</a></li><li><a href="searching.html" aria-current="page" class="current">Serĉado</a></li><li class="group"><details><summary>Enportado</summary><ul><li><a href="importing/intro.html">Enportado</a></li><li><a href="importing/text-files.html">Tekstaj dosieroj</a></li><li><a href="importing/packaged-decks.html">Pakitaj kartaroj</a></li></ul></details></li><li><a href="exporting.html">Elportado</a></li><li><a href="backups.html">Sekurkopioj</a></li><li><a href="files.html">Administrado de dosieroj</a></li><li><a href="stats.html">Statistikoj</a></li><li><a href="media.html">Aŭdvidaĵoj</a></li><li><a href="math.html">Matematiko kaj simboloj</a></li><li><a href="leeches.html">Forgesemaj kartoj</a></li><li><a href="addons.html">Aldonaĵoj</a></li><li><a href="troubleshooting.html">Solvado de problemoj</a></li><li><a href="sync-server.html">Samtempiga servilo</a></li><li><a href="misc.html">Diversaĵoj</a></li><li><a href="contrib.html">Kontribuado</a></li><li><a href="resources.html">Rimedoj</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Enkonduko</a></li><li><a href="../ankimobile/support.html">Subteno</a></li><li><a href="../ankimobile/interface-language.html">Lingvo de la fasado</a></li><li><a href="../ankimobile/syncing.html">Samtempigo per la nubo</a></li><li><a href="../ankimobile/shared-decks.html">Kunhavigitaj kartaroj</a></li><li><a href="../ankimobile/deck-list.html">La listo de kartaroj</a></li><li><a href="../ankimobile/study-screen.html">La lernada ekrano</a></li><li><a href="../ankimobile/study-tools.html">Iloj por lernado</a></li><li><a href="../ankimobile/editing.html">Aldonado kaj redaktado</a></li><li><a href="../ankimobile/preferences.html">Preferoj</a></li><li><a href="../ankimobile/collection-transfer.html">Transigo de kolekto</a></li><li><a href="../ankimobile/tts.html">Voĉlegado</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Propraj tiparoj</a></li><li><a href="../ankimobile/night-mode.html">Stilo por la nokta reĝimo</a></li><li><a href="../ankimobile/url-schemes.html">Skemoj de retadresoj</a></li><li><a href="../ankimobile/reinstalling.html">Instalo de AnkiMobile sur pluraj aparatoj</a></li><li><a href="../ankimobile/beta-testing.html">Beta-testado de AnkiMobile</a></li><li><a href="../ankimobile/more.html">Pliaj funkcioj</a></li></ul></details><details class="tab"><summary class="tab-title">Oftaj demandoj</summary><ul><li><a href="../faqs/intro.html">Enkonduko</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Restarigo el aŭtomata sekurkopio (savado de perditaj datumoj)</a></li><li class="group"><details><summary>Kartoj kaj notoj</summary><ul><li><a href="../faqs/linking-cards-together.html">Ĉu mi povas ligi kartojn unu al la alia?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Ĉu mi povas montri la partojn de karto unu post la alia?</a></li><li><a href="../faqs/card-template-has-a-problem.html">La kartoŝablono havas problemon</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Kartoj estas en mala direkto / aperas dufoje</a></li><li><a href="../faqs/characters-are-cut-off.html">Signoj aperas nekomplete</a></li><li><a href="../faqs/customizing-mathjax.html">Alĝustigo de MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Eraroj dum sonregistrado</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Kromaj signoj aperas sur kartoj</a></li><li><a href="../faqs/multiple-choice-questions.html">Plurelektaj demandoj</a></li><li><a href="../faqs/no-cloze-found-on-card.html">Neniu truo estis trovita en la karto</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Presado de kartoj el via kolekto</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Forigo de duoblaj nototipoj</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">“Ne ĝisdatigis noton, ĉar nototipo estis modifita ekde via unua enporto de la noto kaj la agordo ‘Kunfandi nototipojn’ estis malaktiva”</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Aŭdvidaĵoj (sonoj/bildoj) malaperis!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Disdivido de kampo en plurajn kampojn</a></li><li><a href="../faqs/text-to-speech-support.html">Subteno de voĉlegado</a></li><li><a href="../faqs/sticky-fields.html">Kiam mi aldonas novan karton, iuj kampoj ne malpleniĝas!</a></li></ul></details></li><li class="group"><details><summary>Kartaroj</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Kartaro, kiun mi volas, malaperis el AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">Kunhavigita kartaro ne montras bildojn / ne ludas sonon</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Kartoj metiĝas en la kartaron “Implicita”</a></li><li><a href="../faqs/hiding-decks.html">Kaŝado de kartaroj</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Kiel mi povas krei kartaron kune kun iu alia?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">Kiel mi povas movi kartojn inter kartaroj?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Kunfando/kunigo de du kartaroj</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Kunhavigitaj kartaroj kun nefunkcianta JavaScript</a></li><li><a href="../faqs/timestamps-in-the-future.html">Enporto/elporto malsukcesas pro tempindikoj en la estonteco</a></li></ul></details></li><li class="group"><details><summary>Planado</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki ne montras al mi ĉiujn miajn kartojn!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Ĉu mi povas lerni miajn kartojn en difinita ordo?</a></li><li><a href="../faqs/due-times-after-a-break.html">Limdatoj post paŭzo</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Aperas kromaj kopioj de karto</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">La intertempo de “Malfacila”/“Bona” estas pli longa ol tiu de “Bona”/“Facila”</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Mi ferios. Ĉu mi povas paŭzigi la planilon?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Lernpaŝoj estas preterpasataj aŭ ripetataj</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Nuligo de la progreso en kartaro</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Agordoj de Anki por prepariĝi al granda ekzameno</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">La planilo de Anki 2.1</a></li><li><a href="../faqs/the-2021-scheduler.html">La planilo V3 de Anki</a></li><li><a href="../faqs/timezone-handling-changes.html">Ŝanĝoj en la traktado de horzonoj</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Kiun algoritmon de interspaca ripetado uzas Anki?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Oftaj demandoj pri FSRS</a></li></ul></details></li><li class="group"><details><summary>Samtempigo kaj AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">Forigo de AnkiWeb-konto</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Ĉu estas limoj por la grando de dosieroj en AnkiWeb?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Ĉu mi povas samtempigi nur iujn el miaj kartaroj?</a></li><li><a href="../faqs/email-verification.html">Konfirmo de retpoŝtadreso</a></li><li><a href="../faqs/emails-not-being-received.html">Retmesaĝoj ne alvenas</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">“Okazis retkonekta eraro.” dum samtempigo</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Samtempigo de aŭdvidaĵoj povas daŭri iom da tempo</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com forĵetas retmesaĝojn sen averto</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Samtempigo de pluraj profiloj</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Eraroj “Templimo de retkonekto atingita, reprovu.” dum samtempigo</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Sonoj/bildoj ne aperas en AnkiWeb aŭ en la programoj por porteblaj aparatoj</a></li></ul></details></li><li class="group"><details><summary>Anki por komputilo</summary><ul><li><a href="../faqs/shortcut-not-working.html">Fulmoklavo ne funkcias</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki devas povi konektiĝi al loka pordo</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki diras, ke mia horloĝo estas malĝusta</a></li><li><a href="../faqs/changing-the-font.html">Ŝanĝo de la tiparo</a></li><li><a href="../faqs/changing-the-interface-language.html">Ŝanĝo de la lingvo de la fasado</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">Mia senvirusigilo diras, ke Anki estas infektita!</a></li><li><a href="../faqs/running-from-python.html">Rulado de Anki el Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Ekrankopioj estas grandaj kaj neklaraj sur Retina-ekranoj</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Kiel peti repagon por AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Kiel trovi la protokolojn pri kolapsoj de AnkiMobile</a></li></ul></details></li><li class="group"><details><summary>Aliaj programoj</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid havas apartan subtenan retejon</a></li><li><a href="../faqs/anki-knockoffs.html">Imitaĵoj de Anki</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">Ĉi tie ni ne helpas pri AnkiUniversal</a></li><li><a href="../faqs/we-do-not-make-robots.html">Ni ne faras robotojn</a></li></ul></details></li><li class="group"><details><summary>Diversaĵoj</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">La subteno de Anki 2.0 finiĝis</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Aldonaĵoj por Anki 2.0</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Ĉu mi povas uzi Anki en firmao aŭ lernejo?</a></li><li><a href="../faqs/how-can-i-donate.html">Kiel mi povas donaci?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">Pri ĉi tiuj tradukoj</a></div></nav>
+<main>
+<article>
+<h1>Serĉado</h1>
+
+<div class="callout callout-info" role="note"><p>Ĉi tiu paĝo estas neoficiala AI-traduko, kiun Claude faris el la <a href="https://docs.ankiweb.net/manual/searching" rel="noopener">originala angla paĝo</a> de la Anki-dokumentaro (angla versio 9bbf015de0). Ĝi ne havas ligon kun Ankitects. Licenco: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Pri ĉi tiuj tradukoj kaj pri raportado de eraroj</a>.</p>
+</div>
+<div class="callout callout-note" role="note"><p>Surskriboj kun la marko <abbr class="en-tag" title="Surskribo lasita en la angla">EN</abbr> aperas en la angla, same kiel en la angla versio, ĉar ne eblis konfirmi ilian oficialan tradukon en ĉi tiun lingvon (ekzemple la tekstoj de la fasado de AnkiMobile ne estas publikaj) aŭ ĉar la programo mem montras ilin en la angla. Kie utile, post la surskribo aperas traduko inter krampoj. En via programo la vortumo povas esti alia.</p>
+</div>
+<p>La fenestro “Foliumi” kaj la filtritaj kartaroj uzas la saman manieron serĉi certajn kartojn/notojn. Per ĝi vi povas ankaŭ adapti la amplekson de la plejbonigo de FSRS.</p>
+<h2 id="simple-searches">Simplaj serĉoj<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
+<p>Kiam vi tajpas tekston en la serĉkampon, Anki trovas la kongruajn notojn kaj montras iliajn kartojn. Anki serĉas en ĉiuj kampoj de la notoj, sed ne en la etikedoj (kiel serĉi etikedojn, legu <a href="searching.html#tags-decks-cards-and-notes">pli sube sur ĉi tiu paĝo</a>). Kelkaj ekzemploj:</p>
+<p><code>dog</code><br>
+serĉas “dog”; kongruas ankaŭ vortoj kiel “doggy” kaj “underdog”.</p>
+<p><code>dog cat</code><br>
+trovas notojn, en kiuj estas kaj “dog” kaj “cat”, ekzemple “raining cats and dogs”.</p>
+<p><code>dog or cat</code><br>
+trovas notojn, en kiuj estas “dog” aŭ “cat”.</p>
+<p><code>dog (cat or mouse)</code><br>
+trovas notojn, en kiuj estas “dog” kaj “cat”, aŭ “dog” kaj “mouse”.</p>
+<p><code>-cat</code><br>
+trovas notojn sen “cat”.</p>
+<p><code>-cat -mouse</code><br>
+trovas notojn, en kiuj estas nek “cat” nek “mouse”.</p>
+<p><code>-(cat or mouse)</code><br>
+same kiel la antaŭa.</p>
+<p><code>&quot;a dog&quot;</code><br>
+trovas notojn, en kiuj estas ĝuste la signovico “a dog”, ekzemple “atta dog”, sed ne “dog a” aŭ “adog”.</p>
+<p><code>-&quot;a dog&quot;</code><br>
+trovas notojn sen la preciza signovico “a dog”.</p>
+<p><code>d_g</code><br>
+trovas notojn kun d, &lt;unu signo&gt;, g, ekzemple dog, dig, dug.</p>
+<p><code>d*g</code><br>
+trovas notojn kun d, &lt;nulo aŭ pli da signoj&gt;, g, ekzemple dg, dog, dung.</p>
+<p><code>w:dog</code><br>
+serĉas la vorton “dog”, ne nur signovicon: kongruas “dog”, sed nek “doggy” nek “underdog”. Necesas Anki 2.1.24+, AnkiMobile 2.1.61+ aŭ AnkiDroid 2.17+. Atentu, ke ŝanĝo de la tekstaranĝo povas esti interpretata kiel vortlimo: ekzemple, la serĉo <code>w:exam</code> trovas <strong>exam</strong>ple, ĉar la parto “exam” de tiu vorto estas en grasa skribo.</p>
+<p><code>w:dog*</code><br>
+trovas “dog” kaj “doggy”, sed ne “underdog”.</p>
+<p><code>w:*dog</code><br>
+trovas “dog” kaj “underdog”, sed ne “doggy”.</p>
+<p>Atentindaĵoj pri la supraj ekzemploj:</p>
+<ul>
+<li>Serĉkondiĉoj estas apartigataj per spacetoj.</li>
+<li>Se vi indikas plurajn serĉkondiĉojn, Anki serĉas notojn, kiuj kongruas kun ĉiuj el ili: inter la kondiĉoj estas subkomprenata <code>and</code>. En Anki 2.1.24+, AnkiMobile 2.0.60+ kaj AnkiDroid 2.17+ vi povas skribi ĝin eksplicite, se vi volas (<code>dog and cat</code> estas la sama kiel <code>dog cat</code>), sed pli malnovaj versioj de Anki traktas <code>and</code> kiel plian serĉatan vorton.</li>
+<li>Vi povas uzi <code>or</code>, se sufiĉas, ke kongruu nur unu el la kondiĉoj.</li>
+<li>Vi povas meti minussignon (<code>-</code>) antaŭ kondiĉon por trovi notojn, kiuj ne kongruas kun la kondiĉo.</li>
+<li>Vi povas grupigi serĉkondiĉojn, metante ilin inter krampojn, kiel en la ekzemplo <code>dog (cat or mouse)</code>. Tio gravas, kiam vi kombinas serĉojn kun OR kaj AND: en la ekzemplo, danke al la krampoj, kongruas “dog cat” aŭ “dog mouse”, dum sen ili kongruus “dog and cat” aŭ “mouse”.</li>
+<li>Anki povas serĉi ene de aranĝita teksto nur en la <a href="editing.html#customizing-fields">ordiga kampo</a>, kiun vi difinis. Se vi ekzemple aldonas “<strong>exa</strong>mple” en unu el viaj kampoj, kun la parto “exa” en grasa skribo, la serĉo <code>example</code> ne trovas ĝin, krom se tiu kampo estas la ordiga kampo. Se vorto ne estas aranĝita aŭ la aranĝo ne ŝanĝiĝas meze de la vorto, Anki povas trovi ĝin en ajna kampo.</li>
+<li>Ĉe latinaj literoj sen supersignoj normaj serĉoj ne distingas majusklojn kaj minusklojn: a–z kongruas kun A–Z kaj inverse. Ĉe aliaj literoj, ekzemple cirilaj aŭ la esperantaj ĉ kaj ŭ, norma serĉo distingas la usklecon, sed vi povas eviti tion, se vi serĉas laŭ vortlimoj aŭ per regula esprimo (<code>w:</code>, <code>re:</code>).</li>
+</ul>
+<h2 id="limiting-to-a-field">Limigo al unu kampo<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
+<p>Vi povas ankaŭ indiki, ke Anki trovu nur notojn, en kiuj certa kampo enhavas difinitan tekston. Malkiel ĉe la antaŭaj ekzemploj, serĉado en kampoj implicite postulas precizan kongruon.</p>
+<div class="callout callout-note" role="note"><p>La serĉoj sur ĉi tiu paĝo uzas la anglajn nomojn de la nototipo, la kampoj kaj la antaŭagordo, kiuj estas integritaj en Anki, ekzemple Basic, Front kaj Default. Via serĉo devas uzi la nomojn de via propra kolekto: se Anki kreis ilin, dum ĝia lingvo estis Esperanto, ili havas esperantajn nomojn. Serĉu do per tiuj, ekzemple “Fronto:dog” anstataŭ front:dog, “note:Baza” anstataŭ note:basic kaj “preset:Implicita” anstataŭ preset:&quot;Default&quot;.</p>
+</div>
+<p><code>front:dog</code><br>
+trovas notojn, kies kampo “Front” estas precize “dog”. Kampo kun la teksto “a dog” ne kongruas.</p>
+<p><code>&quot;animal front:a dog&quot;</code><br>
+trovas notojn, kies kampo “Animal Front” estas precize “a dog”. La citiloj estas devigaj: vidu <a href="searching.html#matching-special-characters">pli sube sur ĉi tiu paĝo</a>.</p>
+<p><code>front:*dog*</code><br>
+trovas notojn, kies kampo “Front” ie enhavas “dog”.</p>
+<p><code>front:</code><br>
+trovas notojn, kies kampo “Front” estas malplena.</p>
+<p><code>front:_*</code><br>
+trovas notojn, kies kampo “Front” ne estas malplena.</p>
+<p><code>front:*</code><br>
+trovas notojn, kiuj havas kampon “Front”, ĉu malplenan, ĉu ne.</p>
+<p><code>fr*:text</code><br>
+trovas notojn kun la teksto “text” en kampo, kies nomo komenciĝas per “fr”. Necesas Anki 2.1.24+, AnkiMobile 2.1.60+ aŭ AnkiDroid 2.17+.</p>
+<h3 id="numeric-field-comparisons">Komparo de nombroj en kampoj<a class="anchor" href="#numeric-field-comparisons" aria-hidden="true">#</a></h3>
+<p><code>frequency&gt;500</code><br>
+trovas notojn, kies kampo “Frequency” enhavas nombron pli grandan ol 500.</p>
+<p><code>frequency&lt;=1.5</code><br>
+trovas notojn, kies kampo “Frequency” enhavas nombron ne pli grandan ol 1.5.</p>
+<p><code>frequency=3</code><br>
+trovas notojn, kies kampo “Frequency” enhavas nombron egalan al 3.</p>
+<p>En la kampo devas esti nur nombro (spacetoj antaŭ aŭ post ĝi ne gravas), alie la serĉo ne trovas la noton. En la nomo de la kampo vi povas uzi ĵokersignojn, same kiel en la aliaj serĉoj en kampoj. Se neniu nototipo havas kampon kun tiu nomo, la serĉo trovas nenion.</p>
+<h2 id="tags-decks-cards-and-notes">Etikedoj, kartaroj, kartoj kaj notoj<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><code>tag:animal</code><br>
+trovas notojn kun la etikedo “animal” aŭ kun subetikedoj kiel “animal::mammal”.</p>
+<p><code>tag:none</code><br>
+trovas notojn sen etikedoj.</p>
+<p><code>tag:ani*</code><br>
+trovas notojn kun etikedoj, kiuj komenciĝas per “ani”.</p>
+<p><code>deck:french</code><br>
+trovas kartojn en kartaro nomata “French” sur la plej alta nivelo aŭ en ĝiaj subkartaroj, ekzemple “French::Words”. Ne kongruas subkartaroj kun tiu nomo, ekzemple “Languages::French”.</p>
+<p><code>deck:french::words</code><br>
+trovas kartojn en la subkartaro “French::Words”.</p>
+<p><code>deck:french -deck:french::*</code><br>
+trovas kartojn en “French”, sed ne en ĝiaj subkartaroj.</p>
+<p><code>deck:&quot;french words&quot;</code><br>
+tiel vi serĉas, kiam la nomo de la kartaro enhavas spaceton.</p>
+<p><code>&quot;deck:french words&quot;</code><br>
+same kiel la antaŭa.</p>
+<p><code>deck:filtered</code><br>
+nur filtritaj kartaroj.</p>
+<p><code>-deck:filtered</code><br>
+nur ordinaraj kartaroj.</p>
+<p><code>preset:&quot;Default&quot;</code><br>
+kartoj en ĉiuj kartaroj, kiuj uzas la antaŭagordon “Default”. Necesas Anki 23.10+, AnkiMobile 23.10+ aŭ AnkiDroid 2.17+.</p>
+<p><code>card:forward</code><br>
+trovas kartojn kreitajn per kartotipo kun la nomo “Forward”.</p>
+<p><code>card:1</code><br>
+serĉas kartojn laŭ la numero de kartotipo; ekzemple, por trovi la duan truon de noto uzu <code>card:2</code></p>
+<p><code>note:basic</code><br>
+serĉas kartojn kreitajn per nototipo kun la nomo “Basic”.</p>
+<h2 id="ignoring-accentscombining-characters">Ignorado de supersignoj/kombinaj signoj<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
+<p>Necesas Anki 2.1.24+, AnkiMobile 2.0.60+ aŭ AnkiDroid 2.17+.</p>
+<p>Per <code>nc:</code> (nc signifas “no combining”, sen kombinado) vi povas igi Anki ignori kombinajn signojn. Ekzemple:</p>
+<p><code>nc:uber</code><br>
+trovas notojn kun “uber”, “über”, “Über” ktp.</p>
+<p><code>nc:は</code><br>
+trovas “は”, “ば” kaj “ぱ”.</p>
+<p><code>nc:heisen</code> aŭ <code>nc:heißen</code><br>
+trovas notojn kun “heißen” kaj kun “heisen”, ĉar ß estas traktata kiel s (ne ss), kaj s kiel ß.</p>
+<p>Serĉoj, kiuj ignoras kombinajn signojn, estas pli malrapidaj ol ordinaraj serĉoj.</p>
+<h2 id="searching-in-cloze-deletions">Serĉado en trutekstoj<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
+<p>Necesas Anki 25.07+.</p>
+<p>Per <code>sc:</code> (sc signifas “strip clozes”, forigi truojn) vi povas serĉi en la plena teksto de notoj kun truoj, ignorante la kodon de la truoj. Ekzemple:</p>
+<p><code>sc:mnemonic</code><br>
+trovas noton, kiu enhavas <code>{{c1::mn}}{{c2::e}}monic</code>.</p>
+<p><code>sc:capital of France</code><br>
+trovas noton, kiu enhavas <code>The {{c1::capital}} of {{c2::France}}</code>.</p>
+<p>Serĉoj, kiuj forigas la truojn, estas pli malrapidaj ol ordinaraj serĉoj.</p>
+<h2 id="regular-expressions">Regulaj esprimoj<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
+<p>Anki 2.1.24+, AnkiMobile 2.0.60+ kaj AnkiDroid 2.17+ subtenas serĉadon en notoj per “regulaj esprimoj”, norma kaj potenca maniero serĉi en teksto.</p>
+<p>Komencu serĉon per <code>re:</code> por serĉi per regulaj esprimoj. Por faciligi la aferon, Anki traktas la sekvan tekston kiel <a href="searching.html#raw-input">krudan enigon</a>; do atentu la regulojn listigitajn en tiu sekcio.</p>
+<p>Kelkaj ekzemploj:</p>
+<p><code>&quot;re:(some|another).*thing&quot;</code><br>
+trovas notojn, en kiuj estas “some” aŭ “another”, poste 0 aŭ pli da signoj kaj poste “thing”.</p>
+<p><code>re:\d{3}</code><br>
+trovas notojn kun 3 sinsekvaj ciferoj.</p>
+<p>Ankaŭ regulajn esprimojn vi povas limigi al certa kampo. Atentu, ke malkiel ordinaraj serĉoj en certa kampo, regulaj esprimoj en kampoj ne postulas precizan kongruon:</p>
+<p><code>front:re:[a-c]1</code><br>
+trovas majusklan aŭ minusklan a1, B1 aŭ c1 ie ajn en la kampo “Front”.</p>
+<p><code>front:re:^[a-c]1$</code><br>
+same kiel la antaŭa ekzemplo, sed ne kongruas, se antaŭ aŭ post a1/b1/c1 estas alia teksto.</p>
+<p>Anki 2.1.50+ subtenas regulajn esprimojn por etikedoj:</p>
+<p><code>tag:re:^parent$</code><br>
+trovas notojn kun ĝuste la etikedo “parent”, ignorante ĝiajn subetikedojn, ekzemple “parent::child”.</p>
+<p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
+trovas notojn kun etikedoj de “lesson-17” ĝis “lesson-25”.</p>
+<p>Pli pri regulaj esprimoj vi trovas en <a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">ĉi tiu retejo</a> (en la angla).</p>
+<p>Kelkaj atentindaĵoj:</p>
+<ul>
+<li>La serĉo implicite ne distingas majusklojn kaj minusklojn; uzu <code>(?-i)</code> ĉe la komenco por aktivigi la distingadon.</li>
+<li>Iuj partoj de teksto, ekzemple spacetoj kaj linisaltoj, povas aspekti alie en HTML; per la HTML-redaktilo en la redakta fenestro vi povas vidi la fontan HTML-kodon.</li>
+<li>Detalojn pri la subteno de regulaj esprimoj en Anki vi trovas en la <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">dokumentaro de la Rust-biblioteko regex</a> (en la angla).</li>
+</ul>
+<h2 id="card-state">Kartostato<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
+<p><code>is:due</code><br>
+ripetataj kaj lernataj kartoj, kiuj atendas lernadon.</p>
+<p><code>is:new</code><br>
+novaj kartoj.</p>
+<p><code>is:learn</code><br>
+lernataj kartoj.</p>
+<p><code>is:review</code><br>
+ripetataj kartoj (kaj lernendaj, kaj ne lernendaj) kaj kartoj kun misrespondo.</p>
+<p><code>is:suspended</code><br>
+kartoj paŭzigitaj <a href="leeches.html">aŭtomate</a> aŭ permane.</p>
+<p><code>is:buried</code><br>
+kartoj kaŝitaj por tago <a href="studying.html#siblings-and-burying">aŭtomate</a> aŭ permane.</p>
+<p><code>is:buried-sibling</code><br>
+kartoj aŭtomate kaŝitaj por tago.</p>
+<p><code>is:buried-manually</code><br>
+kartoj permane kaŝitaj por tago.</p>
+<p>Kartoj kun <a href="deck-options.html#lapses">misrespondo</a> apartenas al pluraj el la antaŭaj kategorioj, do povas esti utile kombini diversajn serĉkondiĉojn por ricevi pli precizajn rezultojn:</p>
+<p><code>is:learn is:review</code><br>
+kartoj kun misrespondo, kiuj atendas relernadon.</p>
+<p><code>-is:learn is:review</code><br>
+ripetataj kartoj, sen tiuj kun misrespondo.</p>
+<p><code>is:learn -is:review</code><br>
+kartoj, kiuj estas lernataj la unuan fojon.</p>
+<h2 id="flags">Indikiloj<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
+<p><code>flag:0</code><br>
+kartoj sen indikilo.</p>
+<p><code>flag:1</code><br>
+kartoj kun ruĝa indikilo.</p>
+<p><code>flag:2</code><br>
+kartoj kun oranĝa indikilo.</p>
+<p><code>flag:3</code><br>
+kartoj kun verda indikilo.</p>
+<p><code>flag:4</code><br>
+kartoj kun blua indikilo.</p>
+<p><code>flag:5</code><br>
+kartoj kun roza indikilo.</p>
+<p><code>flag:6</code><br>
+kartoj kun turkisa indikilo.</p>
+<p><code>flag:7</code><br>
+kartoj kun viola indikilo.</p>
+<h2 id="card-properties">Ecoj de kartoj<a class="anchor" href="#card-properties" aria-hidden="true">#</a></h2>
+<p><code>prop:ivl&gt;=10</code><br>
+kartoj kun intertempo de 10 tagoj aŭ pli.</p>
+<p><code>prop:due=1</code><br>
+kartoj lernendaj morgaŭ.</p>
+<p><code>prop:due=-1</code><br>
+kartoj lernendaj hieraŭ, al kiuj vi ankoraŭ ne respondis.</p>
+<p><code>prop:due&gt;=1</code><br>
+ĉiuj kartoj lernendaj en la estonteco, inkluzive de morgaŭ.</p>
+<p><code>prop:due&lt;=-1</code><br>
+ĉiuj malfruaj kartoj.</p>
+<p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
+kartoj lernendaj hieraŭ, hodiaŭ kaj morgaŭ.</p>
+<p><code>prop:reps&lt;10</code><br>
+kartoj, al kiuj vi respondis malpli ol 10 fojojn.</p>
+<p><code>prop:lapses&gt;3</code><br>
+kartoj, al kiuj vi misrespondis pli ol 3 fojojn.</p>
+<p><code>prop:ease!=2.5</code><br>
+kartoj, kies facileco estas alia ol la implicita.</p>
+<p><code>prop:pos&lt;=100</code><br>
+novaj kartoj, kies pozicio en la vico estas malpli granda ol 100 aŭ egala al 100.</p>
+<p>La jenaj serĉoj postulas Anki 23.10+ kaj aktivan FSRS:</p>
+<p><code>prop:s&gt;21</code><br>
+kartoj kun stabileco pli granda ol 21 tagoj.</p>
+<p><code>prop:d&gt;0.3</code><br>
+kartoj kun malfacileco pli granda ol 0.3.</p>
+<p><code>prop:r&lt;0.9</code><br>
+kartoj kun rememoriga probablo malpli granda ol 0.9.</p>
+<h2 id="recent-events">Lastatempaj eventoj<a class="anchor" href="#recent-events" aria-hidden="true">#</a></h2>
+<h3 id="added">Aldonitaj<a class="anchor" href="#added" aria-hidden="true">#</a></h3>
+<p><code>added:1</code><br>
+kartoj aldonitaj hodiaŭ.</p>
+<p><code>added:7</code><br>
+kartoj aldonitaj en la lastaj 7 tagoj.</p>
+<p>Gravas, kiam kreiĝis la karto, ne kiam kreiĝis la noto, do la serĉo trovas kartojn kreitajn en la indikita periodo, eĉ se iliaj notoj estis aldonitaj antaŭ longe.</p>
+<h3 id="edited">Redaktitaj<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
+<p><code>edited:n</code><br>
+kartoj, ĉe kiuj la teksto de la noto estis aldonita/redaktita en la lastaj n tagoj.</p>
+<p>Necesas Anki 2.1.28+ aŭ AnkiMobile 2.0.64+.</p>
+<h3 id="answered">Responditaj<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
+<p><code>rated:1</code><br>
+kartoj, al kiuj vi respondis hodiaŭ.</p>
+<p><code>rated:1:2</code><br>
+kartoj, al kiuj vi respondis “Malfacila” (2) hodiaŭ.</p>
+<p><code>rated:7:1</code><br>
+kartoj, al kiuj vi respondis “Denove” (1) en la lastaj 7 tagoj.</p>
+<p><code>rated:31:4</code><br>
+kartoj, al kiuj vi respondis “Facila” (4) en la lastaj 31 tagoj.</p>
+<p>Anki 2.1.39+ subtenas serĉadon laŭ respondoj ankaŭ por pli ol 31 tagoj.</p>
+<p>Atentu, ke por serĉi kartojn, al kiuj vi respondis en certa tago, <code>rated:n -rated:(n-1)</code> eble ne ĉiam funkcias. Uzu anstataŭe la jenon:</p>
+<p><code>prop:rated=0</code><br>
+kartoj, al kiuj vi respondis hodiaŭ.</p>
+<p><code>prop:rated=-1</code><br>
+kartoj, al kiuj vi respondis antaŭ unu tago.</p>
+<p><code>prop:rated=-7</code><br>
+kartoj, al kiuj vi respondis antaŭ 7 tagoj.</p>
+<h3 id="first-answered">Unuafoje responditaj<a class="anchor" href="#first-answered" aria-hidden="true">#</a></h3>
+<p>Necesas Anki 2.1.45+.</p>
+<p><code>introduced:1</code><br>
+kartoj, al kiuj vi respondis la unuan fojon hodiaŭ.</p>
+<p><code>introduced:365</code><br>
+kartoj, al kiuj vi respondis la unuan fojon en la lastaj 365 tagoj.</p>
+<h2 id="matching-special-characters">Serĉado de specialaj signoj<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
+<p>Se vi uzas version pli fruan ol Anki 2.1.36, la jenaj serĉoj eble ne funkcias.</p>
+<p>Kiel montrite pli supre, iuj signoj, ekzemple <code>*</code>, <code>_</code> kaj <code>&quot;</code>, havas specialan signifon en serĉoj. Se vi bezonas trovi ĝuste tiujn signojn, vi devas indiki al Anki, ke ĝi ne traktu ilin speciale. Tio nomiĝas “protektado de signo” kaj oni faras tion ĉefe per citiloj kaj inversaj oblikvoj.</p>
+<ul>
+<li><em>Spaceto</em><br>
+Por trovi ion, kio enhavas spacetojn, metu la tutan serĉkondiĉon inter citilojn (<code>&quot;entire term&quot;</code>). Se temas pri serĉo kun dupunkto, vi povas ankaŭ meti inter citilojn nur la parton post la dupunkto (<code>part:&quot;after the colon&quot;</code>).</li>
+<li><code>And</code>/<code>Or</code><br>
+Por serĉi ĉi tiujn vortojn, metu ilin inter citilojn. Ekzemple, <code>dog &quot;and&quot; cat</code> serĉas “dog”, “cat” kaj la vorton “and”. Se vi metas inter citilojn la tutan serĉkondiĉon, kiel supre ĉe la spacetoj, vi ne bezonas protekti <code>and</code> aŭ <code>or</code>.</li>
+<li><code>&quot;</code>, <code>*</code> kaj <code>_</code><br>
+Metu inversan oblikvon antaŭ ĉi tiujn signojn, por ke ili estu traktataj laŭlitere. Ekzemple, <code>_</code> kongruas kun ajna unuopa signo, sed <code>\_</code> nur kun la substreko mem.</li>
+<li><code>\</code><br>
+Ĉar inversa oblikvo forprenas de aliaj signoj ilian specialan signifon, ankaŭ ĝi mem estas traktata speciale. Se vi bezonas serĉi la inversan oblikvon mem, uzu <code>\\</code> anstataŭ <code>\</code>.</li>
+<li><code>(</code> kaj <code>)</code><br>
+Por serĉi krampojn, metu la tutan kondiĉon inter citilojn, uzu inversan oblikvon aŭ faru ambaŭ samtempe. Ekzemple, <code>&quot;(text)&quot;</code>, <code>\(text\)</code> kaj <code>&quot;\(text\)&quot;</code> estas samvaloraj: ĉiuj trovas <code>(text)</code>.</li>
+<li><code>-</code><br>
+Se serĉkondiĉo komenciĝas per <code>-</code>, ĝi kutime inversiĝas: ekzemple, <code>-dog</code> trovas ĉion krom “dog”. Por serĉi la streketon mem, uzu inversan oblikvon aŭ metu la tekston inter citilojn. Ekzemple, <code>\-free</code> aŭ <code>&quot;-free&quot;</code> trovas “guilt-free” kaj “cruelty-free”.</li>
+<li><code>:</code><br>
+Dupunktoj devas esti protektitaj per inversa oblikvo, krom se antaŭ ili estas alia, neprotektita dupunkto. Ekzemple, <code>w:3:30</code> serĉas “3:30” kiel apartan vorton kaj ne postulas inversan oblikvon. Se tamen antaŭ la teksto ne estas ŝlosilvorto kun dupunkto (ekzemple “w:”), vi devas protekti la dupunktojn en la teksto jene: <code>3\:30</code>.</li>
+<li><code>&lt;</code>, <code>&gt;</code> kaj <code>=</code><br>
+Se post teksto sekvas unu el ĉi tiuj komparsignoj kaj nombro, Anki komprenas tion kiel komparon de nombroj en kampo. Por serĉi la tekston laŭlitere, protektu la komparsignon, ekzemple <code>x\&lt;5</code>. En ĉiuj aliaj okazoj ĉi tiuj signoj ne havas specialan signifon, do en <code>&lt;b&gt;</code> vi ne bezonas protekti ilin.</li>
+<li><code>&amp;</code>, <code>&lt;</code> kaj <code>&gt;</code><br>
+<code>&amp;</code>, <code>&lt;</code> kaj <code>&gt;</code> estas traktataj kiel HTML, kiam vi serĉas en Anki, kaj tial serĉoj, kiuj enhavas ilin, ne donas la atendatan rezulton. Tamen vi povas serĉi ilin per la nomoj de la koncernaj HTML-entoj (<code>&amp;amp;</code> por <code>&amp;</code>, <code>&amp;lt;</code> por <code>&lt;</code> kaj <code>&amp;gt;</code> por <code>&gt;</code>). Ekzemple, <code>&amp;amp;text</code> serĉas noton kun <code>&amp;text</code> en kampo.</li>
+</ul>
+<h3 id="raw-input">Kruda enigo<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
+<p>Teksto post certaj ŝlosilvortoj (ekzemple <code>re:</code>) estas traktata kiel kruda enigo. Tio signifas, ke la supre listigitaj signoj grandparte perdas sian specialan signifon. En tia kunteksto necesas protekti nur minimumon da signoj por eviti dusencecon:</p>
+<ul>
+<li>Citiloj (<code>&quot;</code>) devas esti protektitaj.</li>
+<li>Se la serĉkondiĉo enhavas spacetojn aŭ neprotektitajn krampojn, ĝi devas esti inter citiloj.</li>
+<li>La serĉkondiĉo devas ne finiĝi per nepara nombro da inversaj oblikvoj.</li>
+</ul>
+<h2 id="object-ids">Identigiloj de objektoj<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
+<p><code>nid:123</code><br>
+la noto kun la identigilo 123.</p>
+<p><code>cid:123,456,789</code><br>
+ĉiuj kartoj kun la identigiloj 123, 456 aŭ 789.</p>
+<p>La identigilojn de notoj kaj kartoj vi trovas en la fenestro <a href="stats.html">Kartoinformo</a>, kiun vi malfermas el la fenestro “Foliumi”. Ĉi tiuj serĉoj povas esti utilaj ankaŭ, kiam vi verkas aldonaĵojn aŭ alimaniere laboras rekte kun la datumbazo.</p>
+<h2 id="custom-data">Propraj datumoj<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
+<p>Anki ebligas konservi ĉe kartoj malgrandajn kvantojn da propraj datumoj por altnivelaj uzoj, ekzemple propraj planiloj. Inter la rimarkindaj ekzemploj estas pli fruaj realigoj de FSRS, kiuj uzis ĉi tiun funkcion. En Anki 23.10+ vi povas serĉi tiajn datumojn en kelkaj manieroj:</p>
+<p><code>has-cd:v</code><br>
+kartoj, kies propraj datumoj havas la econ <code>v</code>.</p>
+<p><code>prop:cdn:d&gt;5</code><br>
+kartoj, en kies propraj datumoj la valoro de <code>d</code> (kutime la malfacileco en FSRS) estas pli granda ol 5.</p>
+<p><code>prop:cds:v=reschedule</code><br>
+kartoj, en kies propraj datumoj la teksto <code>v</code> egalas al <code>reschedule</code>.</p>
+<h2 id="other-searches">Aliaj serĉoj<a class="anchor" href="#other-searches" aria-hidden="true">#</a></h2>
+<p><code>prop:due=1 is:learn</code><br>
+plurtage lernataj kartoj, kiuj estas lernendaj morgaŭ.</p>
+<p><code>prop:due=0 is:learn -introduced:1</code><br>
+plurtage lernataj kartoj, kiuj estas lernendaj hodiaŭ.</p>
+<p><code>prop:resched=0</code><br>
+kartoj hodiaŭ replanitaj, ĉu per <strong>Set due date</strong> <abbr class="en-tag" title="Surskribo lasita en la angla">EN</abbr> (Agordi limdaton), ĉu per <strong>Replani kartojn je ŝanĝo</strong>.</p>
+
+</article>
+<div class="pager"><a class="prev" href="filtered-decks.html">← Filtritaj kartaroj</a><a class="next" href="importing/intro.html">Enportado →</a></div>
+</main>
+<nav class="toc" aria-label="Sur ĉi tiu paĝo"><div class="toc-title">Sur ĉi tiu paĝo</div><ul><li class="d2"><a href="#simple-searches">Simplaj serĉoj</a></li><li class="d2"><a href="#limiting-to-a-field">Limigo al unu kampo</a></li><li class="d3"><a href="#numeric-field-comparisons">Komparo de nombroj en kampoj</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">Etikedoj, kartaroj, kartoj kaj notoj</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">Ignorado de supersignoj/kombinaj signoj</a></li><li class="d2"><a href="#searching-in-cloze-deletions">Serĉado en trutekstoj</a></li><li class="d2"><a href="#regular-expressions">Regulaj esprimoj</a></li><li class="d2"><a href="#card-state">Kartostato</a></li><li class="d2"><a href="#flags">Indikiloj</a></li><li class="d2"><a href="#card-properties">Ecoj de kartoj</a></li><li class="d2"><a href="#recent-events">Lastatempaj eventoj</a></li><li class="d3"><a href="#added">Aldonitaj</a></li><li class="d3"><a href="#edited">Redaktitaj</a></li><li class="d3"><a href="#answered">Responditaj</a></li><li class="d3"><a href="#first-answered">Unuafoje responditaj</a></li><li class="d2"><a href="#matching-special-characters">Serĉado de specialaj signoj</a></li><li class="d3"><a href="#raw-input">Kruda enigo</a></li><li class="d2"><a href="#object-ids">Identigiloj de objektoj</a></li><li class="d2"><a href="#custom-data">Propraj datumoj</a></li><li class="d2"><a href="#other-searches">Aliaj serĉoj</a></li></ul></nav>
+</div>
+</body>
+</html>

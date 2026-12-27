@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>시작하기 · AI가 번역한 비공식 Anki 문서</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/getting-started.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/getting-started">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/getting-started">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/getting-started.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/getting-started.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/getting-started.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/getting-started.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/getting-started.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/getting-started.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/getting-started.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/getting-started.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/getting-started.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/getting-started.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/getting-started.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/getting-started.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/getting-started.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/getting-started.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/getting-started.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/getting-started.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/getting-started.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/getting-started.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/getting-started.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/getting-started.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/getting-started.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/getting-started.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/getting-started.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/getting-started.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/getting-started.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/getting-started.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/getting-started">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/getting-started.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/getting-started.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/getting-started.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/getting-started.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/getting-started">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ko" data-root="../../" data-noresults="결과 없음" data-unmark="검색한 단어입니다. 강조 표시를 지우려면 단어를 클릭하거나 Esc 키를 누르세요">
+<header class="top">
+<button class="menu" aria-label="메뉴" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="메뉴">☰</a></noscript>
+<a class="brand" href="../index.html">AI가 번역한 비공식 Anki 문서</a>
+<div class="search"><input type="search" placeholder="검색" aria-label="검색" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="언어" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/getting-started.html" data-lang="en" data-same>English</option><option value="../../ja/manual/getting-started.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/getting-started.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/getting-started.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/getting-started.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/getting-started.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/getting-started.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/getting-started.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/getting-started.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/getting-started.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/getting-started.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/getting-started.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/getting-started.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="getting-started.html" data-lang="ko" data-same selected>한국어</option><option value="../../vi/manual/getting-started.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../tr/manual/getting-started.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/getting-started.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/getting-started.html" data-lang="sv" data-same>Svenska</option><option value="../../hu/manual/getting-started.html" data-lang="hu" data-same>Magyar</option><option value="../../fi/manual/getting-started.html" data-lang="fi" data-same>Suomi</option><option value="../../ca/manual/getting-started.html" data-lang="ca" data-same>Català</option><option value="../../el/manual/getting-started.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/getting-started.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/getting-started.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/getting-started.html" data-lang="kk" data-same>Қазақша</option><option value="../../eo/manual/getting-started.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/getting-started.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/getting-started.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/getting-started.html" data-lang="ar" data-same>العربية</option><option value="../../fa/manual/getting-started.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/getting-started.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/getting-started.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/getting-started.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="언어">한국어</summary><ul><li><a href="../../manual/getting-started.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/getting-started.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/getting-started.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/getting-started.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/getting-started.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/getting-started.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/getting-started.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/getting-started.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/getting-started.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/getting-started.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/getting-started.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/getting-started.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/getting-started.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="getting-started.html" hreflang="ko" lang="ko" aria-current="true">한국어</a></li><li><a href="../../vi/manual/getting-started.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../tr/manual/getting-started.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/getting-started.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/getting-started.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../hu/manual/getting-started.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../fi/manual/getting-started.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../ca/manual/getting-started.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../el/manual/getting-started.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/getting-started.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/getting-started.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/getting-started.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../eo/manual/getting-started.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/getting-started.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/getting-started.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/getting-started.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../fa/manual/getting-started.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/getting-started.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/getting-started.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/getting-started.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">공식 Anki 문서(영어)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="메뉴"><details class="tab" open><summary class="tab-title">데스크톱용 Anki 설명서</summary><ul><li><a href="intro.html">소개</a></li><li><a href="getting-started.html" aria-current="page" class="current">시작하기</a></li><li><a href="background.html">배경 지식</a></li><li class="group"><details><summary>플랫폼별 참고 사항</summary><ul><li><a href="platform/intro.html">플랫폼별 참고 사항</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">설치와 업그레이드</a></li><li><a href="platform/windows/installation-issues.html">설치 문제</a></li><li><a href="platform/windows/startup-issues.html">시작 문제</a></li><li><a href="platform/windows/display-issues.html">화면 표시 문제</a></li><li><a href="platform/windows/copy-and-paste.html">복사와 붙여 넣기 문제</a></li><li><a href="platform/windows/text-size.html">글자 크기</a></li><li><a href="platform/windows/permission-problems.html">권한 문제</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">설치와 업그레이드</a></li><li><a href="platform/mac/display-issues.html">화면 표시 문제</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">설치와 업그레이드</a></li><li><a href="platform/linux/missing-libraries.html">누락된 라이브러리</a></li><li><a href="platform/linux/display-issues.html">화면 표시 문제</a></li><li><a href="platform/linux/blank-window.html">메인 창이 비어 있을 때</a></li><li><a href="platform/linux/distro-packages.html">Linux 배포판 패키지</a></li><li><a href="platform/linux/gtk-theme.html">잘못된 GTK 테마</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">입력 방식</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">도움 받기</a></li><li><a href="studying.html">공부하기</a></li><li><a href="editing.html">추가와 편집</a></li><li class="group"><details><summary>카드 템플릿</summary><ul><li><a href="templates/intro.html">카드 템플릿</a></li><li><a href="templates/fields.html">교체 필드</a></li><li><a href="templates/generation.html">카드 생성</a></li><li><a href="templates/styling.html">스타일과 HTML</a></li><li><a href="templates/errors.html">검사와 오류</a></li></ul></details></li><li><a href="preferences.html">환경 설정</a></li><li><a href="deck-options.html">덱 옵션</a></li><li><a href="syncing.html">AnkiWeb과 동기화하기</a></li><li><a href="profiles.html">프로필</a></li><li><a href="browsing.html">탐색</a></li><li><a href="filtered-decks.html">필터된 덱</a></li><li><a href="searching.html">검색</a></li><li class="group"><details><summary>가져오기</summary><ul><li><a href="importing/intro.html">가져오기</a></li><li><a href="importing/text-files.html">텍스트 파일</a></li><li><a href="importing/packaged-decks.html">압축된 덱</a></li></ul></details></li><li><a href="exporting.html">내보내기</a></li><li><a href="backups.html">백업</a></li><li><a href="files.html">파일 관리</a></li><li><a href="stats.html">통계</a></li><li><a href="media.html">미디어</a></li><li><a href="math.html">수식과 기호</a></li><li><a href="leeches.html">Leech</a></li><li><a href="addons.html">확장 프로그램</a></li><li><a href="troubleshooting.html">문제 해결</a></li><li><a href="sync-server.html">동기화 서버</a></li><li><a href="misc.html">기타</a></li><li><a href="contrib.html">기여하기</a></li><li><a href="resources.html">자료</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">소개</a></li><li><a href="../ankimobile/support.html">지원</a></li><li><a href="../ankimobile/interface-language.html">사용자 인터페이스 언어</a></li><li><a href="../ankimobile/syncing.html">클라우드 동기화</a></li><li><a href="../ankimobile/shared-decks.html">공유 덱</a></li><li><a href="../ankimobile/deck-list.html">덱 목록</a></li><li><a href="../ankimobile/study-screen.html">학습 화면</a></li><li><a href="../ankimobile/study-tools.html">학습 도구</a></li><li><a href="../ankimobile/editing.html">추가와 편집</a></li><li><a href="../ankimobile/preferences.html">환경 설정</a></li><li><a href="../ankimobile/collection-transfer.html">컬렉션 전송</a></li><li><a href="../ankimobile/tts.html">텍스트 읽어 주기(TTS)</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">사용자 지정 글꼴</a></li><li><a href="../ankimobile/night-mode.html">야간 모드 스타일</a></li><li><a href="../ankimobile/url-schemes.html">URL 스킴</a></li><li><a href="../ankimobile/reinstalling.html">여러 기기에 AnkiMobile 설치하기</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobile 베타 테스트</a></li><li><a href="../ankimobile/more.html">기타 기능</a></li></ul></details><details class="tab"><summary class="tab-title">자주 묻는 질문</summary><ul><li><a href="../faqs/intro.html">소개</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">자동 백업 복원하기(잃어버린 데이터 복구하기)</a></li><li class="group"><details><summary>카드와 노트</summary><ul><li><a href="../faqs/linking-cards-together.html">카드끼리 연결할 수 있나요?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">카드 내용을 한 부분씩 차례로 보여 줄 수 있나요?</a></li><li><a href="../faqs/card-template-has-a-problem.html">카드 템플릿에 오류가 있습니다</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">카드가 뒤집혀 나오거나 두 번 나타납니다</a></li><li><a href="../faqs/characters-are-cut-off.html">글자가 잘려 보입니다</a></li><li><a href="../faqs/customizing-mathjax.html">MathJax 맞춤 설정</a></li><li><a href="../faqs/errors-when-recording.html">녹음할 때 생기는 오류</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">카드에 불필요한 글자가 나타납니다</a></li><li><a href="../faqs/multiple-choice-questions.html">객관식 문제</a></li><li><a href="../faqs/no-cloze-found-on-card.html">카드에 빈칸이 없습니다</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">컬렉션의 카드 인쇄하기</a></li><li><a href="../faqs/removing-duplicate-note-types.html">중복된 노트 유형 삭제하기</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">“Note not updated, as note type has been modified since you first imported the note, and 'Merge note types' was not enabled”(노트를 처음 가져온 뒤 노트 유형이 수정되었고 ‘노트 타입 병합’을 켜지 않아 노트를 업데이트하지 않음)</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">소리/이미지 미디어 파일이 사라졌습니다!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">필드 하나를 여러 필드로 나누기</a></li><li><a href="../faqs/text-to-speech-support.html">텍스트 읽어 주기(TTS) 지원</a></li><li><a href="../faqs/sticky-fields.html">새 카드를 추가할 때 일부 필드가 비워지지 않습니다!</a></li></ul></details></li><li class="group"><details><summary>덱</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">원하는 덱이 AnkiWeb에서 사라졌습니다</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">공유 덱에서 이미지가 표시되지 않거나 오디오가 재생되지 않습니다</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">카드가 “기본” 덱에 들어갑니다</a></li><li><a href="../faqs/hiding-decks.html">덱 숨기기</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">다른 사람과 함께 덱을 만들려면 어떻게 해야 하나요?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">카드를 다른 덱으로 옮기려면 어떻게 해야 하나요?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">두 덱 병합하기/합치기</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">JavaScript가 제대로 작동하지 않는 공유 덱</a></li><li><a href="../faqs/timestamps-in-the-future.html">미래 시점의 타임스탬프 때문에 가져오기/내보내기가 실패합니다</a></li></ul></details></li><li class="group"><details><summary>일정</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki가 카드를 모두 보여 주지 않습니다!</a></li><li><a href="../faqs/study-in-a-particular-order.html">카드를 특정한 순서로 공부할 수 있나요?</a></li><li><a href="../faqs/due-times-after-a-break.html">공부를 쉰 뒤의 만기</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">같은 카드가 중복으로 나옵니다</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">“어려움”/“알맞음”의 복습간격이 “알맞음”/“쉬움”보다 깁니다</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">휴가를 떠납니다. 스케줄러를 잠시 멈출 수 있나요?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">학습 단계가 생략되거나 반복됩니다</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">덱의 학습 진도 초기화하기</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">큰 시험을 준비할 때 쓰는 Anki 설정</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1 스케줄러</a></li><li><a href="../faqs/the-2021-scheduler.html">Anki V3 스케줄러</a></li><li><a href="../faqs/timezone-handling-changes.html">시간대 처리 방식 변경</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki는 어떤 간격 반복 알고리즘을 사용하나요?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">FSRS 자주 묻는 질문</a></li></ul></details></li><li class="group"><details><summary>동기화와 AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb 계정 삭제</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb에 파일 크기 제한이 있나요?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">일부 덱만 동기화할 수 있나요?</a></li><li><a href="../faqs/email-verification.html">이메일 인증</a></li><li><a href="../faqs/emails-not-being-received.html">이메일이 오지 않습니다</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">동기화 중에 나타나는 “네트워크 오류가 발생함.” 메시지</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">미디어 파일은 동기화하는 데 시간이 걸릴 수 있습니다</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com이 이메일을 아무 알림 없이 버립니다</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">여러 프로필 동기화하기</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">동기화 중에 나타나는 “접속 시간이 초과되었습니다.” 오류</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">AnkiWeb이나 모바일 앱에서 소리/이미지가 나오지 않습니다</a></li></ul></details></li><li class="group"><details><summary>데스크톱용 Anki</summary><ul><li><a href="../faqs/shortcut-not-working.html">단축키가 작동하지 않습니다</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki가 로컬 포트에 연결할 수 있어야 합니다</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki가 시계가 맞지 않는다고 합니다</a></li><li><a href="../faqs/changing-the-font.html">글꼴 바꾸기</a></li><li><a href="../faqs/changing-the-interface-language.html">인터페이스 언어 바꾸기</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">백신 프로그램에서 Anki가 감염되었다고 나옵니다!</a></li><li><a href="../faqs/running-from-python.html">Python에서 Anki 실행하기</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Retina 디스플레이에서 스크린샷이 크고 흐릿하게 보입니다</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">AnkiMobile 환불 요청하기</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">AnkiMobile 충돌 로그 수집하기</a></li></ul></details></li><li class="group"><details><summary>다른 앱</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid에는 별도의 지원 사이트가 있습니다</a></li><li><a href="../faqs/anki-knockoffs.html">Anki 모방 앱</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal은 여기서 지원하지 않습니다</a></li><li><a href="../faqs/we-do-not-make-robots.html">저희는 로봇을 만들지 않습니다</a></li></ul></details></li><li class="group"><details><summary>기타</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 지원이 종료되었습니다</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0 확장 프로그램</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">회사나 학교에서 Anki를 사용할 수 있나요?</a></li><li><a href="../faqs/how-can-i-donate.html">어떻게 기부할 수 있나요?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">이 번역에 대하여</a></div></nav>
+<main>
+<article>
+<h1>시작하기</h1>
+
+<div class="callout callout-info" role="note"><p>이 페이지는 Anki 문서의 <a href="https://docs.ankiweb.net/manual/getting-started" rel="noopener">영어 원문 페이지</a>를 Claude가 옮긴 비공식 AI 번역입니다(영어판 9bbf015de0). Ankitects와는 관련이 없습니다. 라이선스: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">이 번역에 대한 안내와 오류 신고</a>.</p>
+</div>
+<div class="callout callout-note" role="note"><p><abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 표시가 있는 레이블은 영어판에 표시되는 그대로 영어로 적었습니다. 한국어 공식 번역을 확인할 수 없었거나(예: 공개되어 있지 않은 AnkiMobile 자체 인터페이스 문구) 앱에서도 영어로 표시되기 때문입니다. 도움이 되는 경우에는 괄호 안에 번역을 덧붙였습니다. 사용 중인 앱에서는 표현이 다를 수 있습니다.</p>
+</div>
+<h2 id="installing--upgrading">설치와 업그레이드<a class="anchor" href="#installing--upgrading" aria-hidden="true">#</a></h2>
+<p>Anki 생태계는 Anki, AnkiMobile, AnkiDroid, AnkiWeb으로 이루어져 있으며, 모두 <a href="https://apps.ankiweb.net" rel="noopener">공식 웹사이트</a> (영어)에서 찾아볼 수 있습니다.</p>
+<p>컴퓨터에 Anki를 설치하거나 업그레이드하는 방법은 아래 링크를 참고하세요.</p>
+<ul>
+<li><a href="platform/windows/installing.html">Windows</a></li>
+<li><a href="platform/mac/installing.html">Mac</a></li>
+<li><a href="platform/linux/installing.html">Linux</a></li>
+</ul>
+<h2 id="videos">영상<a class="anchor" href="#videos" aria-hidden="true">#</a></h2>
+<p>Anki를 빠르게 익히고 싶다면 다음 소개 영상을 보세요. 일부는 이전 버전의 Anki로 만든 영상이지만, 개념은 같습니다.</p>
+<ul>
+<li><a href="http://www.youtube.com/watch?v=QS2G-k2hQyg&amp;yt:cc=on" rel="noopener">공유 덱과 복습 기초</a> (영어)</li>
+<li><a href="https://www.youtube.com/watch?v=YkiM4DPzSVc&amp;list=PLGgmaKOIHykFoomqkBJAyGiDQ2kyiuTao&amp;yt:cc=on" rel="noopener">동기화</a> (영어)</li>
+<li><a href="http://www.youtube.com/watch?v=DnbKwHEQ1mA&amp;yt:cc=on" rel="noopener">역방향 카드</a> (영어)</li>
+<li><a href="http://www.youtube.com/watch?v=F1j1Zx0mXME&amp;yt:cc=on" rel="noopener">카드 스타일 지정</a> (영어)</li>
+<li><a href="http://www.youtube.com/watch?v=5tYObQ3ocrw&amp;yt:cc=on" rel="noopener">답 입력하기</a> (영어)</li>
+</ul>
+<h2 id="key-concepts">핵심 개념<a class="anchor" href="#key-concepts" aria-hidden="true">#</a></h2>
+<h3 id="cards">카드<a class="anchor" href="#cards" aria-hidden="true">#</a></h3>
+<p>질문과 답 한 쌍을 <em>카드</em>라고 합니다. 앞면에 질문이, 뒷면에 답이 적힌 종이 플래시카드와 비슷합니다. 하지만 Anki의 카드는 실물 카드처럼 생기지 않았고, 답을 표시해도 기본적으로 질문이 그대로 보입니다. 예를 들어 기초 화학을 공부하고 있다면 다음과 같은 질문이 나올 수 있습니다.</p>
+<pre><code class="language-text">    질문: 산소의 원소 기호는?</code></pre>
+<p>답이 O라고 생각했다면 <strong>정답 보기</strong> 버튼을 클릭합니다. 그러면 Anki가 다음과 같이 보여 줍니다.</p>
+<pre><code class="language-text">    질문: 산소의 원소 기호는?
+    답: O</code></pre>
+<p>답이 맞았는지 확인했다면, 얼마나 잘 기억했는지 Anki에 알려 줍니다. 그러면 Anki가 이 카드를 언제 다시 보여 줄지 정합니다. 예를 들어 3일 뒤에 카드를 다시 보여 주기로 정할 수 있습니다. 이 경우 카드의 복습간격이 3일이라고 합니다.</p>
+<h4 id="card-states">카드 상태<a class="anchor" href="#card-states" aria-hidden="true">#</a></h4>
+<div id="types-of-cards"></div><ul>
+<li><strong>새카드:</strong> 다운로드했거나 직접 만들었지만 아직 한 번도 공부하지 않은 카드입니다.</li>
+<li><strong>학습 카드:</strong> 최근에 처음 보았고 아직 학습 중인 카드입니다.</li>
+<li><strong>복습:</strong> 학습을 마친 카드입니다. 이런 카드는 복습간격이 지나면 다시 표시됩니다. 복습 카드에는 두 가지 종류가 있습니다.<ul>
+<li><strong>어린 카드:</strong> 복습간격이 21일 미만인 카드입니다.</li>
+<li><strong>성숙 카드:</strong> 복습간격이 21일 이상인 카드입니다.</li>
+</ul>
+</li>
+<li><strong>재학습:</strong> 복습 단계에서 잊어버린 카드입니다. 이런 카드는 재학습 상태로 돌아가 다시 학습하게 됩니다.</li>
+</ul>
+<h3 id="decks">덱<a class="anchor" href="#decks" aria-hidden="true">#</a></h3>
+<p><em>덱</em>은 카드의 묶음입니다. 카드를 여러 덱에 나눠 넣으면 컬렉션 전체를 한꺼번에 공부하지 않고 일부만 공부할 수 있습니다. 각 덱에는 서로 다른 설정을 적용할 수 있습니다. 예를 들어 하루에 새 카드를 몇 개 보여 줄지, 카드를 다시 보여 주기까지 얼마나 기다릴지를 덱마다 정할 수 있습니다.</p>
+<p>덱 안에 다른 덱을 넣어 덱을 트리 구조로 정리할 수 있습니다. Anki는 덱 트리의 단계를 쌍점 두 개(“::”)로 구분합니다. 예를 들어 “중국어::한자”라는 덱은 “중국어” 덱에 속한 “한자” 덱을 가리킵니다. “한자” 덱을 선택하면 한자 카드만 표시되고, “중국어” 덱을 선택하면 한자 카드를 포함한 모든 중국어 카드가 표시됩니다.</p>
+<p>덱을 트리 구조로 배치하려면 단계마다 쌍점 두 개로 구분해 덱 이름을 짓거나, 덱 목록에서 덱을 끌어다 놓으세요. 다른 덱 안에 들어 있는 덱을 흔히 “하위 덱”이라고 하고, 최상위 덱을 “상위 덱”이라고 합니다.</p>
+<p>Anki에는 처음부터 “기본”이라는 덱이 있습니다. 어떤 이유로 다른 덱에서 떨어져 나온 카드는 모두 이 덱으로 들어갑니다. 기본 덱에 카드가 하나도 없고 다른 덱을 추가했다면 이 덱은 숨겨집니다. 이름을 바꿔 다른 카드에 쓰는 방법도 있습니다.</p>
+<p>덱 목록의 덱은 이름순으로 정렬됩니다. 그래서 덱 이름에 숫자가 들어 있으면 뜻밖의 순서가 될 수 있습니다. 예를 들어 1이 9보다 앞서므로 “내 덱 10”이 “내 덱 9”보다 먼저 나옵니다. “내 덱 9”가 먼저 나오게 하려면 이름을 “내 덱 09”로 변경하세요. 그러면 “내 덱 10”보다 앞에 나옵니다.</p>
+<p>덱은 “음식 동사”나 “1과”처럼 세부적인 주제보다는 큰 분류로 카드를 나누는 데 쓰는 것이 가장 좋습니다. 자세한 내용은 <a href="editing.html#using-decks-appropriately">덱을 알맞게 사용하기</a> 섹션을 참고하세요.</p>
+<p>덱 순서가 카드를 공부하는 순서에 어떤 영향을 주는지는 <a href="studying.html#display-order">표시 순서</a> 섹션을 참고하세요.</p>
+<h3 id="notes--fields">노트와 필드<a class="anchor" href="#notes--fields" aria-hidden="true">#</a></h3>
+<p>플래시카드를 만들다 보면 같은 정보에 관한 카드를 두 개 이상 만들고 싶을 때가 많습니다. 예를 들어 프랑스어를 공부하다가 <em>bonjour</em>가 “안녕하세요”라는 뜻임을 배웠다면, “bonjour”를 보여 주고 “안녕하세요”를 떠올리게 하는 카드와, “안녕하세요”를 보여 주고 “bonjour”를 떠올리게 하는 카드를 함께 만들어 두면 좋습니다. 한 카드는 프랑스어 단어를 알아보는 능력을, 다른 카드는 그 단어를 스스로 떠올리는 능력을 시험합니다.</p>
+<p>이 경우 종이 플래시카드로는 정보를 카드마다 한 번씩, 모두 두 번 적는 수밖에 없습니다. 일부 플래시카드 프로그램은 앞면과 뒷면을 뒤집는 기능을 제공해 수고를 덜어 줍니다. 종이 카드보다는 나아졌지만, 여기에는 두 가지 큰 단점이 있습니다.</p>
+<ul>
+<li>이런 프로그램은 알아보기와 떠올리기의 성적을 따로 기록하지 않습니다. 그래서 카드가 가장 알맞은 때에 표시되지 않기 쉽고, 결국 원하는 것보다 많이 잊어버리거나 필요한 것보다 많이 공부하게 됩니다.</li>
+<li>질문과 답을 뒤집는 방식은 두 카드에 똑같은 내용을 앞뒤로 바꿔 넣고 싶을 때만 쓸 수 있습니다. 예를 들어 카드 뒷면에만 추가 정보를 표시할 수는 없습니다.</li>
+</ul>
+<p>Anki에서는 카드 내용을 여러 정보로 나눠 담을 수 있어 이런 문제가 해결됩니다. 각 카드에 어떤 정보를 넣을지 정해 두면, Anki가 카드를 만들어 주고 나중에 내용을 수정했을 때 카드도 업데이트해 줍니다.</p>
+<p>프랑스어 어휘를 공부하면서 카드 뒷면마다 교과서의 페이지 번호를 넣고 싶다고 해 봅시다. 카드는 다음과 같은 모습이어야 합니다.</p>
+<pre><code class="language-text">    질문: Bonjour
+    답: 안녕하세요
+       12쪽</code></pre>
+<p>그리고 다음과 같은 카드도 필요합니다.</p>
+<pre><code class="language-text">    질문: 안녕하세요
+    답: Bonjour
+       12쪽</code></pre>
+<p>두 카드에는 서로 관련된 같은 정보 세 가지, 즉 프랑스어 단어와 한국어 뜻, 페이지 번호가 들어 있습니다. 이 정보를 한데 모으면 다음과 같습니다.</p>
+<pre><code class="language-text">    프랑스어: Bonjour
+    한국어: 안녕하세요
+    페이지: 12</code></pre>
+<p>Anki에서는 이렇게 서로 관련된 정보의 묶음을 <em>노트</em>라고 하고, 각각의 정보는 <em>필드</em>에 들어갑니다. 이 예에서 노트에는 “프랑스어”, “한국어”, “페이지”라는 세 필드가 있습니다.</p>
+<p>필드를 추가하거나 수정하려면 노트를 추가하거나 편집할 때 <strong>필드...</strong> 버튼을 클릭하세요. 필드에 대한 자세한 내용은 <a href="editing.html#customizing-fields">필드 맞춤 설정</a> 섹션을 참고하세요.</p>
+<h3 id="card-types">카드 유형<a class="anchor" href="#card-types" aria-hidden="true">#</a></h3>
+<p>Anki가 노트를 바탕으로 카드를 만들려면, 각 카드의 앞면과 뒷면에 어떤 필드를 표시할지 정해 둔 설계도가 필요합니다. 이 설계도를 <em>카드 유형</em>이라고 합니다. 노트 유형마다 카드 유형이 하나 이상 있을 수 있으며, 노트를 추가하면 Anki는 카드 유형마다 카드를 하나씩 만듭니다.</p>
+<p>모든 카드 유형에는 질문용과 답용, 두 가지 <em>템플릿</em>이 있습니다. 앞의 프랑스어 예에서는 알아보기 카드의 뒷면을 다음과 같이 만들려고 했습니다.</p>
+<pre><code class="language-text">    질문: Bonjour
+    답: 안녕하세요
+       12쪽</code></pre>
+<p>이렇게 하려면 답 템플릿을 다음과 같이 설정하면 됩니다.</p>
+<pre><code class="language-text">    질문: {{프랑스어}}
+    답: {{한국어}}&lt;br&gt;
+       {{페이지}}쪽</code></pre>
+<p>카드 템플릿에서는 <code>{{프랑스어}}</code>나 <code>{{한국어}}</code>처럼 필드 이름을 이중 중괄호로 감쌉니다. Anki는 이 부분을 필드에 실제로 들어 있는 텍스트로 바꿔 넣습니다. 이렇게 바뀌는 부분을 <a href="templates/fields.html">“교체 필드”</a>라고 합니다. 이중 중괄호로 감싸지 않은 텍스트는 모든 카드에 똑같이 표시됩니다. 예를 들어 “쪽”이라는 글자는 템플릿이 모든 카드에 자동으로 넣어 주므로 노트마다 입력할 필요가 없습니다. <code>&lt;br /&gt;</code> 태그는 줄을 바꾸는 특별한 코드입니다. 자세한 내용은 <a href="templates/intro.html">카드 템플릿</a> 섹션을 참고하세요.</p>
+<p>떠올리기 카드 템플릿도 비슷한 방식으로 만듭니다.</p>
+<pre><code class="language-text">    질문: {{한국어}}
+    답: {{프랑스어}}&lt;br&gt;
+       {{페이지}}쪽</code></pre>
+<p>카드 유형을 한 번 만들어 두면, 새 노트를 추가할 때마다 그 카드 유형에 따라 카드가 만들어집니다. 카드 유형을 사용하면 카드 서식을 일관되게 유지하기 쉽고, 정보를 추가하는 수고를 크게 줄일 수 있습니다. 또한 Anki가 관련된 카드끼리 너무 가까이 붙어 나오지 않게 할 수 있고, 오타나 사실 오류를 한 번만 고치면 관련된 카드가 모두 한꺼번에 업데이트됩니다.</p>
+<p>카드 유형을 추가하거나 수정하려면 노트를 추가하거나 편집할 때 <strong>카드...</strong> 버튼을 클릭하세요. 카드 유형에 대한 자세한 내용은 <a href="templates/intro.html">카드 템플릿</a> 섹션을 참고하세요.</p>
+<h3 id="note-types">노트 유형<a class="anchor" href="#note-types" aria-hidden="true">#</a></h3>
+<p>Anki에서는 공부하는 자료에 따라 노트 유형을 여러 가지로 만들 수 있습니다. 노트 유형마다 고유한 필드와 카드 유형이 있습니다. 공부하는 큰 주제마다 노트 유형을 따로 만드는 것이 좋습니다. 앞의 프랑스어 예라면 “프랑스어”라는 노트 유형을 만들 수 있습니다. 각국의 수도를 외우고 싶다면 “국가”, “수도” 같은 필드가 있는 노트 유형을 하나 더 만들 수도 있습니다.</p>
+<p>Anki에는 몇 가지 노트 유형이 기본으로 들어 있습니다. 처음 쓰는 사람도 쉽게 시작할 수 있도록 마련된 것이지만, 길게 보면 공부하는 내용에 맞는 노트 유형을 직접 만드는 것이 좋습니다. 기본 제공 노트 유형은 다음과 같습니다.</p>
+<ul>
+<li><strong>Basic</strong> <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr><br>
+“Front” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> (앞면) 필드와 “Back” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> (뒷면) 필드가 있으며, 카드를 하나 만듭니다. “Front” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 필드에 입력한 텍스트는 카드 앞면에, “Back” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 필드에 입력한 텍스트는 카드 뒷면에 표시됩니다.</li>
+<li><strong>Basic (and reversed card)</strong> <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr><br>
+“Basic” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 노트 유형과 비슷하지만, 입력한 텍스트로 카드를 두 개, 즉 앞면→뒷면 카드와 뒷면→앞면 카드를 만듭니다.</li>
+<li><strong>Basic (optional reversed card)</strong> <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr><br>
+“Basic” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 노트 유형과 비슷하지만, “Add Reverse” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> (역방향 추가)라는 세 번째 필드가 있습니다. 이 필드에 텍스트를 입력하면 역방향 카드(뒷면→앞면)도 만들어집니다. 자세한 내용은 <a href="templates/intro.html">카드 템플릿</a> 섹션을 참고하세요.</li>
+<li><strong>Basic (type in the answer)</strong> <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr><br>
+사실상 “Basic” <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 노트 유형과 같지만, 앞면에 답을 입력할 수 있는 텍스트 상자가 하나 더 있습니다. 뒷면을 표시하면 입력한 답과 실제 답이 어떻게 다른지 Anki가 보여 줍니다. 자세한 내용은 <a href="templates/fields.html#checking-your-answer">답 확인하기</a> 섹션을 참고하세요.</li>
+<li><strong>Cloze</strong> <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr><br>
+텍스트를 선택해 빈칸으로 만들 수 있는 노트 유형입니다(예: “인류는 […​]년에 달에 착륙했다” → “인류는 1969년에 달에 착륙했다”). 자세한 내용은 <a href="editing.html#cloze-deletion">빈칸 뚫기</a> 섹션을 참고하세요.</li>
+<li><strong>Image Occlusion</strong> <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> (이미지 가리기)<br>
+빈칸 뚫기 노트 유형과 비슷하지만 텍스트 대신 이미지를 사용합니다. 해부학이나 지리처럼 이미지가 중심이 되는 내용을 공부할 때 특히 유용합니다. 자세한 내용은 설명서의 <a href="editing.html#image-occlusion">Image Occlusion</a> <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> 섹션을 참고하세요.</li>
+</ul>
+<p>노트 유형을 직접 추가하거나 기존 노트 유형을 수정하려면 Anki 메인 창에서 <strong>도구 &gt; 노트 타입 관리</strong> 메뉴를 사용하세요.</p>
+<p>노트와 노트 유형은 특정 덱에 묶여 있지 않고 전체 컬렉션에서 함께 쓰입니다. 그래서 한 덱에서 여러 노트 유형을 쓸 수도 있고, 같은 노트에서 만들어진 카드를 서로 다른 덱에 넣을 수도 있습니다. 추가 창에서 노트를 추가할 때는 사용할 노트 유형과 덱을 서로 전혀 상관없이 따로 고를 수 있습니다. 노트를 만든 뒤에도 <a href="browsing.html#notes">노트 유형을 변경</a>할 수 있습니다.</p>
+<h3 id="collection">컬렉션<a class="anchor" href="#collection" aria-hidden="true">#</a></h3>
+<p><em>컬렉션</em>은 Anki에 저장된 모든 자료를 말합니다. 카드, 노트, 덱, 노트 유형, 덱 옵션 등이 모두 여기에 포함됩니다.</p>
+<h2 id="shared-decks">공유 덱<a class="anchor" href="#shared-decks" aria-hidden="true">#</a></h2>
+<p>YouTube에서 <a href="http://www.youtube.com/watch?v=QS2G-k2hQyg&amp;yt:cc=on" rel="noopener">공유 덱과 복습 기초</a> (영어)에 관한 영상을 볼 수 있습니다.</p>
+<p>Anki를 가장 쉽게 시작하는 방법은 다른 사람이 공유한 덱을 다운로드하는 것입니다.</p>
+<ol>
+<li>덱 목록 아래쪽의 <strong>공유 덱 다운로드</strong> 버튼을 클릭하세요.</li>
+<li>마음에 드는 덱을 찾았다면 <strong>Download</strong> <abbr class="en-tag" title="영어 그대로 표기한 레이블">EN</abbr> (다운로드) 버튼을 클릭해 덱 패키지를 다운로드하세요.</li>
+<li>다운로드한 패키지를 더블 클릭해 Anki로 가져오거나, <strong>파일 &gt; 가져오기</strong> 메뉴를 사용하세요.</li>
+</ol>
+<p>참고: 현재는 공유 덱을 AnkiWeb 계정에 바로 추가할 수 없습니다. 먼저 데스크톱용 Anki나 AnkiMobile, AnkiDroid로 가져온 다음 <a href="syncing.html">동기화</a>해서 AnkiWeb에 덱을 업로드해야 합니다.</p>
+<p>복잡한 과목을 배울 때는 덱을 직접 만드는 것이 가장 효과적입니다. 언어나 과학 같은 과목은 사실을 외우기만 해서는 이해할 수 없고, 효과적으로 배우려면 설명과 맥락이 필요합니다. 게다가 정보를 직접 입력하다 보면 무엇이 핵심인지 스스로 판단해야 하므로 더 깊이 이해하게 됩니다.</p>
+<p>언어를 공부하고 있다면 긴 단어 목록과 그 번역을 다운로드하고 싶어질 수 있습니다. 하지만 과학 공식을 외운다고 천체물리학을 배울 수 없듯이, 그렇게 해서는 언어를 배울 수 없습니다. 제대로 배우려면 교재나 선생님, 실제 문장을 접할 기회가 필요할 수 있습니다.</p>
+<pre><code class="language-text">    이해하지 못한 것은 외우지 마라.
+    --SuperMemo</code></pre>
+<p>대부분의 공유 덱은 교재, 수업, TV 등 Anki 밖에서 내용을 배우는 사람들이 만든 것입니다. 이들은 배운 것 중에서 흥미로운 부분을 골라 Anki에 넣습니다. 이미 내용을 이해하고 있으므로 카드에 배경 지식이나 설명을 굳이 덧붙이지 않을 수도 있습니다. 그래서 다른 사람이 그 덱을 다운로드해 쓰려고 하면, 배경 지식과 설명이 빠져 있어 매우 어렵게 느낄 수 있습니다.</p>
+<p>그렇다고 공유 덱이 쓸모없다는 말은 아닙니다. ABC라는 교재로 공부하고 있는데 누군가 그 교재의 내용을 정리한 덱을 공유했다면, 그 덱을 쓰는 것은 시간을 아끼는 좋은 방법입니다. 또 각국의 수도 이름이나 국기처럼 사실을 나열한 것에 가까운 간단한 과목이라면 외부 자료가 필요 없을 것입니다. 하지만 복잡한 과목이라면 공유 덱은 외부 자료를 <em>대신</em>하는 것이 아니라 <em>보충</em>하는 용도로 써야 합니다.</p>
+
+</article>
+<div class="pager"><a class="prev" href="intro.html">← 소개</a><a class="next" href="background.html">배경 지식 →</a></div>
+</main>
+<nav class="toc" aria-label="이 페이지의 내용"><div class="toc-title">이 페이지의 내용</div><ul><li class="d2"><a href="#installing--upgrading">설치와 업그레이드</a></li><li class="d2"><a href="#videos">영상</a></li><li class="d2"><a href="#key-concepts">핵심 개념</a></li><li class="d3"><a href="#cards">카드</a></li><li class="d3"><a href="#decks">덱</a></li><li class="d3"><a href="#notes--fields">노트와 필드</a></li><li class="d3"><a href="#card-types">카드 유형</a></li><li class="d3"><a href="#note-types">노트 유형</a></li><li class="d3"><a href="#collection">컬렉션</a></li><li class="d2"><a href="#shared-decks">공유 덱</a></li></ul></nav>
+</div>
+</body>
+</html>

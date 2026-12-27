@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hakeminen · Ankin dokumentaation epävirallinen tekoälykäännös</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/searching.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/searching">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/searching.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/searching.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/searching.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/searching.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/searching.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/searching.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/searching.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/searching.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/searching.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/searching.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/searching.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/searching.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/searching.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/searching.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/searching.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/searching.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/searching.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/searching.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/searching.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/searching">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/searching.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/searching.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/searching.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/searching.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="fi" data-stem="1" data-root="../../" data-noresults="Ei tuloksia" data-unmark="Haetut sanat. Poista korostus napsauttamalla jotakin niistä tai painamalla Esc-näppäintä">
+<header class="top">
+<button class="menu" aria-label="Valikko" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Valikko">☰</a></noscript>
+<a class="brand" href="../index.html">Ankin dokumentaation epävirallinen tekoälykäännös</a>
+<div class="search"><input type="search" placeholder="Haku" aria-label="Haku" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Kieli" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/searching.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../ko/manual/searching.html" data-lang="ko" data-same>한국어</option><option value="../../vi/manual/searching.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../tr/manual/searching.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/searching.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/searching.html" data-lang="sv" data-same>Svenska</option><option value="../../hu/manual/searching.html" data-lang="hu" data-same>Magyar</option><option value="searching.html" data-lang="fi" data-same selected>Suomi</option><option value="../../ca/manual/searching.html" data-lang="ca" data-same>Català</option><option value="../../el/manual/searching.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/searching.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/searching.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/searching.html" data-lang="kk" data-same>Қазақша</option><option value="../../eo/manual/searching.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/searching.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/searching.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/searching.html" data-lang="ar" data-same>العربية</option><option value="../../fa/manual/searching.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/searching.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/searching.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/searching.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="Kieli">Suomi</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/searching.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../ko/manual/searching.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../vi/manual/searching.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../tr/manual/searching.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/searching.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/searching.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../hu/manual/searching.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="searching.html" hreflang="fi" lang="fi" aria-current="true">Suomi</a></li><li><a href="../../ca/manual/searching.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../el/manual/searching.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/searching.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/searching.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/searching.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../eo/manual/searching.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/searching.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/searching.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/searching.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../fa/manual/searching.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/searching.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/searching.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/searching.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Ankin virallinen dokumentaatio (englanniksi)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Valikko"><details class="tab" open><summary class="tab-title">Tietokoneversion käyttöopas</summary><ul><li><a href="intro.html">Johdanto</a></li><li><a href="getting-started.html">Aloittaminen</a></li><li><a href="background.html">Taustaa</a></li><li class="group"><details><summary>Käyttöjärjestelmäkohtaiset ohjeet</summary><ul><li><a href="platform/intro.html">Käyttöjärjestelmäkohtaiset ohjeet</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Asentaminen ja päivittäminen</a></li><li><a href="platform/windows/installation-issues.html">Asennusongelmat</a></li><li><a href="platform/windows/startup-issues.html">Käynnistysongelmat</a></li><li><a href="platform/windows/display-issues.html">Näyttöongelmat</a></li><li><a href="platform/windows/copy-and-paste.html">Kopiointi- ja liittämisongelmat</a></li><li><a href="platform/windows/text-size.html">Tekstin koko</a></li><li><a href="platform/windows/permission-problems.html">Käyttöoikeusongelmat</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Asentaminen ja päivittäminen</a></li><li><a href="platform/mac/display-issues.html">Näyttöongelmat</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Asentaminen ja päivittäminen</a></li><li><a href="platform/linux/missing-libraries.html">Puuttuvat kirjastot</a></li><li><a href="platform/linux/display-issues.html">Näyttöongelmat</a></li><li><a href="platform/linux/blank-window.html">Tyhjä pääikkuna</a></li><li><a href="platform/linux/distro-packages.html">Linux-jakeluiden paketit</a></li><li><a href="platform/linux/gtk-theme.html">Väärä GTK-teema</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Syöttötavat</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Avun saaminen</a></li><li><a href="studying.html">Opiskelu</a></li><li><a href="editing.html">Lisääminen ja muokkaaminen</a></li><li class="group"><details><summary>Korttimallit</summary><ul><li><a href="templates/intro.html">Korttimallit</a></li><li><a href="templates/fields.html">Kenttien korvaaminen</a></li><li><a href="templates/generation.html">Korttien luominen</a></li><li><a href="templates/styling.html">Muotoilu ja HTML</a></li><li><a href="templates/errors.html">Tarkistukset ja virheet</a></li></ul></details></li><li><a href="preferences.html">Asetukset</a></li><li><a href="deck-options.html">Pakan valinnat</a></li><li><a href="syncing.html">Synkronointi AnkiWebin kanssa</a></li><li><a href="profiles.html">Profiilit</a></li><li><a href="browsing.html">Selaaminen</a></li><li><a href="filtered-decks.html">Suodatetut pakat</a></li><li><a href="searching.html" aria-current="page" class="current">Hakeminen</a></li><li class="group"><details><summary>Tuonti</summary><ul><li><a href="importing/intro.html">Tuonti</a></li><li><a href="importing/text-files.html">Tekstitiedostot</a></li><li><a href="importing/packaged-decks.html">Pakatut pakat</a></li></ul></details></li><li><a href="exporting.html">Vienti</a></li><li><a href="backups.html">Varmuuskopiot</a></li><li><a href="files.html">Tiedostojen hallinta</a></li><li><a href="stats.html">Tilastot</a></li><li><a href="media.html">Mediatiedostot</a></li><li><a href="math.html">Matematiikka ja symbolit</a></li><li><a href="leeches.html">Resurssisyöpöt</a></li><li><a href="addons.html">Lisäosat</a></li><li><a href="troubleshooting.html">Vianmääritys</a></li><li><a href="sync-server.html">Synkronointipalvelin</a></li><li><a href="misc.html">Sekalaista</a></li><li><a href="contrib.html">Osallistuminen</a></li><li><a href="resources.html">Lisämateriaali</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Johdanto</a></li><li><a href="../ankimobile/support.html">Tuki</a></li><li><a href="../ankimobile/interface-language.html">Käyttöliittymän kieli</a></li><li><a href="../ankimobile/syncing.html">Pilvisynkronointi</a></li><li><a href="../ankimobile/shared-decks.html">Jaetut pakat</a></li><li><a href="../ankimobile/deck-list.html">Pakkaluettelo</a></li><li><a href="../ankimobile/study-screen.html">Kertausnäkymä</a></li><li><a href="../ankimobile/study-tools.html">Opiskelutyökalut</a></li><li><a href="../ankimobile/editing.html">Lisääminen ja muokkaaminen</a></li><li><a href="../ankimobile/preferences.html">Asetukset</a></li><li><a href="../ankimobile/collection-transfer.html">Kokoelman siirtäminen</a></li><li><a href="../ankimobile/tts.html">Puhesynteesi</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Omat fontit</a></li><li><a href="../ankimobile/night-mode.html">Tumman tilan muotoilu</a></li><li><a href="../ankimobile/url-schemes.html">URL-skeemat</a></li><li><a href="../ankimobile/reinstalling.html">AnkiMobilen asentaminen useille laitteille</a></li><li><a href="../ankimobile/beta-testing.html">AnkiMobilen beetatestaus</a></li><li><a href="../ankimobile/more.html">Muita ominaisuuksia</a></li></ul></details><details class="tab"><summary class="tab-title">Usein kysytyt kysymykset</summary><ul><li><a href="../faqs/intro.html">Johdanto</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Automaattisen varmuuskopion palauttaminen (kun tietoja on menetetty)</a></li><li class="group"><details><summary>Kortit ja muistiinpanot</summary><ul><li><a href="../faqs/linking-cards-together.html">Voinko linkittää kortteja toisiinsa?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Voinko paljastaa kortin osat yksi kerrallaan?</a></li><li><a href="../faqs/card-template-has-a-problem.html">Korttimallissa on ongelma</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Kortit näkyvät käänteisinä / kahteen kertaan</a></li><li><a href="../faqs/characters-are-cut-off.html">Merkit leikkautuvat</a></li><li><a href="../faqs/customizing-mathjax.html">MathJaxin mukauttaminen</a></li><li><a href="../faqs/errors-when-recording.html">Virheet ääntä tallennettaessa</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Korteissa näkyy ylimääräisiä merkkejä</a></li><li><a href="../faqs/multiple-choice-questions.html">Monivalintakysymykset</a></li><li><a href="../faqs/no-cloze-found-on-card.html">Aukkotehtävää ei löytynyt kortista</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">Kokoelman korttien tulostaminen</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Muistiinpanotyyppien kaksoiskappaleiden poistaminen</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">”Muistiinpanoa ei päivitetty, koska muistiinpanon tyyppiä on muutettu sen jälkeen, kun olet tuonut muistiinpanon ensimmäistä kertaa, eikä asetus 'Yhdistä muistiinpanotyypit' ollut käytössä.”</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Mediatiedostot (äänet tai kuvat) ovat kadonneet!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Kentän jakaminen useaksi kentäksi</a></li><li><a href="../faqs/text-to-speech-support.html">Puhesynteesituki</a></li><li><a href="../faqs/sticky-fields.html">Kun lisään uuden kortin, jotkin kentät eivät tyhjene!</a></li></ul></details></li><li class="group"><details><summary>Pakat</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Haluamani pakka on kadonnut AnkiWebistä</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">Jaetun pakan kuvat eivät näy tai äänet eivät kuulu</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Kortit päätyvät ”Oletusarvo”-pakkaan</a></li><li><a href="../faqs/hiding-decks.html">Pakkojen siirtäminen pois näkyvistä</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Miten voin tehdä pakan yhdessä jonkun toisen kanssa?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">Miten siirrän kortteja pakasta toiseen?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Kahden pakan yhdistäminen</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Jaetut pakat, joiden JavaScript ei toimi</a></li><li><a href="../faqs/timestamps-in-the-future.html">Tuonti tai vienti epäonnistuu tulevaisuudessa olevien aikaleimojen vuoksi</a></li></ul></details></li><li class="group"><details><summary>Aikataulutus</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki ei näytä minulle kaikkia korttejani!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Voinko opiskella korttini tietyssä järjestyksessä?</a></li><li><a href="../faqs/due-times-after-a-break.html">Erääntymisajat tauon jälkeen</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Kortista tulee vastaan ylimääräisiä kopioita</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">”Vaikea”/”Hyvä” antaa pidemmän kertausvälin kuin ”Hyvä”/”Helppo”</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Lähden lomalle. Voinko keskeyttää aikataulutuksen?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Oppimisaskeleita jää väliin tai ne toistuvat</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Edistymisen nollaaminen pakassa</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Ankin asetukset laajaan kokeeseen valmistautumista varten</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Anki 2.1:n aikataulutusohjelma</a></li><li><a href="../faqs/the-2021-scheduler.html">Ankin V3-aikataulutusohjelma</a></li><li><a href="../faqs/timezone-handling-changes.html">Aikavyöhykkeiden käsittelyn muutokset</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Mitä aikavälikertausalgoritmia Anki käyttää?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Usein kysyttyjä kysymyksiä FSRS:stä</a></li></ul></details></li><li class="group"><details><summary>Synkronointi ja AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">AnkiWeb-tunnuksen poistaminen</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">Onko AnkiWebissä tiedostojen kokorajoituksia?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Voinko synkronoida vain osan pakoistani?</a></li><li><a href="../faqs/email-verification.html">Sähköpostiosoitteen vahvistaminen</a></li><li><a href="../faqs/emails-not-being-received.html">Sähköpostiviestit eivät tule perille</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">Virhe ”Tapahtui verkkovirhe.” synkronoitaessa</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Mediatiedostojen synkronointi voi kestää jonkin aikaa</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com hylkää sähköpostiviestejä ilmoittamatta siitä</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Useiden profiilien synkronointi</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Virhe ”Yhteys aikakatkaistiin.” synkronoitaessa</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Äänet eivät kuulu tai kuvat eivät näy AnkiWebissä tai mobiilisovelluksissa</a></li></ul></details></li><li class="group"><details><summary>Ankin tietokoneversio</summary><ul><li><a href="../faqs/shortcut-not-working.html">Pikanäppäin ei toimi</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Ankin on pystyttävä muodostamaan yhteys paikalliseen porttiin</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki sanoo, että kelloni on väärässä</a></li><li><a href="../faqs/changing-the-font.html">Fontin vaihtaminen</a></li><li><a href="../faqs/changing-the-interface-language.html">Käyttöliittymän kielen vaihtaminen</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">Virustorjuntaohjelmani mukaan Ankissa on virus!</a></li><li><a href="../faqs/running-from-python.html">Ankin käyttäminen Pythonin kautta</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Näyttökuvat näkyvät Retina-näytöillä suurina ja epätarkkoina</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Hyvityksen pyytäminen AnkiMobilesta</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">AnkiMobilen kaatumislokien hakeminen</a></li></ul></details></li><li class="group"><details><summary>Muut sovellukset</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroidilla on oma tukisivusto</a></li><li><a href="../faqs/anki-knockoffs.html">Ankin jäljitelmät</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">Täällä ei anneta tukea AnkiUniversalille</a></li><li><a href="../faqs/we-do-not-make-robots.html">Emme valmista robotteja</a></li></ul></details></li><li class="group"><details><summary>Sekalaista</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0:n tuki on päättynyt</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Anki 2.0:n lisäosat</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Voinko käyttää Ankia yrityksessä tai koulussa?</a></li><li><a href="../faqs/how-can-i-donate.html">Miten voin tehdä lahjoituksen?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">Tietoa näistä käännöksistä</a></div></nav>
+<main>
+<article>
+<h1>Hakeminen</h1>
+
+<div class="callout callout-info" role="note"><p>Tämä sivu on epävirallinen tekoälykäännös, jonka Claude on tehnyt Ankin dokumentaation <a href="https://docs.ankiweb.net/manual/searching" rel="noopener">alkuperäisestä englanninkielisestä sivusta</a> (englanninkielinen versio 9bbf015de0). Se ei ole sidoksissa Ankitectsiin. Lisenssi: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Tietoa näistä käännöksistä ja virheiden ilmoittamisesta</a>.</p>
+</div>
+<p>Ankin Selaa-ikkunassa ja suodatetuissa pakoissa kortteja ja muistiinpanoja haetaan samalla tavalla. Samalla hakutavalla voi myös säätää, mitkä kortit otetaan mukaan FSRS:n optimointiin.</p>
+<h2 id="simple-searches">Yksinkertaiset haut<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
+<p>Kun kirjoitat hakukenttään tekstiä, Anki etsii sitä vastaavat muistiinpanot ja näyttää niiden kortit. Anki hakee muistiinpanojen kaikista kentistä mutta ei tunnisteista (niiden hakemisesta kerrotaan <a href="searching.html#tags-decks-cards-and-notes">jäljempänä tällä sivulla</a>). Esimerkkejä:</p>
+<p><code>dog</code><br>
+hakee tekstiä ”dog” ja löytää siis myös esimerkiksi sanat ”doggy” ja ”underdog”.</p>
+<p><code>dog cat</code><br>
+löytää muistiinpanot, joissa on sekä ”dog” että ”cat”, esimerkiksi ”raining cats and dogs”.</p>
+<p><code>dog or cat</code><br>
+löytää muistiinpanot, joissa on joko ”dog” tai ”cat”.</p>
+<p><code>dog (cat or mouse)</code><br>
+löytää muistiinpanot, joissa on ”dog” ja ”cat” tai ”dog” ja ”mouse”.</p>
+<p><code>-cat</code><br>
+löytää muistiinpanot, joissa ei ole tekstiä ”cat”.</p>
+<p><code>-cat -mouse</code><br>
+löytää muistiinpanot, joissa ei ole tekstiä ”cat” eikä tekstiä ”mouse”.</p>
+<p><code>-(cat or mouse)</code><br>
+sama kuin edellinen.</p>
+<p><code>&quot;a dog&quot;</code><br>
+löytää muistiinpanot, joissa on täsmälleen merkkijono ”a dog”, kuten ”atta dog”, mutta ei tekstejä ”dog a” ja ”adog”.</p>
+<p><code>-&quot;a dog&quot;</code><br>
+löytää muistiinpanot, joissa ei ole merkkijonoa ”a dog” täsmälleen tässä muodossa.</p>
+<p><code>d_g</code><br>
+löytää muistiinpanot, joissa on d, &lt;yksi merkki&gt; ja g, kuten dog, dig ja dug.</p>
+<p><code>d*g</code><br>
+löytää muistiinpanot, joissa on d, &lt;nolla tai useampia merkkejä&gt; ja g, kuten dg, dog ja dung.</p>
+<p><code>w:dog</code><br>
+hakee tekstiä ”dog” kokonaisena sanana, ei pelkkänä merkkijonona: löytää sanan ”dog” mutta ei sanoja ”doggy” ja ”underdog”. Edellyttää vähintään Ankin versiota 2.1.24, AnkiMobilen versiota 2.1.61 tai AnkiDroidin versiota 2.17. Huomaa, että muotoilun vaihtuminen voidaan tulkita sanarajaksi. Esimerkiksi haku <code>w:exam</code> löytää sanan <strong>exam</strong>ple, koska sen osa ”exam” on lihavoitu.</p>
+<p><code>w:dog*</code><br>
+löytää sanat ”dog” ja ”doggy” mutta ei sanaa ”underdog”.</p>
+<p><code>w:*dog</code><br>
+löytää sanat ”dog” ja ”underdog” mutta ei sanaa ”doggy”.</p>
+<p>Näistä esimerkeistä kannattaa huomata seuraavat asiat:</p>
+<ul>
+<li>Hakutermit erotetaan toisistaan välilyönneillä.</li>
+<li>Kun hakutermejä on useita, Anki etsii muistiinpanoja, jotka vastaavat kaikkia termejä: termien väliin tulee automaattisesti <code>and</code>. Ankin versiosta 2.1.24, AnkiMobilen versiosta 2.0.60 ja AnkiDroidin versiosta 2.17 alkaen sen voi halutessaan myös kirjoittaa näkyviin (<code>dog and cat</code> on sama kuin <code>dog cat</code>), mutta Ankin vanhemmissa versioissa <code>and</code> on vain yksi haettava sana muiden joukossa.</li>
+<li>Jos riittää, että yksi termeistä löytyy, voit käyttää sanaa <code>or</code>.</li>
+<li>Kun kirjoitat termin eteen miinusmerkin (<code>-</code>), löydät muistiinpanot, jotka eivät vastaa termiä.</li>
+<li>Voit ryhmitellä hakutermejä sulkeilla, kuten esimerkissä <code>dog (cat or mouse)</code>. Tämä on tärkeää, kun yhdistät OR- ja AND-hakuja: esimerkin haku löytää sulkeiden ansiosta joko yhdistelmän ”dog cat” tai yhdistelmän ”dog mouse”, kun taas ilman sulkeita se löytäisi joko yhdistelmän ”dog and cat” tai pelkän sanan ”mouse”.</li>
+<li>Jos vain osa sanasta on muotoiltu, Anki löytää sanan ainoastaan määrittämästäsi <a href="editing.html#customizing-fields">lajittelukentästä</a>. Jos esimerkiksi kirjoitat johonkin kenttään ”<strong>exa</strong>mple” niin, että osa ”exa” on lihavoitu, haku <code>example</code> ei löydä sitä, ellei kenttä ole lajittelukenttä. Jos sanaa ei ole muotoiltu tai muotoilu ei vaihdu kesken sanan, Anki löytää sen mistä tahansa kentästä.</li>
+<li>Tavallisessa haussa latinalaisten kirjainten kirjainkoolla ei ole merkitystä: a–z löytää myös kirjaimet A–Z ja päinvastoin. Muilla kirjaimilla, kuten kyrillisillä kirjaimilla ja kirjaimilla å, ä ja ö, kirjainkoko vaikuttaa tavalliseen hakuun, mutta voit ohittaa sen hakemalla sanarajojen mukaan tai säännöllisellä lausekkeella (<code>w:</code>, <code>re:</code>).</li>
+</ul>
+<h2 id="limiting-to-a-field">Haun rajaaminen kenttään<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
+<p>Haun voi myös rajata muistiinpanoihin, joiden tietyssä kentässä on haettava teksti. Toisin kuin edellisissä hakuesimerkeissä, kentän sisällön on tällöin oletusarvoisesti vastattava hakua täsmälleen.</p>
+<div class="callout callout-note" role="note"><p>Tämän sivun hauissa käytetään Ankin valmiita englanninkielisiä nimiä: muistiinpanotyypin nimi on esimerkiksi Basic, kentän Front ja valintojen esiasetuksen Default. Haussa on käytettävä oman kokoelmasi nimiä: jos Anki on luonut ne kielen ollessa suomi, nimet ovat suomenkielisiä. Hae silloin niillä, esimerkiksi ”Etupuoli:dog” eikä front:dog, ”note:Perusmalli” eikä note:basic ja ”preset:Oletusarvo” eikä preset:&quot;Default&quot;.</p>
+</div>
+<p><code>front:dog</code><br>
+löytää muistiinpanot, joiden Front-kentässä on täsmälleen ”dog”. Kenttä, jossa lukee ”a dog”, ei vastaa hakua.</p>
+<p><code>&quot;animal front:a dog&quot;</code><br>
+löytää muistiinpanot, joiden ”Animal Front” -kentässä on täsmälleen ”a dog”. Lainausmerkit ovat pakolliset: syy kerrotaan <a href="searching.html#matching-special-characters">jäljempänä tällä sivulla</a>.</p>
+<p><code>front:*dog*</code><br>
+löytää muistiinpanot, joiden Front-kentässä on jossakin kohdassa dog.</p>
+<p><code>front:</code><br>
+löytää muistiinpanot, joiden Front-kenttä on tyhjä.</p>
+<p><code>front:_*</code><br>
+löytää muistiinpanot, joiden Front-kenttä ei ole tyhjä.</p>
+<p><code>front:*</code><br>
+löytää muistiinpanot, joissa on Front-kenttä, oli se tyhjä tai ei.</p>
+<p><code>fr*:text</code><br>
+löytää muistiinpanot, joissa teksti on ”fr”-alkuisessa kentässä. Edellyttää vähintään Ankin versiota 2.1.24, AnkiMobilen versiota 2.1.60 tai AnkiDroidin versiota 2.17.</p>
+<h3 id="numeric-field-comparisons">Hakeminen kentän lukuarvon perusteella<a class="anchor" href="#numeric-field-comparisons" aria-hidden="true">#</a></h3>
+<p><code>frequency&gt;500</code><br>
+löytää muistiinpanot, joiden Frequency-kentän arvo on yli 500.</p>
+<p><code>frequency&lt;=1.5</code><br>
+löytää muistiinpanot, joiden Frequency-kentän arvo on enintään 1,5.</p>
+<p><code>frequency=3</code><br>
+löytää muistiinpanot, joiden Frequency-kentän arvo on 3.</p>
+<p>Muistiinpano löytyy vain, jos kentässä ei ole mitään muuta kuin luku. Välilyönnit luvun edessä tai perässä eivät kuitenkaan haittaa. Kentän nimessä voit käyttää jokerimerkkejä samalla tavalla kuin muissakin kenttähauissa. Jos missään muistiinpanotyypissä ei ole sennimistä kenttää, haku ei löydä mitään.</p>
+<h2 id="tags-decks-cards-and-notes">Tunnisteet, pakat, kortit ja muistiinpanot<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><code>tag:animal</code><br>
+löytää muistiinpanot, joilla on tunniste ”animal” tai sen alitunniste, kuten ”animal::mammal”.</p>
+<p><code>tag:none</code><br>
+löytää muistiinpanot, joilla ei ole tunnisteita.</p>
+<p><code>tag:ani*</code><br>
+löytää muistiinpanot, joilla on ”ani”-alkuinen tunniste.</p>
+<p><code>deck:french</code><br>
+löytää kortit, jotka ovat ylimmän tason pakassa ”French” tai sen alipakoissa, kuten ”French::Words”. Haku ei löydä samannimisiä alipakkoja, kuten ”Languages::French”.</p>
+<p><code>deck:french::words</code><br>
+löytää kortit, jotka ovat alipakassa ”French::Words”.</p>
+<p><code>deck:french -deck:french::*</code><br>
+löytää pakan ”French” kortit mutta ei sen alipakkojen kortteja.</p>
+<p><code>deck:&quot;french words&quot;</code><br>
+haku, kun pakan nimessä on välilyönti.</p>
+<p><code>&quot;deck:french words&quot;</code><br>
+sama kuin edellinen.</p>
+<p><code>deck:filtered</code><br>
+vain suodatetut pakat.</p>
+<p><code>-deck:filtered</code><br>
+vain tavalliset pakat.</p>
+<p><code>preset:&quot;Default&quot;</code><br>
+kortit kaikista pakoista, joissa käytetään pakan valintojen esiasetusta ”Default”. Edellyttää vähintään Ankin versiota 23.10, AnkiMobilen versiota 23.10 tai AnkiDroidin versiota 2.17.</p>
+<p><code>card:forward</code><br>
+löytää kortit, jotka on luotu korttityypillä nimeltä ”Forward”.</p>
+<p><code>card:1</code><br>
+hakee kortteja korttityypin numeron perusteella. Esimerkiksi muistiinpanon toisen aukon löydät haulla <code>card:2</code>.</p>
+<p><code>note:basic</code><br>
+hakee kortteja, jotka on luotu muistiinpanotyypillä nimeltä ”Basic”.</p>
+<h2 id="ignoring-accentscombining-characters">Tarkkeiden ja yhdistyvien merkkien ohittaminen<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
+<p>Edellyttää vähintään Ankin versiota 2.1.24, AnkiMobilen versiota 2.0.60 tai AnkiDroidin versiota 2.17.</p>
+<p>Etuliitteellä <code>nc:</code> (nc tulee sanoista ”no combining”, ei yhdistämistä) saat Ankin ohittamaan yhdistyvät merkit. Esimerkiksi:</p>
+<p><code>nc:uber</code><br>
+löytää muistiinpanot, joissa on ”uber”, ”über”, ”Über” ja niin edelleen.</p>
+<p><code>nc:は</code><br>
+löytää merkit ”は”, ”ば” ja ”ぱ”.</p>
+<p><code>nc:heisen</code> tai <code>nc:heißen</code><br>
+löytää muistiinpanot, joissa on ”heißen” tai ”heisen”, koska ß tulkitaan s:ksi (ei ss:ksi) ja s tulkitaan ß:ksi.</p>
+<p>Haut, joissa yhdistyvät merkit ohitetaan, ovat tavallisia hakuja hitaampia.</p>
+<h2 id="searching-in-cloze-deletions">Hakeminen aukkotehtävien tekstistä<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
+<p>Edellyttää Ankin versiota 25.07 tai uudempaa.</p>
+<p>Etuliitteellä <code>sc:</code> (sc tulee sanoista ”strip clozes”, poista aukot) voit hakea aukkoja sisältävien muistiinpanojen koko tekstistä niin, että aukkojen merkinnät ohitetaan. Esimerkiksi:</p>
+<p><code>sc:mnemonic</code><br>
+löytää muistiinpanon, jossa on <code>{{c1::mn}}{{c2::e}}monic</code>.</p>
+<p><code>sc:capital of France</code><br>
+löytää muistiinpanon, jossa on <code>The {{c1::capital}} of {{c2::France}}</code>.</p>
+<p>Haut, joissa aukkojen merkinnät ohitetaan, ovat tavallisia hakuja hitaampia.</p>
+<h2 id="regular-expressions">Säännölliset lausekkeet<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
+<p>Ankin versiosta 2.1.24, AnkiMobilen versiosta 2.0.60 ja AnkiDroidin versiosta 2.17 alkaen muistiinpanoista voi hakea ”säännöllisillä lausekkeilla”, jotka ovat vakiintunut ja tehokas tapa hakea tekstistä.</p>
+<p>Kun haluat hakea säännöllisellä lausekkeella, aloita haku etuliitteellä <code>re:</code>. Kirjoittamisen helpottamiseksi Anki käsittelee sen jälkeistä tekstiä raakasyötteenä, joten siihen pätevät kohdassa <a href="searching.html#raw-input">Raakasyöte</a> luetellut säännöt.</p>
+<p>Esimerkkejä:</p>
+<p><code>&quot;re:(some|another).*thing&quot;</code><br>
+löytää muistiinpanot, joissa on ”some” tai ”another”, sen jälkeen nolla tai useampia merkkejä ja lopuksi ”thing”.</p>
+<p><code>re:\d{3}</code><br>
+löytää muistiinpanot, joissa on kolme numeroa peräkkäin.</p>
+<p>Myös säännöllisen lausekkeen voi rajata tiettyyn kenttään. Huomaa, että toisin kuin tavallisissa kenttähauissa, kentän sisällön ei tarvitse vastata säännöllistä lauseketta täsmälleen:</p>
+<p><code>front:re:[a-c]1</code><br>
+löytää merkkijonot a1, B1 ja c1 isoilla tai pienillä kirjaimilla mistä tahansa kohdasta ”Front”-kenttää.</p>
+<p><code>front:re:^[a-c]1$</code><br>
+sama kuin edellinen esimerkki, mutta ei löydä kenttää, jossa on muuta tekstiä ennen merkkijonoa a1/b1/c1 tai sen jälkeen.</p>
+<p>Ankin versiosta 2.1.50 alkaen säännöllisillä lausekkeilla voi hakea myös tunnisteita:</p>
+<p><code>tag:re:^parent$</code><br>
+löytää muistiinpanot, joilla on täsmälleen tunniste ”parent”, eikä ota huomioon alitunnisteita, kuten ”parent::child”.</p>
+<p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
+löytää muistiinpanot, joilla on jokin tunnisteista ”lesson-17”–”lesson-25”.</p>
+<p>Lisätietoja säännöllisistä lausekkeista on <a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">tällä verkkosivustolla</a> (englanniksi).</p>
+<p>Ota huomioon seuraavat asiat:</p>
+<ul>
+<li>Kirjainkoko ei oletusarvoisesti vaikuta hakuun. Jos haluat, että se vaikuttaa, kirjoita alkuun <code>(?-i)</code>.</li>
+<li>Osa tekstistä, kuten välilyönnit ja rivinvaihdot, voi olla HTML:ssä eri muodossa. Muokkausnäkymän HTML-muokkaimella näet kentän HTML-koodin.</li>
+<li>Ankin tukemat säännölliset lausekkeet on kuvattu tarkemmin <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">regex-kirjaston ohjeissa</a> (englanniksi).</li>
+</ul>
+<h2 id="card-state">Kortin tila<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
+<p><code>is:due</code><br>
+kerrattavat ja opittavat kortit, jotka odottavat opiskelua.</p>
+<p><code>is:new</code><br>
+uudet kortit.</p>
+<p><code>is:learn</code><br>
+oppimisvaiheessa olevat kortit.</p>
+<p><code>is:review</code><br>
+kerrattavat kortit (sekä erääntyneet että erääntymättömät) ja unohdetut kortit.</p>
+<p><code>is:suspended</code><br>
+kortit, jotka on hyllytetty <a href="leeches.html">automaattisesti</a> tai käsin.</p>
+<p><code>is:buried</code><br>
+kortit, jotka on piilotettu seuraavaan päivään eli haudattu joko <a href="studying.html#siblings-and-burying">automaattisesti</a> tai käsin.</p>
+<p><code>is:buried-sibling</code><br>
+kortit, jotka on piilotettu seuraavaan päivään automaattisesti.</p>
+<p><code>is:buried-manually</code><br>
+kortit, jotka on piilotettu seuraavaan päivään käsin.</p>
+<p>Kortit, jotka on <a href="deck-options.html#lapses">unohdettu</a>, kuuluvat useaan edellisistä ryhmistä, joten hakutermejä voi olla hyödyllistä yhdistellä, kun haluat tarkempia tuloksia:</p>
+<p><code>is:learn is:review</code><br>
+unohdetut, uudelleen opittavat kortit.</p>
+<p><code>-is:learn is:review</code><br>
+kerrattavat kortit, ei kuitenkaan unohdettuja kortteja.</p>
+<p><code>is:learn -is:review</code><br>
+kortit, jotka ovat oppimisvaiheessa ensimmäistä kertaa.</p>
+<h2 id="flags">Liput<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
+<p><code>flag:0</code><br>
+kortit, joilla ei ole lippua.</p>
+<p><code>flag:1</code><br>
+kortit, joilla on punainen lippu.</p>
+<p><code>flag:2</code><br>
+kortit, joilla on oranssi lippu.</p>
+<p><code>flag:3</code><br>
+kortit, joilla on vihreä lippu.</p>
+<p><code>flag:4</code><br>
+kortit, joilla on sininen lippu.</p>
+<p><code>flag:5</code><br>
+kortit, joilla on pinkki lippu.</p>
+<p><code>flag:6</code><br>
+kortit, joilla on turkoosi lippu.</p>
+<p><code>flag:7</code><br>
+kortit, joilla on violetti lippu.</p>
+<h2 id="card-properties">Kortin ominaisuudet<a class="anchor" href="#card-properties" aria-hidden="true">#</a></h2>
+<p><code>prop:ivl&gt;=10</code><br>
+kortit, joiden kertausväli on vähintään 10 päivää.</p>
+<p><code>prop:due=1</code><br>
+huomenna erääntyvät kortit.</p>
+<p><code>prop:due=-1</code><br>
+eilen erääntyneet kortit, joihin ei ole vielä vastattu.</p>
+<p><code>prop:due&gt;=1</code><br>
+kaikki tulevaisuudessa erääntyvät kortit, huominen mukaan lukien.</p>
+<p><code>prop:due&lt;=-1</code><br>
+kaikki myöhästyneet kortit.</p>
+<p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
+eilen, tänään ja huomenna erääntyvät kortit.</p>
+<p><code>prop:reps&lt;10</code><br>
+kortit, joihin on vastattu alle 10 kertaa.</p>
+<p><code>prop:lapses&gt;3</code><br>
+kortit, jotka on unohdettu yli 3 kertaa.</p>
+<p><code>prop:ease!=2.5</code><br>
+kortit, joiden helppous on oletusarvoa suurempi tai pienempi.</p>
+<p><code>prop:pos&lt;=100</code><br>
+uudet kortit, joiden sijainti jonossa on enintään 100.</p>
+<p>Seuraavat haut edellyttävät Ankin versiota 23.10 tai uudempaa, ja FSRS:n on oltava käytössä:</p>
+<p><code>prop:s&gt;21</code><br>
+kortit, joiden vakaus on yli 21 päivää.</p>
+<p><code>prop:d&gt;0.3</code><br>
+kortit, joiden vaikeus on suurempi kuin 0,3.</p>
+<p><code>prop:r&lt;0.9</code><br>
+kortit, joiden palautettavuus on pienempi kuin 0,9.</p>
+<h2 id="recent-events">Viimeaikaiset tapahtumat<a class="anchor" href="#recent-events" aria-hidden="true">#</a></h2>
+<h3 id="added">Lisätyt<a class="anchor" href="#added" aria-hidden="true">#</a></h3>
+<p><code>added:1</code><br>
+tänään lisätyt kortit.</p>
+<p><code>added:7</code><br>
+viimeisten 7 päivän aikana lisätyt kortit.</p>
+<p>Ratkaisevaa on kortin eikä muistiinpanon luontiaika. Mukaan tulevat siis kaikki kyseisenä aikana luodut kortit, vaikka niiden muistiinpanot olisi lisätty kauan sitten.</p>
+<h3 id="edited">Muokatut<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
+<p><code>edited:n</code><br>
+kortit, joiden muistiinpanon tekstiä on lisätty tai muokattu viimeisten n päivän aikana.</p>
+<p>Tämä edellyttää vähintään Ankin versiota 2.1.28 tai AnkiMobilen versiota 2.0.64.</p>
+<h3 id="answered">Vastatut<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
+<p><code>rated:1</code><br>
+kortit, joihin on vastattu tänään.</p>
+<p><code>rated:1:2</code><br>
+kortit, joihin on vastattu tänään ”Vaikea” (2).</p>
+<p><code>rated:7:1</code><br>
+kortit, joihin on vastattu ”Uudestaan” (1) viimeisten 7 päivän aikana.</p>
+<p><code>rated:31:4</code><br>
+kortit, joihin on vastattu ”Helppo” (4) viimeisten 31 päivän aikana.</p>
+<p>Ankin versiosta 2.1.39 alkaen vastauksia voi hakea myös yli 31 päivän ajalta.</p>
+<p>Huomaa, että jos haluat hakea kortit, joihin on vastattu tiettynä päivänä, <code>rated:n -rated:(n-1)</code> ei ehkä toimi joka kerta. Käytä siksi seuraavia hakuja:</p>
+<p><code>prop:rated=0</code><br>
+kortit, joihin on vastattu tänään.</p>
+<p><code>prop:rated=-1</code><br>
+kortit, joihin on vastattu eilen.</p>
+<p><code>prop:rated=-7</code><br>
+kortit, joihin on vastattu 7 päivää sitten.</p>
+<h3 id="first-answered">Ensimmäistä kertaa vastatut<a class="anchor" href="#first-answered" aria-hidden="true">#</a></h3>
+<p>Edellyttää Ankin versiota 2.1.45 tai uudempaa.</p>
+<p><code>introduced:1</code><br>
+kortit, joihin on vastattu ensimmäisen kerran tänään.</p>
+<p><code>introduced:365</code><br>
+kortit, joihin on vastattu ensimmäisen kerran viimeisten 365 päivän aikana.</p>
+<h2 id="matching-special-characters">Erikoismerkkien hakeminen<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
+<p>Jos käytät Ankin versiota, joka on vanhempi kuin 2.1.36, seuraavat haut eivät välttämättä toimi.</p>
+<p>Kuten edellä on käynyt ilmi, joillakin merkeillä, kuten <code>*</code>, <code>_</code> ja <code>&quot;</code>, on haussa erityinen merkitys. Jos haluat hakea juuri näitä merkkejä, Ankille on kerrottava, ettei niitä pidä tulkita erikoismerkeiksi. Tätä kutsutaan ”merkin suojaamiseksi” (escape), ja se tehdään pääasiassa lainausmerkeillä ja kenoviivoilla.</p>
+<ul>
+<li><em>Välilyönti</em><br>
+Kun haluat hakea jotakin, jossa on välilyöntejä, kirjoita koko hakutermi lainausmerkkeihin: <code>&quot;entire term&quot;</code>. Kaksoispistehaussa voit myös kirjoittaa lainausmerkkeihin vain kaksoispisteen jälkeisen osan: <code>part:&quot;after the colon&quot;</code>.</li>
+<li><code>And</code>/<code>Or</code><br>
+Kun haluat hakea näitä sanoja, kirjoita ne lainausmerkkeihin. Esimerkiksi <code>dog &quot;and&quot; cat</code> hakee tekstejä ”dog” ja ”cat” sekä sanaa ”and”. Jos kirjoitat koko hakutermin lainausmerkkeihin kuten edellisessä kohdassa, sanoja <code>and</code> ja <code>or</code> ei tarvitse suojata.</li>
+<li><code>&quot;</code>, <code>*</code> ja <code>_</code><br>
+Kun haluat, että nämä merkit tulkitaan sellaisinaan, lisää niiden eteen kenoviiva. Esimerkiksi <code>_</code> vastaa mitä tahansa yksittäistä merkkiä, mutta <code>\_</code> vastaa vain varsinaista alaviivaa.</li>
+<li><code>\</code><br>
+Koska kenoviivalla poistetaan muiden merkkien erityinen merkitys, myös sitä itseään käsitellään erikoismerkkinä. Jos haluat hakea varsinaista kenoviivaa, kirjoita <code>\\</code> eikä <code>\</code>.</li>
+<li><code>(</code> ja <code>)</code><br>
+Sulkeita voi hakea kirjoittamalla koko termin lainausmerkkeihin, käyttämällä kenoviivaa tai molemmilla tavoilla yhtä aikaa. Esimerkiksi <code>&quot;(text)&quot;</code>, <code>\(text\)</code> ja <code>&quot;\(text\)&quot;</code> toimivat kaikki samalla tavalla ja löytävät tekstin <code>(text)</code>.</li>
+<li><code>-</code><br>
+Hakutermin alussa <code>-</code> yleensä muuttaa termin merkityksen päinvastaiseksi: esimerkiksi <code>-dog</code> löytää kaiken paitsi muistiinpanot, joissa on dog. Jos haluat hakea varsinaista yhdysmerkkiä, käytä kenoviivaa tai kirjoita teksti lainausmerkkeihin. Esimerkiksi <code>\-free</code> tai <code>&quot;-free&quot;</code> löytää sanat ”guilt-free” ja ”cruelty-free”.</li>
+<li><code>:</code><br>
+Kaksoispisteet on suojattava kenoviivalla, ellei niitä edellä toinen, suojaamaton kaksoispiste. Esimerkiksi <code>w:3:30</code> hakee tekstiä ”3:30” sanarajojen mukaan, eikä siinä tarvita kenoviivaa. Jos tekstin edessä ei kuitenkaan ole avainsanaa ja kaksoispistettä (kuten ”w:”), kaksoispisteet on suojattava näin: <code>3\:30</code>.</li>
+<li><code>&lt;</code>, <code>&gt;</code> ja <code>=</code><br>
+Jos kirjoitat tekstin perään jonkin näistä vertailumerkeistä ja luvun, Anki hakee kentän lukuarvon perusteella. Kun haluat hakea tällaista tekstiä sellaisenaan, suojaa vertailumerkki kenoviivalla, esimerkiksi <code>x\&lt;5</code>. Kaikissa muissa tapauksissa nämä ovat tavallisia merkkejä, joten haussa <code>&lt;b&gt;</code> niitä ei tarvitse suojata.</li>
+<li><code>&amp;</code>, <code>&lt;</code> ja <code>&gt;</code><br>
+Anki käsittelee merkkejä <code>&amp;</code>, <code>&lt;</code> ja <code>&gt;</code> haussa HTML:nä, joten niitä sisältävät haut eivät toimi odotetulla tavalla. Voit kuitenkin hakea niitä vastaavilla HTML-entiteeteillä (<code>&amp;amp;</code> on <code>&amp;</code>, <code>&amp;lt;</code> on <code>&lt;</code> ja <code>&amp;gt;</code> on <code>&gt;</code>). Esimerkiksi haku <code>&amp;amp;text</code> löytää muistiinpanon, jonka jossakin kentässä on <code>&amp;text</code>.</li>
+</ul>
+<h3 id="raw-input">Raakasyöte<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
+<p>Tiettyjen avainsanojen (kuten <code>re:</code>) jälkeistä tekstiä käsitellään raakasyötteenä. Edellä luetellut merkit siis menettävät suurelta osin erityisen merkityksensä. Merkkejä on tällöin suojattava vain sen verran, ettei synny monitulkintaisuutta:</p>
+<ul>
+<li>Lainausmerkit (<code>&quot;</code>) on suojattava.</li>
+<li>Jos hakutermissä on välilyöntejä tai suojaamattomia sulkeita, se on kirjoitettava lainausmerkkeihin.</li>
+<li>Hakutermin lopussa ei saa olla paritonta määrää kenoviivoja.</li>
+</ul>
+<h2 id="object-ids">Kohteiden tunnukset<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
+<p><code>nid:123</code><br>
+muistiinpano, jonka tunnus on 123.</p>
+<p><code>cid:123,456,789</code><br>
+kaikki kortit, joiden tunnus on 123, 456 tai 789.</p>
+<p>Muistiinpanojen ja korttien tunnukset näkyvät Selaa-ikkunasta avattavissa <a href="stats.html">kortin tiedoissa</a>. Näistä hauista voi olla apua myös lisäosien kehittämisessä ja muussa työssä, jossa käsitellään suoraan tietokantaa.</p>
+<h2 id="custom-data">Mukautettu data<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
+<p>Kortteihin voi tallentaa pieniä määriä mukautettua dataa edistyneeseen käyttöön, esimerkiksi mukautettuihin aikataulutusohjelmiin. Ominaisuuden merkittäviä käyttökohteita olivat muun muassa FSRS:n aiemmat toteutukset. Ankin versiosta 23.10 alkaen mukautettua dataa voi hakea muutamalla tavalla:</p>
+<p><code>has-cd:v</code><br>
+kortit, joiden mukautetussa datassa on ominaisuus <code>v</code>.</p>
+<p><code>prop:cdn:d&gt;5</code><br>
+kortit, joiden mukautetussa datassa arvo <code>d</code> (tarkoittaa yleensä FSRS:n vaikeutta) on suurempi kuin 5.</p>
+<p><code>prop:cds:v=reschedule</code><br>
+kortit, joiden mukautetussa datassa merkkijono <code>v</code> on <code>reschedule</code>.</p>
+<h2 id="other-searches">Muita hakuja<a class="anchor" href="#other-searches" aria-hidden="true">#</a></h2>
+<p><code>prop:due=1 is:learn</code><br>
+usean päivän aikana opittavat kortit, jotka erääntyvät huomenna.</p>
+<p><code>prop:due=0 is:learn -introduced:1</code><br>
+usean päivän aikana opittavat kortit, jotka erääntyvät tänään.</p>
+<p><code>prop:resched=0</code><br>
+kortit, jotka on ajoitettu uudelleen tänään joko <strong>Aseta eräpäivä</strong> -toiminnolla tai <strong>Aikatauluta kortit uudelleen muutoksen yhteydessä</strong> -valinnalla.</p>
+
+</article>
+<div class="pager"><a class="prev" href="filtered-decks.html">← Suodatetut pakat</a><a class="next" href="importing/intro.html">Tuonti →</a></div>
+</main>
+<nav class="toc" aria-label="Tällä sivulla"><div class="toc-title">Tällä sivulla</div><ul><li class="d2"><a href="#simple-searches">Yksinkertaiset haut</a></li><li class="d2"><a href="#limiting-to-a-field">Haun rajaaminen kenttään</a></li><li class="d3"><a href="#numeric-field-comparisons">Hakeminen kentän lukuarvon perusteella</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">Tunnisteet, pakat, kortit ja muistiinpanot</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">Tarkkeiden ja yhdistyvien merkkien ohittaminen</a></li><li class="d2"><a href="#searching-in-cloze-deletions">Hakeminen aukkotehtävien tekstistä</a></li><li class="d2"><a href="#regular-expressions">Säännölliset lausekkeet</a></li><li class="d2"><a href="#card-state">Kortin tila</a></li><li class="d2"><a href="#flags">Liput</a></li><li class="d2"><a href="#card-properties">Kortin ominaisuudet</a></li><li class="d2"><a href="#recent-events">Viimeaikaiset tapahtumat</a></li><li class="d3"><a href="#added">Lisätyt</a></li><li class="d3"><a href="#edited">Muokatut</a></li><li class="d3"><a href="#answered">Vastatut</a></li><li class="d3"><a href="#first-answered">Ensimmäistä kertaa vastatut</a></li><li class="d2"><a href="#matching-special-characters">Erikoismerkkien hakeminen</a></li><li class="d3"><a href="#raw-input">Raakasyöte</a></li><li class="d2"><a href="#object-ids">Kohteiden tunnukset</a></li><li class="d2"><a href="#custom-data">Mukautettu data</a></li><li class="d2"><a href="#other-searches">Muita hakuja</a></li></ul></nav>
+</div>
+</body>
+</html>

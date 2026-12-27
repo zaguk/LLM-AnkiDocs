@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tìm kiếm · Tài liệu Anki không chính thức do AI dịch</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/searching.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/searching">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/searching.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/searching.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/searching.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/searching.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/searching.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/searching.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/searching.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/searching.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/searching.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/searching.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/searching.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/searching.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/searching.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/searching.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/searching.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/searching.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/searching.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/searching.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/searching.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/searching">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/searching.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/searching.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/searching.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/searching.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="vi" data-root="../../" data-noresults="Không có kết quả" data-unmark="Các từ bạn đã tìm được tô sáng. Nhấp vào một từ hoặc nhấn Esc để bỏ tô sáng">
+<header class="top">
+<button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="Menu">☰</a></noscript>
+<a class="brand" href="../index.html">Tài liệu Anki không chính thức do AI dịch</a>
+<div class="search"><input type="search" placeholder="Tìm kiếm" aria-label="Tìm kiếm" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="Ngôn ngữ" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/searching.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../ko/manual/searching.html" data-lang="ko" data-same>한국어</option><option value="searching.html" data-lang="vi" data-same selected>Tiếng Việt</option><option value="../../tr/manual/searching.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/searching.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/searching.html" data-lang="sv" data-same>Svenska</option><option value="../../hu/manual/searching.html" data-lang="hu" data-same>Magyar</option><option value="../../fi/manual/searching.html" data-lang="fi" data-same>Suomi</option><option value="../../ca/manual/searching.html" data-lang="ca" data-same>Català</option><option value="../../el/manual/searching.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/searching.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/searching.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/searching.html" data-lang="kk" data-same>Қазақша</option><option value="../../eo/manual/searching.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/searching.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/searching.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/searching.html" data-lang="ar" data-same>العربية</option><option value="../../fa/manual/searching.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/searching.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/searching.html" data-lang="yi" data-same>ייִדיש</option><option value="../../ug/manual/searching.html" data-lang="ug" data-same>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="Ngôn ngữ">Tiếng Việt</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/searching.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../ko/manual/searching.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="searching.html" hreflang="vi" lang="vi" aria-current="true">Tiếng Việt</a></li><li><a href="../../tr/manual/searching.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/searching.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/searching.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../hu/manual/searching.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../fi/manual/searching.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../ca/manual/searching.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../el/manual/searching.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/searching.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/searching.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/searching.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../eo/manual/searching.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/searching.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/searching.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/searching.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../fa/manual/searching.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/searching.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/searching.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="../../ug/manual/searching.html" hreflang="ug" lang="ug">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Tài liệu Anki chính thức (tiếng Anh)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="Menu"><details class="tab" open><summary class="tab-title">Tài liệu hướng dẫn phiên bản máy tính</summary><ul><li><a href="intro.html">Giới thiệu</a></li><li><a href="getting-started.html">Bắt đầu sử dụng</a></li><li><a href="background.html">Kiến thức nền tảng</a></li><li class="group"><details><summary>Lưu ý theo nền tảng</summary><ul><li><a href="platform/intro.html">Lưu ý theo nền tảng</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html">Windows</a></li><li><a href="platform/windows/installing.html">Cài đặt và nâng cấp</a></li><li><a href="platform/windows/installation-issues.html">Sự cố cài đặt</a></li><li><a href="platform/windows/startup-issues.html">Sự cố khởi động</a></li><li><a href="platform/windows/display-issues.html">Sự cố hiển thị</a></li><li><a href="platform/windows/copy-and-paste.html">Sự cố khi sao chép và dán</a></li><li><a href="platform/windows/text-size.html">Cỡ chữ</a></li><li><a href="platform/windows/permission-problems.html">Sự cố quyền truy cập</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html">macOS</a></li><li><a href="platform/mac/installing.html">Cài đặt và nâng cấp</a></li><li><a href="platform/mac/display-issues.html">Sự cố hiển thị</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html">Linux</a></li><li><a href="platform/linux/installing.html">Cài đặt và nâng cấp</a></li><li><a href="platform/linux/missing-libraries.html">Thiếu thư viện</a></li><li><a href="platform/linux/display-issues.html">Sự cố hiển thị</a></li><li><a href="platform/linux/blank-window.html">Cửa sổ chính bị trống</a></li><li><a href="platform/linux/distro-packages.html">Gói của bản phân phối Linux</a></li><li><a href="platform/linux/gtk-theme.html">Chủ đề GTK không đúng</a></li><li><a href="platform/linux/wayland.html">Wayland</a></li><li><a href="platform/linux/input-methods.html">Phương thức nhập</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">Nhận trợ giúp</a></li><li><a href="studying.html">Học</a></li><li><a href="editing.html">Thêm và chỉnh sửa</a></li><li class="group"><details><summary>Mẫu thẻ</summary><ul><li><a href="templates/intro.html">Mẫu thẻ</a></li><li><a href="templates/fields.html">Thay thế trường tin</a></li><li><a href="templates/generation.html">Tạo thẻ</a></li><li><a href="templates/styling.html">Định kiểu và HTML</a></li><li><a href="templates/errors.html">Kiểm tra và lỗi</a></li></ul></details></li><li><a href="preferences.html">Tùy chỉnh</a></li><li><a href="deck-options.html">Tùy chọn bộ thẻ</a></li><li><a href="syncing.html">Đồng bộ với AnkiWeb</a></li><li><a href="profiles.html">Hồ sơ</a></li><li><a href="browsing.html">Duyệt</a></li><li><a href="filtered-decks.html">Bộ thẻ lọc</a></li><li><a href="searching.html" aria-current="page" class="current">Tìm kiếm</a></li><li class="group"><details><summary>Nhập dữ liệu</summary><ul><li><a href="importing/intro.html">Nhập dữ liệu</a></li><li><a href="importing/text-files.html">Tệp văn bản</a></li><li><a href="importing/packaged-decks.html">Bộ thẻ đóng gói</a></li></ul></details></li><li><a href="exporting.html">Xuất dữ liệu</a></li><li><a href="backups.html">Sao lưu</a></li><li><a href="files.html">Quản lý tệp</a></li><li><a href="stats.html">Thống kê</a></li><li><a href="media.html">Phương tiện</a></li><li><a href="math.html">Toán học và ký hiệu</a></li><li><a href="leeches.html">Thẻ bám</a></li><li><a href="addons.html">Tiện ích</a></li><li><a href="troubleshooting.html">Khắc phục sự cố</a></li><li><a href="sync-server.html">Máy chủ đồng bộ</a></li><li><a href="misc.html">Chủ đề khác</a></li><li><a href="contrib.html">Đóng góp</a></li><li><a href="resources.html">Tài nguyên</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">Giới thiệu</a></li><li><a href="../ankimobile/support.html">Hỗ trợ</a></li><li><a href="../ankimobile/interface-language.html">Ngôn ngữ giao diện</a></li><li><a href="../ankimobile/syncing.html">Đồng bộ qua đám mây</a></li><li><a href="../ankimobile/shared-decks.html">Bộ thẻ chia sẻ</a></li><li><a href="../ankimobile/deck-list.html">Danh sách bộ thẻ</a></li><li><a href="../ankimobile/study-screen.html">Màn hình học</a></li><li><a href="../ankimobile/study-tools.html">Công cụ học tập</a></li><li><a href="../ankimobile/editing.html">Thêm và chỉnh sửa</a></li><li><a href="../ankimobile/preferences.html">Tùy chỉnh</a></li><li><a href="../ankimobile/collection-transfer.html">Chuyển bộ sưu tập</a></li><li><a href="../ankimobile/tts.html">Chuyển văn bản thành giọng nói</a></li><li><a href="../ankimobile/mathjax.html">MathJax</a></li><li><a href="../ankimobile/custom-fonts.html">Phông chữ tùy chỉnh</a></li><li><a href="../ankimobile/night-mode.html">Định kiểu cho chế độ ban đêm</a></li><li><a href="../ankimobile/url-schemes.html">Lược đồ URL</a></li><li><a href="../ankimobile/reinstalling.html">Cài đặt AnkiMobile trên nhiều thiết bị</a></li><li><a href="../ankimobile/beta-testing.html">Thử nghiệm bản beta của AnkiMobile</a></li><li><a href="../ankimobile/more.html">Các tính năng khác</a></li></ul></details><details class="tab"><summary class="tab-title">Câu hỏi thường gặp</summary><ul><li><a href="../faqs/intro.html">Giới thiệu</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">Khôi phục bản sao lưu tự động (lấy lại dữ liệu đã mất)</a></li><li class="group"><details><summary>Thẻ và phiếu</summary><ul><li><a href="../faqs/linking-cards-together.html">Tôi có thể liên kết các thẻ với nhau không?</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">Tôi có thể cho hiện lần lượt từng phần của thẻ không?</a></li><li><a href="../faqs/card-template-has-a-problem.html">Mẫu thẻ gặp vấn đề</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">Thẻ bị đảo ngược / xuất hiện hai lần</a></li><li><a href="../faqs/characters-are-cut-off.html">Ký tự bị cắt mất một phần</a></li><li><a href="../faqs/customizing-mathjax.html">Tùy chỉnh MathJax</a></li><li><a href="../faqs/errors-when-recording.html">Lỗi khi ghi âm</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">Ký tự thừa xuất hiện trên thẻ</a></li><li><a href="../faqs/multiple-choice-questions.html">Câu hỏi trắc nghiệm</a></li><li><a href="../faqs/no-cloze-found-on-card.html">Không tìm thấy chỗ trống trên thẻ</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">In thẻ trong bộ sưu tập</a></li><li><a href="../faqs/removing-duplicate-note-types.html">Xóa các kiểu phiếu bị trùng</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">“Chưa cập nhật ghi chú vì loại ghi chú đã được chỉnh sửa từ khi bạn nhập ghi chú này, và ‘Hợp nhất các loại ghi chú’ không được bật”</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">Tệp phương tiện âm thanh/hình ảnh bị mất!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">Tách một trường tin thành nhiều trường tin</a></li><li><a href="../faqs/text-to-speech-support.html">Hỗ trợ chuyển văn bản thành giọng nói</a></li><li><a href="../faqs/sticky-fields.html">Khi thêm thẻ mới, một số trường tin vẫn giữ nguyên nội dung!</a></li></ul></details></li><li class="group"><details><summary>Bộ thẻ</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">Bộ thẻ tôi cần đã biến mất khỏi AnkiWeb</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">Bộ thẻ chia sẻ không hiện hình ảnh/không phát âm thanh</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">Thẻ bị đưa vào bộ thẻ “Mặc định”</a></li><li><a href="../faqs/hiding-decks.html">Ẩn bộ thẻ</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">Tôi có thể cùng người khác tạo một bộ thẻ bằng cách nào?</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">Tôi chuyển thẻ giữa các bộ thẻ bằng cách nào?</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">Hợp nhất hoặc gộp hai bộ thẻ</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html">Bộ thẻ chia sẻ có Javascript bị lỗi</a></li><li><a href="../faqs/timestamps-in-the-future.html">Nhập/xuất không thành công do dấu thời gian trong tương lai</a></li></ul></details></li><li class="group"><details><summary>Lập lịch</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html">Anki không hiện tất cả thẻ của tôi!</a></li><li><a href="../faqs/study-in-a-particular-order.html">Tôi có thể học thẻ theo một thứ tự nhất định không?</a></li><li><a href="../faqs/due-times-after-a-break.html">Thời điểm đến hạn sau một thời gian nghỉ</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">Xuất hiện các bản sao thừa của một thẻ</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">Nút “Khó”/“Được” cho khoảng cách dài hơn nút “Được”/“Dễ”</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">Tôi sắp đi nghỉ. Tôi có thể tạm ngưng bộ lập lịch biểu không?</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">Bước học bị bỏ qua hoặc bị lặp lại</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">Đặt lại tiến độ học trong một bộ thẻ</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">Thiết lập Anki để chuẩn bị cho một kỳ thi lớn</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html">Bộ lập lịch biểu Anki 2.1</a></li><li><a href="../faqs/the-2021-scheduler.html">Bộ lập lịch biểu v3 của Anki</a></li><li><a href="../faqs/timezone-handling-changes.html">Thay đổi trong cách xử lý múi giờ</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html">Anki dùng thuật toán lặp lại ngắt quãng nào?</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html">Câu hỏi thường gặp về FSRS</a></li></ul></details></li><li class="group"><details><summary>Đồng bộ và AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html">Xóa tài khoản AnkiWeb</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html">AnkiWeb có giới hạn kích thước tệp không?</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">Tôi có thể chỉ đồng bộ một số bộ thẻ không?</a></li><li><a href="../faqs/email-verification.html">Xác minh email</a></li><li><a href="../faqs/emails-not-being-received.html">Không nhận được email</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">Thông báo “Đã xảy ra lỗi mạng.” khi đồng bộ</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">Tệp phương tiện có thể cần thời gian để đồng bộ</a></li><li><a href="../faqs/outlook-silently-discards-email.html">Outlook.com âm thầm loại bỏ email</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">Đồng bộ nhiều hồ sơ</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">Lỗi “Kết nối đã quá hạn.” khi đồng bộ</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html">Âm thanh/hình ảnh không hiện trên AnkiWeb hoặc trên ứng dụng di động</a></li></ul></details></li><li class="group"><details><summary>Anki phiên bản máy tính</summary><ul><li><a href="../faqs/shortcut-not-working.html">Một phím tắt không hoạt động</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html">Anki phải kết nối được với một cổng cục bộ</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html">Anki báo đồng hồ của tôi bị sai</a></li><li><a href="../faqs/changing-the-font.html">Đổi phông chữ</a></li><li><a href="../faqs/changing-the-interface-language.html">Đổi ngôn ngữ giao diện</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">Chương trình chống vi-rút của tôi báo Anki bị nhiễm vi-rút!</a></li><li><a href="../faqs/running-from-python.html">Chạy Anki từ Python</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html">Ảnh chụp màn hình bị to và mờ trên màn hình Retina</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html">Yêu cầu hoàn tiền cho AnkiMobile</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html">Lấy nhật ký lỗi khi AnkiMobile bị sập</a></li></ul></details></li><li class="group"><details><summary>Ứng dụng khác</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html">AnkiDroid có trang hỗ trợ riêng</a></li><li><a href="../faqs/anki-knockoffs.html">Các ứng dụng nhái Anki</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">AnkiUniversal không được hỗ trợ ở đây</a></li><li><a href="../faqs/we-do-not-make-robots.html">Chúng tôi không sản xuất robot</a></li></ul></details></li><li class="group"><details><summary>Khác</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html">Anki 2.0 đã ngừng được hỗ trợ</a></li><li><a href="../faqs/anki-2.0-add-ons.html">Tiện ích cho Anki 2.0</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html">Tôi có thể dùng Anki trong công ty hoặc trường học không?</a></li><li><a href="../faqs/how-can-i-donate.html">Tôi có thể quyên góp bằng cách nào?</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">Về các bản dịch này</a></div></nav>
+<main>
+<article>
+<h1>Tìm kiếm</h1>
+
+<div class="callout callout-info" role="note"><p>Trang này là bản dịch AI không chính thức, do Claude thực hiện từ <a href="https://docs.ankiweb.net/manual/searching" rel="noopener">trang gốc tiếng Anh</a> của tài liệu Anki (phiên bản tiếng Anh 9bbf015de0). Bản dịch này không liên kết với Ankitects. Giấy phép: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>. <a href="../about.html">Về các bản dịch này và cách báo cáo sai sót</a>.</p>
+</div>
+<p>Cửa sổ Duyệt và tính năng bộ thẻ lọc của Anki dùng chung một phương pháp để tìm những thẻ/phiếu nhất định. Bạn cũng có thể dùng phương pháp này để điều chỉnh phạm vi tối ưu hóa FSRS.</p>
+<h2 id="simple-searches">Tìm kiếm đơn giản<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
+<p>Khi bạn nhập văn bản vào ô tìm kiếm, Anki sẽ tìm trong mọi trường tin của phiếu (nhưng không tìm trong nhãn) rồi hiển thị thẻ của những phiếu khớp. Để tìm theo nhãn, hãy xem <a href="searching.html#tags-decks-cards-and-notes">phần sau của trang này</a>. Một vài ví dụ:</p>
+<p><code>dog</code><br>
+tìm “dog”, khớp cả những từ như “doggy” và “underdog”.</p>
+<p><code>dog cat</code><br>
+tìm các phiếu có cả “dog” lẫn “cat”, chẳng hạn “raining cats and dogs”.</p>
+<p><code>dog or cat</code><br>
+tìm các phiếu có “dog” hoặc “cat”.</p>
+<p><code>dog (cat or mouse)</code><br>
+tìm các phiếu có “dog” và “cat”, hoặc “dog” và “mouse”.</p>
+<p><code>-cat</code><br>
+tìm các phiếu không có “cat”.</p>
+<p><code>-cat -mouse</code><br>
+tìm các phiếu không có “cat” và cũng không có “mouse”.</p>
+<p><code>-(cat or mouse)</code><br>
+giống như ví dụ trên.</p>
+<p><code>&quot;a dog&quot;</code><br>
+tìm các phiếu có chứa đúng chuỗi ký tự “a dog”, chẳng hạn “atta dog”, nhưng không khớp với “dog a” hay “adog”.</p>
+<p><code>-&quot;a dog&quot;</code><br>
+tìm các phiếu không chứa chuỗi ký tự “a dog”.</p>
+<p><code>d_g</code><br>
+tìm các phiếu có d, &lt;một ký tự&gt;, g, như dog, dig, dug, v.v.</p>
+<p><code>d*g</code><br>
+tìm các phiếu có d, &lt;từ 0 ký tự trở lên&gt;, g, như dg, dog, dung, v.v.</p>
+<p><code>w:dog</code><br>
+tìm từ “dog” chứ không phải một chuỗi ký tự: khớp với “dog” nhưng không khớp với “doggy” hay “underdog”. Cần Anki 2.1.24 trở lên, AnkiMobile 2.1.61 trở lên hoặc AnkiDroid 2.17 trở lên. Lưu ý rằng chỗ thay đổi định dạng có thể bị coi là ranh giới từ, ví dụ tìm <code>w:exam</code> sẽ khớp với <strong>exam</strong>ple, vì phần “exam” của example được in đậm.</p>
+<p><code>w:dog*</code><br>
+khớp với “dog” và “doggy”, nhưng không khớp với “underdog”.</p>
+<p><code>w:*dog</code><br>
+khớp với “dog” và “underdog”, nhưng không khớp với “doggy”.</p>
+<p>Những điều cần lưu ý từ các ví dụ trên:</p>
+<ul>
+<li>Các cụm từ tìm kiếm được phân cách bằng dấu cách.</li>
+<li>Khi có nhiều cụm từ tìm kiếm, Anki tìm các phiếu khớp với tất cả các cụm từ đó: giữa các cụm từ có một <code>and</code> ngầm định. Từ Anki 2.1.24, AnkiMobile 2.0.60 và AnkiDroid 2.17 trở lên, bạn có thể viết rõ ra nếu muốn (<code>dog and cat</code> cũng giống như <code>dog cat</code>), nhưng các phiên bản Anki cũ hơn sẽ coi <code>and</code> chỉ là một từ cần tìm như mọi từ khác.</li>
+<li>Bạn có thể dùng <code>or</code> nếu chỉ cần một trong các cụm từ khớp.</li>
+<li>Bạn có thể thêm dấu trừ (<code>-</code>) vào trước một cụm từ để tìm các phiếu không khớp với cụm từ đó.</li>
+<li>Bạn có thể nhóm các cụm từ tìm kiếm bằng cách đặt chúng trong dấu ngoặc đơn, như trong ví dụ <code>dog (cat or mouse)</code>. Cách này trở nên quan trọng khi kết hợp OR với AND: trong ví dụ trên, nhờ có dấu ngoặc, kết quả là những phiếu khớp với “dog cat” hoặc “dog mouse”; nếu bỏ dấu ngoặc, kết quả sẽ là những phiếu khớp với “dog and cat” hoặc “mouse”.</li>
+<li>Chỉ trong <a href="editing.html#customizing-fields">trường sắp xếp</a> mà bạn đã đặt, Anki mới tìm được nội dung có định dạng thay đổi giữa chừng. Ví dụ, nếu bạn thêm “<strong>exa</strong>mple” vào một trường tin, với phần “exa” in đậm, thì khi tìm <code>example</code>, nội dung này sẽ không khớp, trừ khi trường đó là trường sắp xếp. Nếu một từ không được định dạng, hoặc định dạng không thay đổi giữa chừng trong từ, Anki sẽ tìm được từ đó ở bất kỳ trường tin nào.</li>
+<li>Với các chữ cái Latinh không dấu, tìm kiếm thông thường không phân biệt hoa thường: a-z khớp với A-Z và ngược lại. Các ký tự khác, chẳng hạn chữ cái có dấu (đ, ê…) hay chữ Kirin, có phân biệt hoa thường trong tìm kiếm thông thường, nhưng bạn có thể bỏ phân biệt hoa thường bằng cách tìm theo ranh giới từ hoặc theo biểu thức chính quy (<code>w:</code>, <code>re:</code>).</li>
+</ul>
+<h2 id="limiting-to-a-field">Chỉ tìm trong một trường tin<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
+<p>Bạn cũng có thể yêu cầu Anki chỉ tìm những phiếu có một trường tin cụ thể chứa nội dung nhất định. Khác với các ví dụ ở trên, tìm kiếm trong trường tin theo mặc định đòi hỏi khớp chính xác.</p>
+<div class="callout callout-note" role="note"><p>Các ví dụ tìm kiếm trên trang này dùng tên tiếng Anh của kiểu phiếu, trường tin và cài đặt sẵn mặc định trong Anki, như Basic, Front và Default. Khi tìm kiếm, bạn phải dùng đúng tên trong bộ sưu tập của mình: nếu Anki tạo ra chúng khi giao diện đang dùng tiếng Việt, chúng sẽ có tên tiếng Việt, nên hãy tìm bằng các tên đó, ví dụ &quot;Mặt trước:dog&quot; thay vì front:dog, note:&quot;Cơ bản&quot; thay vì note:basic và preset:&quot;Mặc định&quot; thay vì preset:&quot;Default&quot;.</p>
+</div>
+<p><code>front:dog</code><br>
+tìm các phiếu có trường tin Front đúng bằng “dog”. Trường tin có nội dung “a dog” sẽ không khớp.</p>
+<p><code>&quot;animal front:a dog&quot;</code><br>
+tìm các phiếu có trường tin “Animal Front” đúng bằng “a dog”. Bắt buộc phải có dấu ngoặc kép: hãy xem <a href="searching.html#matching-special-characters">phần sau của trang này</a>.</p>
+<p><code>front:*dog*</code><br>
+tìm các phiếu có trường tin Front chứa dog ở một vị trí nào đó.</p>
+<p><code>front:</code><br>
+tìm các phiếu có trường tin Front trống.</p>
+<p><code>front:_*</code><br>
+tìm các phiếu có trường tin Front không trống.</p>
+<p><code>front:*</code><br>
+tìm các phiếu có trường tin Front, dù trống hay không.</p>
+<p><code>fr*:text</code><br>
+tìm các phiếu theo trường tin có tên bắt đầu bằng “fr”. Cần Anki 2.1.24 trở lên, AnkiMobile 2.1.60 trở lên hoặc AnkiDroid 2.17 trở lên.</p>
+<h3 id="numeric-field-comparisons">Tìm theo số trong trường tin<a class="anchor" href="#numeric-field-comparisons" aria-hidden="true">#</a></h3>
+<p><code>frequency&gt;500</code><br>
+tìm các phiếu có số trong trường tin Frequency lớn hơn 500.</p>
+<p><code>frequency&lt;=1.5</code><br>
+tìm các phiếu có số trong trường tin Frequency nhỏ hơn hoặc bằng 1,5.</p>
+<p><code>frequency=3</code><br>
+tìm các phiếu có số trong trường tin Frequency bằng 3.</p>
+<p>Phiếu chỉ khớp nếu trường tin không có gì khác ngoài con số (không tính dấu cách ở đầu và ở cuối). Giống như ở những cách tìm khác theo trường tin, bạn có thể dùng ký tự đại diện trong tên trường tin. Nếu tên bạn nhập không trùng với trường tin của kiểu phiếu nào, Anki sẽ không tìm thấy gì.</p>
+<h2 id="tags-decks-cards-and-notes">Nhãn, bộ thẻ, thẻ và phiếu<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><code>tag:animal</code><br>
+tìm các phiếu có nhãn “animal” hoặc nhãn con như “animal::mammal”.</p>
+<p><code>tag:none</code><br>
+tìm các phiếu không có nhãn nào.</p>
+<p><code>tag:ani*</code><br>
+tìm các phiếu có nhãn bắt đầu bằng “ani”.</p>
+<p><code>deck:french</code><br>
+tìm các thẻ trong bộ thẻ cấp cao nhất có tên “French” hoặc trong các bộ thẻ con bên trong, như “French::Words”. Cách tìm này không khớp với các bộ thẻ con mang tên đó, chẳng hạn “Languages::French”.</p>
+<p><code>deck:french::words</code><br>
+tìm các thẻ trong bộ thẻ con “French::Words”.</p>
+<p><code>deck:french -deck:french::*</code><br>
+tìm các thẻ trong “French” nhưng không lấy các bộ thẻ con của bộ thẻ này.</p>
+<p><code>deck:&quot;french words&quot;</code><br>
+cách tìm khi tên bộ thẻ có dấu cách.</p>
+<p><code>&quot;deck:french words&quot;</code><br>
+giống như ví dụ trên.</p>
+<p><code>deck:filtered</code><br>
+chỉ các bộ thẻ lọc.</p>
+<p><code>-deck:filtered</code><br>
+chỉ các bộ thẻ thường.</p>
+<p><code>preset:&quot;Default&quot;</code><br>
+các thẻ trong mọi bộ thẻ dùng cài đặt sẵn “Default” của tùy chọn bộ thẻ. Cần Anki 23.10 trở lên, AnkiMobile 23.10 trở lên hoặc AnkiDroid 2.17 trở lên.</p>
+<p><code>card:forward</code><br>
+tìm các thẻ được tạo từ kiểu thẻ có tên “Forward”.</p>
+<p><code>card:1</code><br>
+tìm thẻ theo số thứ tự kiểu thẻ, ví dụ để tìm chỗ trống thứ hai của một phiếu, bạn dùng <code>card:2</code></p>
+<p><code>note:basic</code><br>
+tìm các thẻ được tạo bằng kiểu phiếu có tên “Basic”.</p>
+<h2 id="ignoring-accentscombining-characters">Bỏ qua dấu/ký tự tổ hợp<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
+<p>Cần Anki 2.1.24 trở lên, AnkiMobile 2.0.60 trở lên hoặc AnkiDroid 2.17 trở lên.</p>
+<p>Bạn có thể dùng <code>nc:</code> (nc là viết tắt của “no combining”, nghĩa là không tổ hợp) để Anki bỏ qua các ký tự tổ hợp. Ví dụ:</p>
+<p><code>nc:uber</code><br>
+khớp với các phiếu có “uber”, “über”, “Über”, v.v.</p>
+<p><code>nc:は</code><br>
+khớp với “は”, “ば” và “ぱ”.</p>
+<p><code>nc:heisen</code> hoặc <code>nc:heißen</code><br>
+khớp với các phiếu có “heißen” và cả “heisen”, vì ß được coi là s (không phải ss) và s được coi là ß.</p>
+<p>Tìm kiếm bỏ qua ký tự tổ hợp chậm hơn tìm kiếm thông thường.</p>
+<h2 id="searching-in-cloze-deletions">Tìm trong phiếu điền chỗ trống<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
+<p>Cần Anki 25.07 trở lên.</p>
+<p>Bạn có thể dùng <code>sc:</code> (sc là viết tắt của “strip clozes”, nghĩa là bỏ đánh dấu chỗ trống) để tìm trong toàn bộ văn bản của những phiếu có chỗ trống, không tính phần mã đánh dấu chỗ trống. Ví dụ:</p>
+<p><code>sc:mnemonic</code><br>
+khớp với phiếu có chứa <code>{{c1::mn}}{{c2::e}}monic</code>.</p>
+<p><code>sc:capital of France</code><br>
+khớp với phiếu có chứa <code>The {{c1::capital}} of {{c2::France}}</code>.</p>
+<p>Tìm kiếm bỏ đánh dấu chỗ trống chậm hơn tìm kiếm thông thường.</p>
+<h2 id="regular-expressions">Biểu thức chính quy<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
+<p>Từ Anki 2.1.24, AnkiMobile 2.0.60 và AnkiDroid 2.17 trở lên, bạn có thể tìm trong phiếu bằng “biểu thức chính quy”, một phương pháp tìm kiếm văn bản tiêu chuẩn và mạnh mẽ.</p>
+<p>Bắt đầu tìm kiếm bằng <code>re:</code> để tìm theo biểu thức chính quy. Cho tiện, Anki sẽ coi phần đứng sau từ khóa này là <a href="searching.html#raw-input">dữ liệu nhập thô</a>, vì vậy hãy lưu ý các quy tắc được liệt kê ở phần đó.</p>
+<p>Một vài ví dụ:</p>
+<p><code>&quot;re:(some|another).*thing&quot;</code><br>
+tìm các phiếu có “some” hoặc “another”, theo sau là từ 0 ký tự trở lên, rồi đến “thing”.</p>
+<p><code>re:\d{3}</code><br>
+tìm các phiếu có 3 chữ số liên tiếp.</p>
+<p>Bạn cũng có thể giới hạn biểu thức chính quy trong một trường tin cụ thể. Lưu ý rằng khác với tìm kiếm thông thường trong một trường tin, biểu thức chính quy trong trường tin không đòi hỏi khớp chính xác:</p>
+<p><code>front:re:[a-c]1</code><br>
+khớp với a1, B1 hoặc c1, viết hoa hay viết thường đều được, ở bất kỳ vị trí nào trong trường tin “Front”.</p>
+<p><code>front:re:^[a-c]1$</code><br>
+giống ví dụ trước, nhưng không khớp nếu có văn bản nào khác đứng trước hoặc sau a1/b1/c1.</p>
+<p>Từ Anki 2.1.50 trở lên, bạn có thể dùng biểu thức chính quy cho nhãn:</p>
+<p><code>tag:re:^parent$</code><br>
+tìm các phiếu có đúng nhãn “parent”, không tính các nhãn con như “parent::child”.</p>
+<p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
+tìm các phiếu có nhãn từ “lesson-17” đến “lesson-25”.</p>
+<p>Để biết thêm về biểu thức chính quy, hãy xem <a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">trang web này</a> (tiếng Anh).</p>
+<p>Một số điều cần lưu ý:</p>
+<ul>
+<li>Theo mặc định, tìm kiếm không phân biệt hoa thường; hãy thêm <code>(?-i)</code> vào đầu để bật phân biệt hoa thường.</li>
+<li>Một số nội dung như dấu cách và dấu xuống dòng có thể được biểu diễn khác đi trong HTML: bạn có thể dùng trình soạn thảo HTML khi chỉnh sửa phiếu để xem mã HTML gốc.</li>
+<li>Để biết chi tiết về cách Anki hỗ trợ biểu thức chính quy, hãy xem <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener">tài liệu của thư viện (crate) regex</a> (tiếng Anh).</li>
+</ul>
+<h2 id="card-state">Trạng thái thẻ<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
+<p><code>is:due</code><br>
+các thẻ ôn tập và thẻ đang học đã đến hạn, đang chờ bạn học.</p>
+<p><code>is:new</code><br>
+các thẻ mới.</p>
+<p><code>is:learn</code><br>
+các thẻ đang trong giai đoạn học.</p>
+<p><code>is:review</code><br>
+các thẻ ôn tập (cả đến hạn lẫn chưa đến hạn) và thẻ bạn đã quên.</p>
+<p><code>is:suspended</code><br>
+các thẻ đã dừng, dù được dừng <a href="leeches.html">tự động</a> hay thủ công.</p>
+<p><code>is:buried</code><br>
+các thẻ đã tạm hoãn, dù được tạm hoãn <a href="studying.html#siblings-and-burying">tự động</a> hay thủ công.</p>
+<p><code>is:buried-sibling</code><br>
+các thẻ đã được tạm hoãn tự động.</p>
+<p><code>is:buried-manually</code><br>
+các thẻ đã được tạm hoãn thủ công.</p>
+<p>Những thẻ bạn đã <a href="deck-options.html#lapses">quên</a> thuộc về nhiều nhóm ở trên, vì vậy kết hợp nhiều cụm từ tìm kiếm khác nhau có thể cho kết quả chính xác hơn:</p>
+<p><code>is:learn is:review</code><br>
+những thẻ bạn đã quên và đang chờ học lại.</p>
+<p><code>-is:learn is:review</code><br>
+các thẻ ôn tập, không tính những thẻ bạn đã quên.</p>
+<p><code>is:learn -is:review</code><br>
+các thẻ đang được học lần đầu.</p>
+<h2 id="flags">Cờ<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
+<p><code>flag:0</code><br>
+các thẻ không có cờ.</p>
+<p><code>flag:1</code><br>
+các thẻ có cờ đỏ.</p>
+<p><code>flag:2</code><br>
+các thẻ có cờ cam.</p>
+<p><code>flag:3</code><br>
+các thẻ có cờ xanh lá.</p>
+<p><code>flag:4</code><br>
+các thẻ có cờ xanh da trời.</p>
+<p><code>flag:5</code><br>
+các thẻ có cờ hồng.</p>
+<p><code>flag:6</code><br>
+các thẻ có cờ ngọc lam.</p>
+<p><code>flag:7</code><br>
+các thẻ có cờ tím.</p>
+<h2 id="card-properties">Thuộc tính của thẻ<a class="anchor" href="#card-properties" aria-hidden="true">#</a></h2>
+<p><code>prop:ivl&gt;=10</code><br>
+các thẻ có khoảng cách từ 10 ngày trở lên.</p>
+<p><code>prop:due=1</code><br>
+các thẻ đến hạn vào ngày mai.</p>
+<p><code>prop:due=-1</code><br>
+các thẻ đến hạn hôm qua nhưng chưa được trả lời.</p>
+<p><code>prop:due&gt;=1</code><br>
+mọi thẻ đến hạn trong tương lai, kể cả ngày mai.</p>
+<p><code>prop:due&lt;=-1</code><br>
+mọi thẻ quá hạn.</p>
+<p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
+các thẻ đến hạn hôm qua, hôm nay và ngày mai.</p>
+<p><code>prop:reps&lt;10</code><br>
+các thẻ đã được trả lời ít hơn 10 lần.</p>
+<p><code>prop:lapses&gt;3</code><br>
+các thẻ bạn đã quên hơn 3 lần.</p>
+<p><code>prop:ease!=2.5</code><br>
+các thẻ có độ dễ cao hơn hoặc thấp hơn độ dễ mặc định.</p>
+<p><code>prop:pos&lt;=100</code><br>
+các thẻ mới có vị trí trong hàng đợi nhỏ hơn hoặc bằng 100.</p>
+<p>Những cách tìm sau đây cần Anki 23.10 trở lên và phải bật FSRS:</p>
+<p><code>prop:s&gt;21</code><br>
+các thẻ có độ ổn định lớn hơn 21 ngày.</p>
+<p><code>prop:d&gt;0.3</code><br>
+các thẻ có độ khó lớn hơn 0,3.</p>
+<p><code>prop:r&lt;0.9</code><br>
+các thẻ có khả năng truy xuất nhỏ hơn 0,9.</p>
+<h2 id="recent-events">Sự kiện gần đây<a class="anchor" href="#recent-events" aria-hidden="true">#</a></h2>
+<h3 id="added">Đã thêm<a class="anchor" href="#added" aria-hidden="true">#</a></h3>
+<p><code>added:1</code><br>
+các thẻ được thêm hôm nay.</p>
+<p><code>added:7</code><br>
+các thẻ được thêm trong 7 ngày qua.</p>
+<p>Anki dựa vào thời điểm tạo thẻ chứ không dựa vào thời điểm tạo phiếu, nên thẻ tạo ra trong khoảng thời gian đó vẫn được tính, dù phiếu đã có từ lâu.</p>
+<h3 id="edited">Đã sửa<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
+<p><code>edited:n</code><br>
+các thẻ có nội dung phiếu được thêm/sửa trong n ngày qua.</p>
+<p>Cách tìm này cần Anki 2.1.28 trở lên hoặc AnkiMobile 2.0.64 trở lên.</p>
+<h3 id="answered">Đã trả lời<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
+<p><code>rated:1</code><br>
+các thẻ được trả lời hôm nay.</p>
+<p><code>rated:1:2</code><br>
+các thẻ được trả lời “Khó” (2) hôm nay.</p>
+<p><code>rated:7:1</code><br>
+các thẻ được trả lời “Lại” (1) trong 7 ngày qua.</p>
+<p><code>rated:31:4</code><br>
+các thẻ được trả lời “Dễ” (4) trong 31 ngày qua.</p>
+<p>Từ Anki 2.1.39, bạn có thể tìm theo câu trả lời trong hơn 31 ngày.</p>
+<p>Lưu ý rằng để tìm các thẻ được trả lời vào một ngày cụ thể, <code>rated:n -rated:(n-1)</code> không phải lúc nào cũng cho kết quả đúng. Thay vào đó, hãy dùng:</p>
+<p><code>prop:rated=0</code><br>
+các thẻ được trả lời hôm nay.</p>
+<p><code>prop:rated=-1</code><br>
+các thẻ được trả lời 1 ngày trước.</p>
+<p><code>prop:rated=-7</code><br>
+các thẻ được trả lời 7 ngày trước.</p>
+<h3 id="first-answered">Lần trả lời đầu tiên<a class="anchor" href="#first-answered" aria-hidden="true">#</a></h3>
+<p>Cần Anki 2.1.45 trở lên.</p>
+<p><code>introduced:1</code><br>
+các thẻ được trả lời lần đầu vào hôm nay.</p>
+<p><code>introduced:365</code><br>
+các thẻ được trả lời lần đầu trong 365 ngày qua.</p>
+<h2 id="matching-special-characters">Tìm các ký tự đặc biệt<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
+<p>Nếu bạn dùng phiên bản cũ hơn Anki 2.1.36, những cách tìm sau đây có thể không dùng được.</p>
+<p>Như đã thấy ở trên, một số ký tự như <code>*</code>, <code>_</code> và <code>&quot;</code> có ý nghĩa đặc biệt khi tìm kiếm. Nếu cần tìm chính những ký tự đó, bạn phải báo để Anki không xử lý chúng theo cách đặc biệt. Cách làm này gọi là “thoát ký tự” (escaping), chủ yếu bằng dấu ngoặc kép và dấu gạch chéo ngược.</p>
+<ul>
+<li><em>Dấu cách</em><br>
+Để tìm nội dung có chứa dấu cách, hãy đặt toàn bộ cụm từ trong dấu ngoặc kép (<code>&quot;entire term&quot;</code>). Nếu là cách tìm dạng “từ khóa:nội dung”, bạn cũng có thể chỉ đặt phần sau dấu hai chấm trong dấu ngoặc kép (<code>part:&quot;after the colon&quot;</code>).</li>
+<li><code>And</code>/<code>Or</code><br>
+Để tìm chính những từ này, hãy đặt chúng trong dấu ngoặc kép. Ví dụ, <code>dog &quot;and&quot; cat</code> tìm “dog”, “cat” và từ “and”. Nếu bạn đặt toàn bộ cụm từ tìm kiếm trong dấu ngoặc kép như trong ví dụ ở mục “Dấu cách” phía trên, bạn không cần thoát <code>and</code> hay <code>or</code>.</li>
+<li><code>&quot;</code>, <code>*</code> và <code>_</code><br>
+Thêm dấu gạch chéo ngược trước các ký tự này để Anki hiểu chúng theo nghĩa đen. Ví dụ, <code>_</code> khớp với một ký tự bất kỳ, còn <code>\_</code> chỉ khớp với đúng dấu gạch dưới.</li>
+<li><code>\</code><br>
+Vì dấu gạch chéo ngược được dùng để bỏ ý nghĩa đặc biệt của các ký tự khác, bản thân dấu này cũng được xử lý đặc biệt. Nếu cần tìm đúng dấu gạch chéo ngược, hãy dùng <code>\\</code> thay vì <code>\</code>.</li>
+<li><code>(</code> và <code>)</code><br>
+Bạn có thể tìm dấu ngoặc đơn bằng cách đặt toàn bộ cụm từ trong dấu ngoặc kép, dùng dấu gạch chéo ngược, hoặc dùng cả hai cùng lúc. Ví dụ, <code>&quot;(text)&quot;</code>, <code>\(text\)</code> và <code>&quot;\(text\)&quot;</code> là ba cách viết tương đương, cùng tìm <code>(text)</code>.</li>
+<li><code>-</code><br>
+Cụm từ tìm kiếm bắt đầu bằng <code>-</code> thường có nghĩa là loại trừ cụm từ đó: ví dụ <code>-dog</code> khớp với mọi thứ trừ dog. Nếu muốn tìm đúng dấu gạch nối, bạn có thể dùng dấu gạch chéo ngược hoặc đặt văn bản trong dấu ngoặc kép. Ví dụ, <code>\-free</code> hoặc <code>&quot;-free&quot;</code> sẽ khớp với “guilt-free” và “cruelty-free”.</li>
+<li><code>:</code><br>
+Phải thêm dấu gạch chéo ngược trước dấu hai chấm, trừ khi phía trước đã có một dấu hai chấm khác không kèm dấu gạch chéo ngược. Ví dụ, <code>w:3:30</code> tìm “3:30” theo ranh giới từ và không cần dấu gạch chéo ngược. Tuy nhiên, nếu không dùng cách tìm dạng “từ khóa:nội dung”, bạn cần thoát dấu hai chấm như sau: <code>3\:30</code>.</li>
+<li><code>&lt;</code>, <code>&gt;</code> và <code>=</code><br>
+Nếu bạn nhập một trong các dấu so sánh này và một con số ngay sau văn bản, Anki sẽ hiểu là bạn muốn tìm theo số trong trường tin. Nếu muốn tìm chính chuỗi ký tự đó, hãy thêm dấu gạch chéo ngược trước dấu so sánh, ví dụ <code>x\&lt;5</code>. Trong các trường hợp khác, Anki coi đây là những ký tự bình thường, vì vậy khi tìm <code>&lt;b&gt;</code>, bạn không cần dấu gạch chéo ngược.</li>
+<li><code>&amp;</code>, <code>&lt;</code> và <code>&gt;</code><br>
+Khi tìm kiếm trong Anki, <code>&amp;</code>, <code>&lt;</code> và <code>&gt;</code> được xử lý như HTML, vì vậy nếu cụm từ tìm kiếm có các ký tự đó, kết quả sẽ không như mong đợi. Tuy nhiên, bạn có thể tìm các ký tự này bằng tên thực thể HTML tương ứng (<code>&amp;amp;</code> cho <code>&amp;</code>, <code>&amp;lt;</code> cho <code>&lt;</code> và <code>&amp;gt;</code> cho <code>&gt;</code>). Ví dụ, tìm <code>&amp;amp;text</code> sẽ tìm phiếu có <code>&amp;text</code> trong một trường tin.</li>
+</ul>
+<h3 id="raw-input">Dữ liệu nhập thô<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
+<p>Văn bản đứng sau một số từ khóa (như <code>re:</code>) sẽ được coi là dữ liệu nhập thô. Nghĩa là, phần lớn các ký tự liệt kê ở trên không còn ý nghĩa đặc biệt nữa. Trong trường hợp này, chỉ cần thoát ký tự ở mức tối thiểu để tránh nhầm lẫn:</p>
+<ul>
+<li>Dấu ngoặc kép (<code>&quot;</code>) phải được thoát.</li>
+<li>Nếu cụm từ tìm kiếm có dấu cách hoặc dấu ngoặc đơn chưa thoát thì phải đặt cả cụm trong dấu ngoặc kép.</li>
+<li>Cụm từ tìm kiếm không được kết thúc bằng một số lẻ dấu gạch chéo ngược.</li>
+</ul>
+<h2 id="object-ids">Mã số đối tượng<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
+<p><code>nid:123</code><br>
+phiếu có mã số phiếu là 123.</p>
+<p><code>cid:123,456,789</code><br>
+mọi thẻ có mã số thẻ là 123, 456 hoặc 789.</p>
+<p>Bạn có thể xem mã số phiếu (“Mã số Phiếu”) và mã số thẻ (“Số Thẻ”) trong hộp thoại <a href="stats.html">Thông tin thẻ</a> của cửa sổ Duyệt. Những cách tìm này cũng có thể có ích khi bạn phát triển tiện ích hoặc làm việc sâu với cơ sở dữ liệu.</p>
+<h2 id="custom-data">Dữ liệu tùy chỉnh<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
+<p>Anki cho phép lưu một lượng nhỏ dữ liệu tùy chỉnh trên thẻ, phục vụ những cách dùng nâng cao như bộ lập lịch biểu tùy chỉnh. Các bản triển khai FSRS trước đây là một ví dụ đáng chú ý. Từ Anki 23.10 trở lên, có một số cách để tìm theo dữ liệu này:</p>
+<p><code>has-cd:v</code><br>
+các thẻ có thuộc tính <code>v</code> trong dữ liệu tùy chỉnh.</p>
+<p><code>prop:cdn:d&gt;5</code><br>
+các thẻ có giá trị <code>d</code> trong dữ liệu tùy chỉnh (thường là độ khó trong FSRS) lớn hơn 5.</p>
+<p><code>prop:cds:v=reschedule</code><br>
+các thẻ có chuỗi <code>v</code> trong dữ liệu tùy chỉnh bằng <code>reschedule</code>.</p>
+<h2 id="other-searches">Các cách tìm khác<a class="anchor" href="#other-searches" aria-hidden="true">#</a></h2>
+<p><code>prop:due=1 is:learn</code><br>
+các thẻ đang học qua ngày đến hạn vào ngày mai.</p>
+<p><code>prop:due=0 is:learn -introduced:1</code><br>
+các thẻ đang học qua ngày đến hạn hôm nay.</p>
+<p><code>prop:resched=0</code><br>
+các thẻ đã được lập lịch lại hôm nay, bằng <strong>Đặt ngày đến hạn</strong> hoặc <strong>Lên lịch thẻ lại khi thay đổi</strong>.</p>
+
+</article>
+<div class="pager"><a class="prev" href="filtered-decks.html">← Bộ thẻ lọc</a><a class="next" href="importing/intro.html">Nhập dữ liệu →</a></div>
+</main>
+<nav class="toc" aria-label="Trên trang này"><div class="toc-title">Trên trang này</div><ul><li class="d2"><a href="#simple-searches">Tìm kiếm đơn giản</a></li><li class="d2"><a href="#limiting-to-a-field">Chỉ tìm trong một trường tin</a></li><li class="d3"><a href="#numeric-field-comparisons">Tìm theo số trong trường tin</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">Nhãn, bộ thẻ, thẻ và phiếu</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">Bỏ qua dấu/ký tự tổ hợp</a></li><li class="d2"><a href="#searching-in-cloze-deletions">Tìm trong phiếu điền chỗ trống</a></li><li class="d2"><a href="#regular-expressions">Biểu thức chính quy</a></li><li class="d2"><a href="#card-state">Trạng thái thẻ</a></li><li class="d2"><a href="#flags">Cờ</a></li><li class="d2"><a href="#card-properties">Thuộc tính của thẻ</a></li><li class="d2"><a href="#recent-events">Sự kiện gần đây</a></li><li class="d3"><a href="#added">Đã thêm</a></li><li class="d3"><a href="#edited">Đã sửa</a></li><li class="d3"><a href="#answered">Đã trả lời</a></li><li class="d3"><a href="#first-answered">Lần trả lời đầu tiên</a></li><li class="d2"><a href="#matching-special-characters">Tìm các ký tự đặc biệt</a></li><li class="d3"><a href="#raw-input">Dữ liệu nhập thô</a></li><li class="d2"><a href="#object-ids">Mã số đối tượng</a></li><li class="d2"><a href="#custom-data">Dữ liệu tùy chỉnh</a></li><li class="d2"><a href="#other-searches">Các cách tìm khác</a></li></ul></nav>
+</div>
+</body>
+</html>

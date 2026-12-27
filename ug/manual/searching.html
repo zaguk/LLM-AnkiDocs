@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ug" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ئىزدەش · Anki پۈتۈكلىرىنىڭ غەيرىي رەسمىي سۈنئىي ئەقىل تەرجىمىسى</title>
+
+<link rel="canonical" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/searching.html">
+<link rel="alternate" hreflang="en" href="https://docs.ankiweb.net/manual/searching">
+<link rel="alternate" hreflang="ja" href="https://docs.ankiweb.net/ja/manual/searching">
+<link rel="alternate" hreflang="pt-BR" href="https://zaguk.github.io/LLM-AnkiDocs/pt-BR/manual/searching.html">
+<link rel="alternate" hreflang="ru" href="https://zaguk.github.io/LLM-AnkiDocs/ru/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hans/manual/searching.html">
+<link rel="alternate" hreflang="id" href="https://zaguk.github.io/LLM-AnkiDocs/id/manual/searching.html">
+<link rel="alternate" hreflang="de" href="https://zaguk.github.io/LLM-AnkiDocs/de/manual/searching.html">
+<link rel="alternate" hreflang="es" href="https://zaguk.github.io/LLM-AnkiDocs/es/manual/searching.html">
+<link rel="alternate" hreflang="fr" href="https://zaguk.github.io/LLM-AnkiDocs/fr/manual/searching.html">
+<link rel="alternate" hreflang="uk" href="https://zaguk.github.io/LLM-AnkiDocs/uk/manual/searching.html">
+<link rel="alternate" hreflang="it" href="https://zaguk.github.io/LLM-AnkiDocs/it/manual/searching.html">
+<link rel="alternate" hreflang="pl" href="https://zaguk.github.io/LLM-AnkiDocs/pl/manual/searching.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://zaguk.github.io/LLM-AnkiDocs/zh-Hant/manual/searching.html">
+<link rel="alternate" hreflang="ko" href="https://zaguk.github.io/LLM-AnkiDocs/ko/manual/searching.html">
+<link rel="alternate" hreflang="vi" href="https://zaguk.github.io/LLM-AnkiDocs/vi/manual/searching.html">
+<link rel="alternate" hreflang="tr" href="https://zaguk.github.io/LLM-AnkiDocs/tr/manual/searching.html">
+<link rel="alternate" hreflang="cs" href="https://zaguk.github.io/LLM-AnkiDocs/cs/manual/searching.html">
+<link rel="alternate" hreflang="sv" href="https://zaguk.github.io/LLM-AnkiDocs/sv/manual/searching.html">
+<link rel="alternate" hreflang="hu" href="https://zaguk.github.io/LLM-AnkiDocs/hu/manual/searching.html">
+<link rel="alternate" hreflang="fi" href="https://zaguk.github.io/LLM-AnkiDocs/fi/manual/searching.html">
+<link rel="alternate" hreflang="ca" href="https://zaguk.github.io/LLM-AnkiDocs/ca/manual/searching.html">
+<link rel="alternate" hreflang="el" href="https://zaguk.github.io/LLM-AnkiDocs/el/manual/searching.html">
+<link rel="alternate" hreflang="hr" href="https://zaguk.github.io/LLM-AnkiDocs/hr/manual/searching.html">
+<link rel="alternate" hreflang="uz" href="https://zaguk.github.io/LLM-AnkiDocs/uz/manual/searching.html">
+<link rel="alternate" hreflang="kk" href="https://zaguk.github.io/LLM-AnkiDocs/kk/manual/searching.html">
+<link rel="alternate" hreflang="eo" href="https://zaguk.github.io/LLM-AnkiDocs/eo/manual/searching.html">
+<link rel="alternate" hreflang="gl" href="https://zaguk.github.io/LLM-AnkiDocs/gl/manual/searching.html">
+<link rel="alternate" hreflang="be" href="https://zaguk.github.io/LLM-AnkiDocs/be/manual/searching.html">
+<link rel="alternate" hreflang="ar" href="https://docs.ankiweb.net/ar/manual/searching">
+<link rel="alternate" hreflang="fa" href="https://zaguk.github.io/LLM-AnkiDocs/fa/manual/searching.html">
+<link rel="alternate" hreflang="he" href="https://zaguk.github.io/LLM-AnkiDocs/he/manual/searching.html">
+<link rel="alternate" hreflang="yi" href="https://zaguk.github.io/LLM-AnkiDocs/yi/manual/searching.html">
+<link rel="alternate" hreflang="ug" href="https://zaguk.github.io/LLM-AnkiDocs/ug/manual/searching.html">
+<link rel="alternate" hreflang="x-default" href="https://docs.ankiweb.net/manual/searching">
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script defer src="../../assets/search.js"></script>
+<noscript><style>select.lang,.search,button.menu{display:none}header.top noscript{display:contents}@media (max-width:900px){nav.side{position:static;transform:none;width:auto;height:auto;overflow:visible;padding:16px 0;border:0;border-top:1px solid var(--line);order:2}}</style></noscript>
+</head>
+<body data-lang="ug" data-stem="1" data-root="../../" data-noresults="نەتىجە تېپىلمىدى" data-unmark="ئىزدەلگەن سۆزلەر گەۋدىلەندۈرۈلدى. بۇنى بىكار قىلىش ئۈچۈن ئۇلارنىڭ بىرىنى چېكىڭ ياكى Esc نى بېسىڭ">
+<header class="top">
+<button class="menu" aria-label="تىزىملىك" onclick="document.body.classList.toggle('nav-open')">☰</button>
+<noscript><a class="menu" href="#site-nav" aria-label="تىزىملىك">☰</a></noscript>
+<a class="brand" href="../index.html"><bdi dir="ltr">Anki</bdi> پۈتۈكلىرىنىڭ غەيرىي رەسمىي سۈنئىي ئەقىل تەرجىمىسى</a>
+<div class="search"><input type="search" placeholder="ئىزدەش" aria-label="ئىزدەش" autocomplete="off"><div class="results" hidden></div></div>
+<select class="lang" aria-label="تىل" onchange="(window.langSwitch||function(s){location.href=s.value})(this)"><option value="../../manual/searching.html" data-lang="en" data-same>English</option><option value="../../ja/manual/searching.html" data-lang="ja" data-same>日本語</option><option value="../../pt-BR/manual/searching.html" data-lang="pt-BR" data-same>Português (Brasil)</option><option value="../../ru/manual/searching.html" data-lang="ru" data-same>Русский</option><option value="../../zh-Hans/manual/searching.html" data-lang="zh-Hans" data-same>简体中文</option><option value="../../id/manual/searching.html" data-lang="id" data-same>Bahasa Indonesia</option><option value="../../de/manual/searching.html" data-lang="de" data-same>Deutsch</option><option value="../../es/manual/searching.html" data-lang="es" data-same>Español</option><option value="../../fr/manual/searching.html" data-lang="fr" data-same>Français</option><option value="../../uk/manual/searching.html" data-lang="uk" data-same>Українська</option><option value="../../it/manual/searching.html" data-lang="it" data-same>Italiano</option><option value="../../pl/manual/searching.html" data-lang="pl" data-same>Polski</option><option value="../../zh-Hant/manual/searching.html" data-lang="zh-Hant" data-same>繁體中文</option><option value="../../ko/manual/searching.html" data-lang="ko" data-same>한국어</option><option value="../../vi/manual/searching.html" data-lang="vi" data-same>Tiếng Việt</option><option value="../../tr/manual/searching.html" data-lang="tr" data-same>Türkçe</option><option value="../../cs/manual/searching.html" data-lang="cs" data-same>Čeština</option><option value="../../sv/manual/searching.html" data-lang="sv" data-same>Svenska</option><option value="../../hu/manual/searching.html" data-lang="hu" data-same>Magyar</option><option value="../../fi/manual/searching.html" data-lang="fi" data-same>Suomi</option><option value="../../ca/manual/searching.html" data-lang="ca" data-same>Català</option><option value="../../el/manual/searching.html" data-lang="el" data-same>Ελληνικά</option><option value="../../hr/manual/searching.html" data-lang="hr" data-same>Hrvatski</option><option value="../../uz/manual/searching.html" data-lang="uz" data-same>Özbekça</option><option value="../../kk/manual/searching.html" data-lang="kk" data-same>Қазақша</option><option value="../../eo/manual/searching.html" data-lang="eo" data-same>Esperanto</option><option value="../../gl/manual/searching.html" data-lang="gl" data-same>Galego</option><option value="../../be/manual/searching.html" data-lang="be" data-same>Беларуская</option><option value="../../ar/manual/searching.html" data-lang="ar" data-same>العربية</option><option value="../../fa/manual/searching.html" data-lang="fa" data-same>فارسی</option><option value="../../he/manual/searching.html" data-lang="he" data-same>עברית</option><option value="../../yi/manual/searching.html" data-lang="yi" data-same>ייִדיש</option><option value="searching.html" data-lang="ug" data-same selected>ئۇيغۇرچە</option></select><noscript><details class="lang-list"><summary aria-label="تىل">ئۇيغۇرچە</summary><ul><li><a href="../../manual/searching.html" hreflang="en" lang="en">English</a></li><li><a href="../../ja/manual/searching.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../pt-BR/manual/searching.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../ru/manual/searching.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../zh-Hans/manual/searching.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../id/manual/searching.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../de/manual/searching.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/manual/searching.html" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/manual/searching.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../uk/manual/searching.html" hreflang="uk" lang="uk">Українська</a></li><li><a href="../../it/manual/searching.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../../pl/manual/searching.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../zh-Hant/manual/searching.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../ko/manual/searching.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../vi/manual/searching.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../tr/manual/searching.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../cs/manual/searching.html" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../sv/manual/searching.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../../hu/manual/searching.html" hreflang="hu" lang="hu">Magyar</a></li><li><a href="../../fi/manual/searching.html" hreflang="fi" lang="fi">Suomi</a></li><li><a href="../../ca/manual/searching.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../../el/manual/searching.html" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="../../hr/manual/searching.html" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="../../uz/manual/searching.html" hreflang="uz" lang="uz">Özbekça</a></li><li><a href="../../kk/manual/searching.html" hreflang="kk" lang="kk">Қазақша</a></li><li><a href="../../eo/manual/searching.html" hreflang="eo" lang="eo">Esperanto</a></li><li><a href="../../gl/manual/searching.html" hreflang="gl" lang="gl">Galego</a></li><li><a href="../../be/manual/searching.html" hreflang="be" lang="be">Беларуская</a></li><li><a href="../../ar/manual/searching.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../fa/manual/searching.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../../he/manual/searching.html" hreflang="he" lang="he">עברית</a></li><li><a href="../../yi/manual/searching.html" hreflang="yi" lang="yi">ייִדיש</a></li><li><a href="searching.html" hreflang="ug" lang="ug" aria-current="true">ئۇيغۇرچە</a></li></ul></details></noscript>
+<a class="official" href="https://docs.ankiweb.net" rel="noopener">Anki نىڭ رەسمىي قوللانمىسى (ئىنگلىزچە)</a>
+</header>
+<div class="layout">
+<nav class="side" id="site-nav" aria-label="تىزىملىك"><details class="tab" open><summary class="tab-title">كومپيۇتېر نەشرى قوللانمىسى</summary><ul><li><a href="intro.html">تونۇشتۇرۇش</a></li><li><a href="getting-started.html">دەسلەپكى قەدەملەر</a></li><li><a href="background.html">ئارقا كۆرۈنۈش بىلىملىرى</a></li><li class="group"><details><summary>سۇپىلارغا ئائىت ئەسكەرتىشلەر</summary><ul><li><a href="platform/intro.html">سۇپىلارغا ئائىت ئەسكەرتىشلەر</a></li><li class="group"><details><summary>Windows</summary><ul><li><a href="platform/windows/intro.html"><bdi dir="ltr">Windows</bdi></a></li><li><a href="platform/windows/installing.html">ئورنىتىش ۋە يېڭىلاش</a></li><li><a href="platform/windows/installation-issues.html">ئورنىتىش مەسىلىلىرى</a></li><li><a href="platform/windows/startup-issues.html">قوزغىتىش مەسىلىلىرى</a></li><li><a href="platform/windows/display-issues.html">كۆرۈنۈش مەسىلىلىرى</a></li><li><a href="platform/windows/copy-and-paste.html">كۆچۈرۈش ۋە چاپلاش مەسىلىلىرى</a></li><li><a href="platform/windows/text-size.html">تېكىست چوڭلۇقى</a></li><li><a href="platform/windows/permission-problems.html">ئىجازەت مەسىلىلىرى</a></li></ul></details></li><li class="group"><details><summary>macOS</summary><ul><li><a href="platform/mac/intro.html"><bdi dir="ltr">macOS</bdi></a></li><li><a href="platform/mac/installing.html">ئورنىتىش ۋە يېڭىلاش</a></li><li><a href="platform/mac/display-issues.html">كۆرۈنۈش مەسىلىلىرى</a></li></ul></details></li><li class="group"><details><summary>Linux</summary><ul><li><a href="platform/linux/intro.html"><bdi dir="ltr">Linux</bdi></a></li><li><a href="platform/linux/installing.html">ئورنىتىش ۋە يېڭىلاش</a></li><li><a href="platform/linux/missing-libraries.html">كەم بولغان پىروگرامما ئامبارلىرى</a></li><li><a href="platform/linux/display-issues.html">كۆرۈنۈش مەسىلىلىرى</a></li><li><a href="platform/linux/blank-window.html">ئاساسىي كۆزنەكنىڭ بوش كۆرۈنۈشى</a></li><li><a href="platform/linux/distro-packages.html"><bdi dir="ltr">Linux</bdi> تارقاتما نەشرلىرىنىڭ بولاقلىرى</a></li><li><a href="platform/linux/gtk-theme.html">خاتا <bdi dir="ltr">GTK</bdi> ئۆرنىكى</a></li><li><a href="platform/linux/wayland.html"><bdi dir="ltr">Wayland</bdi></a></li><li><a href="platform/linux/input-methods.html">كىرگۈزۈش ئۇسۇللىرى</a></li></ul></details></li></ul></details></li><li><a href="getting-help.html">ياردەم ئېلىش</a></li><li><a href="studying.html">ئۆگىنىش</a></li><li><a href="editing.html">قوشۇش ۋە تەھرىرلەش</a></li><li class="group"><details><summary>كارتا قېلىپلىرى</summary><ul><li><a href="templates/intro.html">كارتا قېلىپلىرى</a></li><li><a href="templates/fields.html">بۆلەك ئالماشتۇرۇش</a></li><li><a href="templates/generation.html">كارتا ھاسىل قىلىش</a></li><li><a href="templates/styling.html">ئۇسلۇب ۋە <bdi dir="ltr">HTML</bdi></a></li><li><a href="templates/errors.html">تەكشۈرۈش ۋە خاتالىقلار</a></li></ul></details></li><li><a href="preferences.html">مايىللىق</a></li><li><a href="deck-options.html">دەستە تاللانمىلىرى</a></li><li><a href="syncing.html"><bdi dir="ltr">AnkiWeb</bdi> بىلەن قەدەمداشلاش</a></li><li><a href="profiles.html">تەرجىمىھال</a></li><li><a href="browsing.html">كۆز يۈگۈرتۈش</a></li><li><a href="filtered-decks.html">سۈزۈلگەن دەستە</a></li><li><a href="searching.html" aria-current="page" class="current">ئىزدەش</a></li><li class="group"><details><summary>ئەكىرىش</summary><ul><li><a href="importing/intro.html">ئەكىرىش</a></li><li><a href="importing/text-files.html">تېكىست ھۆججەتلىرى</a></li><li><a href="importing/packaged-decks.html">بولاقلانغان دەستىلەر</a></li></ul></details></li><li><a href="exporting.html">چىقىرىش</a></li><li><a href="backups.html">زاپاس</a></li><li><a href="files.html">ھۆججەتلەرنى باشقۇرۇش</a></li><li><a href="stats.html">ئىستاتىستىكا</a></li><li><a href="media.html">ۋاسىتە</a></li><li><a href="math.html">ماتېماتىكا ۋە ئالاھىدە بەلگىلەر</a></li><li><a href="leeches.html">قىيىن كارتىلار</a></li><li><a href="addons.html">قوشۇلمىلار</a></li><li><a href="troubleshooting.html">مەسىلىلەرنى ھەل قىلىش</a></li><li><a href="sync-server.html">قەدەمداشلاش مۇلازىمېتىرى</a></li><li><a href="misc.html">باشقىلار</a></li><li><a href="contrib.html">تۆھپە قوشۇش</a></li><li><a href="resources.html">مەنبەلەر</a></li></ul></details><details class="tab"><summary class="tab-title">AnkiMobile</summary><ul><li><a href="../ankimobile/intro.html">تونۇشتۇرۇش</a></li><li><a href="../ankimobile/support.html">تېخنىكىلىق ياردەم</a></li><li><a href="../ankimobile/interface-language.html">ئىشلەتكۈچى ئارايۈزىنىڭ تىلى</a></li><li><a href="../ankimobile/syncing.html">بۇلۇت ئارقىلىق قەدەمداشلاش</a></li><li><a href="../ankimobile/shared-decks.html">ھەمبەھىر دەستىلەر</a></li><li><a href="../ankimobile/deck-list.html">دەستە تىزىمى</a></li><li><a href="../ankimobile/study-screen.html">تەكرارلاش ئېكرانى</a></li><li><a href="../ankimobile/study-tools.html">ئۆگىنىش قوراللىرى</a></li><li><a href="../ankimobile/editing.html">قوشۇش ۋە تەھرىرلەش</a></li><li><a href="../ankimobile/preferences.html">مايىللىق</a></li><li><a href="../ankimobile/collection-transfer.html">توپلامنى يۆتكەش</a></li><li><a href="../ankimobile/tts.html">تېكىستنى ئاۋازغا ئايلاندۇرۇش</a></li><li><a href="../ankimobile/mathjax.html"><bdi dir="ltr">MathJax</bdi></a></li><li><a href="../ankimobile/custom-fonts.html">ئۆزىڭىز تاللىغان خەت نۇسخىلىرى</a></li><li><a href="../ankimobile/night-mode.html">كېچە ھالىتى ئۇسلۇبى</a></li><li><a href="../ankimobile/url-schemes.html">تور ئادرېس كېلىشىملىرى</a></li><li><a href="../ankimobile/reinstalling.html"><bdi dir="ltr">AnkiMobile</bdi> نى بىر نەچچە ئۈسكۈنىگە ئورنىتىش</a></li><li><a href="../ankimobile/beta-testing.html"><bdi dir="ltr">AnkiMobile</bdi> نىڭ <bdi dir="ltr">beta</bdi> نەشرىنى سىناش</a></li><li><a href="../ankimobile/more.html">باشقا ئىقتىدارلار</a></li></ul></details><details class="tab"><summary class="tab-title">كۆپ سورىلىدىغان سوئاللار</summary><ul><li><a href="../faqs/intro.html">تونۇشتۇرۇش</a></li><li><a href="../faqs/restoring-an-automatic-backup-recovering-from-data-loss.html">ئاپتوماتىك زاپاستىن ئەسلىگە كەلتۈرۈش (يوقالغان سانلىق مەلۇماتلارنى قايتۇرۇۋېلىش)</a></li><li class="group"><details><summary>كارتىلار ۋە خاتىرىلەر</summary><ul><li><a href="../faqs/linking-cards-together.html">كارتىلارنى بىر-بىرىگە باغلىغىلى بولامدۇ؟</a></li><li><a href="../faqs/can-i-reveal-parts-of-a-card-one-at-a-time.html">كارتىنىڭ قىسىملىرىنى بىر-بىرلەپ كۆرسەتكىلى بولامدۇ؟</a></li><li><a href="../faqs/card-template-has-a-problem.html">كارتا قېلىپىدا مەسىلە بار</a></li><li><a href="../faqs/cards-are-reversed-appearing-twice.html">كارتىلار ئۆرۈلۈپ كۆرۈنىدۇ ياكى ئىككى قېتىم چىقىدۇ</a></li><li><a href="../faqs/characters-are-cut-off.html">ھەرپلەر كېسىلىپ قالىدۇ</a></li><li><a href="../faqs/customizing-mathjax.html"><bdi dir="ltr">MathJax</bdi> نى خاسلاشتۇرۇش</a></li><li><a href="../faqs/errors-when-recording.html">ئاۋاز ئۈنگە ئالغاندا چىقىدىغان خاتالىقلار</a></li><li><a href="../faqs/extra-characters-appearing-on-cards.html">كارتىلاردا ئارتۇق ھەرپلەر كۆرۈنىدۇ</a></li><li><a href="../faqs/multiple-choice-questions.html">تاللاش سوئاللىرى</a></li><li><a href="../faqs/no-cloze-found-on-card.html">كارتىدا بوش ئورۇن تېپىلمىدى</a></li><li><a href="../faqs/printing-cards-in-your-collection.html">توپلىمىڭىزدىكى كارتىلارنى بېسىپ چىقىرىش</a></li><li><a href="../faqs/removing-duplicate-note-types.html">ئاتى تەكرار كەلگەن خاتىرە تۈرلىرىنى چىقىرىۋېتىش</a></li><li><a href="../faqs/some-updates-were-ignored-because-the-note-type-has-changed.html">«خاتىرە يېڭىلانمىدى، چۈنكى بۇ خاتىرە تۇنجى قېتىم ئەكىرىلگەندىن بۇيان خاتىرە تۈرى ئۆزگەرتىلگەن ھەمدە «خاتىرە تۈرىنى بىرلەشتۈر» قوزغىتىلمىغان»</a></li><li><a href="../faqs/sounds-or-images-have-gone-missing.html">ئۈن/سۈرەت ھۆججەتلىرى يوقاپ كەتتى!</a></li><li><a href="../faqs/splitting-a-field-into-multiple-fields.html">بىر بۆلەكنى بىر نەچچە بۆلەككە ئايرىش</a></li><li><a href="../faqs/text-to-speech-support.html">تېكىستنى ئاۋازغا ئايلاندۇرۇش ئىقتىدارى</a></li><li><a href="../faqs/sticky-fields.html">يېڭى كارتا قوشقاندا، بەزى بۆلەكلەر تازىلانمايۋاتىدۇ!</a></li></ul></details></li><li class="group"><details><summary>دەستىلەر</summary><ul><li><a href="../faqs/a-deck-i-want-has-disappeared-from-ankiweb.html">ماڭا كېرەكلىك دەستە <bdi dir="ltr">AnkiWeb</bdi> تىن يوقاپ كەتتى</a></li><li><a href="../faqs/a-shared-deck-is-not-showing-images-or-playing-audio.html">ھەمبەھىر دەستىدە سۈرەت كۆرۈنمەيدۇ/ئۈن قويۇلمايدۇ</a></li><li><a href="../faqs/cards-are-being-placed-in-the-default-deck.html">كارتىلار «كۆڭۈلدىكى» دېگەن دەستىگە چۈشۈپ قالىدۇ</a></li><li><a href="../faqs/hiding-decks.html">دەستىلەرنى يوشۇرۇش</a></li><li><a href="../faqs/how-can-i-work-with-someone-else-to-create-a-deck.html">باشقىلار بىلەن بىرلىكتە دەستە قۇرۇش ئۈچۈن قانداق قىلىمەن؟</a></li><li><a href="../faqs/how-do-i-move-cards-between-decks.html">كارتىلارنى دەستىلەر ئارىسىدا قانداق يۆتكەيمەن؟</a></li><li><a href="../faqs/merging-or-combining-two-decks.html">ئىككى دەستىنى بىرلەشتۈرۈش</a></li><li><a href="../faqs/shared-decks-with-broken-javascript.html"><bdi dir="ltr">Javascript</bdi> كودى بۇزۇلغان ھەمبەھىر دەستىلەر</a></li><li><a href="../faqs/timestamps-in-the-future.html">كەلگۈسىدىكى ۋاقىت تامغىسى سەۋەبىدىن ئەكىرگىلى/چىقارغىلى بولمايدۇ</a></li></ul></details></li><li class="group"><details><summary>كۈنتەرتىپكە تىزىش</summary><ul><li><a href="../faqs/anki-is-not-showing-me-all-my-cards.html"><bdi dir="ltr">Anki</bdi> ماڭا كارتىلىرىمنىڭ بىر قىسمىنىلا كۆرسىتىۋاتىدۇ!</a></li><li><a href="../faqs/study-in-a-particular-order.html">كارتىلىرىمنى مەلۇم تەرتىپ بويىچە ئۆگەنگىلى بولامدۇ؟</a></li><li><a href="../faqs/due-times-after-a-break.html">بىر مەزگىل ئۆگەنمىگەندىن كېيىنكى مۆھلەتلەر</a></li><li><a href="../faqs/extra-copies-of-a-card-are-coming-up.html">بىر كارتىنىڭ ئارتۇق نۇسخىلىرى چىقىۋاتىدۇ</a></li><li><a href="../faqs/hard-good-interval-longer-than-good-easy.html">«تەس»/«ياخشى» نىڭ مەزگىلى «ياخشى»/«ئاسان» نىڭكىدىن ئۇزۇن</a></li><li><a href="../faqs/i-am-going-on-vacation-can-i-pause-the-scheduler.html">دەم ئېلىشقا چىقىمەن. كۈنتەرتىپلىگۈچنى توختىتىپ تۇرسام بولامدۇ؟</a></li><li><a href="../faqs/learning-steps-skipped-or-repeated.html">ئۆگىنىش باسقۇچلىرى ئاتلاپ كېتىلىدۇ ياكى تەكرارلىنىدۇ</a></li><li><a href="../faqs/resetting-progress-in-a-deck.html">دەستىدىكى ئۆگىنىش نەتىجىسىنى نۆلگە قايتۇرۇش</a></li><li><a href="../faqs/settings-for-using-anki-to-prepare-for-a-large-exam.html">چوڭ ئىمتىھانغا <bdi dir="ltr">Anki</bdi> بىلەن تەييارلىق قىلىش تەڭشەكلىرى</a></li><li><a href="../faqs/the-anki-2.1-scheduler.html"><bdi dir="ltr">Anki 2.1</bdi> كۈنتەرتىپلىگۈچى</a></li><li><a href="../faqs/the-2021-scheduler.html"><bdi dir="ltr">Anki</bdi> نىڭ <bdi dir="ltr">V3</bdi> كۈنتەرتىپلىگۈچى</a></li><li><a href="../faqs/timezone-handling-changes.html">ۋاقىت رايونىنى بىر تەرەپ قىلىشتىكى ئۆزگىرىشلەر</a></li><li><a href="../faqs/what-spaced-repetition-algorithm.html"><bdi dir="ltr">Anki</bdi> قايسى ئارىلىق تەكرار ئالگورىزمىنى ئىشلىتىدۇ؟</a></li><li><a href="../faqs/frequently-asked-questions-about-fsrs.html"><bdi dir="ltr">FSRS</bdi> ھەققىدە كۆپ سورىلىدىغان سوئاللار</a></li></ul></details></li><li class="group"><details><summary>قەدەمداشلاش ۋە AnkiWeb</summary><ul><li><a href="../faqs/ankiweb-account-removal.html"><bdi dir="ltr">AnkiWeb</bdi> ھېساباتىنىڭ ئۆچۈرۈلۈشى</a></li><li><a href="../faqs/are-there-limits-on-file-sizes-on-ankiweb.html"><bdi dir="ltr">AnkiWeb</bdi> تا ھۆججەت چوڭلۇقىغا چەك بارمۇ؟</a></li><li><a href="../faqs/can-i-sync-only-some-of-my-decks.html">دەستىلىرىمنىڭ بىر قىسمىنىلا قەدەمداشلىغىلى بولامدۇ؟</a></li><li><a href="../faqs/email-verification.html">ئېلخەت ئادرېسىنى دەلىللەش</a></li><li><a href="../faqs/emails-not-being-received.html">ئېلخەتلەرنىڭ يېتىپ كەلمەسلىكى</a></li><li><a href="../faqs/error-establishing-a-secure-connection-when-syncing.html">قەدەمداشلىغاندا چىقىدىغان «تور خاتالىقى كۆرۈلدى.» ئۇچۇرى</a></li><li><a href="../faqs/media-files-may-take-time-to-sync.html">ۋاسىتە ھۆججەتلىرىنى قەدەمداشلاشقا ۋاقىت كېتىشى مۇمكىن</a></li><li><a href="../faqs/outlook-silently-discards-email.html"><bdi dir="ltr">Outlook.com</bdi> ئېلخەتلەرنى ئۇقتۇرماي تاشلىۋېتىدۇ</a></li><li><a href="../faqs/synchronizing-multiple-profiles.html">بىر نەچچە تەرجىمىھالنى قەدەمداشلاش</a></li><li><a href="../faqs/syncing-failed-connection-timed-out-errors-when-syncing.html">قەدەمداشلىغاندا چىقىدىغان «باغلىنىش ۋاقتى ئۆتتى.» ئۇچۇرى</a></li><li><a href="../faqs/sounds-or-images-are-not-appearing-on-ankiweb-or-the-mobile-clients.html"><bdi dir="ltr">AnkiWeb</bdi> تا ياكى كۆچمە ئۈسكۈنە ئەپلىرىدە ئۈن چىقمايدۇ ياكى سۈرەت كۆرۈنمەيدۇ</a></li></ul></details></li><li class="group"><details><summary>Anki نىڭ كومپيۇتېر نەشرى</summary><ul><li><a href="../faqs/shortcut-not-working.html">قىسقا يول كۇنۇپكىسى ئىشلىمەيۋاتىدۇ</a></li><li><a href="../faqs/anki-must-be-able-to-connect-to-a-local-port.html"><bdi dir="ltr">Anki</bdi> يەرلىك ئېغىزغا باغلىنالىشى كېرەك</a></li><li><a href="../faqs/anki-says-my-clock-is-wrong.html"><bdi dir="ltr">Anki</bdi> «سائىتىڭىز توغرا ئەمەس» دەيدۇ</a></li><li><a href="../faqs/changing-the-font.html">خەت نۇسخىسىنى ئۆزگەرتىش</a></li><li><a href="../faqs/changing-the-interface-language.html">ئارايۈز تىلىنى ئۆزگەرتىش</a></li><li><a href="../faqs/my-antivirus-program-says-anki-is-infected.html">ۋىرۇسخور پىروگراممام <bdi dir="ltr">Anki</bdi> دا ۋىرۇس بار دەۋاتىدۇ!</a></li><li><a href="../faqs/running-from-python.html"><bdi dir="ltr">Python</bdi> ئارقىلىق ئىجرا قىلىش</a></li><li><a href="../faqs/screenshots-large-and-blurry-on-retina-displays.html"><bdi dir="ltr">Retina</bdi> ئېكرانلىرىدا ئېكران رەسىملىرى چوڭ ۋە تۇتۇق كۆرۈنىدۇ</a></li></ul></details></li><li class="group"><details><summary>AnkiMobile</summary><ul><li><a href="../faqs/requesting-a-refund-for-ankimobile.html"><bdi dir="ltr">AnkiMobile</bdi> ئۈچۈن پۇل قايتۇرۇشنى تەلەپ قىلىش</a></li><li><a href="../faqs/retrieving-ankimobile-crash-logs.html"><bdi dir="ltr">AnkiMobile</bdi> نىڭ توختاپ قېلىش خاتىرىلىرىنى تېپىش</a></li></ul></details></li><li class="group"><details><summary>باشقا ئەپلەر</summary><ul><li><a href="../faqs/ankidroid-has-a-separate-support-site.html"><bdi dir="ltr">AnkiDroid</bdi> نىڭ ئايرىم تېخنىكىلىق ياردەم تور بېكىتى بار</a></li><li><a href="../faqs/anki-knockoffs.html"><bdi dir="ltr">Anki</bdi> غا تەقلىد قىلىنغان ئەپلەر</a></li><li><a href="../faqs/ankiuniversal-is-not-supported-here.html">بۇ يەردە <bdi dir="ltr">AnkiUniversal</bdi> غا ياردەم بېرىلمەيدۇ</a></li><li><a href="../faqs/we-do-not-make-robots.html">بىز روبوت ياسىمايمىز</a></li></ul></details></li><li class="group"><details><summary>باشقا تېمىلار</summary><ul><li><a href="../faqs/anki-2.0-support-has-ended.html"><bdi dir="ltr">Anki 2.0</bdi> نى قوللاش ئاخىرلاشتى</a></li><li><a href="../faqs/anki-2.0-add-ons.html"><bdi dir="ltr">Anki 2.0</bdi> قوشۇلمىلىرى</a></li><li><a href="../faqs/can-i-use-anki-in-a-company-or-school.html"><bdi dir="ltr">Anki</bdi> نى شىركەت ياكى مەكتەپتە ئىشلىتىشكە بولامدۇ؟</a></li><li><a href="../faqs/how-can-i-donate.html">قانداق ئىئانە قىلالايمەن؟</a></li></ul></details></li></ul></details><div class="tab"><a class="tab-title tab-link" href="../about.html">بۇ تەرجىمىلەر ھەققىدە</a></div></nav>
+<main>
+<article>
+<h1>ئىزدەش</h1>
+
+<div class="callout callout-info" role="note"><p>بۇ بەت <bdi dir="ltr">Anki</bdi> پۈتۈكلىرىدىكى <a href="https://docs.ankiweb.net/manual/searching" rel="noopener">ئىنگلىزچە ئەسلىي بەتنىڭ</a> <bdi dir="ltr">Claude</bdi> ئىشلىگەن غەيرىي رەسمىي سۈنئىي ئەقىل تەرجىمىسى (ئىنگلىزچە نەشرى: <bdi dir="ltr">9bbf015de0</bdi>). ئۇنىڭ <bdi dir="ltr">Ankitects</bdi> بىلەن مۇناسىۋىتى يوق. ئىجازەتنامە: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener"><bdi dir="ltr">CC BY-SA 4.0</bdi></a>. <a href="../about.html">بۇ تەرجىمىلەر ۋە خاتالىق مەلۇم قىلىش ھەققىدە</a>.</p>
+</div>
+<p><bdi dir="ltr">Anki</bdi> نىڭ كۆز يۈگۈرتۈش كۆزنىكىدىمۇ، سۈزۈلگەن دەستىلەردىمۇ مەلۇم كارتا ياكى خاتىرىلەر ئوخشاش ئۇسۇلدا ئىزدىلىدۇ. بۇ ئۇسۇل بىلەن <bdi dir="ltr">FSRS</bdi> نى ئەلالاشتۇرۇشنىڭ دائىرىسىنىمۇ بەلگىلىگىلى بولىدۇ.</p>
+<h2 id="simple-searches">ئاددىي ئىزدەش<a class="anchor" href="#simple-searches" aria-hidden="true">#</a></h2>
+<p>ئىزدەش رامكىسىغا تېكىست كىرگۈزسىڭىز، <bdi dir="ltr">Anki</bdi> ماس كېلىدىغان خاتىرىلەرنى تېپىپ، ئۇلارنىڭ كارتىلىرىنى كۆرسىتىدۇ. <bdi dir="ltr">Anki</bdi> خاتىرىلەرنىڭ ھەممە بۆلىكىدىن ئىزدەيدۇ، لېكىن بەلگىلەرنى ئىزدىمەيدۇ (بەلگىلەرنى ئىزدەش ئۈچۈن <a href="searching.html#tags-decks-cards-and-notes">تۆۋەندىكى بۆلۈمنى</a> كۆرۈڭ). بىر قانچە مىسال:</p>
+<p><code>dog</code><br>
+«<bdi dir="ltr">dog</bdi>» نى ئىزدەيدۇ: «<bdi dir="ltr">doggy</bdi>» ۋە «<bdi dir="ltr">underdog</bdi>» دېگەندەك سۆزلەرمۇ ماس كېلىدۇ.</p>
+<p><code>dog cat</code><br>
+«<bdi dir="ltr">dog</bdi>» بىلەن «<bdi dir="ltr">cat</bdi>» نىڭ ھەر ئىككىسى بار خاتىرىلەرنى تاپىدۇ، مەسىلەن، «<bdi dir="ltr">raining cats and dogs</bdi>».</p>
+<p><code>dog or cat</code><br>
+«<bdi dir="ltr">dog</bdi>» ياكى «<bdi dir="ltr">cat</bdi>» بار خاتىرىلەرنى تاپىدۇ.</p>
+<p><code>dog (cat or mouse)</code><br>
+«<bdi dir="ltr">dog</bdi>» بىلەن «<bdi dir="ltr">cat</bdi>» ياكى «<bdi dir="ltr">dog</bdi>» بىلەن «<bdi dir="ltr">mouse</bdi>» بار خاتىرىلەرنى تاپىدۇ.</p>
+<p><code>-cat</code><br>
+«<bdi dir="ltr">cat</bdi>» يوق خاتىرىلەرنى تاپىدۇ.</p>
+<p><code>-cat -mouse</code><br>
+«<bdi dir="ltr">cat</bdi>» مۇ، «<bdi dir="ltr">mouse</bdi>» مۇ يوق خاتىرىلەرنى تاپىدۇ.</p>
+<p><code>-(cat or mouse)</code><br>
+يۇقىرىدىكى بىلەن ئوخشاش.</p>
+<p><code>&quot;a dog&quot;</code><br>
+دەل «<bdi dir="ltr">a dog</bdi>» دېگەن ھەرپ تىزىقى بار خاتىرىلەرنى تاپىدۇ: مەسىلەن، «<bdi dir="ltr">atta dog</bdi>» ماس كېلىدۇ، «<bdi dir="ltr">dog a</bdi>» ياكى «<bdi dir="ltr">adog</bdi>» ماس كەلمەيدۇ.</p>
+<p><code>-&quot;a dog&quot;</code><br>
+دەل «<bdi dir="ltr">a dog</bdi>» دېگەن ھەرپ تىزىقى يوق خاتىرىلەرنى تاپىدۇ.</p>
+<p><code>d_g</code><br>
+<bdi dir="ltr">d</bdi>، &lt;بىر ھەرپ&gt;، <bdi dir="ltr">g</bdi> تىزىقى بار خاتىرىلەرنى تاپىدۇ، مەسىلەن، <bdi dir="ltr">dog</bdi>، <bdi dir="ltr">dig</bdi>، <bdi dir="ltr">dug</bdi> ۋە باشقىلار.</p>
+<p><code>d*g</code><br>
+<bdi dir="ltr">d</bdi>، &lt;نۆل ياكى ئۇنىڭدىن كۆپ ھەرپ&gt;، <bdi dir="ltr">g</bdi> تىزىقى بار خاتىرىلەرنى تاپىدۇ، مەسىلەن، <bdi dir="ltr">dg</bdi>، <bdi dir="ltr">dog</bdi>، <bdi dir="ltr">dung</bdi> ۋە باشقىلار.</p>
+<p><code>w:dog</code><br>
+ھەرپ تىزىقىنى ئەمەس، «<bdi dir="ltr">dog</bdi>» دېگەن سۆزنى ئىزدەيدۇ: «<bdi dir="ltr">dog</bdi>» ماس كېلىدۇ، «<bdi dir="ltr">doggy</bdi>» ياكى «<bdi dir="ltr">underdog</bdi>» ماس كەلمەيدۇ. كەم دېگەندە <bdi dir="ltr">Anki 2.1.24</bdi>، <bdi dir="ltr">AnkiMobile 2.1.61</bdi> ياكى <bdi dir="ltr">AnkiDroid 2.17</bdi> كېرەك. دىققەت: پىچىم ئۆزگەرگەن يەر سۆز چېگرىسى دەپ قارىلىشى مۇمكىن. مەسىلەن، <code>w:exam</code> نى ئىزدىسىڭىز، <strong><bdi dir="ltr">exam</bdi></strong><bdi dir="ltr">ple</bdi> مۇ ماس كېلىدۇ، چۈنكى بۇ سۆزنىڭ «<bdi dir="ltr">exam</bdi>» قىسمى توم يېزىلغان.</p>
+<p><code>w:dog*</code><br>
+«<bdi dir="ltr">dog</bdi>» ۋە «<bdi dir="ltr">doggy</bdi>» ماس كېلىدۇ، «<bdi dir="ltr">underdog</bdi>» ماس كەلمەيدۇ.</p>
+<p><code>w:*dog</code><br>
+«<bdi dir="ltr">dog</bdi>» ۋە «<bdi dir="ltr">underdog</bdi>» ماس كېلىدۇ، «<bdi dir="ltr">doggy</bdi>» ماس كەلمەيدۇ.</p>
+<p>يۇقىرىقى مىساللاردا مۇنۇ نۇقتىلارغا دىققەت قىلىڭ:</p>
+<ul>
+<li>ئىزدەش شەرتلىرى بوشلۇق بىلەن ئايرىلىدۇ.</li>
+<li>بىر قانچە ئىزدەش شەرتى بېرىلسە، <bdi dir="ltr">Anki</bdi> شەرتلەرنىڭ ھەممىسىگە ماس كېلىدىغان خاتىرىلەرنى ئىزدەيدۇ: شەرتلەرنىڭ ئارىسىدا كۆرۈنمەيدىغان بىر <code>and</code> بار دەپ قارىلىدۇ. <bdi dir="ltr">Anki 2.1.24</bdi>، <bdi dir="ltr">AnkiMobile 2.0.60</bdi>، <bdi dir="ltr">AnkiDroid 2.17</bdi> ۋە ئۇلاردىن يېڭى نەشرلەردە خالىسىڭىز ئۇنى ئۆزىڭىز يازسىڭىزمۇ بولىدۇ (<code>dog and cat</code> بىلەن <code>dog cat</code> ئوخشاش)، لېكىن <bdi dir="ltr">Anki</bdi> نىڭ كونىراق نەشرلىرى <code>and</code> نىمۇ ئىزدىلىدىغان ئادەتتىكى سۆز دەپ قارايدۇ.</li>
+<li>شەرتلەرنىڭ بىرىلا ماس كەلسە كۇپايە بولسا، <code>or</code> نى ئىشلىتەلەيسىز.</li>
+<li>مەلۇم شەرتكە ماس كەلمەيدىغان خاتىرىلەرنى تېپىش ئۈچۈن، شەرتنىڭ ئالدىغا مىنۇس ئىشارىسى (<code>-</code>) قويسىڭىز بولىدۇ.</li>
+<li><code>dog (cat or mouse)</code> مىسالىدىكىدەك، ئىزدەش شەرتلىرىنى تىرناق ئىچىگە ئېلىپ گۇرۇپپىلىيالايسىز. <bdi dir="ltr">OR</bdi> ۋە <bdi dir="ltr">AND</bdi> ئىزدەشلىرىنى بىرلەشتۈرگەندە بۇ مۇھىم: بۇ مىسالدا تىرناق بولغاچقا، «<bdi dir="ltr">dog cat</bdi>» ياكى «<bdi dir="ltr">dog mouse</bdi>» ماس كېلىدۇ، تىرناق بولمىسا، «<bdi dir="ltr">dog and cat</bdi>» ياكى «<bdi dir="ltr">mouse</bdi>» ماس كېلەتتى.</li>
+<li>سۆزنىڭ ئوتتۇرىسىدا پىچىمى ئۆزگىرىدىغان تېكىستنى <bdi dir="ltr">Anki</bdi> پەقەت سىز بەلگىلىگەن <a href="editing.html#customizing-fields">تەرتىپلەش بۆلىكىدىن</a> تاپالايدۇ. مەسىلەن، بىر بۆلەككە «<bdi dir="ltr">exa</bdi>» قىسمى توم قىلىنغان «<strong><bdi dir="ltr">exa</bdi></strong><bdi dir="ltr">mple</bdi>» سۆزىنى قوشسىڭىز، بۇ بۆلەك تەرتىپلەش بۆلىكى بولمىسا، <code>example</code> نى ئىزدىگەندە بۇ سۆز تېپىلمايدۇ. سۆزگە پىچىم بېرىلمىگەن ياكى پىچىمى سۆزنىڭ ئوتتۇرىسىدا ئۆزگەرمىگەن بولسا، <bdi dir="ltr">Anki</bdi> ئۇنى ھەر قانداق بۆلەكتىن تاپالايدۇ.</li>
+<li>ئۆلچەملىك ئىزدەشتە <bdi dir="ltr">a-z</bdi> ھەرپلىرىنىڭ چوڭ-كىچىكلىكى پەرقلەندۈرۈلمەيدۇ: <bdi dir="ltr">a-z</bdi> نى ئىزدىسىڭىز، <bdi dir="ltr">A-Z</bdi> مۇ ماس كېلىدۇ، ئەكسىچە بولسىمۇ شۇنداق. سىلاۋيان ھەرپلىرى دېگەندەك باشقا ھەرپلەرنىڭ چوڭ-كىچىكلىكى بولسا ئۆلچەملىك ئىزدەشتە پەرقلەندۈرۈلىدۇ، لېكىن سۆز چېگرىسى ياكى مۇنتىزىم ئىپادە (<code>w:</code>، <code>re:</code>) بىلەن ئىزدىسىڭىز، ئۇلارمۇ پەرقلەندۈرۈلمەيدۇ.</li>
+</ul>
+<h2 id="limiting-to-a-field">بىر بۆلەكتىنلا ئىزدەش<a class="anchor" href="#limiting-to-a-field" aria-hidden="true">#</a></h2>
+<p>مەلۇم بىر بۆلىكىدە مەلۇم تېكىست بار خاتىرىلەرنىلا ئىزدىسىڭىزمۇ بولىدۇ. يۇقىرىقى مىساللارغا ئوخشىمايدىغان يېرى، بۆلەكتىن ئىزدىگەندە كۆڭۈلدىكى ئەھۋالدا تولۇق ماس كېلىش تەلەپ قىلىنىدۇ.</p>
+<div class="callout callout-note" role="note"><p>بۇ بەتتىكى ئىزدەشلەردە <bdi dir="ltr">Anki</bdi> بىلەن بىللە كېلىدىغان خاتىرە تۈرى، بۆلەكلەر ۋە ئالدىن تەڭشەكنىڭ ئىنگلىزچە ئاتلىرى (مەسىلەن، <bdi dir="ltr">Basic</bdi>، <bdi dir="ltr">Front</bdi> ۋە <bdi dir="ltr">Default</bdi>) ئىشلىتىلگەن. ئۆزىڭىز ئىزدىگەندە توپلىمىڭىزدىكى ئاتلارنى يېزىشىڭىز كېرەك: ئۇلارنى <bdi dir="ltr">Anki</bdi> ئۇيغۇرچە ئارايۈزدە قۇرغان بولسا، ئاتلىرىمۇ ئۇيغۇرچە بولىدۇ. بۇنداق چاغدا شۇ ئاتلار بىلەن ئىزدەڭ: مەسىلەن، <bdi dir="ltr">front:dog</bdi> نىڭ ئورنىغا «&quot;خەت نۇسخا:<bdi dir="ltr">dog</bdi>&quot;»، <bdi dir="ltr">note:basic</bdi> نىڭ ئورنىغا «<bdi dir="ltr">note</bdi>:ئاساسى»، <bdi dir="ltr">preset</bdi>:&quot;<bdi dir="ltr">Default</bdi>&quot; نىڭ ئورنىغا «<bdi dir="ltr">preset</bdi>:كۆڭۈلدىكى» نى يېزىڭ.</p>
+</div>
+<p><code>front:dog</code><br>
+<bdi dir="ltr">Front</bdi> بۆلىكى دەل «<bdi dir="ltr">dog</bdi>» بولغان خاتىرىلەرنى تاپىدۇ. بۆلەكتە «<bdi dir="ltr">a dog</bdi>» يېزىلغان بولسا، ماس كەلمەيدۇ.</p>
+<p><code>&quot;animal front:a dog&quot;</code><br>
+«<bdi dir="ltr">Animal Front</bdi>» بۆلىكى دەل «<bdi dir="ltr">a dog</bdi>» بولغان خاتىرىلەرنى تاپىدۇ. قوش پەش قويۇش شەرت: <a href="searching.html#matching-special-characters">تۆۋەندىكى بۆلۈمنى</a> كۆرۈڭ.</p>
+<p><code>front:*dog*</code><br>
+<bdi dir="ltr">Front</bdi> بۆلىكىنىڭ بىرەر يېرىدە <bdi dir="ltr">dog</bdi> ئۇچرايدىغان خاتىرىلەرنى تاپىدۇ.</p>
+<p><code>front:</code><br>
+<bdi dir="ltr">Front</bdi> بۆلىكى بوش خاتىرىلەرنى تاپىدۇ.</p>
+<p><code>front:_*</code><br>
+<bdi dir="ltr">Front</bdi> بۆلىكى بوش بولمىغان خاتىرىلەرنى تاپىدۇ.</p>
+<p><code>front:*</code><br>
+<bdi dir="ltr">Front</bdi> بۆلىكى بار خاتىرىلەرنى تاپىدۇ، بۆلەك بوش بولسىمۇ، بولمىسىمۇ.</p>
+<p><code>fr*:text</code><br>
+ئاتى «<bdi dir="ltr">fr</bdi>» بىلەن باشلىنىدىغان بىرەر بۆلىكى دەل «<bdi dir="ltr">text</bdi>» بولغان خاتىرىلەرنى تاپىدۇ. كەم دېگەندە <bdi dir="ltr">Anki 2.1.24</bdi>، <bdi dir="ltr">AnkiMobile 2.1.60</bdi> ياكى <bdi dir="ltr">AnkiDroid 2.17</bdi> كېرەك.</p>
+<h3 id="numeric-field-comparisons">بۆلەكتىكى سان بويىچە ئىزدەش<a class="anchor" href="#numeric-field-comparisons" aria-hidden="true">#</a></h3>
+<p><code>frequency&gt;500</code><br>
+<bdi dir="ltr">Frequency</bdi> بۆلىكىدىكى سان 500 دىن چوڭ بولغان خاتىرىلەرنى تاپىدۇ.</p>
+<p><code>frequency&lt;=1.5</code><br>
+<bdi dir="ltr">Frequency</bdi> بۆلىكىدىكى سان 1.5 ياكى ئۇنىڭدىن كىچىك بولغان خاتىرىلەرنى تاپىدۇ.</p>
+<p><code>frequency=3</code><br>
+<bdi dir="ltr">Frequency</bdi> بۆلىكىدىكى سان 3 بولغان خاتىرىلەرنى تاپىدۇ.</p>
+<p>خاتىرە تېپىلسۇن ئۈچۈن، بۆلەكتە سانلا بولۇشى كېرەك؛ ساننىڭ ئالدى-كەينىدىكى بوشلۇقلار تەسىر يەتكۈزمەيدۇ. بۆلەكتىن ئىزدەشنىڭ باشقا ئۇسۇللىرىدىكىدەك، بۆلەك ئاتىدا ھەر قانداق تېكىستكە ماس كېلىدىغان ئالاھىدە ھەرپلەرنى (<bdi dir="ltr">wildcard</bdi>) ئىشلەتكىلى بولىدۇ. سىز يازغان ئاتتىكى بۆلەك ھېچقايسى خاتىرە تۈرىدە بولمىسا، نەتىجە چىقمايدۇ.</p>
+<h2 id="tags-decks-cards-and-notes">بەلگە، دەستە، كارتا ۋە خاتىرىلەر<a class="anchor" href="#tags-decks-cards-and-notes" aria-hidden="true">#</a></h2>
+<p><code>tag:animal</code><br>
+«<bdi dir="ltr">animal</bdi>» بەلگىسى ياكى «<bdi dir="ltr">animal::mammal</bdi>» دېگەندەك تارماق بەلگىلىرى بار خاتىرىلەرنى تاپىدۇ.</p>
+<p><code>tag:none</code><br>
+ھېچقانداق بەلگىسى يوق خاتىرىلەرنى تاپىدۇ.</p>
+<p><code>tag:ani*</code><br>
+«<bdi dir="ltr">ani</bdi>» بىلەن باشلىنىدىغان بەلگىلىرى بار خاتىرىلەرنى تاپىدۇ.</p>
+<p><code>deck:french</code><br>
+ئەڭ ئۈستۈنكى قاتلامدىكى «<bdi dir="ltr">French</bdi>» دەستىسىدىن ياكى ئۇنىڭ «<bdi dir="ltr">French::Words</bdi>» دېگەندەك تارماق دەستىلىرىدىن كارتىلارنى تاپىدۇ. «<bdi dir="ltr">French</bdi>» باشقا بىر دەستىنىڭ تارماق دەستىسى بولسا (مەسىلەن، «<bdi dir="ltr">Languages::French</bdi>»)، نەتىجىدە چىقمايدۇ.</p>
+<p><code>deck:french::words</code><br>
+«<bdi dir="ltr">French::Words</bdi>» تارماق دەستىسىدىكى كارتىلارنى تاپىدۇ.</p>
+<p><code>deck:french -deck:french::*</code><br>
+«<bdi dir="ltr">French</bdi>» دەستىسىدىكى كارتىلارنى تاپىدۇ، تارماق دەستىلىرىدىكىنى تاپمايدۇ.</p>
+<p><code>deck:&quot;french words&quot;</code><br>
+دەستە ئاتىدا بوشلۇق بولغاندا ئىزدەش.</p>
+<p><code>&quot;deck:french words&quot;</code><br>
+ئالدىنقىسى بىلەن ئوخشاش.</p>
+<p><code>deck:filtered</code><br>
+سۈزۈلگەن دەستىلەرلا.</p>
+<p><code>-deck:filtered</code><br>
+ئادەتتىكى دەستىلەرلا.</p>
+<p><code>preset:&quot;Default&quot;</code><br>
+«<bdi dir="ltr">Default</bdi>» ئالدىن تەڭشىكىنى ئىشلىتىدىغان ھەممە دەستىدىكى كارتىلار. كەم دېگەندە <bdi dir="ltr">Anki 23.10</bdi>، <bdi dir="ltr">AnkiMobile 23.10</bdi> ياكى <bdi dir="ltr">AnkiDroid 2.17</bdi> كېرەك.</p>
+<p><code>card:forward</code><br>
+«<bdi dir="ltr">Forward</bdi>» ناملىق كارتا تۈرى بويىچە قۇرۇلغان كارتىلارنى تاپىدۇ.</p>
+<p><code>card:1</code><br>
+كارتىلارنى كارتا تۈرىنىڭ نومۇرى بويىچە ئىزدەيدۇ. مەسىلەن، خاتىرىدىكى ئىككىنچى بوش ئورۇننىڭ (<bdi dir="ltr">cloze</bdi>) كارتىسىنى تېپىش ئۈچۈن <code>card:2</code> نى ئىشلىتىڭ.</p>
+<p><code>note:basic</code><br>
+«<bdi dir="ltr">Basic</bdi>» ناملىق خاتىرە تۈرى بىلەن قۇرۇلغان كارتىلارنى ئىزدەيدۇ.</p>
+<h2 id="ignoring-accentscombining-characters">ئۇرغۇ ۋە بىرىكىدىغان بەلگىلەرگە پەرۋا قىلماسلىق<a class="anchor" href="#ignoring-accentscombining-characters" aria-hidden="true">#</a></h2>
+<p>كەم دېگەندە <bdi dir="ltr">Anki 2.1.24</bdi>، <bdi dir="ltr">AnkiMobile 2.0.60</bdi> ياكى <bdi dir="ltr">AnkiDroid 2.17</bdi> كېرەك.</p>
+<p><code>nc:</code> نى ئىشلەتسىڭىز، <bdi dir="ltr">Anki</bdi> بىرىكىدىغان بەلگىلەرگە پەرۋا قىلمايدۇ (<bdi dir="ltr">nc</bdi> ئىنگلىزچە «<bdi dir="ltr">no combining</bdi>»، يەنى «بىرىكىدىغان بەلگىسىز» دېگەننىڭ قىسقارتىلمىسى). مەسىلەن:</p>
+<p><code>nc:uber</code><br>
+«<bdi dir="ltr">uber</bdi>»، «<bdi dir="ltr">über</bdi>»، «<bdi dir="ltr">Über</bdi>» دېگەندەك سۆزلەر بار خاتىرىلەرگە ماس كېلىدۇ.</p>
+<p><code>nc:は</code><br>
+«は»، «ば» ۋە «ぱ» ماس كېلىدۇ.</p>
+<p><code>nc:heisen</code> ياكى <code>nc:heißen</code><br>
+«<bdi dir="ltr">heißen</bdi>» بار خاتىرىلەرگىمۇ، «<bdi dir="ltr">heisen</bdi>» بار خاتىرىلەرگىمۇ ماس كېلىدۇ، چۈنكى <bdi dir="ltr">ß</bdi> ھەرپى <bdi dir="ltr">s</bdi> دەپ (<bdi dir="ltr">ss</bdi> دەپ ئەمەس)، <bdi dir="ltr">s</bdi> ھەرپى <bdi dir="ltr">ß</bdi> دەپ قارىلىدۇ.</p>
+<p>بىرىكىدىغان بەلگىلەرگە پەرۋا قىلمايدىغان ئىزدەش ئادەتتىكى ئىزدەشتىن ئاستا بولىدۇ.</p>
+<h2 id="searching-in-cloze-deletions">بوش ئورۇنلارنىڭ ئىچىدىن ئىزدەش<a class="anchor" href="#searching-in-cloze-deletions" aria-hidden="true">#</a></h2>
+<p>كەم دېگەندە <bdi dir="ltr">Anki 25.07</bdi> كېرەك.</p>
+<p><code>sc:</code> (<bdi dir="ltr">sc</bdi> ئىنگلىزچە «<bdi dir="ltr">strip clozes</bdi>»، يەنى «بوش ئورۇنلارنى ئېلىۋېتىش» دېگەننىڭ قىسقارتىلمىسى) بىلەن، بوش ئورۇنلىرى بار خاتىرىلەرنىڭ پۈتۈن تېكىستىدىن ئىزدىيەلەيسىز. بۇ چاغدا بوش ئورۇنلارنىڭ كودىغا پەرۋا قىلىنمايدۇ. مەسىلەن:</p>
+<p><code>sc:mnemonic</code><br>
+ئىچىدە <code>{{c1::mn}}{{c2::e}}monic</code> بار خاتىرىگە ماس كېلىدۇ.</p>
+<p><code>sc:capital of France</code><br>
+ئىچىدە <code>The {{c1::capital}} of {{c2::France}}</code> بار خاتىرىگە ماس كېلىدۇ.</p>
+<p>بوش ئورۇنلارنىڭ كودىنى ئېلىۋېتىدىغان ئىزدەش ئادەتتىكى ئىزدەشتىن ئاستا بولىدۇ.</p>
+<h2 id="regular-expressions">مۇنتىزىم ئىپادىلەر<a class="anchor" href="#regular-expressions" aria-hidden="true">#</a></h2>
+<p><bdi dir="ltr">Anki 2.1.24</bdi>، <bdi dir="ltr">AnkiMobile 2.0.60</bdi>، <bdi dir="ltr">AnkiDroid 2.17</bdi> ۋە ئۇلاردىن يېڭى نەشرلەردە خاتىرىلەرنى «مۇنتىزىم ئىپادە» بىلەن ئىزدىگىلى بولىدۇ. بۇ تېكىست ئىزدەشنىڭ ئۆلچەملىك ۋە كۈچلۈك ئۇسۇلى.</p>
+<p>مۇنتىزىم ئىپادە بىلەن ئىزدەش ئۈچۈن ئىزدەشنى <code>re:</code> بىلەن باشلاڭ. ئاسانراق بولسۇن ئۈچۈن، <bdi dir="ltr">Anki</bdi> ئۇنىڭدىن كېيىنكى تېكىستنى <a href="searching.html#raw-input">خام تېكىست</a> دەپ قارايدۇ، شۇڭا ئۇ بۆلۈمدىكى قائىدىلەرنى ئېسىڭىزدە تۇتۇڭ.</p>
+<p>بىر قانچە مىسال:</p>
+<p><code>&quot;re:(some|another).*thing&quot;</code><br>
+«<bdi dir="ltr">some</bdi>» ياكى «<bdi dir="ltr">another</bdi>» دىن كېيىن 0 ياكى ئۇنىڭدىن كۆپ ھەرپ، ئاندىن «<bdi dir="ltr">thing</bdi>» كېلىدىغان خاتىرىلەرنى تاپىدۇ.</p>
+<p><code>re:\d{3}</code><br>
+ئارقىمۇئارقا 3 رەقەم بار خاتىرىلەرنى تاپىدۇ.</p>
+<p>مۇنتىزىم ئىپادە بىلەن بىرلا بۆلەكتىن ئىزدىگىلىمۇ بولىدۇ. دىققەت: مەلۇم بۆلەكتىن ئادەتتىكىچە ئىزدەشكە ئوخشىمايدىغان يېرى شۇكى، بۆلەكتىن مۇنتىزىم ئىپادە بىلەن ئىزدىگەندە تولۇق ماس كېلىش تەلەپ قىلىنمايدۇ:</p>
+<p><code>front:re:[a-c]1</code><br>
+«<bdi dir="ltr">Front</bdi>» بۆلىكىنىڭ ھەر قانداق يېرىدىكى <bdi dir="ltr">a1</bdi>، <bdi dir="ltr">B1</bdi> ياكى <bdi dir="ltr">c1</bdi> گە ماس كېلىدۇ، ھەرپى چوڭ بولسىمۇ، كىچىك بولسىمۇ.</p>
+<p><code>front:re:^[a-c]1$</code><br>
+ئالدىنقى مىسال بىلەن ئوخشاش، لېكىن <bdi dir="ltr">a1/b1/c1</bdi> نىڭ ئالدى ياكى كەينىدە باشقا تېكىست بولسا، ماس كەلمەيدۇ.</p>
+<p><bdi dir="ltr">Anki 2.1.50</bdi> ۋە ئۇنىڭدىن يېڭى نەشرلەردە مۇنتىزىم ئىپادىلەر بەلگىلەردىمۇ ئىشلەيدۇ:</p>
+<p><code>tag:re:^parent$</code><br>
+دەل «<bdi dir="ltr">parent</bdi>» بەلگىسى بار خاتىرىلەرنى تاپىدۇ، «<bdi dir="ltr">parent::child</bdi>» دېگەندەك تارماق بەلگىلەرگە پەرۋا قىلمايدۇ.</p>
+<p><code>&quot;tag:re:lesson-(1[7-9]|2[0-5])&quot;</code><br>
+«<bdi dir="ltr">lesson-17</bdi>» دىن «<bdi dir="ltr">lesson-25</bdi>» كىچە بولغان بەلگىلىرى بار خاتىرىلەرنى تاپىدۇ.</p>
+<p>مۇنتىزىم ئىپادىلەر ھەققىدىكى تېخىمۇ كۆپ ئۇچۇرنى <a href="https://regexone.com/lesson/introduction_abcs" rel="noopener">بۇ تور بېتىدىن</a> (ئىنگلىزچە) كۆرۈڭ.</p>
+<p>دىققەت قىلىدىغان بىر قانچە نۇقتا:</p>
+<ul>
+<li>كۆڭۈلدىكى ئەھۋالدا، بۇ ئىزدەش چوڭ-كىچىك ھەرپنى پەرقلەندۈرمەيدۇ. پەرقلەندۈرسۇن دېسىڭىز، بېشىغا <code>(?-i)</code> نى قويۇڭ.</li>
+<li>بوشلۇق ۋە قۇر ئالماشتۇرۇش دېگەندەك بەزى مەزمۇنلار <bdi dir="ltr">HTML</bdi> كودىدا باشقىچە ئىپادىلىنىشى مۇمكىن. بۆلەكنىڭ <bdi dir="ltr">HTML</bdi> كودىنى كۆرۈش ئۈچۈن، تەھرىرلەش كۆزنىكىدىكى <bdi dir="ltr">HTML</bdi> تەھرىرلىگۈچنى ئىشلىتەلەيسىز.</li>
+<li><bdi dir="ltr">Anki</bdi> نىڭ مۇنتىزىم ئىپادىلەرنى قانداق قوللايدىغانلىقى ھەققىدىكى تەپسىلاتلارنى <a href="https://docs.rs/regex/1.3.9/regex/#syntax" rel="noopener"><bdi dir="ltr">regex</bdi> بولىقىنىڭ پۈتۈكلىرىدىن</a> (ئىنگلىزچە) كۆرۈڭ.</li>
+</ul>
+<h2 id="card-state">كارتا ھالىتى<a class="anchor" href="#card-state" aria-hidden="true">#</a></h2>
+<p><code>is:due</code><br>
+ئۆگىنىلىشنى كۈتۈۋاتقان كارتىلار: تەكرارلايدىغان كارتىلار ۋە ئۆگىنىۋاتقان كارتىلار.</p>
+<p><code>is:new</code><br>
+يېڭى كارتىلار.</p>
+<p><code>is:learn</code><br>
+ئۆگىنىۋاتقان كارتىلار.</p>
+<p><code>is:review</code><br>
+تەكرارلايدىغان كارتىلار (مۆھلىتى توشقىنىمۇ، توشمىغىنىمۇ) ۋە ئۇنتۇلغان كارتىلار.</p>
+<p><code>is:suspended</code><br>
+<a href="leeches.html">ئاپتوماتىك</a> ياكى قولدا كېچىكتۈرۈلگەن كارتىلار.</p>
+<p><code>is:buried</code><br>
+<a href="studying.html#siblings-and-burying">ئاپتوماتىك</a> ياكى قولدا يوشۇرۇلغان كارتىلار.</p>
+<p><code>is:buried-sibling</code><br>
+ئاپتوماتىك يوشۇرۇلغان كارتىلار.</p>
+<p><code>is:buried-manually</code><br>
+قولدا يوشۇرۇلغان كارتىلار.</p>
+<p><a href="deck-options.html#lapses">ئۇنتۇلغان</a> كارتىلار يۇقىرىقى تۈرلەرنىڭ بىر قانچىسىگە كىرىدۇ، شۇڭا تېخىمۇ ئېنىق نەتىجە ئۈچۈن بىر قانچە ئىزدەش شەرتىنى بىرلەشتۈرسىڭىز بولىدۇ:</p>
+<p><code>is:learn is:review</code><br>
+ئۇنتۇلغان ۋە قايتا ئۆگىنىشنى كۈتۈۋاتقان كارتىلار.</p>
+<p><code>-is:learn is:review</code><br>
+تەكرارلايدىغان كارتىلار، ئۇنتۇلغان كارتىلار بۇنىڭغا كىرمەيدۇ.</p>
+<p><code>is:learn -is:review</code><br>
+تۇنجى قېتىم ئۆگىنىۋاتقان كارتىلار.</p>
+<h2 id="flags">بايراقلار<a class="anchor" href="#flags" aria-hidden="true">#</a></h2>
+<p><code>flag:0</code><br>
+بايراقسىز كارتىلار.</p>
+<p><code>flag:1</code><br>
+قىزىل بايراقلىق كارتىلار.</p>
+<p><code>flag:2</code><br>
+قىزغۇچ سېرىق بايراقلىق كارتىلار.</p>
+<p><code>flag:3</code><br>
+يېشىل بايراقلىق كارتىلار.</p>
+<p><code>flag:4</code><br>
+كۆك بايراقلىق كارتىلار.</p>
+<p><code>flag:5</code><br>
+ھالرەڭ بايراقلىق كارتىلار.</p>
+<p><code>flag:6</code><br>
+توق يېشىل بايراقلىق كارتىلار.</p>
+<p><code>flag:7</code><br>
+بىنەپشە بايراقلىق كارتىلار.</p>
+<h2 id="card-properties">كارتا خاسلىقلىرى<a class="anchor" href="#card-properties" aria-hidden="true">#</a></h2>
+<p><code>prop:ivl&gt;=10</code><br>
+مەزگىلى 10 كۈن ياكى ئۇنىڭدىن ئۇزۇن كارتىلار.</p>
+<p><code>prop:due=1</code><br>
+مۆھلىتى ئەتە توشىدىغان كارتىلار.</p>
+<p><code>prop:due=-1</code><br>
+مۆھلىتى تۈنۈگۈن توشقان، لېكىن تېخى جاۋاب بېرىلمىگەن كارتىلار.</p>
+<p><code>prop:due&gt;=1</code><br>
+مۆھلىتى كەلگۈسىدە توشىدىغان ھەممە كارتا، ئەتە توشىدىغانلىرىمۇ شۇنىڭ ئىچىدە.</p>
+<p><code>prop:due&lt;=-1</code><br>
+مۆھلىتى ئۆتكەن ھەممە كارتا.</p>
+<p><code>prop:due&gt;=-1 prop:due&lt;=1</code><br>
+مۆھلىتى تۈنۈگۈن، بۈگۈن ياكى ئەتە توشىدىغان كارتىلار.</p>
+<p><code>prop:reps&lt;10</code><br>
+10 قېتىمدىن ئاز جاۋاب بېرىلگەن كارتىلار.</p>
+<p><code>prop:lapses&gt;3</code><br>
+3 قېتىمدىن كۆپ ئۇنتۇلغان كارتىلار.</p>
+<p><code>prop:ease!=2.5</code><br>
+ئاسانلىقى كۆڭۈلدىكى قىممەتتىن يۇقىرى ياكى تۆۋەن كارتىلار.</p>
+<p><code>prop:pos&lt;=100</code><br>
+قاتاردىكى ئورنى 100 ياكى ئۇنىڭدىن كىچىك يېڭى كارتىلار.</p>
+<p>تۆۋەندىكى ئىزدەشلەر ئۈچۈن كەم دېگەندە <bdi dir="ltr">Anki 23.10</bdi> كېرەك، <bdi dir="ltr">FSRS</bdi> مۇ قوزغىتىلغان بولۇشى لازىم:</p>
+<p><code>prop:s&gt;21</code><br>
+ئەستە ساقلىنىشچانلىقى 21 كۈندىن يۇقىرى كارتىلار.</p>
+<p><code>prop:d&gt;0.3</code><br>
+قىيىنلىقى 0.3 تىن يۇقىرى كارتىلار.</p>
+<p><code>prop:r&lt;0.9</code><br>
+ئەستە تۇرۇشچانلىقى 0.9 دىن تۆۋەن كارتىلار.</p>
+<h2 id="recent-events">يېقىنقى مەشغۇلاتلار<a class="anchor" href="#recent-events" aria-hidden="true">#</a></h2>
+<h3 id="added">قوشۇلغانلار<a class="anchor" href="#added" aria-hidden="true">#</a></h3>
+<p><code>added:1</code><br>
+بۈگۈن قوشۇلغان كارتىلار.</p>
+<p><code>added:7</code><br>
+ئاخىرقى 7 كۈن ئىچىدە قوشۇلغان كارتىلار.</p>
+<p>بۇ يەردە خاتىرىنىڭ ئەمەس، كارتىنىڭ قۇرۇلغان ۋاقتى تەكشۈرۈلىدۇ. شۇڭا شۇ ۋاقىت ئىچىدە ھاسىل بولغان كارتىلار، خاتىرىسى خېلى بۇرۇن قوشۇلغان بولسىمۇ، نەتىجىگە كىرىدۇ.</p>
+<h3 id="edited">تەھرىرلەنگەنلەر<a class="anchor" href="#edited" aria-hidden="true">#</a></h3>
+<p><code>edited:n</code><br>
+خاتىرە تېكىستى ئاخىرقى <bdi dir="ltr">n</bdi> كۈن ئىچىدە قوشۇلغان ياكى تەھرىرلەنگەن كارتىلار.</p>
+<p>بۇنىڭ ئۈچۈن كەم دېگەندە <bdi dir="ltr">Anki 2.1.28</bdi> ياكى <bdi dir="ltr">AnkiMobile 2.0.64</bdi> كېرەك.</p>
+<h3 id="answered">جاۋاب بېرىلگەنلەر<a class="anchor" href="#answered" aria-hidden="true">#</a></h3>
+<p><code>rated:1</code><br>
+بۈگۈن جاۋاب بېرىلگەن كارتىلار.</p>
+<p><code>rated:1:2</code><br>
+بۈگۈن «تەس» توپچىسى (2) بىلەن جاۋاب بېرىلگەن كارتىلار.</p>
+<p><code>rated:7:1</code><br>
+ئاخىرقى 7 كۈن ئىچىدە «تەكرار» توپچىسى (1) بىلەن جاۋاب بېرىلگەن كارتىلار.</p>
+<p><code>rated:31:4</code><br>
+ئاخىرقى 31 كۈن ئىچىدە «ئاسان» توپچىسى (4) بىلەن جاۋاب بېرىلگەن كارتىلار.</p>
+<p><bdi dir="ltr">Anki 2.1.39</bdi> دىن باشلاپ جاۋابلارنى 31 كۈندىن ئاشۇرۇپمۇ ئىزدىگىلى بولىدۇ.</p>
+<p>دىققەت: مەلۇم بىر كۈندە جاۋاب بېرىلگەن كارتىلارنى ئىزدىگەندە، <code>rated:n -rated:(n-1)</code> نىڭ ھەر ۋاقىت ئىشلىشى ناتايىن. ئۇنىڭ ئورنىغا تۆۋەندىكىلەرنى ئىشلىتىڭ:</p>
+<p><code>prop:rated=0</code><br>
+بۈگۈن جاۋاب بېرىلگەن كارتىلار.</p>
+<p><code>prop:rated=-1</code><br>
+بىر كۈن ئىلگىرى جاۋاب بېرىلگەن كارتىلار.</p>
+<p><code>prop:rated=-7</code><br>
+7 كۈن ئىلگىرى جاۋاب بېرىلگەن كارتىلار.</p>
+<h3 id="first-answered">تۇنجى قېتىم جاۋاب بېرىلگەنلەر<a class="anchor" href="#first-answered" aria-hidden="true">#</a></h3>
+<p>كەم دېگەندە <bdi dir="ltr">Anki 2.1.45</bdi> كېرەك.</p>
+<p><code>introduced:1</code><br>
+بۈگۈن تۇنجى قېتىم جاۋاب بېرىلگەن كارتىلار.</p>
+<p><code>introduced:365</code><br>
+ئاخىرقى 365 كۈن ئىچىدە تۇنجى قېتىم جاۋاب بېرىلگەن كارتىلار.</p>
+<h2 id="matching-special-characters">ئالاھىدە ھەرپلەرنى ئىزدەش<a class="anchor" href="#matching-special-characters" aria-hidden="true">#</a></h2>
+<p><bdi dir="ltr">Anki</bdi> نىڭ 2.1.36 دىن كونا نەشرىنى ئىشلەتسىڭىز، تۆۋەندىكى ئىزدەشلەر ئىشلىمەسلىكى مۇمكىن.</p>
+<p>يۇقىرىدا كۆرسىتىلگەندەك، <code>*</code>، <code>_</code> ۋە <code>&quot;</code> دېگەندەك بەزى ھەرپلەر ئىزدەشتە ئالاھىدە مەنىگە ئىگە. ئىزدىگەندە شۇ ھەرپلەرنىڭ ئۆزىنى تاپماقچى بولسىڭىز، ئۇلارنىڭ ئادەتتىكى ھەرپ ئىكەنلىكىنى <bdi dir="ltr">Anki</bdi> غا بىلدۈرۈشىڭىز كېرەك. بۇ «ھەرپنىڭ ئالاھىدە مەنىسىنى بىكار قىلىش» (<bdi dir="ltr">escaping</bdi>) دەپ ئاتىلىدۇ ۋە ئاساسلىقى قوش پەش ۋە سولغا يانتۇ سىزىق بىلەن قىلىنىدۇ.</p>
+<ul>
+<li><em>بوشلۇق</em><br>
+ئىچىدە بوشلۇق بار نەرسىنى ئىزدەش ئۈچۈن، پۈتۈن شەرتنى قوش پەش ئىچىگە ئېلىڭ: <code>&quot;entire term&quot;</code>. قوش چېكىتلىك ئىزدەشتە بولسا، قوش چېكىتتىن كېيىنكى قىسمىنىلا قوش پەش ئىچىگە ئالسىڭىزمۇ بولىدۇ: <code>part:&quot;after the colon&quot;</code>.</li>
+<li><code>And</code>/<code>Or</code><br>
+بۇ سۆزلەرنىڭ ئۆزىنى ئىزدەش ئۈچۈن، ئۇلارنى قوش پەش ئىچىگە ئېلىڭ. مەسىلەن، <code>dog &quot;and&quot; cat</code> دېگەن ئىزدەش «<bdi dir="ltr">dog</bdi>»، «<bdi dir="ltr">cat</bdi>» ۋە «<bdi dir="ltr">and</bdi>» سۆزلىرىنى ئىزدەيدۇ. يۇقىرىدا بوشلۇق ھەققىدە ئېيتىلغاندەك، پۈتۈن ئىزدەش شەرتىنى قوش پەش ئىچىگە ئالسىڭىز، <code>and</code> ياكى <code>or</code> نىڭ ئالاھىدە مەنىسىنى بىكار قىلىش كېرەك ئەمەس.</li>
+<li><code>&quot;</code>، <code>*</code> ۋە <code>_</code><br>
+بۇ ھەرپلەر ئادەتتىكى ھەرپ دەپ ئوقۇلسۇن ئۈچۈن، ئالدىغا سولغا يانتۇ سىزىق قويۇڭ. مەسىلەن، <code>_</code> ھەر قانداق بىر ھەرپكە ماس كېلىدۇ، <code>\_</code> بولسا ئاستى سىزىقنىڭ ئۆزىگىلا ماس كېلىدۇ.</li>
+<li><code>\</code><br>
+سولغا يانتۇ سىزىق باشقا ھەرپلەرنىڭ ئالاھىدە مەنىسىنى بىكار قىلىشقا ئىشلىتىلگەچكە، ئۇنىڭ ئۆزىمۇ ئالاھىدە مەنىگە ئىگە. سولغا يانتۇ سىزىقنىڭ ئۆزىنى ئىزدىمەكچى بولسىڭىز، <code>\</code> نىڭ ئورنىغا <code>\\</code> نى يېزىڭ.</li>
+<li><code>(</code> ۋە <code>)</code><br>
+تىرناقلارنى ئىزدەش ئۈچۈن، پۈتۈن شەرتنى قوش پەش ئىچىگە ئالسىڭىز، سولغا يانتۇ سىزىق ئىشلەتسىڭىز ياكى ھەر ئىككىسىنى بىللە ئىشلەتسىڭىز بولىدۇ. مەسىلەن، <code>&quot;(text)&quot;</code>، <code>\(text\)</code> ۋە <code>&quot;\(text\)&quot;</code> ئوخشاش ئىزدەشلەر بولۇپ، ھەممىسى <code>(text)</code> نى ئىزدەيدۇ.</li>
+<li><code>-</code><br>
+ئىزدەش شەرتى <code>-</code> بىلەن باشلانسا، مەنىسى ئادەتتە ئەكسىگە ئايلىنىدۇ: مەسىلەن، <code>-dog</code> غا «<bdi dir="ltr">dog</bdi>» دىن باشقا ھەممە نەرسە ماس كېلىدۇ. سىزىقچىنىڭ ئۆزىنى ئىزدىمەكچى بولسىڭىز، سولغا يانتۇ سىزىق ئىشلەتسىڭىز ياكى تېكىستنى قوش پەش ئىچىگە ئالسىڭىز بولىدۇ. مەسىلەن، <code>\-free</code> ياكى <code>&quot;-free&quot;</code> غا «<bdi dir="ltr">guilt-free</bdi>» ۋە «<bdi dir="ltr">cruelty-free</bdi>» ماس كېلىدۇ.</li>
+<li><code>:</code><br>
+قوش چېكىتنىڭ ئالدىغا سولغا يانتۇ سىزىق قويۇش كېرەك، لېكىن ئۇنىڭدىن بۇرۇن سولغا يانتۇ سىزىقسىز يەنە بىر قوش چېكىت بولسا، بۇنىڭ ھاجىتى يوق. مەسىلەن، <code>w:3:30</code> دېگەن ئىزدەش سۆز چېگرىسى بويىچە «3:30» نى ئىزدەيدۇ، بۇ يەردە سولغا يانتۇ سىزىق كېرەك ئەمەس. ئەمما تېكىستنىڭ ئالدىدا ھالقىلىق سۆز (مەسىلەن، <bdi dir="ltr">w</bdi>) ۋە قوش چېكىت بولمىسا، قوش چېكىتنى مۇنداق يېزىش كېرەك: <code>3\:30</code>.</li>
+<li><code>&lt;</code>، <code>&gt;</code> ۋە <code>=</code><br>
+تېكىستنىڭ كەينىگە مۇشۇ سېلىشتۇرۇش ئىشارىلىرىدىن بىرىنى، ئاندىن سان يازسىڭىز، <bdi dir="ltr">Anki</bdi> بۆلەكتىكى سان بويىچە ئىزدەيدۇ. يازغان تېكىستىڭىزنى شۇ پېتى ئىزدىمەكچى بولسىڭىز، سېلىشتۇرۇش ئىشارىسىنىڭ ئالدىغا سولغا يانتۇ سىزىق قويۇڭ (مەسىلەن، <code>x\&lt;5</code>). باشقا ئەھۋاللاردا بۇ ئىشارىلەر ئادەتتىكى ھەرپ ھېسابلىنىدۇ، شۇڭا <code>&lt;b&gt;</code> نى ئىزدىگەندە سولغا يانتۇ سىزىق كېرەك ئەمەس.</li>
+<li><code>&amp;</code>، <code>&lt;</code> ۋە <code>&gt;</code><br>
+<bdi dir="ltr">Anki</bdi> دا ئىزدىگەندە <code>&amp;</code>، <code>&lt;</code> ۋە <code>&gt;</code> ھەرپلىرى <bdi dir="ltr">HTML</bdi> دەپ قارىلىدۇ، شۇڭا بۇ ھەرپلەرنى ئۆز پېتى يېزىپ ئىزدىسىڭىز، كۈتكەن نەتىجە چىقمايدۇ. لېكىن ئۇلارنى ئۆزىگە ماس <bdi dir="ltr">HTML</bdi> ئاتى بىلەن ئىزدىيەلەيسىز (<code>&amp;</code> ئۈچۈن <code>&amp;amp;</code>، <code>&lt;</code> ئۈچۈن <code>&amp;lt;</code>، <code>&gt;</code> ئۈچۈن <code>&amp;gt;</code>). مەسىلەن، <code>&amp;amp;text</code> نى ئىزدىسىڭىز، بۆلىكىدە <code>&amp;text</code> بار خاتىرىلەر تېپىلىدۇ.</li>
+</ul>
+<h3 id="raw-input">خام تېكىست<a class="anchor" href="#raw-input" aria-hidden="true">#</a></h3>
+<p><code>re:</code> گە ئوخشاش مەلۇم ھالقىلىق سۆزلەردىن كېيىن كەلگەن تېكىست خام تېكىست دەپ قارىلىدۇ. يەنى يۇقىرىدا تىزىلغان ھەرپلەر ئالاھىدە مەنىسىنى ئاساسەن يوقىتىدۇ. بۇنداق تېكىستتە ئىككى خىل چۈشىنىلىشتىن ساقلىنىش ئۈچۈن، ئەڭ زۆرۈرلىرىنىڭلا ئالاھىدە مەنىسىنى بىكار قىلىش كۇپايە:</p>
+<ul>
+<li>قوش پەشنىڭ (<code>&quot;</code>) ئالدىغا سولغا يانتۇ سىزىق قويۇش شەرت.</li>
+<li>ئىزدەش شەرتىدە بوشلۇق ياكى ئالدىغا سولغا يانتۇ سىزىق قويۇلمىغان تىرناق بولسا، پۈتۈن شەرتنى قوش پەش ئىچىگە ئېلىش كېرەك.</li>
+<li>ئىزدەش شەرتىنىڭ ئاخىرىدىكى سولغا يانتۇ سىزىقلارنىڭ سانى تاق بولماسلىقى كېرەك.</li>
+</ul>
+<h2 id="object-ids">ئوبيېكت كىملىكلىرى<a class="anchor" href="#object-ids" aria-hidden="true">#</a></h2>
+<p><code>nid:123</code><br>
+كىملىكى 123 بولغان خاتىرە.</p>
+<p><code>cid:123,456,789</code><br>
+كىملىكى 123، 456 ياكى 789 بولغان ھەممە كارتا.</p>
+<p>خاتىرە ۋە كارتا كىملىكلىرىنى كۆز يۈگۈرتۈش كۆزنىكىدىن ئېچىلىدىغان <a href="stats.html">كارتا ئۇچۇرى</a> كۆزنىكىدىن تاپالايسىز. بۇ ئىزدەشلەر قوشۇلما ئىجاد قىلغاندا ياكى ساندان بىلەن بىۋاسىتە ئىشلىگەندىمۇ ياردەم بېرىشى مۇمكىن.</p>
+<h2 id="custom-data">ئىختىيارى سانلىق مەلۇمات<a class="anchor" href="#custom-data" aria-hidden="true">#</a></h2>
+<p><bdi dir="ltr">Anki</bdi> دا كارتىلار بىلەن بىللە ئازراق «ئىختىيارى سانلىق مەلۇمات» ساقلاپ، ئۇنى ئىختىيارىي كۈنتەرتىپلىگۈچ دېگەندەك ئالىي ئىقتىدارلاردا ئىشلەتكىلى بولىدۇ. بۇنىڭ كۆزگە كۆرۈنگەن بىر مىسالى — <bdi dir="ltr">FSRS</bdi> نىڭ ئىلگىرىكى نەشرلىرى: ئۇلار بۇ ئىقتىداردىن پايدىلانغان. <bdi dir="ltr">Anki 23.10</bdi> ۋە ئۇنىڭدىن يېڭى نەشرلەردە بۇ مەلۇماتلارنى ئىزدەشنىڭ بىر قانچە ئۇسۇلى بار:</p>
+<p><code>has-cd:v</code><br>
+ئىختىيارىي سانلىق مەلۇماتىدا <code>v</code> خاسلىقى بار كارتىلار.</p>
+<p><code>prop:cdn:d&gt;5</code><br>
+ئىختىيارىي سانلىق مەلۇماتىدىكى <code>d</code> نىڭ قىممىتى (ئادەتتە <bdi dir="ltr">FSRS</bdi> تىكى قىيىنلىقنى بىلدۈرىدۇ) 5 تىن چوڭ كارتىلار.</p>
+<p><code>prop:cds:v=reschedule</code><br>
+ئىختىيارىي سانلىق مەلۇماتىدىكى <code>v</code> نىڭ تېكىستى <code>reschedule</code> بولغان كارتىلار.</p>
+<h2 id="other-searches">باشقا ئىزدەشلەر<a class="anchor" href="#other-searches" aria-hidden="true">#</a></h2>
+<p><code>prop:due=1 is:learn</code><br>
+مۆھلىتى ئەتە توشىدىغان، كۈن ئاتلاپ ئۆگىنىدىغان كارتىلار.</p>
+<p><code>prop:due=0 is:learn -introduced:1</code><br>
+مۆھلىتى بۈگۈن توشىدىغان، كۈن ئاتلاپ ئۆگىنىدىغان كارتىلار.</p>
+<p><code>prop:resched=0</code><br>
+بۈگۈن <strong>مۆھلەت چېسلا تەڭشىكى</strong> ياكى <strong>ئۆزگەرگەندە كارتىنى قايتا كۈنتەرتىپكە تىزىدۇ</strong> ئارقىلىق قايتا كۈنتەرتىپكە تىزىلغان كارتىلار.</p>
+
+</article>
+<div class="pager"><a class="prev" href="filtered-decks.html">→ سۈزۈلگەن دەستە</a><a class="next" href="importing/intro.html">ئەكىرىش ←</a></div>
+</main>
+<nav class="toc" aria-label="بۇ بەتتە"><div class="toc-title">بۇ بەتتە</div><ul><li class="d2"><a href="#simple-searches">ئاددىي ئىزدەش</a></li><li class="d2"><a href="#limiting-to-a-field">بىر بۆلەكتىنلا ئىزدەش</a></li><li class="d3"><a href="#numeric-field-comparisons">بۆلەكتىكى سان بويىچە ئىزدەش</a></li><li class="d2"><a href="#tags-decks-cards-and-notes">بەلگە، دەستە، كارتا ۋە خاتىرىلەر</a></li><li class="d2"><a href="#ignoring-accentscombining-characters">ئۇرغۇ ۋە بىرىكىدىغان بەلگىلەرگە پەرۋا قىلماسلىق</a></li><li class="d2"><a href="#searching-in-cloze-deletions">بوش ئورۇنلارنىڭ ئىچىدىن ئىزدەش</a></li><li class="d2"><a href="#regular-expressions">مۇنتىزىم ئىپادىلەر</a></li><li class="d2"><a href="#card-state">كارتا ھالىتى</a></li><li class="d2"><a href="#flags">بايراقلار</a></li><li class="d2"><a href="#card-properties">كارتا خاسلىقلىرى</a></li><li class="d2"><a href="#recent-events">يېقىنقى مەشغۇلاتلار</a></li><li class="d3"><a href="#added">قوشۇلغانلار</a></li><li class="d3"><a href="#edited">تەھرىرلەنگەنلەر</a></li><li class="d3"><a href="#answered">جاۋاب بېرىلگەنلەر</a></li><li class="d3"><a href="#first-answered">تۇنجى قېتىم جاۋاب بېرىلگەنلەر</a></li><li class="d2"><a href="#matching-special-characters">ئالاھىدە ھەرپلەرنى ئىزدەش</a></li><li class="d3"><a href="#raw-input">خام تېكىست</a></li><li class="d2"><a href="#object-ids">ئوبيېكت كىملىكلىرى</a></li><li class="d2"><a href="#custom-data">ئىختىيارى سانلىق مەلۇمات</a></li><li class="d2"><a href="#other-searches">باشقا ئىزدەشلەر</a></li></ul></nav>
+</div>
+</body>
+</html>
